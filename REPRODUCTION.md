@@ -35,7 +35,11 @@ The `docs/` folder (planning, architecture, eval log) is included in the repo. I
 
 ```bash
 npm install
+npm run build
 ```
+
+`npm run build` compiles `packages/engine/` to `dist/` (gitignored; not shipped in the clone).
+Required before `npm run eval` — the eval script imports `@apura/engine` from compiled output.
 
 **No `.env` file is required** for tests or eval. Copy `.env.example` → `.env` only if you want to regenerate baseline LLM output (`npm run baseline:llm`).
 
@@ -144,6 +148,7 @@ Share buttons on the site stay disabled for items in the **Under review** queue 
 | Step | Approx. time | API cost |
 |---|---|---|
 | `npm install` (first run) | 15–30 s | $0 |
+| `npm run build` | ~2 s | $0 |
 | `npm test` | ~1 s | $0 |
 | `npm run eval -- --holdout` | ~2 s | $0 |
 | `npm run eval -- --baseline-dir data/baseline-llm` | ~2 s | $0 |
@@ -206,6 +211,101 @@ To redeploy manually: **Actions** → **Deploy site to GitHub Pages** → **Run 
 | Improvement changelog | `docs/04 - Changelog de Melhoria.md` + `CHANGELOG.md` |
 | Hot takes / failures | `docs/07 - Hot Takes e Falhas.md` |
 | Distribution spec | `docs/13 - Distribuição e Canais.md` |
+
+---
+
+## Verified clean-room run (2026-08-28)
+
+Reproduced from a fresh clone of the local repository into `/tmp/apura-cleanroom`
+(no `.env`, no `node_modules`, no copied secrets). Origin: local git clone of this repo.
+
+**Total wall time (install → baseline eval): 6 s**
+
+```
+=== node --version ===
+v22.23.2
+=== npm install ===
+
+added 67 packages, and audited 71 packages in 2s
+
+17 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+=== npm run build ===
+
+> apura@0.1.0 build
+> npm run build --workspaces --if-present
+
+
+> @apura/engine@0.1.0 build
+> tsc -p tsconfig.json
+
+=== npm test ===
+
+> apura@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /private/tmp/apura-cleanroom
+
+ ✓ packages/engine/src/memory/memory.test.ts (8 tests) 11ms
+ ✓ packages/engine/src/llm/llm.test.ts (5 tests) 19ms
+ ✓ packages/engine/src/ranking/ranking.test.ts (3 tests) 2ms
+ ✓ packages/engine/src/classifier/classifier.test.ts (14 tests) 9ms
+ ✓ packages/engine/src/classifier/llm-classifier.test.ts (5 tests) 12ms
+ ✓ packages/engine/src/similarity/similarity.test.ts (6 tests) 3ms
+ ✓ packages/engine/src/validators/validators.test.ts (6 tests) 3ms
+ ✓ packages/engine/src/verifier/verifier.test.ts (3 tests) 2ms
+ ✓ packages/engine/src/eval/run.test.ts (6 tests) 287ms
+ ✓ packages/engine/src/collector/collector.test.ts (1 test) 4ms
+ ✓ packages/engine/src/reader/reader.test.ts (8 tests) 565ms
+   ✓ segment > golden PDF 2700706_2024-02-29 extracts and segments  538ms
+
+ Test Files  11 passed (11)
+      Tests  65 passed (65)
+   Start at  17:11:27
+   Duration  938ms (transform 375ms, setup 0ms, collect 964ms, tests 919ms, environment 1ms, prepare 832ms)
+
+=== npm run eval -- --holdout ===
+
+> apura@0.1.0 eval
+> tsx scripts/eval.ts --holdout
+
+Apura — Eval Harness
+────────────────────────────────────────────────
+Status              ok
+Cases downloaded    20
+Gabaritos           20
+Cases covered       13
+Expected acts       19
+Detected acts       20
+F1                  0.990
+Field accuracy      0.910
+Human escalation    5.0% (1/20 acts)
+────────────────────────────────────────────────
+F1 train            1.000 (5 cases)
+F1 holdout          0.987 (15 cases)
+  holdout ↓ 2211001_2021-05-05F1=0.800 (3/2 acts)
+=== npm run eval -- --baseline-dir data/baseline-llm ===
+
+> apura@0.1.0 eval
+> tsx scripts/eval.ts --baseline-dir data/baseline-llm
+
+Apura — Eval Harness
+────────────────────────────────────────────────
+Status              ok
+Cases downloaded    20
+Gabaritos           20
+Cases covered       18
+Expected acts       19
+Detected acts       131
+F1                  0.447
+Field accuracy      0.306
+Human escalation    0.0% (0/131 acts)
+```
+
+`docs/` contained **20** markdown files after clone (vault snapshot present; no broken submodule).
 
 ---
 

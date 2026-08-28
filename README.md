@@ -72,6 +72,7 @@ Copy-paste from a clean clone — **no API key required** for tests or solution 
 git clone https://github.com/lchampz/apura.git hackaton
 cd hackaton
 npm install
+npm run build
 npm test
 npm run eval -- --holdout
 npm run eval -- --baseline-dir data/baseline-llm
