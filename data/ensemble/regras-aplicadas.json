@@ -1,0 +1,836 @@
+{
+  "decididos": [
+    {
+      "uid": "1718808_2024-03-04::prop-013",
+      "rel": true,
+      "regra": "R10 fomento-cultural-resultado"
+    },
+    {
+      "uid": "1718808_2024-03-04::prop-014",
+      "rel": true,
+      "regra": "R10 fomento-cultural-resultado"
+    },
+    {
+      "uid": "1718808_2026-08-18::prop-001",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "1718808_2026-08-18::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "1718808_2026-08-18::prop-003",
+      "rel": false,
+      "regra": "R2 simbolico-sem-despesa"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-002",
+      "rel": false,
+      "regra": "R1 pessoal-individual"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-004",
+      "rel": false,
+      "regra": "R2 simbolico-sem-despesa"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-006",
+      "rel": false,
+      "regra": "R1 pessoal-individual"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-009",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-010",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-019",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-025",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-026",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-027",
+      "rel": false,
+      "regra": "R9 notificacao-a-particular"
+    },
+    {
+      "uid": "2408003_2022-06-28::prop-029",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2408003_2022-06-30::prop-010",
+      "rel": false,
+      "regra": "R5 licitacao-futura"
+    },
+    {
+      "uid": "2704302_2022-05-10::prop-005",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2704302_2022-05-10::prop-006",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-002",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-003",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-004",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-005",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-006",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-007",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-008",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-009",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-010",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-011",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-012",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-013",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-014",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-015",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-016",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-017",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-018",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-019",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-020",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-021",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-022",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-023",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-024",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2704302_2022-06-09::prop-025",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "2804102_2026-08-14::prop-001",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2807204_2026-08-18::prop-001",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2807204_2026-08-18::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "2913903_2026-08-11::prop-008",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3133808_2013-12-19::prop-030",
+      "rel": false,
+      "regra": "R5 licitacao-futura"
+    },
+    {
+      "uid": "3133808_2013-12-19::prop-060",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3133808_2015-04-17::prop-006",
+      "rel": false,
+      "regra": "R2 simbolico-sem-despesa"
+    },
+    {
+      "uid": "3133808_2026-08-03::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3133808_2026-08-03::prop-009",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3133808_2026-08-03::prop-013",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3133808_2026-08-18::prop-003",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "3136652_2024-06-03::prop-002",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2024-06-03::prop-003",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2024-06-13::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3136652_2026-08-03::prop-006",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2026-08-03::prop-007",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2026-08-03::prop-008",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2026-08-03::prop-009",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3136652_2026-08-03::prop-010",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3205309_2018-04-03::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2018-04-03::prop-003",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2018-04-03::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2018-04-03::prop-009",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-025",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-039",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-051",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-052",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-053",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3205309_2026-08-14::prop-055",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3300456_2023-05-26::prop-054",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3305406_2026-08-03::prop-003",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3305406_2026-08-05::prop-001",
+      "rel": false,
+      "regra": "R5 licitacao-futura"
+    },
+    {
+      "uid": "3512605_2026-08-07::prop-001",
+      "rel": false,
+      "regra": "R5 licitacao-futura"
+    },
+    {
+      "uid": "3531803_2024-04-08::prop-003",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3531803_2024-04-08::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "3531803_2024-04-08::prop-005",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4109302_2026-08-04::prop-001",
+      "rel": false,
+      "regra": "R5 licitacao-futura"
+    },
+    {
+      "uid": "4109302_2026-08-04::prop-004",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4109302_2026-08-04::prop-005",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-03::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4117453_2026-08-03::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4117453_2026-08-03::prop-005",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4117453_2026-08-03::prop-007",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-004",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-005",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-006",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-007",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-008",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4117453_2026-08-13::prop-009",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-039",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-041",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-043",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-053",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-055",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-056",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-057",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-073",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "4309209_2022-09-30::prop-015",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-03::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-007",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-013",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-014",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-015",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-016",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-017",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-018",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-019",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-020",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-021",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-022",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-023",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-024",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-025",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-026",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-027",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-028",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-029",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-030",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-031",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-032",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-033",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-034",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4309209_2026-08-06::prop-044",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4317202_2023-08-28::prop-002",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "4317202_2023-08-28::prop-003",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5003256_2005-02-21::prop-003",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5003256_2005-02-21::prop-004",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5003256_2026-08-03::prop-007",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5003256_2026-08-03::prop-008",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5201405_2020-08-07::prop-010",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "5201405_2022-10-27::prop-005",
+      "rel": false,
+      "regra": "R2 simbolico-sem-despesa"
+    },
+    {
+      "uid": "5201405_2026-08-04::prop-014",
+      "rel": false,
+      "regra": "R3b nomeacao-isolada"
+    },
+    {
+      "uid": "5201405_2026-08-04::prop-015",
+      "rel": false,
+      "regra": "R6 gestao-interna-contrato"
+    },
+    {
+      "uid": "5201405_2026-08-04::prop-022",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "5201405_2026-08-04::prop-023",
+      "rel": true,
+      "regra": "R7 contrato-firmado"
+    }
+  ],
+  "resto": [
+    "2408003_2022-06-28::prop-011",
+    "2408003_2022-06-28::prop-012",
+    "2408003_2022-06-28::prop-013",
+    "2408003_2022-06-28::prop-014",
+    "2408003_2022-06-28::prop-015",
+    "2408003_2022-06-28::prop-016",
+    "2408003_2022-06-28::prop-017",
+    "2408003_2022-06-28::prop-018",
+    "2408003_2022-06-28::prop-020",
+    "2408003_2022-06-28::prop-021",
+    "2408003_2022-06-28::prop-022",
+    "2408003_2022-06-28::prop-023",
+    "2408003_2022-06-28::prop-024",
+    "2408003_2022-06-28::prop-028",
+    "2408003_2022-06-30::prop-009",
+    "2408003_2022-06-30::prop-011",
+    "2704302_2022-05-10::prop-009",
+    "2704302_2022-05-10::prop-010",
+    "2704302_2022-05-10::prop-012",
+    "2704302_2022-05-10::prop-013",
+    "2704302_2022-05-10::prop-021",
+    "2704302_2026-08-06::prop-018",
+    "2704302_2026-08-06::prop-028",
+    "2704302_2026-08-06::prop-029",
+    "2804102_2024-02-23::prop-001",
+    "2804102_2024-02-23::prop-005",
+    "2804102_2026-08-06::prop-004",
+    "2804102_2026-08-14::prop-002",
+    "2804102_2026-08-14::prop-005",
+    "2807204_2018-08-03::prop-007",
+    "2807204_2026-08-03::prop-003",
+    "3133808_2013-12-19::prop-016",
+    "3133808_2013-12-19::prop-029",
+    "3133808_2013-12-19::prop-061",
+    "3133808_2013-12-19::prop-062",
+    "3133808_2013-12-19::prop-063",
+    "3133808_2015-04-17::prop-009",
+    "3133808_2015-04-17::prop-010",
+    "3133808_2015-04-17::prop-012",
+    "3133808_2015-04-17::prop-037",
+    "3133808_2015-04-17::prop-038",
+    "3133808_2015-04-17::prop-043",
+    "3133808_2026-08-03::prop-015",
+    "3133808_2026-08-03::prop-017",
+    "3133808_2026-08-03::prop-018",
+    "3133808_2026-08-03::prop-019",
+    "3133808_2026-08-03::prop-020",
+    "3133808_2026-08-03::prop-021",
+    "3133808_2026-08-03::prop-022",
+    "3136652_2024-06-03::prop-007",
+    "3136652_2024-06-03::prop-008",
+    "3136652_2024-06-13::prop-003",
+    "3136652_2026-08-03::prop-016",
+    "3136652_2026-08-03::prop-017",
+    "3136652_2026-08-03::prop-018",
+    "3136652_2026-08-04::prop-002",
+    "3136652_2026-08-04::prop-006",
+    "3136652_2026-08-04::prop-014",
+    "3136652_2026-08-04::prop-015",
+    "3205309_2018-04-03::prop-001",
+    "3205309_2018-04-03::prop-007",
+    "3205309_2026-08-03::prop-002",
+    "3205309_2026-08-14::prop-036",
+    "3205309_2026-08-14::prop-038",
+    "3205309_2026-08-14::prop-050",
+    "3205309_2026-08-14::prop-054",
+    "3300456_2023-03-20::prop-016",
+    "3300456_2023-03-20::prop-017",
+    "3305406_2024-12-11::prop-001",
+    "3305406_2026-08-03::prop-006",
+    "3305406_2026-08-03::prop-007",
+    "3305406_2026-08-05::prop-004",
+    "3512605_2026-08-05::prop-004",
+    "3512605_2026-08-05::prop-006",
+    "3512605_2026-08-07::prop-016",
+    "3512605_2026-08-07::prop-017",
+    "3531803_2024-03-27::prop-003",
+    "3531803_2024-03-27::prop-004",
+    "3531803_2024-03-27::prop-005",
+    "3531803_2024-03-27::prop-006",
+    "3531803_2024-03-27::prop-007",
+    "3531803_2024-03-27::prop-008",
+    "3531803_2026-08-01::prop-001",
+    "3531803_2026-08-01::prop-003",
+    "3531803_2026-08-03::prop-016",
+    "3531803_2026-08-03::prop-018",
+    "4109302_2021-12-02::prop-010",
+    "4109302_2026-08-03::prop-001",
+    "4109302_2026-08-04::prop-009",
+    "4109302_2026-08-04::prop-010",
+    "4117453_2021-08-19::prop-003",
+    "4117453_2021-08-19::prop-005",
+    "4117453_2026-08-03::prop-003",
+    "4117453_2026-08-03::prop-006",
+    "4309209_2019-09-19::prop-008",
+    "4309209_2019-09-19::prop-009",
+    "4309209_2019-09-19::prop-010",
+    "4309209_2019-09-19::prop-013",
+    "4309209_2019-09-19::prop-014",
+    "4309209_2019-09-19::prop-015",
+    "4309209_2019-09-19::prop-016",
+    "4309209_2019-09-19::prop-017",
+    "4309209_2019-09-19::prop-021",
+    "4309209_2019-09-19::prop-037",
+    "4309209_2019-09-19::prop-038",
+    "4309209_2019-09-19::prop-040",
+    "4309209_2019-09-19::prop-042",
+    "4309209_2019-09-19::prop-044",
+    "4309209_2019-09-19::prop-045",
+    "4309209_2019-09-19::prop-046",
+    "4309209_2019-09-19::prop-047",
+    "4309209_2019-09-19::prop-048",
+    "4309209_2019-09-19::prop-049",
+    "4309209_2019-09-19::prop-050",
+    "4309209_2019-09-19::prop-051",
+    "4309209_2019-09-19::prop-052",
+    "4309209_2019-09-19::prop-054",
+    "4309209_2019-09-19::prop-058",
+    "4309209_2019-09-19::prop-059",
+    "4309209_2026-08-03::prop-021",
+    "4309209_2026-08-03::prop-022",
+    "4309209_2026-08-03::prop-023",
+    "4309209_2026-08-03::prop-024",
+    "4309209_2026-08-03::prop-025",
+    "4309209_2026-08-03::prop-026",
+    "4309209_2026-08-06::prop-042",
+    "4317202_2026-08-03::prop-004",
+    "5003256_2005-02-21::prop-005",
+    "5003256_2023-12-08::prop-010",
+    "5003256_2026-08-04::prop-004",
+    "5201405_2020-08-07::prop-001",
+    "5201405_2020-08-07::prop-011",
+    "5201405_2022-10-27::prop-004",
+    "5201405_2022-10-27::prop-018",
+    "5201405_2022-10-27::prop-020",
+    "5201405_2026-08-03::prop-005",
+    "5201405_2026-08-03::prop-006",
+    "5201405_2026-08-04::prop-001",
+    "5201405_2026-08-04::prop-003",
+    "5201405_2026-08-04::prop-005",
+    "5201405_2026-08-04::prop-006",
+    "5201405_2026-08-04::prop-007",
+    "5201405_2026-08-04::prop-008",
+    "5201405_2026-08-04::prop-029",
+    "5201405_2026-08-04::prop-030"
+  ]
+}
