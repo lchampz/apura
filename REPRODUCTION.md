@@ -1,42 +1,22 @@
 # Reproduction Guide — Apura
 
-Step-by-step instructions to reproduce the hackathon submission from a **clean environment**, without an API key. All gazette data is versioned in the repo; no network required after clone.
+Step-by-step instructions to reproduce the hackathon submission from a **clean environment**.
+All gazette data is versioned in the repo; no network required after clone.
 
----
-
-## Node engine (primary)
-
-The TypeScript engine is the **primary** path to reproduce tests and metrics. From a clean clone:
-
-```bash
-git clone https://github.com/lchampz/apura.git hackaton
-cd hackaton
-npm install
-npm run build
-npm test
-npm run eval
-npm run eval -- --holdout
-```
-
-**Requirements:** Node 22 LTS (see `engines` in `package.json`).
-
----
-
-## Legacy Python / make (reference)
-
-The sections below describe the original Python + `make` workflow kept under `legacy/python/` for reference during migration.
+**Tests and solution eval run 100% offline — no API key required.**
+Regenerating baseline LLM output (`npm run baseline:llm`) requires `LLM_API_KEY` in a local
+`.env` (gitignored). Evaluating the stored baseline is offline.
 
 ---
 
 ## Prerequisites
 
-| Tool | Version tested | Install |
+| Tool | Version | Install |
 |---|---|---|
 | **git** | 2.x | system package manager |
-| **uv** | 0.11+ | [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/) |
-| **Python** | **3.12+** (installed by uv) | `uv python install 3.12` if needed |
+| **Node.js** | **22** (`.nvmrc` = `22`; `engines.node` = `>=22` in `package.json`) | [nodejs.org](https://nodejs.org/) or `nvm use` |
 
-Optional for local site preview: any browser. `make site` uses Python's built-in HTTP server.
+Optional for local site preview: any browser and Python 3 (built-in HTTP server only).
 
 ---
 
@@ -54,12 +34,10 @@ The `docs/` folder (planning, architecture, eval log) is included in the repo. I
 ## 2. Setup
 
 ```bash
-make setup
+npm install
 ```
 
-This runs `uv sync --all-extras`, creates `.venv/`, and installs pinned dependencies from `pyproject.toml`.
-
-**No `.env` file is required.** The default pipeline runs offline (deterministic rules + TF-IDF similarity). Copy `.env.example` → `.env` only if you want to experiment with a live LLM API key.
+**No `.env` file is required** for tests or eval. Copy `.env.example` → `.env` only if you want to regenerate baseline LLM output (`npm run baseline:llm`).
 
 ---
 
@@ -95,7 +73,7 @@ Expected (2026-08-28):
 | F1 holdout (informative) | **0.987** (15 cases) |
 | F1 holdout (defended) | **0.879** (15 cases, pre-tuning) |
 
-Baseline on same harness:
+Baseline on same harness (stored output in `data/baseline-llm/` — offline, no key):
 
 ```bash
 npm run eval -- --baseline-dir data/baseline-llm
@@ -118,72 +96,46 @@ Global eval without split:
 npm run eval
 ```
 
-### Legacy Python tests
-
-```bash
-make test
-```
-
-Expected: pytest suite under `legacy/python/tests/`.
-
 ---
 
-## 4. Generate bulletin & distribution
+## 4. Regenerate pipeline output (optional)
 
-Regenerate pipeline output from versioned cases (offline):
+Regenerate solution from versioned cases (offline, no API key):
 
 ```bash
-make baseline    # data/cases/ → data/solution/  (~5–15 s)
-make boletim     # data/solution/ → site/edicao.json
-make distribute  # site/edicao.json → dist/ + site/widget/feed.json
+npm run baseline    # data/cases/ → data/solution/  (~5–15 s)
 ```
 
-| Command | Output | Notes |
-|---|---|---|
-| `make boletim` | `site/edicao.json` | Editorial bulletin fed to the static site |
-| `make distribute` | `dist/email/digest.html` | Email digest HTML (preview only) |
-| | `dist/whatsapp/*.txt` | WhatsApp share card text per story |
-| | `dist/draft/` | Items still under human review |
-| | `site/widget/feed.json` | Embeddable widget feed (approved items only) |
+To **regenerate** baseline LLM output (requires `LLM_API_KEY` in `.env`):
 
-`dist/` is gitignored — regenerate with `make distribute` after `make boletim`.
-
-Share buttons on the site stay disabled for items in the **Under review** queue (`em_apuracao: true`).
+```bash
+npm run baseline:llm    # → data/baseline-llm/
+```
 
 ---
 
 ## 5. Preview static site locally
 
+Edition data (`site/edicao.json`) is pre-committed. Build the React landing and serve:
+
 ```bash
-make site
+cd landing && npm ci && npm run build && cd ..
+cd site && python3 -m http.server 8080
 ```
 
 In the browser:
 
 | URL | What to check |
 |---|---|
-| **http://localhost:8080/landing.html** | Hero headline, **2,504** / **20.7M** stats, live ticker from `edicao.json` |
+| **http://localhost:8080/landing/** | Hero headline, **2,504** / **20.7M** stats, live ticker from `edicao.json` |
 | **http://localhost:8080/index.html?city=2700904** | Edition filtered to Belo Monte AL (deep link pre-selects municipality) |
 | **http://localhost:8080/embed.html** | Embeddable widget demo |
 
 Press `Ctrl+C` to stop the server.
 
-Optional — generate social story cards (requires `make boletim` first):
+Live demo (no local setup): https://lchampz.github.io/apura/
 
-```bash
-uv run python scripts/generate_story_cards.py
-# → site/story-cards/*.png (or SVG if Pillow unavailable)
-```
-
----
-
-## 6. Optional: agent trajectories
-
-```bash
-make trajetorias
-```
-
-Exports sample agent traces to `data/trajetorias/*.json` (prompt → actions → result).
+Share buttons on the site stay disabled for items in the **Under review** queue (`em_apuracao: true`).
 
 ---
 
@@ -191,13 +143,15 @@ Exports sample agent traces to `data/trajetorias/*.json` (prompt → actions →
 
 | Step | Approx. time | API cost |
 |---|---|---|
-| `make setup` (first run) | 15–30 s | $0 |
-| `make test` | ~1 s | $0 |
-| `make eval HOLDOUT=1` | ~2 s | $0 |
-| `make baseline` + `make boletim` + `make distribute` | ~10–20 s | $0 |
-| **Full reproduction (steps 2–5)** | **~1–2 min** | **$0** |
+| `npm install` (first run) | 15–30 s | $0 |
+| `npm test` | ~1 s | $0 |
+| `npm run eval -- --holdout` | ~2 s | $0 |
+| `npm run eval -- --baseline-dir data/baseline-llm` | ~2 s | $0 |
+| `npm run baseline` | ~5–15 s | $0 |
+| **Full reproduction (steps 2–3)** | **~1 min** | **$0** |
 
-Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may call `gpt-4o-mini` (~$0.01–0.05 per gazette edition; see `docs/05 - FinOps e Modelos.md`).
+Offline eval uses no LLM tokens. Regenerating baseline LLM output with `npm run baseline:llm`
+requires `LLM_API_KEY` (~$0.01–0.05 per gazette edition; see `docs/05 - FinOps e Modelos.md`).
 
 ---
 
@@ -205,8 +159,8 @@ Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may ca
 
 | Component | Source |
 |---|---|
-| Python | `>=3.12` in `pyproject.toml`; uv selects 3.12.x |
-| Dependencies | `pyproject.toml` (requests, pdfplumber, pydantic, rich, pytest) |
+| Node.js | `.nvmrc` = `22`; `package.json` `engines.node` = `>=22` |
+| Dependencies | `package.json` + `package-lock.json` |
 | Ground truth | 20 JSON files in `data/gabarito/` |
 | Gazette PDFs/text | 20 cases in `data/cases/` (CC-BY Querido Diário) |
 
@@ -237,10 +191,9 @@ To redeploy manually: **Actions** → **Deploy site to GitHub Pages** → **Run 
 
 | Issue | Fix |
 |---|---|
-| `uv: command not found` | Install uv (see Prerequisites) |
-| Python version error | `uv python install 3.12 && uv sync --all-extras` |
-| Eval status `aguardando_baseline` | Run `make baseline` first |
-| Empty `site/edicao.json` | Run `make baseline && make boletim` |
+| Node version error | `nvm use` (reads `.nvmrc`) or install Node 22+ |
+| Eval status `aguardando_baseline` | Run `npm run baseline` first |
+| Empty `site/edicao.json` | Pre-committed in repo; or regenerate pipeline then rebuild bulletin (see Legacy section) |
 
 ---
 
@@ -253,3 +206,59 @@ To redeploy manually: **Actions** → **Deploy site to GitHub Pages** → **Run 
 | Improvement changelog | `docs/04 - Changelog de Melhoria.md` + `CHANGELOG.md` |
 | Hot takes / failures | `docs/07 - Hot Takes e Falhas.md` |
 | Distribution spec | `docs/13 - Distribuição e Canais.md` |
+
+---
+
+## Legacy Python reference (frozen, not required)
+
+Nothing in the evaluation harness depends on Python or `make`. These commands are kept
+for historical reference during the Node migration.
+
+### Prerequisites (legacy only)
+
+| Tool | Version tested | Install |
+|---|---|---|
+| **uv** | 0.11+ | [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/) |
+| **Python** | **3.12+** (installed by uv) | `uv python install 3.12` if needed |
+
+### Legacy commands
+
+```bash
+make setup      # uv sync — Python 3.12 (via uv)
+make test       # pytest — legacy/python/tests/
+make eval       # legacy/python/eval/run.py
+make eval HOLDOUT=1
+make baseline   # wraps npm run baseline
+make boletim    # data/solution/ → site/edicao.json
+make distribute # site/edicao.json → dist/ + site/widget/feed.json
+make trajetorias
+make landing    # build React home → site/landing/
+make site       # static edition at http://localhost:8080
+```
+
+| Command | Output | Notes |
+|---|---|---|
+| `make boletim` | `site/edicao.json` | Editorial bulletin fed to the static site |
+| `make distribute` | `dist/email/digest.html` | Email digest HTML (preview only) |
+| | `dist/whatsapp/*.txt` | WhatsApp share card text per story |
+| | `dist/draft/` | Items still under human review |
+| | `site/widget/feed.json` | Embeddable widget feed (approved items only) |
+
+`dist/` is gitignored — regenerate with `make distribute` after `make boletim`.
+
+Optional — generate social story cards (requires `make boletim` first):
+
+```bash
+uv run python scripts/generate_story_cards.py
+# → site/story-cards/*.png (or SVG if Pillow unavailable)
+```
+
+Agent trajectories:
+
+```bash
+make trajetorias
+# → data/trajetorias/*.json
+```
+
+Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may call
+`gpt-4o-mini` (~$0.01–0.05 per gazette edition).
