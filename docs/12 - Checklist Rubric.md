@@ -30,7 +30,7 @@
 | 5 | [x] **Memória** — caderno por município (diagramação, FP corrigidos) | `data/memoria/2211001.json`; `src/apura/memoria.py` em `pipeline.py` pós-verificador; evidência em `data/trajetorias/2211001_2021-05-05_canonical.json` (commit `ff83625`) |
 | 5 | [x] **Orquestração** — papéis separados (leitor/classificador/verificador/editor) | `src/apura/pipeline.py`; [[03 - Arquitetura]] |
 | 5 | [x] **LLM híbrido** — regras no volume, modelo só no ambíguo | `src/apura/llm_classifier.py`, `src/apura/similaridade.py`; [[05 - FinOps e Modelos]] |
-| 5 | [x] **Trajetórias** — todos os agentes, legíveis do prompt ao resultado | `data/trajetorias/README.md` (5 canonical JSON: leitor, classificador, verificador, memoria, editor); `make trajetorias` |
+| 5 | [x] **Trajetórias** — todos os agentes, legíveis do prompt ao resultado | `data/trajetorias/README.md` (5 canonical JSON: leitor, classificador, verificador, memoria, editor); `npm run trajetorias` |
 
 **Subtotal: 30/30**
 
@@ -40,7 +40,7 @@
 
 | Pts | Item | Evidência |
 |---|---|---|
-| 5 | [x] Boletim que um humano assinaria — tom editorial, não rascunho de IA | `make boletim` → `site/edicao.json`; `src/apura/editor.py` |
+| 5 | [x] Boletim que um humano assinaria — tom editorial, não rascunho de IA | `npm run boletim` → `site/edicao.json`; `packages/engine/src/editor/` |
 | 5 | [x] Cada claim ligada a evidência submetida (trecho literal + PDF) | `site/edicao.json` (`evidencia`, `pdf_url`); `site/index.html` cards |
 | 4 | [x] Confiança calibrada visível (alta/média/baixa) | Badges em `site/edicao.css`; `confianca` + fila `em_apuracao` |
 | 4 | [x] Site polido — masthead, tipografia, layout editorial | `site/` (HTML/CSS/JS); spec [[11 - Design da Edição Digital]]; deploy via `.github/workflows/pages.yml` |
@@ -55,7 +55,7 @@
 | Pts | Item | Evidência |
 |---|---|---|
 | 4 | [x] Baseline justo — prompt único, mesmo modelo, mesmos casos | `baseline/prompt.md`, `data/baseline-llm/`; [[04 - Changelog de Melhoria]] linha 1 |
-| 3 | [x] Mesmos casos na comparação antes/depois | 20 casos em `data/gabarito/`; `make eval` |
+| 3 | [x] Mesmos casos na comparação antes/depois | 20 casos em `data/gabarito/`; `npm run eval` |
 | 4 | [x] Tabela antes/depois com métrica primária (F1 + acurácia campos) | `SUBMISSION.md`: F1 **0.447 → 0.990**; acurácia **0.306 → 0.910** |
 | 3 | [x] Holdout reportado separado (5 train + 15 holdout, sem tuning) | `npm run eval -- --holdout`; defendido **0.879**; informativo **0.987**; `data/gabarito/HOLDOUT.md` |
 | 2 | [x] Métrica secundária — escalonamento humano medido | **5.0%** (1/20) no eval report |
@@ -69,9 +69,9 @@
 
 | Pts | Item | Evidência |
 |---|---|---|
-| 5 | [x] Ambiente limpo → um comando → mesmo resultado | **`REPRODUCTION.md`** — clone → `make setup` → `make eval HOLDOUT=1` |
+| 5 | [x] Ambiente limpo → um comando → mesmo resultado | **`REPRODUCTION.md`** — clone → `npm install` → `npm run eval -- --holdout` |
 | 4 | [x] Dados públicos versionados no repo (sem rede na demo) | `data/cases/` + `data/gabarito/`; CC-BY Querido Diário |
-| 3 | [x] Versões pinadas (Python, deps) | `pyproject.toml` (Python ≥3.12); `uv sync` |
+| 3 | [x] Versões pinadas (Node, deps) | `package.json` + lockfile (Node 22) |
 | 3 | [x] Custo e runtime documentados | `REPRODUCTION.md` § Runtime (~1–2 min, $0 offline) |
 | 2 | [x] Zero credenciais ou dados privados no repo | `.env` gitignored; `.env.example` sem secrets; offline default |
 | 2 | [x] O que existia antes vs hackathon explícito | `REPRODUCTION.md` § What existed before; Querido Diário API |

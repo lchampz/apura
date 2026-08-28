@@ -36,14 +36,15 @@ Run from repo root. Pre-warm off-camera; on-camera keep to the bold steps.
 
 ```bash
 # Off-camera (once)
-make setup
-make baseline && make boletim && make distribute
+npm install && npm run build
+npm run baseline && npm run boletim && npm run distribute
 
 # ON CAMERA — measured improvement
 npm test && npm run eval -- --holdout
 
-# ON CAMERA — site (separate terminal: make landing && make site, then browser)
-make landing && make site
+# ON CAMERA — site (separate terminal: build landing + static server, then browser)
+cd landing && npm ci && npm run build && cd ..
+cd site && python3 -m http.server 8080
 # → http://localhost:8080/landing/   (hero stats — open here)
 # → http://localhost:8080/index.html?city=2700904   (filtered edition)
 
@@ -56,7 +57,7 @@ Expected eval highlights (pinned at submission freeze):
 
 | Metric | Value |
 |---|---|
-| Tests | **65 passed** |
+| Tests | **67 passed** |
 | F1 (global) | **0.990** |
 | F1 holdout (defended) | **0.879** (15 cases) |
 | F1 holdout (informative) | **0.987** (15 cases) |
@@ -79,7 +80,7 @@ Expected eval highlights (pinned at submission freeze):
 - **F1 0.447** — 131 acts detected where 19 mattered (single prompt, claude-opus-5).
 - Do **not** live-run baseline on camera unless rehearsed; table evidence is enough.
 
-### Solution — `make eval` (2:00–2:45)
+### Solution — `npm run eval` (2:00–2:45)
 
 - Multi-agent pipeline: reader → classifier → validators → verifier → memory → editor.
 - Same 20 versioned cases, frozen holdout (`data/gabarito/HOLDOUT.md`).
@@ -103,7 +104,7 @@ Expected eval highlights (pinned at submission freeze):
 - Share bar, sticky mobile footer, and per-card WhatsApp buttons (`site/edicao.js`).
 - Items with `em_apuracao: true` → buttons **disabled**, hint visible.
 - Approved items → `wa.me` pre-fill opens (no auto-send).
-- **Story cards** for social proof slide: `site/story-cards/*.png` (1080×1920, from `scripts/generate_story_cards.py`).
+- **Story cards** for social proof slide: `site/story-cards/*.png` (1080×1920, from `tools/generate_story_cards.py`).
 - Outputs: `dist/whatsapp/{story_id}.txt`, `dist/email/digest.html`, `site/widget/feed.json`.
 
 ### Changelog (4:15–4:45)
@@ -115,7 +116,7 @@ Expected eval highlights (pinned at submission freeze):
 
 - Teresina PI holdout residual (F1 0.22–0.60) — dense capital editions.
 - Lesson: literal evidence + deterministic validators > bigger models for legal PDFs.
-- CTA: `REPRODUCTION.md` — clone, `make setup`, `make test`, `make eval HOLDOUT=1`.
+- CTA: `REPRODUCTION.md` — clone, `npm install`, `npm test`, `npm run eval -- --holdout`.
 
 ---
 
@@ -123,8 +124,8 @@ Expected eval highlights (pinned at submission freeze):
 
 - [ ] 1080p display recording + clean mic
 - [ ] Terminal font ≥14pt; browser zoom 110% if needed
-- [ ] `make eval HOLDOUT=1` passes offline before record
-- [ ] `site/edicao.json` committed; `make landing && make site` serves current data
+- [ ] `npm run eval -- --holdout` passes offline before record
+- [ ] `site/edicao.json` committed; landing build + static server serves current data
 - [ ] Total runtime ≤ 5:00 (rehearse with timer)
 - [ ] Upload video; add URL to `README.md` and `SUBMISSION.md`
 
@@ -141,6 +142,6 @@ Expected eval highlights (pinned at submission freeze):
 | Reproduction | `REPRODUCTION.md` |
 | Agent trajectories | `data/trajetorias/README.md` |
 | Hot takes | `docs/07 - Hot Takes e Falhas.md` |
-| Landing page | `http://localhost:8080/landing/` (`landing/` → `make landing`) |
+| Landing page | `http://localhost:8080/landing/` (`landing/` → `npm ci && npm run build` in `landing/`) |
 | Live demo site | `site/index.html` |
 | Story cards (social proof) | `site/story-cards/*.png` |

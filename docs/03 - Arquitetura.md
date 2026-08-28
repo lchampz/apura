@@ -72,7 +72,7 @@ hackaton/
     run.py         roda baseline e solução nos mesmos casos → tabela
   baseline/
     prompt.md      o prompt único do baseline
-  Makefile         make setup · make baseline · make eval · make boletim
+  package.json     npm install · npm run baseline · npm run eval · npm run boletim
   README.md        usuário, gargalo, valor, changelog, reprodução
 ```
 

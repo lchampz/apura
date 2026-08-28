@@ -50,17 +50,17 @@ included in the repo). See `docs/00 - Índice.md` for the index. Judge-facing su
 
 ## Node engine
 
-The TypeScript engine is the **only required runtime** for pipeline, eval, and CLI.
-Python lives in `legacy/python/` as read-only reference (see end of this file).
+The TypeScript engine is the **only runtime** for pipeline, eval, distribution, and CLI.
+Optional Python scripts under `tools/` support data curation only (see `tools/README.md`).
 
 **Layout**
 
 | Path | Role |
 |---|---|
-| `packages/engine/` | Full offline pipeline, eval harness, collector, validators |
-| `scripts/cli.ts` | `npm run pipeline \| eval \| baseline \| collect` |
+| `packages/engine/` | Full offline pipeline, eval harness, collector, validators, editor, distribution, trajectories |
+| `scripts/` | Thin Node CLIs invoked by npm scripts |
 | `apps/web/` | Placeholder — React landing stays in `landing/` until Phase 2 merge |
-| `legacy/python/` | Original `src/apura`, `eval/`, `tests/` (frozen reference) |
+| `tools/` | Optional data utilities (municipality selection, gabarito labelling, story cards) |
 
 **Requirements:** Node **22** (`.nvmrc` pins `22`; `package.json` `engines.node` is `>=22`).
 
@@ -85,10 +85,13 @@ npm run eval -- --baseline-dir data/baseline-llm
 offline. **Regenerating** baseline output (`npm run baseline:llm`) requires
 `LLM_API_KEY` in a local `.env` (gitignored; see `.env.example`).
 
-Regenerate the hybrid pipeline from versioned cases (offline):
+Regenerate the hybrid pipeline and downstream artifacts (offline):
 
 ```bash
-npm run baseline    # data/cases/ → data/solution/
+npm run baseline      # data/cases/ → data/solution/
+npm run boletim       # data/solution/ → site/edicao.json
+npm run distribute    # site/edicao.json → dist/ + site/widget/feed.json
+npm run trajetorias   # canonical agent trajectories → data/trajetorias/
 ```
 
 Preview the static site locally (edition data is pre-committed in `site/`):
@@ -110,37 +113,16 @@ R1 holdout).
 ## Structure
 
 ```
-packages/core/   Node engine — collector, validators, pipeline stubs
-packages/eval/   F1 harness vs ground truth
-legacy/python/   original Python pipeline (frozen reference)
-data/cases/      versioned gazettes (CC-BY Querido Diário)
-site/            static edition demo + distribution surfaces
-landing/         React home (→ apps/web in Phase 2)
-docs/            planning vault (Obsidian snapshot)
-SUBMISSION.md    rubric-aligned summary for judges
-REPRODUCTION.md  step-by-step reproduction for judges
+packages/engine/   Node engine — pipeline, eval, editor, distribution, trajectories
+scripts/           npm script entrypoints (pipeline, eval, boletim, …)
+tools/             optional Python data utilities (not required for eval)
+data/cases/        versioned gazettes (CC-BY Querido Diário)
+site/              static edition demo + distribution surfaces
+landing/           React home (→ apps/web in Phase 2)
+docs/              planning vault (Obsidian snapshot)
+SUBMISSION.md      rubric-aligned summary for judges
+REPRODUCTION.md    step-by-step reproduction for judges
 ```
-
-## Legacy Python reference (frozen, not required)
-
-Nothing in the evaluation harness depends on Python or `make`. These commands are kept
-for historical reference during the Node migration:
-
-```bash
-make setup      # uv sync — Python 3.12 (via uv)
-make test       # pytest — legacy/python/tests/
-make eval       # legacy/python/eval/run.py
-make eval HOLDOUT=1
-make baseline   # wraps npm run baseline
-make boletim    # generate site/edicao.json from data/solution/
-make distribute # export WhatsApp cards, email digest, widget feed
-make trajetorias
-make landing    # build React home → site/landing/
-make site       # static edition at http://localhost:8080
-```
-
-Requires `uv` and Python 3.12+. Total time ~2 minutes. Offline by default (`make baseline`
-uses `--offline`). Optional semantic embeddings: `uv sync --extra embedding`.
 
 ## Licenses
 

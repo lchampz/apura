@@ -27,7 +27,7 @@ function TickerContent({ state }: { state: TickerState }) {
   if (state.status === "error") {
     return (
       <p className="landing-ticker-empty">
-        Run <code>make boletim</code> to generate the edition.
+        Run <code>npm run boletim</code> to generate the edition.
       </p>
     );
   }

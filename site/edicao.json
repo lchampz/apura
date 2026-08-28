@@ -44,7 +44,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-13/f31586906ddbb2c5ac623011d2a8cd82c5ebbd31.pdf",
       "edicao": "2256",
       "em_apuracao": false,
-      "similaridade_score": 0.115,
+      "similaridade_score": 0.255,
       "selo": "verificado",
       "human_approved": true
     },
@@ -64,7 +64,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-11/69ab6db96d2fb56074006e3dcf589626d56945a0.pdf",
       "edicao": "2254",
       "em_apuracao": false,
-      "similaridade_score": 0.138,
+      "similaridade_score": 0.165,
       "selo": "verificado",
       "human_approved": true
     },
@@ -84,7 +84,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-11/69ab6db96d2fb56074006e3dcf589626d56945a0.pdf",
       "edicao": "2254",
       "em_apuracao": false,
-      "similaridade_score": 0.025,
+      "similaridade_score": 0.066,
       "selo": "verificado",
       "human_approved": true
     },
@@ -104,7 +104,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-05/6658909c7ba034f86780eaa65ced1963e2f80249.pdf",
       "edicao": "2250",
       "em_apuracao": false,
-      "similaridade_score": 0.589,
+      "similaridade_score": 0.616,
       "selo": "verificado",
       "human_approved": true
     },
@@ -124,7 +124,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-04/a6d251484fcc800d62d9d06d3552723b7a13dc7b.pdf",
       "edicao": "2249",
       "em_apuracao": false,
-      "similaridade_score": 0.026,
+      "similaridade_score": 0.095,
       "selo": "verificado",
       "human_approved": true
     },
@@ -144,7 +144,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-29/49019c66968dca75e9bcd19551b0ac4943c3aef5.pdf",
       "edicao": "2247",
       "em_apuracao": false,
-      "similaridade_score": 0.2,
+      "similaridade_score": 0.276,
       "selo": "verificado",
       "human_approved": true
     },
@@ -164,7 +164,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-29/49019c66968dca75e9bcd19551b0ac4943c3aef5.pdf",
       "edicao": "2247",
       "em_apuracao": false,
-      "similaridade_score": 0.63,
+      "similaridade_score": 0.668,
       "selo": "verificado",
       "human_approved": true
     },
@@ -184,7 +184,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-28/9e761ea6149dc111fe378630aa1c2a27c915e211.pdf",
       "edicao": "2246",
       "em_apuracao": false,
-      "similaridade_score": 0.105,
+      "similaridade_score": 0.12,
       "selo": "verificado",
       "human_approved": true
     },
@@ -204,7 +204,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-28/9e761ea6149dc111fe378630aa1c2a27c915e211.pdf",
       "edicao": "2246",
       "em_apuracao": false,
-      "similaridade_score": 0.19,
+      "similaridade_score": 0.201,
       "selo": "verificado",
       "human_approved": true
     },
@@ -224,7 +224,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-28/9e761ea6149dc111fe378630aa1c2a27c915e211.pdf",
       "edicao": "2246",
       "em_apuracao": false,
-      "similaridade_score": 0.093,
+      "similaridade_score": 0.183,
       "selo": "verificado",
       "human_approved": true
     },
@@ -244,7 +244,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2100105/2023-07-11/7c69e79584577e094fc869ce37e8f9f085e149db.pdf",
       "edicao": "276",
       "em_apuracao": false,
-      "similaridade_score": 0.039,
+      "similaridade_score": 0.094,
       "selo": "verificado",
       "human_approved": true
     },
@@ -264,7 +264,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2100303/2022-07-08/d2913f26eae601a73e304c6ce4be805f575974d3.pdf",
       "edicao": "238/2022",
       "em_apuracao": false,
-      "similaridade_score": 0.053,
+      "similaridade_score": 0.036,
       "selo": "verificado",
       "human_approved": true
     },
@@ -284,7 +284,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2103000/2022-01-31/c2631cc5ee17a3781933f5c357cc2f83466d4a24.pdf",
       "edicao": "5421",
       "em_apuracao": true,
-      "similaridade_score": 0.0,
+      "similaridade_score": 0,
       "selo": "em_apuracao",
       "human_approved": false
     },
@@ -304,7 +304,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-12-22/1e1d97b3f02b96844822f12aa96d76567629c810.pdf",
       "edicao": "3174",
       "em_apuracao": false,
-      "similaridade_score": 0.175,
+      "similaridade_score": 0.194,
       "selo": "verificado",
       "human_approved": true
     },
@@ -324,7 +324,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
       "edicao": "3125",
       "em_apuracao": false,
-      "similaridade_score": 0.1,
+      "similaridade_score": 0.148,
       "selo": "verificado",
       "human_approved": true
     },
@@ -344,7 +344,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
       "edicao": "3125",
       "em_apuracao": false,
-      "similaridade_score": 0.091,
+      "similaridade_score": 0.141,
       "selo": "verificado",
       "human_approved": true
     },
@@ -364,7 +364,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
       "edicao": "3125",
       "em_apuracao": false,
-      "similaridade_score": 0.089,
+      "similaridade_score": 0.139,
       "selo": "verificado",
       "human_approved": true
     },
@@ -384,7 +384,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
       "edicao": "3013",
       "em_apuracao": false,
-      "similaridade_score": 0.137,
+      "similaridade_score": 0.117,
       "selo": "verificado",
       "human_approved": true
     },
@@ -404,7 +404,7 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
       "edicao": "3013",
       "em_apuracao": false,
-      "similaridade_score": 0.149,
+      "similaridade_score": 0.169,
       "selo": "verificado",
       "human_approved": true
     },
@@ -424,13 +424,13 @@
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
       "edicao": "3013",
       "em_apuracao": false,
-      "similaridade_score": 0.149,
+      "similaridade_score": 0.172,
       "selo": "verificado",
       "human_approved": true
     }
   ],
   "meta": {
-    "gerado_em": "2026-08-28T18:11:05.260234+00:00",
+    "gerado_em": "2026-08-28T20:44:22.201Z",
     "versao_pipeline": "0.3.0-pipeline_hibrido_v1",
     "fonte": "data/solution/"
   }

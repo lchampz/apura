@@ -1,7 +1,7 @@
 {
   "case_id": "2700706_2024-02-29",
   "run_id": "canonical",
-  "gerado_em": "2026-08-28T17:42:16.147634+00:00",
+  "gerado_em": "2026-08-28T20:44:22.157Z",
   "eventos": [
     {
       "agente": "leitor",
@@ -12,7 +12,7 @@
       "tool": "segmentar",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.141689+00:00"
+      "ts": "2026-08-28T20:44:22.151Z"
     },
     {
       "agente": "leitor",
@@ -22,7 +22,7 @@
       "tool": "segmentar",
       "output": 2,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.142145+00:00"
+      "ts": "2026-08-28T20:44:22.152Z"
     },
     {
       "agente": "classificador",
@@ -37,7 +37,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.142795+00:00"
+      "ts": "2026-08-28T20:44:22.154Z"
     },
     {
       "agente": "classificador",
@@ -52,7 +52,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.143456+00:00"
+      "ts": "2026-08-28T20:44:22.155Z"
     },
     {
       "agente": "validadores",
@@ -62,7 +62,7 @@
       "tool": "validadores",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.147074+00:00"
+      "ts": "2026-08-28T20:44:22.155Z"
     },
     {
       "agente": "verificador",
@@ -72,11 +72,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.63,
+        "similaridade_score": 0.668,
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.147516+00:00"
+      "ts": "2026-08-28T20:44:22.156Z"
     },
     {
       "agente": "pipeline",
@@ -88,7 +88,7 @@
         "n_atos": 1
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.147620+00:00"
+      "ts": "2026-08-28T20:44:22.157Z"
     }
   ]
 }

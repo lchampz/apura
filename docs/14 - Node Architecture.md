@@ -6,7 +6,7 @@
 
 ## Summary
 
-Migrate the Apura pipeline from Python 3.12 to **Node 22 LTS + TypeScript 5.x (strict)**, unify the demo surface into a single React app, and retire the Makefile in favour of npm scripts. Python moves to `legacy/python/` as read-only reference until parity is proven, then archived.
+Migration **complete (P14, 2026-08-28):** Node 22 + TypeScript is the only runtime. Optional Python utilities live in `tools/` (data curation only). Makefile and `legacy/python/` removed.
 
 **Invariant boundaries** (from ADR-002, ADR-004, ADR-005) are unchanged: Querido Diário API only, no legal judgment, 3–5 fixed municipalities, offline demo from versioned cases, frozen gabarito, human gate before external distribution.
 
@@ -25,7 +25,7 @@ Migrate the Apura pipeline from Python 3.12 to **Node 22 LTS + TypeScript 5.x (s
 | HTTP | **native `fetch`** | Replaces `requests`; zero extra dependency. |
 | CLI output | **picocolors + custom table** | Replaces rich; eval harness prints F1 table to stdout. |
 
-No Python runtime in the production path after D3. Dev may keep `legacy/python/` for diffing only.
+No Python runtime in the production path. Optional `tools/*.py` for dataset curation only.
 
 ---
 

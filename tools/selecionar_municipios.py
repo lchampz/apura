@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Cruza cidades nível 3 do Querido Diário com população IBGE."""
+"""Cross-reference Querido Diário level-3 cities with IBGE population."""
 
 from __future__ import annotations
 
-import sys
+import os
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+import requests
+from rich.console import Console
+from rich.table import Table
 
-from apura.coletor import listar_cidades_nivel
+API_BASE = os.environ.get("QUERIDO_DIARIO_API", "https://api.queridodiario.ok.org.br")
 
 CANDIDATOS = {
     "2700706": "Batalha AL",
@@ -21,9 +23,12 @@ CANDIDATOS = {
 }
 
 
-def populacao_ibge(territory_id: str) -> int | None:
-    import requests
+def listar_cidades_nivel(nivel: str = "3") -> list[dict]:
+    payload = requests.get(f"{API_BASE}/cities", timeout=30).json()
+    return [c for c in payload.get("cities", []) if str(c.get("level")) == nivel]
 
+
+def populacao_ibge(territory_id: str) -> int | None:
     url = (
         "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2022"
         f"/variaveis/9324?localidades=N6[{territory_id}]"
@@ -36,9 +41,6 @@ def populacao_ibge(territory_id: str) -> int | None:
 
 
 def main() -> None:
-    from rich.console import Console
-    from rich.table import Table
-
     console = Console()
     nivel3 = {c["territory_id"]: c for c in listar_cidades_nivel("3")}
 

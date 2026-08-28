@@ -1,7 +1,7 @@
 {
   "case_id": "2211001_2021-05-05",
   "run_id": "canonical",
-  "gerado_em": "2026-08-28T17:42:16.258780+00:00",
+  "gerado_em": "2026-08-28T20:44:22.183Z",
   "eventos": [
     {
       "agente": "leitor",
@@ -12,7 +12,7 @@
       "tool": "segmentar",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.148507+00:00"
+      "ts": "2026-08-28T20:44:22.158Z"
     },
     {
       "agente": "leitor",
@@ -22,7 +22,7 @@
       "tool": "segmentar",
       "output": 17,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.153128+00:00"
+      "ts": "2026-08-28T20:44:22.160Z"
     },
     {
       "agente": "classificador",
@@ -37,7 +37,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.159567+00:00"
+      "ts": "2026-08-28T20:44:22.161Z"
     },
     {
       "agente": "classificador",
@@ -52,7 +52,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.166110+00:00"
+      "ts": "2026-08-28T20:44:22.161Z"
     },
     {
       "agente": "classificador",
@@ -67,7 +67,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.170165+00:00"
+      "ts": "2026-08-28T20:44:22.162Z"
     },
     {
       "agente": "classificador",
@@ -82,7 +82,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.178676+00:00"
+      "ts": "2026-08-28T20:44:22.163Z"
     },
     {
       "agente": "classificador",
@@ -97,7 +97,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.184452+00:00"
+      "ts": "2026-08-28T20:44:22.163Z"
     },
     {
       "agente": "classificador",
@@ -112,7 +112,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.186320+00:00"
+      "ts": "2026-08-28T20:44:22.164Z"
     },
     {
       "agente": "classificador",
@@ -127,7 +127,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.186993+00:00"
+      "ts": "2026-08-28T20:44:22.164Z"
     },
     {
       "agente": "classificador",
@@ -142,7 +142,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.188047+00:00"
+      "ts": "2026-08-28T20:44:22.164Z"
     },
     {
       "agente": "classificador",
@@ -157,7 +157,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.189794+00:00"
+      "ts": "2026-08-28T20:44:22.164Z"
     },
     {
       "agente": "classificador",
@@ -172,7 +172,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.194763+00:00"
+      "ts": "2026-08-28T20:44:22.165Z"
     },
     {
       "agente": "classificador",
@@ -182,12 +182,12 @@
       },
       "tool": "classificar_bloco",
       "output": {
-        "tipo": "dispensa_licitacao",
-        "relevante": true,
+        "tipo": "expediente",
+        "relevante": false,
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.195855+00:00"
+      "ts": "2026-08-28T20:44:22.165Z"
     },
     {
       "agente": "classificador",
@@ -202,7 +202,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.198192+00:00"
+      "ts": "2026-08-28T20:44:22.165Z"
     },
     {
       "agente": "classificador",
@@ -217,7 +217,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.199258+00:00"
+      "ts": "2026-08-28T20:44:22.166Z"
     },
     {
       "agente": "classificador",
@@ -232,7 +232,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.200211+00:00"
+      "ts": "2026-08-28T20:44:22.166Z"
     },
     {
       "agente": "classificador",
@@ -242,12 +242,12 @@
       },
       "tool": "classificar_bloco",
       "output": {
-        "tipo": "dispensa_licitacao",
-        "relevante": true,
+        "tipo": "expediente",
+        "relevante": false,
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.200416+00:00"
+      "ts": "2026-08-28T20:44:22.166Z"
     },
     {
       "agente": "classificador",
@@ -257,12 +257,12 @@
       },
       "tool": "classificar_bloco",
       "output": {
-        "tipo": "dispensa_licitacao",
-        "relevante": true,
+        "tipo": "expediente",
+        "relevante": false,
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.200674+00:00"
+      "ts": "2026-08-28T20:44:22.166Z"
     },
     {
       "agente": "classificador",
@@ -272,22 +272,22 @@
       },
       "tool": "classificar_bloco",
       "output": {
-        "tipo": "dispensa_licitacao",
-        "relevante": true,
+        "tipo": "expediente",
+        "relevante": false,
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.202721+00:00"
+      "ts": "2026-08-28T20:44:22.167Z"
     },
     {
       "agente": "validadores",
       "input": {
-        "n_atos": 10
+        "n_atos": 6
       },
       "tool": "validadores",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.202960+00:00"
+      "ts": "2026-08-28T20:44:22.167Z"
     },
     {
       "agente": "verificador",
@@ -297,11 +297,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.0,
-        "em_apuracao": true
+        "similaridade_score": 0.122,
+        "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257620+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "verificador",
@@ -311,11 +311,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.0,
-        "em_apuracao": true
+        "similaridade_score": 0.122,
+        "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257636+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "verificador",
@@ -325,11 +325,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.137,
+        "similaridade_score": 0.117,
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257640+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "verificador",
@@ -339,53 +339,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.029,
+        "similaridade_score": 0.112,
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257643+00:00"
-    },
-    {
-      "agente": "verificador",
-      "input": {
-        "tipo": "dispensa_licitacao"
-      },
-      "tool": "verificar",
-      "output": {
-        "verificado": true,
-        "similaridade_score": 0.054,
-        "em_apuracao": false
-      },
-      "retry": 0,
-      "ts": "2026-08-28T17:42:16.257646+00:00"
-    },
-    {
-      "agente": "verificador",
-      "input": {
-        "tipo": "dispensa_licitacao"
-      },
-      "tool": "verificar",
-      "output": {
-        "verificado": true,
-        "similaridade_score": 0.149,
-        "em_apuracao": false
-      },
-      "retry": 0,
-      "ts": "2026-08-28T17:42:16.257649+00:00"
-    },
-    {
-      "agente": "verificador",
-      "input": {
-        "tipo": "dispensa_licitacao"
-      },
-      "tool": "verificar",
-      "output": {
-        "verificado": true,
-        "similaridade_score": 0.149,
-        "em_apuracao": false
-      },
-      "retry": 0,
-      "ts": "2026-08-28T17:42:16.257652+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "verificador",
@@ -399,7 +357,7 @@
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257655+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "verificador",
@@ -409,38 +367,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.031,
+        "similaridade_score": 0.172,
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.257658+00:00"
-    },
-    {
-      "agente": "verificador",
-      "input": {
-        "tipo": "dispensa_licitacao"
-      },
-      "tool": "verificar",
-      "output": {
-        "verificado": true,
-        "similaridade_score": 0.167,
-        "em_apuracao": false
-      },
-      "retry": 0,
-      "ts": "2026-08-28T17:42:16.257662+00:00"
-    },
-    {
-      "agente": "memoria",
-      "input": {
-        "tipo": "dispensa_licitacao",
-        "motivo": "designacao_fiscal_contrato"
-      },
-      "tool": "filtrar_atos",
-      "output": {
-        "suprimido": true
-      },
-      "retry": 0,
-      "ts": "2026-08-28T17:42:16.258726+00:00"
+      "ts": "2026-08-28T20:44:22.181Z"
     },
     {
       "agente": "pipeline",
@@ -449,10 +380,10 @@
       },
       "tool": "processar_texto",
       "output": {
-        "n_atos": 9
+        "n_atos": 3
       },
       "retry": 0,
-      "ts": "2026-08-28T17:42:16.258759+00:00"
+      "ts": "2026-08-28T20:44:22.183Z"
     }
   ]
 }

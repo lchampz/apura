@@ -8,6 +8,16 @@
 
 ---
 
+## P14 — Node-only runtime (2026-08-28)
+
+**Change:** Ported `editor`, `distribution`, and `trajectory` to TypeScript; added `npm run boletim`, `npm run distribute`, `npm run trajetorias`; removed `legacy/python/` and `Makefile`. Optional data utilities live in `tools/`.
+
+**Evidence (eval, 2026-08-28):** `npm test` **67 passed** · `npm run eval -- --holdout` F1 **0.990** · field **0.910** · escalation **5.0%** · train **1.000** · holdout **0.987** · silence **7/7** · baseline F1 **0.447** · silence **2/7**.
+
+**Removed?** Python pipeline runtime (reference tree deleted after Node parity on downstream artifacts).
+
+---
+
 ## Final improvement story (submission freeze)
 
 **Fair baseline** → **agent pipeline** on the **same 20 versioned gazette cases** and ground truth (`data/gabarito/`). Holdout split frozen in `data/gabarito/HOLDOUT.md` (5 train + 15 holdout).

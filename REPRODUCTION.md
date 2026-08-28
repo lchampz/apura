@@ -53,7 +53,7 @@ Required before `npm run eval` — the eval script imports `@apura/engine` from 
 npm test
 ```
 
-Expected: **65 passed** in ~1 s.
+Expected: **67 passed** in ~1 s.
 
 ### Evaluation (F1 vs ground truth)
 
@@ -309,56 +309,31 @@ Human escalation    0.0% (0/131 acts)
 
 ---
 
-## Legacy Python reference (frozen, not required)
+## Downstream artifacts (optional)
 
-Nothing in the evaluation harness depends on Python or `make`. These commands are kept
-for historical reference during the Node migration.
-
-### Prerequisites (legacy only)
-
-| Tool | Version tested | Install |
-|---|---|---|
-| **uv** | 0.11+ | [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/) |
-| **Python** | **3.12+** (installed by uv) | `uv python install 3.12` if needed |
-
-### Legacy commands
+After `npm run baseline`, regenerate bulletin, distribution, and trajectories:
 
 ```bash
-make setup      # uv sync — Python 3.12 (via uv)
-make test       # pytest — legacy/python/tests/
-make eval       # legacy/python/eval/run.py
-make eval HOLDOUT=1
-make baseline   # wraps npm run baseline
-make boletim    # data/solution/ → site/edicao.json
-make distribute # site/edicao.json → dist/ + site/widget/feed.json
-make trajetorias
-make landing    # build React home → site/landing/
-make site       # static edition at http://localhost:8080
+npm run boletim       # data/solution/ → site/edicao.json
+npm run distribute    # site/edicao.json → dist/ + site/widget/feed.json
+npm run trajetorias   # → data/trajetorias/*_canonical.json
 ```
 
 | Command | Output | Notes |
 |---|---|---|
-| `make boletim` | `site/edicao.json` | Editorial bulletin fed to the static site |
-| `make distribute` | `dist/email/digest.html` | Email digest HTML (preview only) |
+| `npm run boletim` | `site/edicao.json` | Editorial bulletin fed to the static site |
+| `npm run distribute` | `dist/email/digest.html` | Email digest HTML (preview only) |
 | | `dist/whatsapp/*.txt` | WhatsApp share card text per story |
 | | `dist/draft/` | Items still under human review |
 | | `site/widget/feed.json` | Embeddable widget feed (approved items only) |
 
-`dist/` is gitignored — regenerate with `make distribute` after `make boletim`.
+`dist/` is gitignored — regenerate with `npm run distribute` after `npm run boletim`.
 
-Optional — generate social story cards (requires `make boletim` first):
-
-```bash
-uv run python scripts/generate_story_cards.py
-# → site/story-cards/*.png (or SVG if Pillow unavailable)
-```
-
-Agent trajectories:
+Optional — regenerate social story cards (requires `npm run boletim` first):
 
 ```bash
-make trajetorias
-# → data/trajetorias/*.json
+python tools/generate_story_cards.py
+# → site/story-cards/*.png (or SVG if Pillow unavailable; see tools/README.md)
 ```
 
-Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may call
-`gpt-4o-mini` (~$0.01–0.05 per gazette edition).
+Optional data utilities (Python 3.12+, not required for eval): `tools/README.md`.

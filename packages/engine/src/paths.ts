@@ -33,6 +33,10 @@ export function getMemoriaDir(repoRoot = getRepoRoot()): string {
   return resolve(repoRoot, "data/memoria");
 }
 
+export function getTrajetoriasDir(repoRoot = getRepoRoot()): string {
+  return resolve(repoRoot, "data/trajetorias");
+}
+
 export const API_BASE =
   process.env.QUERIDO_DIARIO_API ?? "https://api.queridodiario.ok.org.br";
 export const DEFAULT_TIMEOUT_MS = 30_000;

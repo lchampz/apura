@@ -1,7 +1,7 @@
 # Agent Trajectories — Apura Hackathon Deliverable
 
 Structured JSON traces of the multi-agent pipeline: **prompt → tool calls → feedback → result**.
-Each file is human-readable and reproducible via `make trajetorias` (offline, no API key).
+Each file is human-readable and reproducible via `npm run trajetorias` (offline, no API key).
 
 ## Schema
 
@@ -37,17 +37,17 @@ Each file is human-readable and reproducible via `make trajetorias` (offline, no
 
 | Agent | Module | Tool | Role |
 |---|---|---|---|
-| **leitor** | `src/apura/leitor.py` | `segmentar` | Splits raw gazette text into editorial blocks. |
-| **classificador** | `src/apura/llm_classifier.py` | `classificar_bloco` | Types each block; rules first, LLM only on ambiguity. |
-| **validadores** | `src/apura/validadores.py` | `validadores` | Deterministic CNPJ/date/amount checks before verification. |
-| **verificador** | `src/apura/verificador.py` | `verificar` | Adversarial check: literal excerpt + TF-IDF similarity score. |
-| **memoria** | `src/apura/memoria.py` | `filtrar_atos` | Per-municipality notebook filters known false positives post-verifier. |
-| **editor** | `src/apura/editor.py` | `gerar_edicao` | Produces human-grade bulletin JSON for the static site. |
+| **leitor** | `packages/engine/src/reader/` | `segmentar` | Splits raw gazette text into editorial blocks. |
+| **classificador** | `packages/engine/src/classifier/` | `classificar_bloco` | Types each block; rules first, LLM only on ambiguity. |
+| **validadores** | `packages/engine/src/validators/` | `validadores` | Deterministic CNPJ/date/amount checks before verification. |
+| **verificador** | `packages/engine/src/verifier/` | `verificar` | Adversarial check: literal excerpt + TF-IDF similarity score. |
+| **memoria** | `packages/engine/src/memory/` | `filtrar_atos` | Per-municipality notebook filters known false positives post-verifier. |
+| **editor** | `packages/engine/src/editor/` | `gerar_edicao` | Produces human-grade bulletin JSON for the static site. |
 
 ## Regenerate
 
 ```bash
-make baseline && make trajetorias
+npm run baseline && npm run trajetorias
 ```
 
 This clears previous `*.json` in this folder and writes the five canonical files above.

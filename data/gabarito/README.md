@@ -75,9 +75,9 @@ python scripts/rotular_gabarito.py --all
 ## Eval
 
 ```bash
-make baseline   # gera data/solution/*.json
-make eval       # compara baseline vs gabarito
-make eval HOLDOUT=1   # F1 train vs holdout
+npm run baseline   # gera data/solution/*.json
+npm run eval       # compara baseline vs gabarito
+npm run eval -- --holdout   # F1 train vs holdout
 ```
 
 Gabarito **congelado** após baseline — mudança exige rerodar todas as versões.

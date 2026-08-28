@@ -12,6 +12,14 @@ import { formatCnpj } from "../validators/index.js";
 import { verifyAct } from "../verifier/index.js";
 import { isAblationActive } from "./ablation.js";
 
+interface TrajectoryRecorder {
+  registrar(
+    agente: string,
+    input: unknown,
+    options?: { tool?: string | null; output?: unknown; retry?: number },
+  ): void;
+}
+
 export {
   ABLATION_BREAKS,
   ABLATION_COMPONENTS,
@@ -56,20 +64,55 @@ export function computeEscalationMetrics(acts: Act[]): {
 }
 
 export async function processText(text: string, caseId: string): Promise<Edition> {
+  return processTextWithTrajectory(text, caseId);
+}
+
+export async function processTextWithTrajectory(
+  text: string,
+  caseId: string,
+  trajetoria?: TrajectoryRecorder,
+): Promise<Edition> {
   const lastUnderscore = caseId.lastIndexOf("_");
   const date = caseId.slice(lastUnderscore + 1);
   const territoryId = caseId.slice(0, lastUnderscore);
 
+  if (trajetoria) {
+    trajetoria.registrar("leitor", { case_id: caseId, chars: text.length }, { tool: "segmentar" });
+  }
+
   const blocks = segment(text);
+  if (trajetoria) {
+    trajetoria.registrar("leitor", { n_blocos: blocks.length }, { tool: "segmentar", output: blocks.length });
+  }
+
   const classified: Act[] = [];
   for (const block of blocks) {
-    classified.push(await classifyBlockHybrid(block, { gazetteDate: date }));
+    const ato = await classifyBlockHybrid(block, { gazetteDate: date });
+    if (trajetoria) {
+      trajetoria.registrar(
+        "classificador",
+        { indice: block.indice, chars: (block.texto ?? "").length },
+        {
+          tool: "classificar_bloco",
+          output: {
+            tipo: ato.tipo,
+            relevante: ato.relevante,
+            llm_usado: ato.llm_usado ?? false,
+          },
+        },
+      );
+    }
+    classified.push(ato);
   }
 
   const relevant = classified.filter((act) => act.relevante);
   const validated = isAblationActive("validators")
     ? relevant
     : relevant.map((act) => applyValidators(act));
+  if (trajetoria) {
+    trajetoria.registrar("validadores", { n_atos: validated.length }, { tool: "validadores" });
+  }
+
   const verified = isAblationActive("verifier")
     ? validated.map((act) => ({
         ...act,
@@ -77,12 +120,39 @@ export async function processText(text: string, caseId: string): Promise<Edition
         em_apuracao: false,
       }))
     : validated.map((act) => verifyAct(act, text));
+  if (trajetoria) {
+    for (const act of verified) {
+      trajetoria.registrar(
+        "verificador",
+        { tipo: act.tipo },
+        {
+          tool: "verificar",
+          output: {
+            verificado: act.verificado,
+            similaridade_score: act.similaridade_score,
+            em_apuracao: act.em_apuracao,
+          },
+        },
+      );
+    }
+  }
+
   const candidates = isAblationActive("verifier")
     ? verified
     : verified.filter((act) => act.verificado || act.em_apuracao);
-  const { kept } = isAblationActive("memory")
-    ? { kept: candidates }
-    : await filterActs(candidates, territoryId, { dataDiario: date });
+  const memoryResult = isAblationActive("memory")
+    ? { kept: candidates, suppressed: [] as Act[] }
+    : await filterActs(candidates, territoryId, { dataDiario: date, log: !trajetoria });
+  const { kept, suppressed } = memoryResult;
+  if (trajetoria) {
+    for (const act of suppressed) {
+      trajetoria.registrar(
+        "memoria",
+        { tipo: act.tipo, motivo: act.motivo_memoria },
+        { tool: "filtrar_atos", output: { suprimido: true } },
+      );
+    }
+  }
   const finalActs = isAblationActive("ranking")
     ? kept
     : limitDiaryActs(kept, { charsDiario: text.length });

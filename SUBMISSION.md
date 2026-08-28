@@ -64,20 +64,20 @@ Each capability row above maps to a measured effect: **republication** and **ran
 |---|---|
 | Landing page | React app (`landing/` → `site/landing/`) — hero stats (2,504 deserts / 20.7M people), lazy-loaded live ticker with skeleton state, social proof strip, CTA to edition; served at `/landing/` on Pages |
 | Mobile-first polish | Visual pass at **320px**: CSS entrance animations, card hierarchy, filter transitions, sticky WhatsApp share bar on edition; landing JS **~63 KB gzip** (`site/landing/assets/index-*.js`) |
-| Human-grade bulletin | `make boletim` → `site/edicao.json`; editorial tone, not raw LLM dump |
+| Human-grade bulletin | `npm run boletim` → `site/edicao.json`; editorial tone, not raw LLM dump |
 | Evidence-linked claims | Each card: literal PT excerpt + PDF URL + confidence badge |
 | Calibrated confidence | High / medium / low badges; low + severe → human queue |
 | Polished site | Static edition at `site/` — masthead, typography per design spec; embed sample at `site/embed.html` |
 | Municipality filter | Client-side `<select>` filters feed without reload; `?city=<ibge>` deep link (e.g. `index.html?city=2700904`) |
-| Story cards (social) | Versioned PNGs in `site/story-cards/` (1080×1920; regenerate with `uv run python scripts/generate_story_cards.py`) |
+| Story cards (social) | Versioned PNGs in `site/story-cards/` (1080×1920; regenerate with `python tools/generate_story_cards.py`) |
 
 **Distribution (R2b):** WhatsApp share (OG preview + `wa.me` pre-fill, no auto-send), email digest HTML, embeddable widget for observatory sites. See README § Distribution and `docs/13 - Distribuição e Canais.md`.
 
 ```bash
-make boletim      # generate site/edicao.json from data/solution/
-make distribute   # export WhatsApp cards, email digest, widget feed
-make landing      # build React home → site/landing/
-make site         # preview landing + edition + embed at http://localhost:8080
+npm run boletim      # generate site/edicao.json from data/solution/
+npm run distribute   # export WhatsApp cards, email digest, widget feed
+cd landing && npm ci && npm run build && cd ..
+cd site && python3 -m http.server 8080   # preview landing + edition + embed
 ```
 
 | Channel | Output path |
@@ -203,21 +203,21 @@ Correct silence rate  0.286 (2/7)
 Full step-by-step guide: **`REPRODUCTION.md`**
 
 ```bash
-git clone --recurse-submodules https://github.com/lchampz/apura
+git clone https://github.com/lchampz/apura.git hackaton
 cd hackaton
-make setup
-make test
-make eval HOLDOUT=1
-make baseline && make boletim && make distribute
-make landing
-make site
+npm install && npm run build
+npm test
+npm run eval -- --holdout
+npm run baseline && npm run boletim && npm run distribute
+cd landing && npm ci && npm run build && cd ..
+cd site && python3 -m http.server 8080
 ```
 
 | Item | Location |
 |---|---|
 | Versioned public data | `data/cases/` (CC-BY Querido Diário) |
 | Ground truth | `data/gabarito/` |
-| Pinned deps | `pyproject.toml` (Python ≥3.12, uv) |
+| Pinned deps | `package.json` + `package-lock.json` (Node 22) |
 | No secrets in repo | `.env` gitignored; offline mode needs no API key |
 | Runtime / cost | ~1–2 min local; $0 offline (see `REPRODUCTION.md`) |
 
@@ -248,9 +248,9 @@ Hackathon rubric requires **four** items (`docs/01 - Briefing e Rubric.md`). Bon
 | # | Deliverable (rubric) | Status | Path / evidence |
 |---|---|---|---|
 | 1 | **Full code + Improvement Changelog** | ✅ Ready | Repo root `packages/engine/`, `scripts/` · **`CHANGELOG.md`** (EN, F1 0.447→0.990) · live draft `docs/04 - Changelog de Melhoria.md` |
-| 2 | **Reproduction guide** | ✅ Ready | **`REPRODUCTION.md`** · README § Reproduction · `make setup && make test && make eval HOLDOUT=1` |
+| 2 | **Reproduction guide** | ✅ Ready | **`REPRODUCTION.md`** · README § Reproduction · `npm install && npm test && npm run eval -- --holdout` |
 | 3 | **Video ≤ 5 min** | 🟡 Script ready; upload pending | Shot list **`VIDEO.md`** · narration + timestamps `docs/10 - Roteiro do Vídeo.md` · _add hosted URL to README after upload_ |
-| 4 | **Agent trajectories** (all agents) | ✅ Ready | **`data/trajetorias/README.md`** · 5 canonical JSON (`*_canonical.json`) · regenerate `make trajetorias` |
+| 4 | **Agent trajectories** (all agents) | ✅ Ready | **`data/trajetorias/README.md`** · 5 canonical JSON (`*_canonical.json`) · regenerate `npm run trajetorias` |
 | — | GitHub Pages demo (bonus) | ✅ Live | https://lchampz.github.io/apura/ · workflow `.github/workflows/pages.yml` |
 | — | Obsidian vault (bonus) | ✅ Ready | Submodule **`docs/`** · index `docs/00 - Índice.md` |
 

@@ -25,6 +25,7 @@ export * from "./pipeline/index.js";
 export { runBaseline } from "./pipeline/baseline-runner.js";
 export * from "./editor/index.js";
 export * from "./distribution/index.js";
+export * from "./trajectory/index.js";
 export * from "./eval/run.js";
 export * from "./eval/match.js";
 export * from "./llm/index.js";

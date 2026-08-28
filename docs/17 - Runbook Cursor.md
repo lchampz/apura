@@ -284,7 +284,7 @@ de revisão humana e não só doc velho — isso afeta os ground rules e é deci
 ## P7 — Caminho único de reprodução
 
 **Prompt:** execute a ordem O3 de `docs/16`.
-**Verificação:** `grep -n "make " README.md REPRODUCTION.md`
+**Verificação:** `grep -n "make " README.md REPRODUCTION.md` → must return no matches (P14).
 **Aceite:** um único caminho no fluxo principal; `make` só na seção final marcada
 como referência congelada.
 

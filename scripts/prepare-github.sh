@@ -35,16 +35,16 @@ echo "Repo root: $ROOT"
 echo
 
 # --- 1. Local quality gate ---
-echo ">> Quality gate (make test && make eval HOLDOUT=1)"
+echo ">> Quality gate (npm test && npm run eval -- --holdout)"
 if [[ "$CHECK_ONLY" == true ]]; then
-  make test
-  make eval HOLDOUT=1
+  npm test
+  npm run eval -- --holdout
   echo ">> Check-only: gate passed."
   exit 0
 fi
 
-make test
-make eval HOLDOUT=1
+npm test
+npm run eval -- --holdout
 echo
 
 # --- 2. Submodule URL template ---

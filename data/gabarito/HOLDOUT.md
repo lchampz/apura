@@ -34,8 +34,8 @@
 ## Uso
 
 ```bash
-make eval              # F1 global + escalonamento
-make eval HOLDOUT=1    # F1 train vs holdout separados
+npm run eval              # F1 global + escalonamento
+npm run eval -- --holdout # F1 train vs holdout separados
 ```
 
 Arquivo consumido por `eval/run.py` → `HOLDOUT_SPLITS`.

@@ -17,6 +17,9 @@
     "eval": "tsx scripts/eval.ts",
     "baseline:llm": "tsx scripts/baseline-llm.ts",
     "baseline": "tsx scripts/pipeline.ts --offline",
+    "boletim": "tsx scripts/boletim.ts",
+    "distribute": "tsx scripts/distribute.ts",
+    "trajetorias": "tsx scripts/trajetorias.ts",
     "collect": "tsx scripts/cli.ts collect",
     "eval:holdout": "tsx scripts/eval.ts --holdout",
     "ablation": "tsx scripts/ablation.ts"
