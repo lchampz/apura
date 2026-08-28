@@ -1,4 +1,4 @@
-.PHONY: setup baseline eval boletim site trajetorias test pipeline
+.PHONY: setup baseline eval boletim distribute site trajetorias test pipeline
 
 PYTHON := $(shell if [ -x .venv/bin/python ]; then echo .venv/bin/python; else echo python3; fi)
 UV ?= uv
@@ -17,6 +17,9 @@ eval:
 
 boletim:
 	$(PYTHON) -c "from apura.editor import gerar_edicao; from pathlib import Path; gerar_edicao(Path('site/edicao.json'))"
+
+distribute:
+	$(PYTHON) -c "from apura.distribuicao import distribuir; from pathlib import Path; distribuir(Path('site/edicao.json'))"
 
 site:
 	@echo "Abrindo site estático em http://localhost:8080"

@@ -1,0 +1,19 @@
+{
+  "schema": "apura.widget.v1",
+  "edicao": "2024-03-13",
+  "gerado_em": "2026-01-01T00:00:00+00:00",
+  "items": [
+    {
+      "id": "2701209_2024-03-13-01",
+      "titulo": "Direct procurement published in the gazette",
+      "resumo": "CNPJ 36.720.866/0001-14",
+      "municipio": "Cacimbinhas",
+      "uf": "AL",
+      "data": "2024-03-13",
+      "tipo": "dispensa_licitacao",
+      "pdf_url": "https://data.queridodiario.ok.org.br/example.pdf",
+      "evidencia": "ATO DE AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO",
+      "selo": "verificado"
+    }
+  ]
+}

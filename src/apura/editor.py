@@ -27,6 +27,35 @@ TIPO_TITULO = {
     "outros_relevantes": "Ato relevante no diário oficial",
 }
 
+TIPO_TITULO_EN = {
+    "dispensa_licitacao": "Direct procurement published in the gazette",
+    "contratacao_emergencial": "Emergency contract in the official gazette",
+    "nomeacao": "Personnel appointment published",
+    "subsidio": "Subsidy or grant published",
+    "decreto_emergencia": "Emergency decree published",
+    "outros_relevantes": "Relevant act in the official gazette",
+}
+
+
+def _resumo_en(ato: dict, lead: str, tipo: str) -> str:
+    """Stub EN summary — template mapping without LLM."""
+    parts = []
+    if ato.get("contratado_cnpj"):
+        parts.append(f"CNPJ {ato['contratado_cnpj']}")
+    if ato.get("fundamento"):
+        parts.append(ato["fundamento"][:120])
+    if parts:
+        return " — ".join(parts)
+    tipo_stub = {
+        "dispensa_licitacao": "Direct procurement notice with verified excerpt from the gazette.",
+        "contratacao_emergencial": "Emergency hiring published in the municipal gazette.",
+        "nomeacao": "Personnel act published in the official gazette.",
+        "subsidio": "Subsidy or grant published in the official gazette.",
+        "decreto_emergencia": "Emergency decree published in the official gazette.",
+        "outros_relevantes": "Relevant administrative act from the official gazette.",
+    }
+    return tipo_stub.get(tipo, lead[:160] if lead else "Verified excerpt from the official gazette.")
+
 
 def _confianca_label(valor: float | None) -> str:
     if valor is None:
@@ -74,14 +103,20 @@ def _ato_para_noticia(ato: dict, case_id: str, idx: int) -> dict:
 
     similaridade_score = ato.get("similaridade_score")
 
+    lead = " — ".join(lead_parts) if lead_parts else evidencia[:160]
+    titulo = TIPO_TITULO.get(tipo, "Ato no diário oficial")
+    human_approved = not em_apuracao
+
     return {
         "id": f"{case_id}-{idx:02d}",
         "municipio_id": territory_id,
         "municipio": nome,
         "uf": uf,
         "data": data,
-        "titulo": TIPO_TITULO.get(tipo, "Ato no diário oficial"),
-        "lead": " — ".join(lead_parts) if lead_parts else evidencia[:160],
+        "titulo": titulo,
+        "titulo_en": TIPO_TITULO_EN.get(tipo, "Act in the official gazette"),
+        "lead": lead,
+        "resumo_en": _resumo_en(ato, lead, tipo),
         "tipo": tipo,
         "confianca": confianca_label,
         "evidencia": evidencia[:300],
@@ -90,6 +125,7 @@ def _ato_para_noticia(ato: dict, case_id: str, idx: int) -> dict:
         "em_apuracao": em_apuracao,
         "similaridade_score": similaridade_score,
         "selo": "em_apuracao" if em_apuracao else "verificado",
+        "human_approved": human_approved,
     }
 
 
