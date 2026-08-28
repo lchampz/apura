@@ -20,8 +20,6 @@ npm run eval:holdout
 
 **Requirements:** Node 22 LTS (see `engines` in `package.json`).
 
-**Obsidian vault (`docs/`):** `.gitmodules` may point at a local path on the author's machine. If `docs/` is empty after clone, run `git submodule update --init docs` when you want planning and architecture notes — **optional** for `npm test` and `npm run eval` (no separate public docs repo required for evaluation).
-
 ---
 
 ## Legacy Python / make (reference)
@@ -45,17 +43,11 @@ Optional for local site preview: any browser. `make site` uses Python's built-in
 ## 1. Clone
 
 ```bash
-git clone --recurse-submodules https://github.com/lchampz/apura.git hackaton
+git clone https://github.com/lchampz/apura.git hackaton
 cd hackaton
 ```
 
-If you already cloned without submodules:
-
-```bash
-git submodule update --init --recursive docs
-```
-
-The `docs/` folder is the Obsidian vault (planning, architecture, eval log). If the submodule did not checkout (local URL in `.gitmodules`), run `git submodule update --init docs` — **optional** for eval; tests and `npm run eval` do not depend on it.
+The `docs/` folder (planning, architecture, eval log) is included in the repo. It is optional for `npm test` and `npm run eval`.
 
 ---
 
@@ -212,17 +204,6 @@ Pages uses **GitHub Actions** (`.github/workflows/pages.yml`). Each push to `mai
 
 To redeploy manually: **Actions** → **Deploy site to GitHub Pages** → **Run workflow**.
 
-### Obsidian vault submodule
-
-If the vault lives in a separate GitHub repo:
-
-```bash
-git submodule set-url docs git@github.com:<YOUR_USER>/hackaton-docs.git
-git add .gitmodules docs
-git commit -m "chore: point docs submodule to public GitHub URL"
-git push
-```
-
 ---
 
 ## Troubleshooting
@@ -233,7 +214,6 @@ git push
 | Python version error | `uv python install 3.12 && uv sync --all-extras` |
 | Eval status `aguardando_baseline` | Run `make baseline` first |
 | Empty `site/edicao.json` | Run `make baseline && make boletim` |
-| Submodule empty | `git submodule update --init docs` |
 
 ---
 

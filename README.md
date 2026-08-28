@@ -37,22 +37,16 @@ email, NGO site widgets — not newspaper homepages. See § Distribution below.
 | **Embeddable widget** | `<iframe>` for observatory / NGO sites | Read-only; UI in EN, gazette excerpts in PT |
 | **Static site** | Editorial demo + source of truth | "Under review" queue blocks sharing until cleared |
 
-Full spec: `docs/13 - Distribuição e Canais.md` (Obsidian vault submodule).
+Full spec: `docs/13 - Distribuição e Canais.md`.
 
 **Language:** README and submission docs are in English for international judges.
 Gazette excerpts stay in Portuguese (Brazil) with an English summary layer on cards.
 
 ## Full documentation
 
-Planning, architecture, eval log, and design live in the Obsidian vault linked as
-submodule `docs/`:
-
-```bash
-git submodule update --init docs
-```
-
-See `docs/00 - Índice.md` in the vault. Judge-facing summary: **SUBMISSION.md**.  
-Full reproduction guide: **REPRODUCTION.md**.
+Planning, architecture, eval log, and design live in `docs/` (Obsidian vault snapshot,
+included in the repo). See `docs/00 - Índice.md` for the index. Judge-facing summary:
+**SUBMISSION.md**. Full reproduction guide: **REPRODUCTION.md**.
 
 ## Node engine (primary)
 
@@ -145,7 +139,7 @@ legacy/python/   original Python pipeline (reference)
 data/cases/      versioned gazettes (CC-BY Querido Diário)
 site/            static edition demo + distribution surfaces
 landing/         React home (→ apps/web in Phase 2)
-docs/            second brain (Obsidian submodule)
+docs/            planning vault (Obsidian snapshot)
 SUBMISSION.md    rubric-aligned summary for judges
 REPRODUCTION.md  step-by-step reproduction for judges
 ```
