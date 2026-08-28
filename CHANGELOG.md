@@ -36,9 +36,12 @@
 | F1 holdout (defended) | — | **0.879** | — |
 | F1 holdout (informative) | — | **0.987** | +0.108* |
 | Human escalation | **0.0%** (0/131) | **5.0%** (1/20 acts) | by design |
-| Test suite | — | **65 passed** | — |
+| Silence (empty GT days) | **7** · **7** false alarms · **29%** (2/7) | **7** · **0** false alarms · **100%** (7/7) | Not inventing news on routine days |
+| Test suite | — | **67 passed** | — |
 
 \*Post-tuning holdout — holdout partition used for tuning after R3; see `data/gabarito/HOLDOUT.md` § Contaminação declarada (R3). Defended number: **0.879**.
+
+**Silence metric (2026-08-28):** Seven of 20 gazette editions have empty ground truth (routine administrative days). On those days the baseline single-prompt run reported **7** false alarms (**29%** correct silence, 2/7); the agent pipeline reported **0** (**100%**, 7/7). For a desert-news product, not inventing stories on quiet days is half the value proposition — invisible to F1 alone.
 
 **Verify:**
 
@@ -62,6 +65,8 @@ Leave-one-out study — each pipeline stage disabled in isolation, offline deter
 | verifier | 0.990 | 0.000 | 0.910 | 0.0% | Acts without literal gazette evidence may publish; grounding gate removed |
 | memory *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Per-municipality FP patterns return; Teresina fiscal designations and known noise |
 | similarity | 0.990 | 0.000 | 0.910 | 0.0% | Claim↔evidence TF-IDF no longer flags low-similarity acts for human review |
+
+**Ablation caveat:** With only **19** expected acts across 20 cases, Δ F1 = 0.000 is ambiguous — it may mean a component has no effect *or* that the frozen corpus never exercises it. Ablation clearly separates high-impact stages (**republication**, **ranking**) from the rest, but cannot distinguish those two readings for validators, memory, verifier, and similarity. **Verifier** and **similarity** nonetheless account for **100%** of human escalation (**5.0% → 0.0%** when disabled): they do not improve act detection; they produce calibrated uncertainty (self-knowledge of when to escalate).
 
 **Null results (not hidden):** `validators` and `memory` do not move F1 on the versioned 20-case set — they stay as cheap structured checks and municipality-specific safety nets for live ingestion. **Escalation-only:** `verifier` and `similarity` preserve F1 but drop human queue from **5.0% → 0.0%** when disabled.
 

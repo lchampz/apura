@@ -44,6 +44,13 @@ export interface EscalationMetrics {
   escalationPct: number;
 }
 
+export interface SilenceMetrics {
+  emptyGabaritoCases: number;
+  falsePositiveActs: number;
+  correctSilenceCases: number;
+  correctSilenceRate: number;
+}
+
 export interface HoldoutEvalResult {
   train: {
     cases: number;
@@ -74,8 +81,25 @@ export interface EvalResult {
   f1PerCase?: number[];
   fieldAccuracy: number | null;
   escalation: EscalationMetrics;
+  silence: SilenceMetrics;
   message: string | null;
   holdout?: HoldoutEvalResult;
+}
+
+export function calculateSilenceMetrics(details: CaseEvalDetail[]): SilenceMetrics {
+  const emptyCases = details.filter((detail) => detail.expected === 0);
+  const emptyGabaritoCases = emptyCases.length;
+  const falsePositiveActs = emptyCases.reduce((sum, detail) => sum + detail.obtained, 0);
+  const correctSilenceCases = emptyCases.filter((detail) => detail.obtained === 0).length;
+  const correctSilenceRate =
+    emptyGabaritoCases > 0 ? correctSilenceCases / emptyGabaritoCases : 1.0;
+
+  return {
+    emptyGabaritoCases,
+    falsePositiveActs,
+    correctSilenceCases,
+    correctSilenceRate,
+  };
 }
 
 function average(values: number[]): number | null {
@@ -223,6 +247,12 @@ export async function runEval(
         actsUnderReview: 0,
         escalationPct: 0,
       },
+      silence: {
+        emptyGabaritoCases: 0,
+        falsePositiveActs: 0,
+        correctSilenceCases: 0,
+        correctSilenceRate: 1.0,
+      },
       message: "Manual gabarito pending — see docs/09 - Gabarito e Rotulagem.md",
     };
   }
@@ -260,6 +290,7 @@ export async function runEval(
     f1PerCase: globalEval.f1PerCase,
     fieldAccuracy: globalEval.fieldAccuracy,
     escalation,
+    silence: calculateSilenceMetrics(globalEval.details),
     message,
   };
 

@@ -5,6 +5,7 @@ import {
   calculateF1,
   calculateF1Acts,
   calculateFieldAccuracy,
+  calculateSilenceMetrics,
   pairActs,
   runEval,
 } from "./run.js";
@@ -88,11 +89,40 @@ describe("calculateFieldAccuracy", () => {
   });
 });
 
+describe("calculateSilenceMetrics", () => {
+  it("counts empty gabarito days and false-positive acts", () => {
+    const metrics = calculateSilenceMetrics([
+      { caseId: "a", f1: 1.0, expected: 0, obtained: 0 },
+      { caseId: "b", f1: 0.0, expected: 0, obtained: 2 },
+      { caseId: "c", f1: 1.0, expected: 2, obtained: 2 },
+    ]);
+
+    expect(metrics.emptyGabaritoCases).toBe(2);
+    expect(metrics.falsePositiveActs).toBe(2);
+    expect(metrics.correctSilenceCases).toBe(1);
+    expect(metrics.correctSilenceRate).toBe(0.5);
+  });
+});
+
 describe("runEval", () => {
   it("returns global metrics against existing gabarito", async () => {
     const result = await runEval();
     expect(result.gabaritos).toBeGreaterThan(0);
     expect(result.f1).not.toBeNull();
     expect(result.status).toBe("ok");
+  });
+
+  it("reports silence metrics for solution and baseline", async () => {
+    const solution = await runEval();
+    const baseline = await runEval({ baselineDir: "data/baseline-llm" });
+
+    expect(solution.silence.emptyGabaritoCases).toBe(7);
+    expect(solution.silence.falsePositiveActs).toBe(0);
+    expect(solution.silence.correctSilenceRate).toBe(1.0);
+
+    expect(baseline.silence.emptyGabaritoCases).toBe(7);
+    expect(baseline.silence.falsePositiveActs).toBe(7);
+    expect(baseline.silence.correctSilenceCases).toBe(2);
+    expect(baseline.silence.correctSilenceRate).toBeCloseTo(2 / 7, 5);
   });
 });

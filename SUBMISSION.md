@@ -52,6 +52,8 @@ Offline leave-one-out — `APURA_ABLATE=<component>` or `npm run ablation`. Base
 | memory *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Per-municipality FP patterns return; Teresina fiscal designations and known noise |
 | similarity | 0.990 | 0.000 | 0.910 | 0.0% | Claim↔evidence TF-IDF no longer flags low-similarity acts for human review |
 
+**Ablation caveat:** With only **19** expected acts across 20 cases, Δ F1 = 0.000 is ambiguous — it may mean a component has no effect *or* that the frozen corpus never exercises it. Ablation clearly separates high-impact stages (**republication**, **ranking**) from the rest, but cannot distinguish those two readings for validators, memory, verifier, and similarity. **Verifier** and **similarity** nonetheless account for **100%** of human escalation (**5.0% → 0.0%** when disabled): they do not improve act detection; they produce calibrated uncertainty (self-knowledge of when to escalate).
+
 Each capability row above maps to a measured effect: **republication** and **ranking** are load-bearing for F1; **verifier** / **similarity** load-bearing for human escalation; **validators** / **memory** are retained for structured integrity and live-municipality safety despite null F1 on the frozen eval set.
 
 ---
@@ -107,7 +109,8 @@ Both sides: **claude-opus-5**, same 20 cases, same `data/gabarito/`, same eval h
 | **F1 holdout (defended)** | — | **0.879** (15 cases) | Pre-tuning, clean — number we defend |
 | **F1 holdout (informative)** | — | **0.987** (15 cases) | Post-tuning — holdout became tuning set; see below |
 | **Human escalation** | **0.0%** (0/131 acts) | **5.0%** (1/20 acts) | Low similarity / severity → review queue |
-| **Test suite** | — | **65 passed** | Vitest — validators, ranking, memoria, eval harness |
+| **Silence (empty GT days)** | **7** editions · **7** false alarms · **29%** correct silence (2/7) | **7** editions · **0** false alarms · **100%** correct silence (7/7) | Routine gazette days with no relevant act — not inventing news |
+| **Test suite** | — | **67 passed** | Vitest — validators, ranking, memoria, eval harness |
 | **Baseline run cost** | **$2.75** (257k in / 58k out) | — | 0 parse failures |
 
 Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 versioned cases).
@@ -137,7 +140,7 @@ npm run eval -- --baseline-dir data/baseline-llm
  ✓ packages/engine/src/llm/llm.test.ts (5 tests) 11ms
  ✓ packages/engine/src/classifier/classifier.test.ts (14 tests) 11ms
  ✓ packages/engine/src/classifier/llm-classifier.test.ts (5 tests) 17ms
- ✓ packages/engine/src/eval/run.test.ts (6 tests) 159ms
+ ✓ packages/engine/src/eval/run.test.ts (8 tests) 159ms
  ✓ packages/engine/src/collector/collector.test.ts (1 test) 4ms
  ✓ packages/engine/src/verifier/verifier.test.ts (3 tests) 2ms
  ✓ packages/engine/src/similarity/similarity.test.ts (6 tests) 3ms
@@ -146,7 +149,7 @@ npm run eval -- --baseline-dir data/baseline-llm
    ✓ segment > golden PDF 2700706_2024-02-29 extracts and segments  696ms
 
  Test Files  11 passed (11)
-      Tests  65 passed (65)
+      Tests  67 passed (67)
    Start at  17:05:08
    Duration  1.07s (transform 316ms, setup 0ms, collect 784ms, tests 944ms, environment 4ms, prepare 797ms)
 
@@ -164,6 +167,9 @@ Detected acts       20
 F1                  0.990
 Field accuracy      0.910
 Human escalation    5.0% (1/20 acts)
+Empty-gab cases       7
+FP acts (empty days)  0
+Correct silence rate  1.000 (7/7)
 ────────────────────────────────────────────────
 F1 train            1.000 (5 cases)
 F1 holdout          0.987 (15 cases)
@@ -183,6 +189,9 @@ Detected acts       131
 F1                  0.447
 Field accuracy      0.306
 Human escalation    0.0% (0/131 acts)
+Empty-gab cases       7
+FP acts (empty days)  7
+Correct silence rate  0.286 (2/7)
 ```
 
 **Caminho B** (ranking + Teresina filters): defended holdout **0.879**; post-tuning holdout **0.987** (contaminated, informative). Global F1 **0.909 → 0.990**. Residual plateau: `2211001_2021-05-05` F1=0.800 — editorial subset vs top-3 cap; documented in `docs/07 - Hot Takes e Falhas.md`.

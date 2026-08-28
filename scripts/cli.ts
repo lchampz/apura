@@ -43,6 +43,11 @@ async function runEvalCommand(): Promise<number> {
   console.log(
     `Human escalation    ${formatMetric(result.escalation.escalationPct, 1)}% (${result.escalation.actsUnderReview}/${result.escalation.totalClassifiedActs} acts)`,
   );
+  console.log(`Empty-gab cases       ${result.silence.emptyGabaritoCases}`);
+  console.log(`FP acts (empty days)  ${result.silence.falsePositiveActs}`);
+  console.log(
+    `Correct silence rate  ${formatMetric(result.silence.correctSilenceRate)} (${result.silence.correctSilenceCases}/${result.silence.emptyGabaritoCases})`,
+  );
 
   if (holdout && result.holdout) {
     const ho = result.holdout;
