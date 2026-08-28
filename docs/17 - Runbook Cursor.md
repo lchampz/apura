@@ -332,18 +332,18 @@ O Cursor atualiza esta tabela ao fim de cada passo, no próprio arquivo.
 
 | Passo | Título | Status | Invariantes | Nota |
 |---|---|---|---|---|
-| P0 | Regras permanentes | ⬜ | — | |
-| P1 | Vendorizar o vault | ⬜ | — | bloqueante |
-| P2 | Provider Anthropic | ⬜ | — | desbloqueia P3 |
-| P3 | Baseline de verdade | ⬜ | — | **decide 15 pts** |
-| P4 | Desambiguar baseline/solution | ⬜ | — | |
-| P5 | Declarar contaminação | ⬜ | — | escala antes de escrever |
-| P6 | Reconciliar números | ⬜ | — | depois de P3 e P5 |
-| P7 | Caminho único | ⬜ | — | |
-| P8 | Ampliar corpus | ⬜ | — | **sacrificável** |
-| P9 | Clean-room | ⬜ | — | |
-| P10 | Hot take | ⬜ | — | depende de P5 |
-| P11 | Vídeo | ⬜ | — | último |
+| P0 | Regras permanentes | ✅ | I1–I5 ok | `AGENTS.md` |
+| P1 | Vendorizar o vault | ✅ | I1–I5 ok | submódulo removido, 20 .md no clone |
+| P2 | Provider Anthropic | ✅ | I1–I5 ok | `@anthropic-ai/sdk`, verificado na API |
+| P3 | Baseline de verdade | ✅ | I1–I5 ok | **baseline F1 0.447 vs solução 0.990** |
+| P4 | Desambiguar baseline/solution | ✅ | I1–I5 ok | `data/solution/`, sem regressão |
+| P5 | Declarar contaminação | ✅ | I1–I5 ok | defende 0.879 |
+| P6 | Reconciliar números | ✅ | I1–I5 ok | 35%→5%, 0.556→0.447, 56→65 |
+| P7 | Caminho único | ✅ | I1–I5 ok | Node único, Node 22 |
+| P8 | Ampliar corpus | ⬜ | — | **sacrificável** — não executado |
+| P9 | Clean-room | ✅ | I1–I5 ok | pegou `npm run build` faltando |
+| P10 | Hot take | ✅ | I1–I5 ok | contaminação como manchete |
+| P11 | Vídeo | ⬜ | — | último — gravação do usuário |
 
 # Nota de cronograma
 
