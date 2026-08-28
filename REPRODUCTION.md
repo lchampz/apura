@@ -4,6 +4,32 @@ Step-by-step instructions to reproduce the hackathon submission from a **clean e
 
 ---
 
+## Node engine (primary)
+
+The TypeScript engine is the **primary** path to reproduce tests and metrics. From a clean clone:
+
+```bash
+git clone https://github.com/lchampz/apura.git hackaton
+cd hackaton
+npm install
+npm run build
+npm test
+npm run eval
+npm run eval:holdout
+```
+
+**Requirements:** Node 22 LTS (see `engines` in `package.json`).
+
+**Obsidian vault (`docs/`):** `.gitmodules` may point at a local path on the author's machine. If `docs/` is empty after clone, run `git submodule update --init docs` when you want planning and architecture notes — **optional** for `npm test` and `npm run eval` (no separate public docs repo required for evaluation).
+
+---
+
+## Legacy Python / make (reference)
+
+The sections below describe the original Python + `make` workflow kept under `legacy/python/` for reference during migration.
+
+---
+
 ## Prerequisites
 
 | Tool | Version tested | Install |
@@ -19,7 +45,7 @@ Optional for local site preview: any browser. `make site` uses Python's built-in
 ## 1. Clone
 
 ```bash
-git clone --recurse-submodules <YOUR_REPO_URL> hackaton
+git clone --recurse-submodules https://github.com/lchampz/apura.git hackaton
 cd hackaton
 ```
 
@@ -29,7 +55,7 @@ If you already cloned without submodules:
 git submodule update --init --recursive docs
 ```
 
-The `docs/` folder is the Obsidian vault (planning, architecture, eval log). It is **not** required to run tests or eval.
+The `docs/` folder is the Obsidian vault (planning, architecture, eval log). If the submodule did not checkout (local URL in `.gitmodules`), run `git submodule update --init docs` — **optional** for eval; tests and `npm run eval` do not depend on it.
 
 ---
 

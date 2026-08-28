@@ -133,7 +133,7 @@ make test && make eval HOLDOUT=1
 Full step-by-step guide: **`REPRODUCTION.md`**
 
 ```bash
-git clone --recurse-submodules <repo-url>
+git clone --recurse-submodules https://github.com/lchampz/apura
 cd hackaton
 make setup
 make test

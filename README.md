@@ -4,6 +4,8 @@ Agent-journalist that reads municipal official gazettes and produces a **verifie
 citable bulletin** — every finding with a literal excerpt, link to the original PDF,
 and calibrated confidence.
 
+**Repository:** https://github.com/lchampz/apura
+
 ## Who has this problem
 
 **2,504 Brazilian municipalities** (45% of the total) are **news deserts** — no active
