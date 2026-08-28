@@ -1,0 +1,50 @@
+"""Testes do classificador — tipificação e filtro de republicações."""
+
+from apura.classificador import classificar, eh_republicacao
+from datetime import date
+
+
+def test_dispensa_relevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "2º Termo Aditivo ao Contrato nº 001/2022 – Procedimento de Contratação: "
+            "Dispensa nº 001/2022 – Contratado: Matias Ltda (CNPJ nº 14.813.501/0001-00)"
+        ),
+    }
+    ato = classificar(bloco, data_diario="2024-02-29")
+    assert ato["tipo"] == "dispensa_licitacao"
+    assert ato["relevante"] is True
+    assert ato["contratado_cnpj"] == "14.813.501/0001-00"
+
+
+def test_aposentadoria_republicada_irrelevante():
+    bloco = {
+        "indice": 1,
+        "texto": (
+            "PORTARIA N. 009/2017 DE, 03 DE JULHO DE 2017.\n"
+            "CONCEDE APOSENTADORIA VOLUNTÁRIA\n"
+            "PREFEITURA MUNICIPAL DE BATALHA - AL, EM, 03 DE JULHO DE 2017."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2024-03-11")
+    assert ato["tipo"] == "nomeacao"
+    assert ato["relevante"] is False
+    assert ato["republicado"] is True
+
+
+def test_eh_republicacao_ano_portaria():
+    bloco = "PORTARIA N. 013/2015 DE, 02 DE OUTUBRO DE 2015."
+    assert eh_republicacao(bloco, date(2024, 3, 11)) is True
+    assert eh_republicacao(bloco, date(2015, 10, 2)) is False
+
+
+def test_caso_2024_03_11_zero_relevantes():
+    from pathlib import Path
+    from apura.leitor import segmentar
+
+    texto = Path("data/cases/2700706_2024-03-11.txt").read_text(encoding="utf-8")
+    blocos = segmentar(texto)
+    atos = [classificar(b, data_diario="2024-03-11") for b in blocos]
+    relevantes = [a for a in atos if a["relevante"]]
+    assert len(relevantes) == 0

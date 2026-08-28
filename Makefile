@@ -1,4 +1,4 @@
-.PHONY: setup baseline eval boletim site trajetorias test
+.PHONY: setup baseline eval boletim site trajetorias test pipeline
 
 PYTHON := $(shell if [ -x .venv/bin/python ]; then echo .venv/bin/python; else echo python3; fi)
 UV ?= uv
@@ -7,8 +7,10 @@ setup:
 	$(UV) sync --all-extras
 	@echo "Ambiente pronto. Copie .env.example para .env se for usar LLM."
 
-baseline:
-	$(PYTHON) -m apura.baseline_runner
+baseline: pipeline
+
+pipeline:
+	$(PYTHON) -m apura.baseline_runner --offline
 
 eval:
 	$(PYTHON) eval/run.py
