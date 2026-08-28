@@ -1,0 +1,93 @@
+{
+  "edicao": "2024-03-05",
+  "municipios": [
+    {"id": "2700706", "nome": "Batalha", "uf": "AL"},
+    {"id": "2700904", "nome": "Belo Monte", "uf": "AL"},
+    {"id": "2701209", "nome": "Cacimbinhas", "uf": "AL"},
+    {"id": "2100105", "nome": "Afonso Cunha", "uf": "MA"},
+    {"id": "2100303", "nome": "Aldeias Altas", "uf": "MA"},
+    {"id": "2211001", "nome": "Teresina", "uf": "PI"},
+    {"id": "2103000", "nome": "Caxias", "uf": "MA"}
+  ],
+  "noticias": [
+    {
+      "id": "n1",
+      "municipio_id": "2700706",
+      "municipio": "Batalha",
+      "uf": "AL",
+      "data": "2024-03-05",
+      "titulo": "Prefeitura autoriza contratação direta para manutenção de veículos",
+      "lead": "Ato publicado no Diário Oficial municipal registra dispensa de licitação no valor de R$ 47.800,00, com fundamento no art. 75, II, da Lei 14.133/2021.",
+      "tipo": "dispensa_licitacao",
+      "confianca": "alta",
+      "evidencia": "Fica autorizada a DISPENSA DE LICITAÇÃO em favor da empresa AUTO PEÇAS BATALHENSE LTDA, CNPJ 12.345.678/0001-90, no valor total de R$ 47.800,00",
+      "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-05/6658909c7ba034f86780eaa65ced1963e2f80249.pdf",
+      "edicao": "2250",
+      "em_apuracao": false
+    },
+    {
+      "id": "n2",
+      "municipio_id": "2700706",
+      "municipio": "Batalha",
+      "uf": "AL",
+      "data": "2024-03-05",
+      "titulo": "Secretaria de Saúde nomeia coordenadora de vigilância epidemiológica",
+      "lead": "Portaria publicada no mesmo diário oficial designa servidora para função comissionada na rede municipal de saúde.",
+      "tipo": "nomeacao",
+      "confianca": "media",
+      "evidencia": "Nomear MARIA SILVA SANTOS para exercer o cargo em comissão de Coordenadora de Vigilância Epidemiológica",
+      "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-05/6658909c7ba034f86780eaa65ced1963e2f80249.pdf",
+      "edicao": "2250",
+      "em_apuracao": false
+    },
+    {
+      "id": "n3",
+      "municipio_id": "2100105",
+      "municipio": "Afonso Cunha",
+      "uf": "MA",
+      "data": "2024-02-15",
+      "titulo": "Contratação emergencial para contenção de estradas vicinais",
+      "lead": "Decreto municipal declara situação de emergência e autoriza contratação sem licitação para recuperação de vias rurais atingidas pelas chuvas.",
+      "tipo": "contratacao_emergencial",
+      "confianca": "alta",
+      "evidencia": "DECRETO nº 012/2024 — Declara situação de emergência e autoriza contratação direta para serviços de terraplanagem",
+      "pdf_url": "#",
+      "edicao": "118",
+      "em_apuracao": false
+    },
+    {
+      "id": "n4",
+      "municipio_id": "2701209",
+      "municipio": "Cacimbinhas",
+      "uf": "AL",
+      "data": "2024-03-01",
+      "titulo": "Valor em extrato diverge do corpo do ato de dispensa",
+      "lead": "Resumo inicial cita R$ 22.000,00, mas o texto completo da autorização menciona R$ 28.500,00 — achado escalado para revisão.",
+      "tipo": "dispensa_licitacao",
+      "confianca": "baixa",
+      "evidencia": "Extrato: R$ 22.000,00 ... Corpo: valor total de R$ 28.500,00",
+      "pdf_url": "#",
+      "edicao": "891",
+      "em_apuracao": true
+    },
+    {
+      "id": "n5",
+      "municipio_id": "2211001",
+      "municipio": "Teresina",
+      "uf": "PI",
+      "data": "2024-03-04",
+      "titulo": "Capital publica edital de credenciamento para serviços médicos",
+      "lead": "Contraste de volume: diário denso da capital com dezenas de atos — amostra de um credenciamento de alto impacto fiscal.",
+      "tipo": "outros_relevantes",
+      "confianca": "media",
+      "evidencia": "Torna público o EDITAL DE CREDENCIAMENTO nº 003/2024 para contratação de serviços especializados",
+      "pdf_url": "#",
+      "edicao": "9842",
+      "em_apuracao": false
+    }
+  ],
+  "meta": {
+    "gerado_em": "2026-08-28T16:00:00Z",
+    "versao_pipeline": "0.1.0-demo"
+  }
+}

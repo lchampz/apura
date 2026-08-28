@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APURA — Diários oficiais, lidos por você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="edicao.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-brand">
+        <h1 class="logo">APURA</h1>
+        <p class="tagline">Diários oficiais, lidos por você.</p>
+      </div>
+      <div class="masthead-meta">
+        <time id="data-edicao">—</time>
+        <span class="meta-sep">·</span>
+        <span id="contagem-noticias">—</span>
+      </div>
+    </div>
+    <div class="masthead-rule"></div>
+  </header>
+
+  <nav class="filtros" aria-label="Filtros da edição">
+    <label for="filtro-municipio">Município</label>
+    <select id="filtro-municipio">
+      <option value="">Todos os municípios</option>
+    </select>
+    <label for="filtro-tipo">Tipo de ato</label>
+    <select id="filtro-tipo">
+      <option value="">Todos os tipos</option>
+      <option value="dispensa_licitacao">Dispensa de licitação</option>
+      <option value="contratacao_emergencial">Contratação emergencial</option>
+      <option value="nomeacao">Nomeação</option>
+      <option value="outros_relevantes">Outros relevantes</option>
+    </select>
+  </nav>
+
+  <main class="layout">
+    <section class="principal">
+      <article id="destaque" class="destaque" hidden>
+        <span class="destaque-label">Manchete</span>
+        <h2 id="destaque-titulo"></h2>
+        <p id="destaque-lead" class="lead"></p>
+        <div id="destaque-meta" class="card-meta"></div>
+      </article>
+
+      <section aria-labelledby="feed-titulo">
+        <h2 id="feed-titulo" class="secao-titulo">Últimas notícias</h2>
+        <div id="feed" class="feed"></div>
+      </section>
+
+      <section aria-labelledby="fontes-titulo" class="fontes">
+        <h2 id="fontes-titulo" class="secao-titulo">Fontes citadas</h2>
+        <div id="fontes-lista"></div>
+      </section>
+    </section>
+
+    <aside class="sidebar">
+      <section class="em-apuracao" aria-labelledby="apuracao-titulo">
+        <h2 id="apuracao-titulo">Em apuração</h2>
+        <p class="apuracao-desc">Achados com confiança baixa ou divergência aguardam revisão humana.</p>
+        <ul id="apuracao-lista"></ul>
+      </section>
+
+      <section class="sobre">
+        <h2>Sobre esta edição</h2>
+        <p>O <strong>Apura</strong> lê diários oficiais de municípios sem imprensa local e publica boletins verificáveis — cada fato com trecho literal e link para o PDF original.</p>
+        <p class="sobre-meta"><span id="versao-pipeline">—</span></p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <p>Apura · apura.ai · Dados: Querido Diário / Open Knowledge Brasil (CC-BY)</p>
+  </footer>
+
+  <script src="edicao.js"></script>
+</body>
+</html>
