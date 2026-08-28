@@ -51,6 +51,26 @@ git submodule update --init docs
 See `docs/00 - Índice.md` in the vault. Judge-facing summary: **SUBMISSION.md**.  
 Full reproduction guide: **REPRODUCTION.md**.
 
+## Node engine (primary)
+
+Phase 1 of the TypeScript migration (`packages/engine/`). Python remains in
+`legacy/python/` as read-only reference until full parity (ADR-006).
+
+**Requirements:** Node 22 LTS, [pnpm](https://pnpm.io/) 9+.
+
+```bash
+nvm use          # reads .nvmrc → Node 22
+pnpm install
+pnpm run build   # compile @apura/engine
+pnpm test        # Vitest — validators, collector, eval harness
+pnpm run eval    # F1 table vs data/gabarito/
+pnpm run eval:holdout  # train (5) vs holdout (15) split
+```
+
+Deterministic validators (CNPJ, dates, monetary values) and the eval harness are
+ported from Python. The offline pipeline CLI is a Phase 1 stub — use existing
+`data/baseline/` for eval, or `legacy/python` until Phase 2.
+
 ## Reproduction
 
 Reproduce the full pipeline offline, without an API key:

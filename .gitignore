@@ -9,4 +9,6 @@ build/
 .pytest_cache/
 uv.lock
 landing/node_modules/
+node_modules/
+packages/*/dist/
 *.tsbuildinfo
