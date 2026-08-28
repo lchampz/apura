@@ -19,11 +19,33 @@ let edicao = null;
 let noticiaAtiva = null;
 let shareObserver = null;
 
+function aplicarDeepLink() {
+  const city = new URLSearchParams(window.location.search).get("city");
+  const select = document.getElementById("filtro-municipio");
+  if (!city || !select) return false;
+  const ok = [...select.options].some((o) => o.value === city);
+  if (ok) select.value = city;
+  return ok;
+}
+
+function sincronizarUrlCidade() {
+  const select = document.getElementById("filtro-municipio");
+  if (!select) return;
+  const url = new URL(window.location.href);
+  if (select.value) url.searchParams.set("city", select.value);
+  else url.searchParams.delete("city");
+  window.history.replaceState({}, "", url);
+}
+
 async function carregar() {
   const resp = await fetch("edicao.json");
   edicao = await resp.json();
   popularFiltros();
+  const deepLinked = aplicarDeepLink();
   renderizar();
+  if (deepLinked) {
+    document.querySelector(".filtros")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
   configurarCompartilhamentoEdicao();
   document.getElementById("data-edicao").textContent = formatarData(edicao.edicao);
   document.getElementById("versao-pipeline").textContent = `Pipeline ${edicao.meta.versao_pipeline}`;
@@ -58,7 +80,10 @@ function popularFiltros() {
     select.appendChild(opt);
   });
 
-  select.addEventListener("change", renderizar);
+  select.addEventListener("change", () => {
+    sincronizarUrlCidade();
+    renderizar();
+  });
   document.getElementById("filtro-tipo").addEventListener("change", renderizar);
 }
 
@@ -184,16 +209,23 @@ function atualizarBarraCompartilhamento(noticias) {
 function ativarStickyShare(n) {
   noticiaAtiva = n;
   const sticky = document.getElementById("share-sticky");
-  const label = document.getElementById("share-sticky-label");
+  const context = document.getElementById("share-sticky-context");
   const btn = document.getElementById("btn-sticky-whatsapp");
-  if (!sticky || !label || !btn) return;
-  if (!n || !podeCompartilhar(n)) {
+  if (!sticky || !btn) return;
+
+  const compartilhaveis = filtrar().filter(podeCompartilhar);
+  if (!compartilhaveis.length || window.innerWidth > 640) {
     sticky.hidden = true;
     return;
   }
-  label.textContent = tituloNoticia(n).slice(0, 48);
-  btn.onclick = () => abrirWhatsApp(textoWhatsapp(n));
-  sticky.hidden = window.innerWidth > 640;
+
+  const alvo = n && podeCompartilhar(n) ? n : compartilhaveis[0];
+  if (context) {
+    context.textContent = `${alvo.municipio}, ${alvo.uf} · ${tituloNoticia(alvo).slice(0, 52)}`;
+    context.hidden = false;
+  }
+  btn.onclick = () => abrirWhatsApp(textoWhatsapp(alvo));
+  sticky.hidden = false;
 }
 
 function initStickyShare() {

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APURA — The reporter for cities with no reporters</title>
+  <meta name="description" content="Verified bulletins from official gazettes in Brazil's 2,504 news deserts. Every fact linked to the PDF.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="APURA — The reporter for cities with no reporters">
+  <meta property="og:description" content="2,504 news deserts. 20.7 million people. Official gazettes read, verified, and shared.">
+  <meta property="og:image" content="https://apura.ai/site/og-card.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="edicao.css">
+</head>
+<body class="landing">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="landing-header">
+    <a href="landing.html" class="landing-logo" aria-current="page">APURA</a>
+    <nav class="landing-nav" aria-label="Site navigation">
+      <a href="index.html">Edition</a>
+      <a href="embed.html">Embed</a>
+    </nav>
+  </header>
+
+  <main class="landing-main">
+    <section class="landing-hero" aria-labelledby="landing-headline">
+      <p class="landing-eyebrow">Civic gazette monitor · Brazil</p>
+      <h1 id="landing-headline" class="landing-headline">
+        The reporter for cities with <em>no reporters</em>
+      </h1>
+      <p class="landing-deck">
+        Apura reads chaotic PDF gazettes from municipalities nobody covers,
+        extracts verifiable acts, and publishes bulletins — each headline tied
+        to a literal excerpt and the original document.
+      </p>
+
+      <dl class="landing-stats" aria-label="Scale of news deserts in Brazil">
+        <div class="landing-stat">
+          <dt class="landing-stat-value">2,504</dt>
+          <dd class="landing-stat-label">news deserts</dd>
+        </div>
+        <div class="landing-stat-divider" aria-hidden="true"></div>
+        <div class="landing-stat">
+          <dt class="landing-stat-value">20.7M</dt>
+          <dd class="landing-stat-label">people affected</dd>
+        </div>
+      </dl>
+
+      <div class="landing-cta">
+        <a href="index.html" class="landing-btn landing-btn--primary">Read today's edition</a>
+        <a href="embed.html" class="landing-btn landing-btn--secondary">Embed demo</a>
+      </div>
+    </section>
+
+    <aside class="landing-aside" aria-labelledby="landing-preview-title">
+      <p id="landing-preview-title" class="landing-aside-label">Live from the gazette</p>
+      <article class="landing-ticker" id="landing-ticker" aria-live="polite">
+        <p class="landing-ticker-loading">Loading verified headline…</p>
+      </article>
+      <p class="landing-aside-note">
+        Source: Querido Diário / Open Knowledge Brasil (CC-BY)
+      </p>
+    </aside>
+  </main>
+
+  <section class="landing-proof" aria-label="How it works">
+    <div class="landing-proof-item">
+      <span class="landing-proof-num">01</span>
+      <p><strong>Read</strong> — PDFs from the official gazette API, no custom crawler.</p>
+    </div>
+    <div class="landing-proof-item">
+      <span class="landing-proof-num">02</span>
+      <p><strong>Verify</strong> — Literal excerpts checked against the source before publish.</p>
+    </div>
+    <div class="landing-proof-item">
+      <span class="landing-proof-num">03</span>
+      <p><strong>Share</strong> — WhatsApp-ready bulletins for observatories and local councils.</p>
+    </div>
+  </section>
+
+  <footer class="rodape landing-footer">
+    <p>Apura · apura.ai · Built for news deserts</p>
+  </footer>
+
+  <script>
+    const MESES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+    function formatarData(iso) {
+      const [y, m, d] = iso.split("-");
+      return `${MESES[parseInt(m, 10) - 1]} ${d}, ${y}`;
+    }
+
+    fetch("edicao.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const ticker = document.getElementById("landing-ticker");
+        const items = data.noticias.filter((n) => !n.em_apuracao);
+        if (!items.length) {
+          ticker.innerHTML = "<p class=\"landing-ticker-empty\">No verified items in this edition yet.</p>";
+          return;
+        }
+        const n = items[0];
+        const titulo = n.titulo_en || n.titulo;
+        const resumo = n.resumo_en || n.lead;
+        ticker.innerHTML = `
+          <span class="landing-ticker-meta">${n.municipio}, ${n.uf} · ${formatarData(n.data)}</span>
+          <h2 class="landing-ticker-title">${titulo}</h2>
+          <p class="landing-ticker-lead">${resumo}</p>
+          <blockquote class="landing-ticker-evidence" lang="pt-BR">${(n.evidencia || "").slice(0, 180)}…</blockquote>
+          <a class="landing-ticker-link" href="index.html?city=${n.municipio_id}">Open in edition →</a>
+        `;
+      })
+      .catch(() => {
+        document.getElementById("landing-ticker").innerHTML =
+          "<p class=\"landing-ticker-empty\">Run <code>make boletim</code> to generate the edition.</p>";
+      });
+  </script>
+</body>
+</html>
