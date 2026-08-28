@@ -53,7 +53,7 @@ This runs `uv sync --all-extras`, creates `.venv/`, and installs pinned dependen
 make test
 ```
 
-Expected: **48 passed** in ~1 s.
+Expected: **72 passed** in ~1 s.
 
 ### Evaluation (F1 vs ground truth, 20 cases)
 
@@ -61,17 +61,17 @@ Expected: **48 passed** in ~1 s.
 make eval HOLDOUT=1
 ```
 
-Expected (2026-08-28 freeze):
+Expected (2026-08-28, Caminho B):
 
 | Metric | Expected |
 |---|---|
 | Status | `ok` |
 | Cases | 20 downloaded, 20 ground-truth labels |
-| F1 (global) | **0.908** |
+| F1 (global) | **0.990** |
 | Field accuracy | **0.910** |
-| Human escalation | **36.8%** (14/38 acts) |
+| Human escalation | **35.0%** (7/20 acts) |
 | F1 train | **1.000** (5 cases) |
-| F1 holdout | **0.877** (15 cases) |
+| F1 holdout | **0.987** (15 cases) |
 
 Holdout split is frozen in `data/gabarito/HOLDOUT.md` — tuning must never use holdout cases.
 

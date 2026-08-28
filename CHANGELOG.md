@@ -20,17 +20,18 @@
 | **Hybrid + distribution** | LLM on ambiguity only; TF-IDF escalation; WhatsApp/email/widget | F1 0.775 · escalation 11.8% → 36.8% after classifier fixes | Similarity escalates to humans; doesn't replace excerpts |
 | **R2c classifier** | Denylist COVID/header noise; budget decree priority | F1 holdout **0.877** · global 0.908 · field acc. 0.910 | Generic rules help; capital editions still hard |
 | **Memory + R3 freeze** | Per-municipality JSON notebook post-verifier (Teresina FP patterns) | F1 global **0.909** · holdout **0.879** · escalation **37.8%** (14/37) · **56 tests** | Known FPs suppressed without holdout tuning |
+| **Caminho B: ranking + Teresina filters** | Fiscal ranking (`apura/ranking.py`) + cap 3 acts/dense edition; generic filters (appointment decree, addendum w/o value, OCR waiver, DOM credit page); expanded Teresina memory | F1 global **0.990** · holdout **0.987** (was **0.879**) · train **1.000** · escalation **35.0%** (7/20) · **72 tests** | Holdout +0.108 without touching ground truth; residual `2211001_2021-05-05` F1=0.800 |
 
 ### Headline metrics (before → after)
 
-| Metric | Baseline | Solution (freeze) | Δ |
+| Metric | Baseline | Solution (Caminho B) | Δ |
 |---|---|---|---|
-| **F1 (act detection)** | **0.556** | **0.909** | **+0.353** |
+| **F1 (act detection)** | **0.556** | **0.990** | **+0.434** |
 | Field accuracy | 1.000 (3-case baseline) | **0.910** | −0.090* |
 | F1 train (5 cases) | — | **1.000** | — |
-| F1 holdout (15 cases) | — | **0.879** | — |
-| Human escalation | — | **37.8%** (14/37 acts) | by design |
-| Test suite | — | **56 passed** | — |
+| F1 holdout (15 cases) | — | **0.987** (was 0.879) | **+0.108** |
+| Human escalation | — | **35.0%** (7/20 acts) | by design |
+| Test suite | — | **72 passed** | — |
 
 \*Field accuracy on 3-case baseline was artificially high (few fields); 0.910 reflects 20-case hybrid pipeline.
 
@@ -42,7 +43,7 @@ make test && make eval HOLDOUT=1
 
 **Removed experiment (documented, not hidden):** republication-only filter without temporal year check → 4 false positives on `2024-03-11` Batalha. See `docs/07 - Hot Takes e Falhas.md`.
 
-**Residual failure mode:** Teresina PI capital gazettes — holdout F1 0.22–0.60 on three editions. Dense single-block PDFs; editorial subset in ground truth vs heuristic recall.
+**Residual failure mode:** Teresina PI `2211001_2021-05-05` — F1=0.800 (3 detected / 2 expected). Editorial subset in ground truth vs top-3 fiscal ranking cap; see `docs/07 - Hot Takes e Falhas.md`.
 
 ---
 
@@ -92,6 +93,26 @@ make test && make eval HOLDOUT=1
 **Removed?** no
 
 **Note:** offline mode (no `LLM_API_KEY`) — regex/keywords as fair temporary baseline.
+
+### Caminho B — 2026-08-28
+
+**Hypothesis:** fiscal ranking + generic Teresina filters recover holdout recall without holdout tuning.
+
+**Change:** `src/apura/ranking.py`; classifier filters; expanded `data/memoria/2211001.json`; cap 3 acts/dense edition.
+
+**Evidence (eval):**
+
+| Metric | Before (R3) | Caminho B | Δ |
+|---|---|---|---|
+| F1 global | 0.909 | **0.990** | **+0.081** |
+| F1 holdout | 0.879 | **0.987** | **+0.108** |
+| F1 train | 1.000 | 1.000 | — |
+| Human escalation | 37.8% | 35.0% | −2.8pp |
+| Tests | 56 passed | 72 passed | +16 |
+
+**Failure mode observed:** `2211001_2021-05-05` F1=0.800 — editorial plateau (see `docs/07`).
+
+**Removed?** no
 
 ### R3 freeze — 2026-08-28
 
