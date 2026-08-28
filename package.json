@@ -16,7 +16,8 @@
     "pipeline": "tsx scripts/pipeline.ts",
     "eval": "tsx scripts/eval.ts",
     "baseline": "tsx scripts/pipeline.ts --offline",
-    "collect": "tsx scripts/cli.ts collect"
+    "collect": "tsx scripts/cli.ts collect",
+    "eval:holdout": "tsx scripts/eval.ts --holdout"
   },
   "dependencies": {
     "@apura/engine": "*"

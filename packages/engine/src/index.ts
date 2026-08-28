@@ -3,8 +3,19 @@ export * from "./paths.js";
 export * from "./validators/index.js";
 export * from "./collector/index.js";
 export * from "./reader/index.js";
-export * from "./classifier/index.js";
-export * from "./classifier/llm-classifier.js";
+export {
+  classifyBlock,
+  classify,
+  isBudgetDecree,
+  isConvocatoria,
+  isRepublication,
+  TIPOS,
+} from "./classifier/index.js";
+export {
+  classifyBlockHybrid,
+  isAmbiguous,
+  StubLlmClassifier,
+} from "./classifier/llm-classifier.js";
 export * from "./verifier/index.js";
 export * from "./memory/index.js";
 export * from "./ranking/index.js";

@@ -4,11 +4,7 @@ import { describe, expect, it } from "vitest";
 
 import { getCasesDir } from "../paths.js";
 import { segment } from "../reader/index.js";
-import {
-  StubLlmClassifier,
-  classifyBlock,
-  isAmbiguous,
-} from "./llm-classifier.js";
+import { StubLlmClassifier, classifyBlockHybrid, isAmbiguous } from "./llm-classifier.js";
 
 describe("isAmbiguous", () => {
   it("returns true for mid-range confidence", () => {
@@ -38,13 +34,13 @@ describe("StubLlmClassifier", () => {
   });
 });
 
-describe("classifyBlock", () => {
+describe("classifyBlockHybrid", () => {
   it("classifies clear dispensa without LLM", async () => {
     const block = {
       indice: 0,
       texto: "DISPENSA DE LICITAÇÃO nº 001/2024. Contrato firmado.",
     };
-    const out = await classifyBlock(block, { dataDiario: "2024-02-29" });
+    const out = await classifyBlockHybrid(block, { gazetteDate: "2024-02-29" });
     expect(out.tipo).toBe("dispensa_licitacao");
     expect(out.llm_usado).toBe(false);
   });
@@ -55,7 +51,7 @@ describe("classifyBlock", () => {
 
     const text = await readFile(join(getCasesDir(), "2211001_2021-10-11.txt"), "utf-8");
     const block = segment(text)[10]!;
-    const out = await classifyBlock(block, { dataDiario: "2021-10-11" });
+    const out = await classifyBlockHybrid(block, { gazetteDate: "2021-10-11" });
     expect(out.llm_usado).toBe(true);
     expect(out.classificador).toBe("llm_hibrido");
     expect(out.tipo).toBe("dispensa_licitacao");

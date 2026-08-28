@@ -1,6 +1,6 @@
 import { complete } from "../llm/index.js";
-import type { Act, Block } from "../types/index.js";
-import { ACT_TYPES, classifyBlock as classifyWithRules } from "./index.js";
+import { ACT_TYPES, type Act, type Block } from "../types/index.js";
+import { classifyBlock as classifyWithRules } from "./index.js";
 
 const AMBIGUOUS_CONFIDENCE_MIN = 0.45;
 const AMBIGUOUS_CONFIDENCE_MAX = 0.75;
@@ -111,11 +111,4 @@ export class StubLlmClassifier {
   ): Promise<Act> {
     return stubClassify(block, options.dataDiario);
   }
-}
-
-export async function classifyBlock(
-  block: Block,
-  options: { dataDiario?: string | null } = {},
-): Promise<Act> {
-  return classifyBlockHybrid(block, { dataDiario: options.dataDiario });
 }
