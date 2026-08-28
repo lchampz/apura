@@ -201,26 +201,16 @@ Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may ca
 
 ---
 
-## Push to GitHub & enable Pages
+## GitHub repository & Pages demo
 
-No remote is configured in the submission workspace. After creating a GitHub repository:
+| Resource | URL |
+|---|---|
+| **Repository** | https://github.com/lchampz/apura |
+| **Live demo (Pages)** | https://lchampz.github.io/apura/ |
 
-```bash
-# From repo root
-git remote add origin git@github.com:<YOUR_USER>/<YOUR_REPO>.git
-git push -u origin main
-```
+Pages uses **GitHub Actions** (`.github/workflows/pages.yml`). Each push to `main` rebuilds `landing/` and deploys `site/`.
 
-### Enable GitHub Pages
-
-1. GitHub → **Settings** → **Pages**
-2. **Build and deployment** → Source: **GitHub Actions**
-3. Push to `main` triggers `.github/workflows/pages.yml`
-4. Live URL: `https://<YOUR_USER>.github.io/<YOUR_REPO>/`
-
-Or trigger manually: **Actions** → **Deploy site to GitHub Pages** → **Run workflow**.
-
-Update `README.md` and `SUBMISSION.md` with the live Pages URL once deployed.
+To redeploy manually: **Actions** → **Deploy site to GitHub Pages** → **Run workflow**.
 
 ### Obsidian vault submodule
 

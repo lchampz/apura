@@ -173,7 +173,7 @@ Hackathon rubric requires **four** items (`docs/01 - Briefing e Rubric.md`). Bon
 | 2 | **Reproduction guide** | ✅ Ready | **`REPRODUCTION.md`** · README § Reproduction · `make setup && make test && make eval HOLDOUT=1` |
 | 3 | **Video ≤ 5 min** | 🟡 Script ready; upload pending | Shot list **`VIDEO.md`** · narration + timestamps `docs/10 - Roteiro do Vídeo.md` · _add hosted URL to README after upload_ |
 | 4 | **Agent trajectories** (all agents) | ✅ Ready | **`data/trajetorias/README.md`** · 5 canonical JSON (`*_canonical.json`) · regenerate `make trajetorias` |
-| — | GitHub Pages demo (bonus) | 🟡 Workflow ready | `.github/workflows/pages.yml` · bootstrap `./scripts/prepare-github.sh` · _URL after push + Pages enable_ |
+| — | GitHub Pages demo (bonus) | ✅ Live | https://lchampz.github.io/apura/ · workflow `.github/workflows/pages.yml` |
 | — | Obsidian vault (bonus) | ✅ Ready | Submodule **`docs/`** · index `docs/00 - Índice.md` |
 
 **Deliverables 1–4 complete in-repo:** yes (video file/link is the only external gate).

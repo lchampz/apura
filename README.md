@@ -4,7 +4,8 @@ Agent-journalist that reads municipal official gazettes and produces a **verifie
 citable bulletin** — every finding with a literal excerpt, link to the original PDF,
 and calibrated confidence.
 
-**Repository:** https://github.com/lchampz/apura
+**Repository:** https://github.com/lchampz/apura  
+**Live demo:** https://lchampz.github.io/apura/
 
 ## Who has this problem
 
