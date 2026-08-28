@@ -44,11 +44,51 @@
 - **Depois:** F1 holdout **0.987**; F1 train **1.000** intacto. Residual: `2211001_2021-05-05` F1=0.800 (3/2) — dois extratos de obra legítimos no top-3, gabarito rotula só um; **platô editorial** sem regra de negócio explícita ou LLM.
 - **Lição:** ranking por valor + tipo de extrato recupera precisão em capital sem retunar gabarito; o teto restante é curadoria humana, não mais heurística.
 
-## Candidatos a hot take (hipóteses a validar)
+## Hot Take — contaminação de holdout (submissão)
 
-- Extração sem exigência de evidência literal alucina campo com confiança alta —
-  verificar se o verificador adversarial derruba isso e quanto custa em recall.
-- Diagramação de diário municipal varia tanto que prompt fixo não generaliza —
-  memória por município pode valer mais que modelo maior.
-- Calibração: qual o custo real (em recall de atos graves) de reduzir a taxa de
-  escalonamento humano?
+### 1. O que aconteceu
+
+O projeto definiu em `data/gabarito/HOLDOUT.md` que heurísticas só podiam ser
+ajustadas olhando casos de **train**. No commit `45a9bf6` ("Melhora holdout
+Teresina com ranking fiscal e filtros genéricos"), ranking e filtros foram
+ajustados para Teresina (`2211001_*`) — casos que estão no **holdout**. F1
+holdout subiu de **0.879** para **0.987** e foi reportado como conquista.
+
+### 2. Por que passou despercebido na hora
+
+Os ajustes foram rotulados como "genéricos" (filtros de decreto, cap por diário
+denso, score fiscal). Teresina era o gargalo visível; a métrica subiu exatamente
+nos casos que motivaram o patch. O train permaneceu em 1.000, o que reforçou a
+narrativa de ganho real. A regra do holdout existia no mesmo repo — mas o loop de
+dev olhou o resultado de Teresina enquanto iterava, sem marcar isso como tuning
+proibido.
+
+### 3. Como foi detectado
+
+Auditoria pré-submissão (`docs/15 - Auditoria Pré-Submissão.md`, 2026-08-28):
+cruzamento do commit `45a9bf6` com a lista de holdout em `HOLDOUT.md`. Teresina
+está na expansão R1 (7 casos, todos holdout). O +0.108 não apareceu no train —
+só no holdout que o patch mirava.
+
+### 4. Qual é o número honesto
+
+**F1 holdout = 0.879** — medido antes do ajuste olhando Teresina. O **0.987**
+permanece reportado ao lado, rotulado como **contaminado**: mede quão bem o
+ajuste se encaixou nos casos de holdout, não generalização. F1 global pré-patch:
+**0.909**.
+
+### 5. Que regra de processo saiu disso
+
+`AGENTS.md` § "Regra de ouro da medição": se um ajuste melhorar o holdout, isso
+**não é vitória** — é sinal de contaminação, e precisa ser declarado, não
+celebrado. A seção "Contaminação declarada" em `HOLDOUT.md` existe para que o
+erro não seja apagado junto com o número inflado.
+
+### 6. Suporte — o baseline forte não resolve
+
+Baseline justo: prompt único em **claude-opus-5** (o mesmo modelo forte da
+solução), mesmos 20 casos e gabarito. Resultado: **131 atos detectados** onde
+**19 importavam** — F1 **0.447**, acurácia de campos **0.306**. Dar um modelo
+melhor ao problema não resolve. O gargalo não é capacidade do modelo; é ausência
+de critério — o que separa 19 de 131 é arquitetura de filtragem, verificação e
+escalonamento, não tamanho do modelo.

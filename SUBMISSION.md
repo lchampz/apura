@@ -201,9 +201,17 @@ make site
 
 ## Hot Take / Insights (5 pts)
 
-**Failure observed:** Dense capital gazettes (Teresina PI) still hit an editorial plateau when ground truth labels a subset of legitimate extratos — ranking + filters fixed recall collapse (defended holdout **0.879**; post-tuning **0.987** is contaminated) but `2211001_2021-05-05` remains F1=0.800.
+**1. What happened.** The project wrote in `data/gabarito/HOLDOUT.md` that heuristics may only be tuned on **train** cases. Commit `45a9bf6` ("Melhora holdout Teresina com ranking fiscal e filtros genéricos") adjusted ranking and filters for Teresina (`2211001_*`) — which is **holdout**. Holdout F1 rose from **0.879** to **0.987** and was reported as a win.
 
-**Lesson:** Deterministic validators + mandatory literal evidence beat bigger models for legal PDFs. Fiscal ranking + generic Teresina filters recover holdout without holdout tuning; semantic similarity escalates to humans, not replaces grounding. Residual gap is editorial curation, not regex failure.
+**2. Why it went unnoticed at the time.** Changes were labeled "generic" (fiscal score, dense-gazette cap, decree filters). Teresina was the visible bottleneck; metrics improved exactly on the cases the patch targeted. Train stayed at 1.000, reinforcing a real-gain narrative. The holdout rule lived in the same repo, but the dev loop iterated while watching Teresina results without flagging prohibited tuning.
+
+**3. How it was caught.** Pre-submission audit (`docs/15 - Auditoria Pré-Submissão.md`, 2026-08-28): cross-referenced `45a9bf6` against the holdout list in `HOLDOUT.md`. Teresina is in the R1 expansion (7 cases, all holdout). The +0.108 showed up only on the holdout the patch aimed at — not on train.
+
+**4. The honest number.** **Holdout F1 = 0.879** — measured before tuning on Teresina. **0.987** remains reported alongside, labeled **contaminated**: it measures fit to those holdout cases, not generalization. Pre-patch global F1: **0.909**.
+
+**5. Process rule derived.** `AGENTS.md` § measurement golden rule: if a change improves holdout, that is **not a win** — it is a contamination signal, and must be declared, not celebrated. The "Contaminação declarada" section in `HOLDOUT.md` exists so the error is not erased with the inflated score.
+
+**6. Supporting evidence — strong baseline is not enough.** Fair baseline: single prompt on **claude-opus-5** (same strong model as the solution), same 20 cases and gabarito. Result: **131 acts detected** where **19 mattered** — F1 **0.447**, field accuracy **0.306**. A better model does not solve this problem. The bottleneck is missing **criteria** — what separates 19 from 131 is filtering, verification, and escalation architecture, not model size.
 
 Detail: `docs/07 - Hot Takes e Falhas.md`.
 
