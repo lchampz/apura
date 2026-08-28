@@ -48,3 +48,33 @@ def test_caso_2024_03_11_zero_relevantes():
     atos = [classificar(b, data_diario="2024-03-11") for b in blocos]
     relevantes = [a for a in atos if a["relevante"]]
     assert len(relevantes) == 0
+
+
+def test_aviso_convocatoria_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "AVISO DE CONTRATAÇÃO DIRETA Como não houve recebimento de PROPOSTAS, "
+            "recebendo Propostas Financeiras para o Processo Administrativo. "
+            "Prazo para envio das propostas: de 11 de março até 13 de março/2024. "
+            "Fundamento da Contratação: Art. 75, II, da Lei 14.133/21. "
+            "modalidade dispensa, seguido pesquisar."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2024-03-11")
+    assert ato["relevante"] is False
+
+
+def test_aviso_inexigibilidade_autorizada_relevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Face aos constantes nos autos "
+            "do procedimento de Inexigibilidade de Licitação nº 001/2024. "
+            "AUTORIZO o objeto do certame. Contrato nº 004/2024. "
+            "Contratado: INSTITUTO XYZ, inscrita no CNPJ/MF nº 22.831.828/0001-24."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2024-03-04")
+    assert ato["tipo"] == "dispensa_licitacao"
+    assert ato["relevante"] is True

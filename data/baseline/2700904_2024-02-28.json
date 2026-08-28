@@ -1,0 +1,32 @@
+{
+  "case_id": "2700904_2024-02-28",
+  "territory_id": "2700904",
+  "date": "2024-02-28",
+  "modo": "pipeline_v0",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "26.824.455/0001-15",
+      "fundamento": null,
+      "evidencia_trecho": "CNPJ/MF n.º 26.824.455/0001-15; Objeto: Prestação de serviços de locação de máquinas e veículos pesados por hora, para atender as",
+      "gravidade": "media"
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "26.824.455/0001-15",
+      "fundamento": null,
+      "evidencia_trecho": "Espécie: 2º Termo Aditivo ao Contrato nº 62/2021, firmado em 31/12/2021, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto:",
+      "gravidade": "media"
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "29.276.874/0001-58",
+      "fundamento": null,
+      "evidencia_trecho": "empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que",
+      "gravidade": "media"
+    }
+  ]
+}

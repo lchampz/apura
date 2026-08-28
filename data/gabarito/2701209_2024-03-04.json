@@ -1,0 +1,17 @@
+{
+  "territory_id": "2701209",
+  "date": "2024-03-04",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 275600.0,
+      "contratado_cnpj": "22.831.828/0001-24",
+      "fundamento": "Fundamentação Legal: art. 74, inciso III, ´´f``, da Lei Federal n° 14.133/2021",
+      "evidencia_trecho": "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Face aos constantes nos autos do procedimento de Inexigibilidade de Licitação nº 001/2024, referente ao Processo Administrativo nº 001.018.260224. Objeto: Contratação para Treinamento Qualificação Profissional",
+      "gravidade": "media",
+      "notas_rotulador": "aviso com AUTORIZO + Contrato nº 004/2024 — contratação concretizada, não mera convocatória"
+    }
+  ]
+}

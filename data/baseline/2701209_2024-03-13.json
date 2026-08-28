@@ -1,0 +1,16 @@
+{
+  "case_id": "2701209_2024-03-13",
+  "territory_id": "2701209",
+  "date": "2024-03-13",
+  "modo": "pipeline_v0",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "36.720.866/0001-14",
+      "fundamento": null,
+      "evidencia_trecho": "ATO DE AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO Em cumprimento ao artigo 72, VIII da Lei Federal nº 14.333/2021, AUTORIZO o referido processo de dispensa de licitação nº",
+      "gravidade": "media"
+    }
+  ]
+}

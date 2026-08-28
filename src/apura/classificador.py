@@ -28,6 +28,15 @@ RE_DATA_ASSINATURA = re.compile(r"(?i)em,\s*\d+\s+de\s+\w+\s+de\s+(\d{4})")
 RE_FUNDAMENTO = re.compile(
     r"(?i)(Fundamenta[cç][aã]o Legal:[^\n–]+(?:–[^\n–]+)?)"
 )
+RE_CONVOCATORIA = re.compile(
+    r"(?i)(resultado de julgamento de propostas|aviso de contratação direta|"
+    r"recebendo propostas financeiras|prazo para envio das propostas|"
+    r"aviso de julgamento de documentos)"
+)
+RE_CONTRATACAO_CONCRETIZADA = re.compile(
+    r"(?i)(autorizo o (objeto|referido)|contrato n[º°]\s*\d+/\d{4}|"
+    r"extrato de contrato|termo aditivo|firmado em \d{2}/\d{2}/\d{4})"
+)
 
 
 def _parse_data_diario(data_str: str | None) -> date | None:
@@ -47,6 +56,15 @@ def _ano_portaria(bloco: str) -> int | None:
 def _ano_assinatura(bloco: str) -> int | None:
     m = RE_DATA_ASSINATURA.search(bloco)
     return int(m.group(1)) if m else None
+
+
+def eh_convocatoria(bloco: str) -> bool:
+    """Convocatória ou resultado preliminar — sem contrato firmado no bloco."""
+    if not RE_CONVOCATORIA.search(bloco):
+        return False
+    if RE_CONTRATACAO_CONCRETIZADA.search(bloco):
+        return False
+    return True
 
 
 def eh_republicacao(bloco: str, data_diario: date | None) -> bool:
@@ -105,10 +123,15 @@ def classificar(bloco: dict, *, data_diario: str | None = None) -> dict:
     """Tipifica bloco e marca relevância editorial."""
     texto = bloco.get("texto", "")
     data = _parse_data_diario(data_diario)
+    convocatoria = eh_convocatoria(texto)
     tipo = _classificar_tipo(texto)
     republicado = eh_republicacao(texto, data)
 
-    if tipo == "nomeacao" and republicado:
+    if convocatoria:
+        relevante = False
+        confianca = 0.9
+        tipo = "expediente"
+    elif tipo == "nomeacao" and republicado:
         relevante = False
         confianca = 0.95
     elif tipo in ("dispensa_licitacao", "contratacao_emergencial", "decreto_emergencia"):
