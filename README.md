@@ -53,38 +53,58 @@ Full reproduction guide: **REPRODUCTION.md**.
 
 ## Node engine (primary)
 
-Phase 1 of the TypeScript migration (`packages/engine/`). Python remains in
-`legacy/python/` as read-only reference until full parity (ADR-006).
+The TypeScript engine is the primary runtime for pipeline, eval, and CLI.
+Python lives in `legacy/python/` as read-only reference during the migration.
 
-**Requirements:** Node 22 LTS, [pnpm](https://pnpm.io/) 9+.
+**Layout**
+
+| Path | Role |
+|---|---|
+| `packages/core/` | Collector, validators, pipeline stubs, types |
+| `packages/eval/` | F1 harness, holdout split, escalation metrics |
+| `scripts/cli.ts` | `npm run pipeline \| eval \| baseline \| collect` |
+| `apps/web/` | Placeholder — React landing stays in `landing/` until Phase 2 merge |
+| `legacy/python/` | Original `src/apura`, `eval/`, `tests/` |
+
+**Requirements:** Node 22 LTS (`engines` in `package.json`).
 
 ```bash
-nvm use          # reads .nvmrc → Node 22
-pnpm install
-pnpm run build   # compile @apura/engine
-pnpm test        # Vitest — validators, collector, eval harness
-pnpm run eval    # F1 table vs data/gabarito/
-pnpm run eval:holdout  # train (5) vs holdout (15) split
+npm install
+npm run build    # compile @apura/core + @apura/eval
+npm test         # Vitest — validators, collector API, eval harness
+npm run eval     # F1 table vs data/gabarito/ + data/baseline/
+npm run eval -- --holdout   # train (5) vs holdout (15) split
+npm run baseline # stub pipeline: data/cases/ → data/baseline/
+npm run collect  # download gazettes (default: Batalha 2700706)
 ```
 
 Deterministic validators (CNPJ, dates, monetary values) and the eval harness are
-ported from Python. The offline pipeline CLI is a Phase 1 stub — use existing
-`data/baseline/` for eval, or `legacy/python` until Phase 2.
+ported from Python. The offline pipeline is a Phase 1 stub — use existing
+`data/baseline/` for eval until Phase 2 wires full classification.
 
 ## Reproduction
 
-Reproduce the full pipeline offline, without an API key:
+Reproduce eval and validators with Node (no Python required):
+
+```bash
+npm install
+npm test
+npm run eval
+npm run eval -- --holdout
+```
+
+Full offline pipeline (legacy Python, highest parity today):
 
 ```bash
 make setup      # uv sync — Python 3.12 (via uv)
-make test       # deterministic validators (47 tests)
-make eval       # F1 vs ground truth (20 cases; F1≈0.908 expected)
-make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split in data/gabarito/HOLDOUT.md
-make baseline   # run pipeline on data/cases/ → data/baseline/
+make test       # pytest — legacy/python/tests/
+make eval       # legacy/python/eval/run.py
+make eval HOLDOUT=1
+make baseline   # hybrid pipeline → data/baseline/
 make boletim    # generate site/edicao.json from baseline
 make distribute # export WhatsApp cards, email digest, widget feed (see SUBMISSION.md)
-make trajetorias # export sample agent trajectories to data/trajetorias/
-make landing    # build React home → site/landing/ (http://localhost:8080/landing/)
+make trajetorias
+make landing    # build React home → site/landing/
 make site       # static edition at http://localhost:8080
 ```
 
@@ -117,12 +137,14 @@ Teresina PI + Caxias MA in R1 holdout).
 ## Structure
 
 ```
-src/apura/     agent pipeline
-eval/          baseline vs solution comparison
-data/cases/    versioned gazettes (CC-BY Querido Diário)
-site/          static edition demo + distribution surfaces
-docs/          second brain (Obsidian submodule)
-SUBMISSION.md  rubric-aligned summary for judges
+packages/core/   Node engine — collector, validators, pipeline stubs
+packages/eval/   F1 harness vs ground truth
+legacy/python/   original Python pipeline (reference)
+data/cases/      versioned gazettes (CC-BY Querido Diário)
+site/            static edition demo + distribution surfaces
+landing/         React home (→ apps/web in Phase 2)
+docs/            second brain (Obsidian submodule)
+SUBMISSION.md    rubric-aligned summary for judges
 REPRODUCTION.md  step-by-step reproduction for judges
 ```
 

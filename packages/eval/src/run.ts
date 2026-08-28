@@ -1,8 +1,14 @@
 import { readdir, readFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 
-import { getBaselineDir, getCasesDir, getGabaritoDir } from "../paths.js";
-import { EditionSchema, GabaritoSchema, type Act } from "../types/index.js";
+import {
+  EditionSchema,
+  GabaritoSchema,
+  getBaselineDir,
+  getCasesDir,
+  getGabaritoDir,
+  type Act,
+} from "@apura/core";
 import {
   TRAIN_CASES,
   calculateF1Acts,
@@ -229,7 +235,7 @@ export async function runEval(options: { holdout?: boolean } = {}): Promise<Eval
     message = "Gabaritos exist but atos[] empty — F1=0 baseline until manual labeling";
   } else if (globalEval.missingBaseline) {
     status = "awaiting_baseline";
-    message = "Gabarito labeled — run pnpm run pipeline before eval";
+    message = "Gabarito labeled — run npm run baseline before eval";
   }
 
   const result: EvalResult = {

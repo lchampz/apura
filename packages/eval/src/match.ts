@@ -1,4 +1,4 @@
-import type { Act } from "../types/index.js";
+import type { Act } from "@apura/core";
 
 /** Frozen train split — see data/gabarito/HOLDOUT.md */
 export const TRAIN_CASES = new Set([

@@ -6,17 +6,17 @@
   "engines": {
     "node": ">=22"
   },
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
-    "build": "pnpm -r run build",
+    "build": "npm run build --workspaces --if-present",
     "test": "vitest run",
     "test:watch": "vitest",
-    "pipeline": "tsx scripts/pipeline.ts",
-    "eval": "tsx scripts/eval.ts",
-    "eval:holdout": "tsx scripts/eval.ts --holdout"
-  },
-  "dependencies": {
-    "@apura/engine": "workspace:*",
-    "picocolors": "^1.1.1"
+    "pipeline": "tsx scripts/cli.ts pipeline",
+    "eval": "tsx scripts/cli.ts eval",
+    "baseline": "tsx scripts/cli.ts baseline",
+    "collect": "tsx scripts/cli.ts collect"
   },
   "devDependencies": {
     "@types/node": "^22.13.0",
