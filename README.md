@@ -48,7 +48,8 @@ submodule `docs/`:
 git submodule update --init docs
 ```
 
-See `docs/00 - Índice.md` in the vault. Judge-facing summary: **SUBMISSION.md**.
+See `docs/00 - Índice.md` in the vault. Judge-facing summary: **SUBMISSION.md**.  
+Full reproduction guide: **REPRODUCTION.md**.
 
 ## Reproduction
 
@@ -56,8 +57,8 @@ Reproduce the full pipeline offline, without an API key:
 
 ```bash
 make setup      # uv sync — Python 3.12 (via uv)
-make test       # deterministic validators
-make eval       # F1 vs ground truth (20 cases; ~0.775 global expected)
+make test       # deterministic validators (47 tests)
+make eval       # F1 vs ground truth (20 cases; F1≈0.908 expected)
 make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split in data/gabarito/HOLDOUT.md
 make baseline   # run pipeline on data/cases/ → data/baseline/
 make boletim    # generate site/edicao.json from baseline
@@ -87,6 +88,7 @@ data/cases/    versioned gazettes (CC-BY Querido Diário)
 site/          static edition demo + distribution surfaces
 docs/          second brain (Obsidian submodule)
 SUBMISSION.md  rubric-aligned summary for judges
+REPRODUCTION.md  step-by-step reproduction for judges
 ```
 
 ## Licenses

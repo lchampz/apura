@@ -1,0 +1,219 @@
+# Reproduction Guide — Apura
+
+Step-by-step instructions to reproduce the hackathon submission from a **clean environment**, without an API key. All gazette data is versioned in the repo; no network required after clone.
+
+---
+
+## Prerequisites
+
+| Tool | Version tested | Install |
+|---|---|---|
+| **git** | 2.x | system package manager |
+| **uv** | 0.11+ | [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/) |
+| **Python** | **3.12+** (installed by uv) | `uv python install 3.12` if needed |
+
+Optional for local site preview: any browser. `make site` uses Python's built-in HTTP server.
+
+---
+
+## 1. Clone
+
+```bash
+git clone --recurse-submodules <YOUR_REPO_URL> hackaton
+cd hackaton
+```
+
+If you already cloned without submodules:
+
+```bash
+git submodule update --init --recursive docs
+```
+
+The `docs/` folder is the Obsidian vault (planning, architecture, eval log). It is **not** required to run tests or eval.
+
+---
+
+## 2. Setup
+
+```bash
+make setup
+```
+
+This runs `uv sync --all-extras`, creates `.venv/`, and installs pinned dependencies from `pyproject.toml`.
+
+**No `.env` file is required.** The default pipeline runs offline (deterministic rules + TF-IDF similarity). Copy `.env.example` → `.env` only if you want to experiment with a live LLM API key.
+
+---
+
+## 3. Run quality gate
+
+### Tests (deterministic validators)
+
+```bash
+make test
+```
+
+Expected: **47 passed** in ~1 s.
+
+### Evaluation (F1 vs ground truth, 20 cases)
+
+```bash
+make eval HOLDOUT=1
+```
+
+Expected (2026-08-28 freeze):
+
+| Metric | Expected |
+|---|---|
+| Status | `ok` |
+| Cases | 20 downloaded, 20 ground-truth labels |
+| F1 (global) | **0.908** |
+| Field accuracy | **0.910** |
+| Human escalation | **36.8%** (14/38 acts) |
+| F1 train | **1.000** (5 cases) |
+| F1 holdout | **0.877** (15 cases) |
+
+Holdout split is frozen in `data/gabarito/HOLDOUT.md` — tuning must never use holdout cases.
+
+Global eval without split:
+
+```bash
+make eval
+```
+
+---
+
+## 4. Generate bulletin & distribution
+
+Regenerate pipeline output from versioned cases (offline):
+
+```bash
+make baseline    # data/cases/ → data/baseline/  (~5–15 s)
+make boletim     # data/baseline/ → site/edicao.json
+make distribute  # site/edicao.json → dist/ + site/widget/feed.json
+```
+
+| Command | Output | Notes |
+|---|---|---|
+| `make boletim` | `site/edicao.json` | Editorial bulletin fed to the static site |
+| `make distribute` | `dist/email/digest.html` | Email digest HTML (preview only) |
+| | `dist/whatsapp/*.txt` | WhatsApp share card text per story |
+| | `dist/draft/` | Items still under human review |
+| | `site/widget/feed.json` | Embeddable widget feed (approved items only) |
+
+`dist/` is gitignored — regenerate with `make distribute` after `make boletim`.
+
+Share buttons on the site stay disabled for items in the **Under review** queue (`em_apuracao: true`).
+
+---
+
+## 5. Preview static site locally
+
+```bash
+make site
+```
+
+Open **http://localhost:8080** — main edition at `/`, embed demo at `/embed.html`.
+
+Press `Ctrl+C` to stop the server.
+
+---
+
+## 6. Optional: agent trajectories
+
+```bash
+make trajetorias
+```
+
+Exports sample agent traces to `data/trajetorias/*.json` (prompt → actions → result).
+
+---
+
+## Runtime & cost summary
+
+| Step | Approx. time | API cost |
+|---|---|---|
+| `make setup` (first run) | 15–30 s | $0 |
+| `make test` | ~1 s | $0 |
+| `make eval HOLDOUT=1` | ~2 s | $0 |
+| `make baseline` + `make boletim` + `make distribute` | ~10–20 s | $0 |
+| **Full reproduction (steps 2–5)** | **~1–2 min** | **$0** |
+
+Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may call `gpt-4o-mini` (~$0.01–0.05 per gazette edition; see `docs/05 - FinOps e Modelos.md`).
+
+---
+
+## Versions pinned
+
+| Component | Source |
+|---|---|
+| Python | `>=3.12` in `pyproject.toml`; uv selects 3.12.x |
+| Dependencies | `pyproject.toml` (requests, pdfplumber, pydantic, rich, pytest) |
+| Ground truth | 20 JSON files in `data/gabarito/` |
+| Gazette PDFs/text | 20 cases in `data/cases/` (CC-BY Querido Diário) |
+
+---
+
+## What existed before the hackathon
+
+- **Querido Diário API** (OKBR, CC-BY) — public gazette source; no custom crawler.
+- **Squad agent harness** (`.squad/`) — internal workflow tooling; not required to run Apura.
+- **Baseline prompt** — `baseline/prompt.md`; fair single-prompt floor at F1=0.556.
+
+---
+
+## Push to GitHub & enable Pages
+
+No remote is configured in the submission workspace. After creating a GitHub repository:
+
+```bash
+# From repo root
+git remote add origin git@github.com:<YOUR_USER>/<YOUR_REPO>.git
+git push -u origin main
+```
+
+### Enable GitHub Pages
+
+1. GitHub → **Settings** → **Pages**
+2. **Build and deployment** → Source: **GitHub Actions**
+3. Push to `main` triggers `.github/workflows/pages.yml`
+4. Live URL: `https://<YOUR_USER>.github.io/<YOUR_REPO>/`
+
+Or trigger manually: **Actions** → **Deploy site to GitHub Pages** → **Run workflow**.
+
+Update `README.md` and `SUBMISSION.md` with the live Pages URL once deployed.
+
+### Obsidian vault submodule
+
+If the vault lives in a separate GitHub repo:
+
+```bash
+git submodule set-url docs git@github.com:<YOUR_USER>/hackaton-docs.git
+git add .gitmodules docs
+git commit -m "chore: point docs submodule to public GitHub URL"
+git push
+```
+
+---
+
+## Troubleshooting
+
+| Issue | Fix |
+|---|---|
+| `uv: command not found` | Install uv (see Prerequisites) |
+| Python version error | `uv python install 3.12 && uv sync --all-extras` |
+| Eval status `aguardando_baseline` | Run `make baseline` first |
+| Empty `site/edicao.json` | Run `make baseline && make boletim` |
+| Submodule empty | `git submodule update --init docs` |
+
+---
+
+## Evidence files for judges
+
+| Artifact | Path |
+|---|---|
+| Submission summary | `SUBMISSION.md` |
+| Rubric checklist | `docs/12 - Checklist Rubric.md` |
+| Improvement changelog | `docs/04 - Changelog de Melhoria.md` + `CHANGELOG.md` |
+| Hot takes / failures | `docs/07 - Hot Takes e Falhas.md` |
+| Distribution spec | `docs/13 - Distribuição e Canais.md` |

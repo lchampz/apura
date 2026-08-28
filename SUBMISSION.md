@@ -30,9 +30,9 @@ An agent-journalist that reads municipal official gazettes daily and produces a 
 
 | Capability | Implementation | Why it exists |
 |---|---|---|
-| Tools | Querido Diário API collector + deterministic validators (CNJ, dates, amounts) | Catches structured errors before spending tokens |
+| Tools | Querido Diário API collector + deterministic validators (CNPJ, dates, amounts) | Catches structured errors before spending tokens |
 | Verification | Adversarial checker — every extracted field requires literal gazette excerpt | Prevents hallucinated claims in a legal context |
-| Memory | Per-municipality notebook (layout patterns, corrected false positives) | PDF layouts repeat; memory reduces re-work |
+| Memory | Per-municipality notebook stub (`src/apura/memoria.py`) | PDF layouts repeat; memory reduces re-work (wired in R2+) |
 | Orchestration | Separate roles: reader → classifier → validator → verifier → editor → human queue | Each step maps to an observable failure mode |
 | Hybrid LLM | Rules on volume; cheap model only on ambiguous blocks | FinOps + measurably better than prompt-only baseline |
 | Trajectories | Exported JSON: prompt → actions → feedback → result | Full agent trace for reproducibility |
@@ -59,13 +59,13 @@ make distribute   # export WhatsApp cards, email digest, widget feed
 make site         # preview edition + embed demo at http://localhost:8080
 ```
 
-| Output | Path |
+| Channel | Output path |
 |---|---|
-| Email digest (HTML) | `dist/email/digest.html` |
-| Widget feed (approved only) | `site/widget/feed.json` |
-| WhatsApp card text | `dist/whatsapp/{story_id}.txt` |
-| Draft queue (under review) | `dist/draft/` |
-| Embed sample page | `site/embed.html` |
+| **Email digest** (HTML) | `dist/email/digest.html` |
+| **Widget feed** (approved only) | `site/widget/feed.json` |
+| **WhatsApp card text** | `dist/whatsapp/{story_id}.txt` |
+| **Draft queue** (under review) | `dist/draft/` |
+| **Embed sample page** | `site/embed.html` |
 
 Share buttons stay disabled until items leave the **Under review** queue (`em_apuracao` / `human_approved: false`).
 
@@ -73,28 +73,70 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 
 ## Measured Improvement (15 pts)
 
-| Metric | Baseline | Solution | Notes |
-|---|---|---|---|
-| Primary: F1 (act detection) | ~0.556 | ~0.775 global | Same 20 versioned cases in `data/gabarito/` |
-| Field accuracy | Lower on ambiguous types | Improved with hybrid pipeline | Reported by `make eval` |
-| Holdout | — | 5 cases frozen, no tuning | 15 dev cases; split in `data/gabarito/HOLDOUT.md` |
-| Secondary: human escalation | — | Measured in eval report | % routed to "Under review" |
-| Removed iteration | Documented failure | Changelog entry | See `docs/04 - Changelog de Melhoria.md` |
+### Before / after (20 versioned cases, same ground truth)
 
-**Baseline:** single prompt on same model, same cases — stored in `data/baseline/`.
+| Metric | Baseline | Solution (R3 freeze) | Notes |
+|---|---|---|---|
+| **F1 (act detection)** | **0.556** | **0.908** global | `data/baseline/` vs current pipeline |
+| **Field accuracy** | 1.000 (3-case baseline) | **0.910** | Hybrid pipeline + verifier |
+| **F1 train** | — | **1.000** (5 cases) | Tuning partition only |
+| **F1 holdout** | — | **0.877** (15 cases) | Frozen, never used for tuning |
+| **Human escalation** | — | **36.8%** (14/38 acts) | Low similarity / severity → review queue |
+| **Test suite** | — | **47 passed** | Deterministic validators |
+
+Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 total).
+
+**Baseline:** single prompt + offline regex/keywords — stored in `data/baseline/` and `baseline/prompt.md`.
+
+**Removed iteration:** republication filter experiment documented in `docs/07 - Hot Takes e Falhas.md` (4 FPs on re-published retirements → temporal filter added).
+
+### Verified eval output (2026-08-28)
+
+```bash
+make test && make eval HOLDOUT=1
+```
+
+```
+...............................................                          [100%]
+47 passed in 0.65s
+
+                  Apura — Eval Harness
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Métrica                        ┃ Valor                ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━┩
+│ Status                         │ ok                   │
+│ Casos baixados                 │ 20                   │
+│ Gabaritos                      │ 20                   │
+│ Casos cobertos                 │ 13                   │
+│ Atos esperados (gabarito)      │ 19                   │
+│ Atos detectados (baseline)     │ 38                   │
+│ F1                             │ 0.908                │
+│ Acurácia campos                │ 0.910                │
+│ Escalonamento humano           │ 36.8% (14/38 atos)   │
+│ —                              │ —                    │
+│ F1 train                       │ 1.000 (5 casos)      │
+│ F1 holdout                     │ 0.877 (15 casos)     │
+│   holdout ↓ 2211001_2021-05-05 │ F1=0.333 (10/2 atos) │
+│   holdout ↓ 2211001_2021-10-11 │ F1=0.600 (7/3 atos)  │
+│   holdout ↓ 2211001_2021-12-22 │ F1=0.222 (8/1 atos)  │
+└────────────────────────────────┴──────────────────────┘
+```
+
+Residual holdout failures are dense capital-gazette editions (Teresina PI) — documented in `docs/07 - Hot Takes e Falhas.md`.
 
 ---
 
 ## Reproducibility (15 pts)
 
-Clean environment → documented commands → same result **without API key** (offline deterministic mode):
+Full step-by-step guide: **`REPRODUCTION.md`**
 
 ```bash
 git clone --recurse-submodules <repo-url>
 cd hackaton
 make setup
 make test
-make eval
+make eval HOLDOUT=1
+make baseline && make boletim && make distribute
 make site
 ```
 
@@ -102,17 +144,17 @@ make site
 |---|---|
 | Versioned public data | `data/cases/` (CC-BY Querido Diário) |
 | Ground truth | `data/gabarito/` |
-| Pinned deps | `pyproject.toml` + uv lock |
-| No secrets in repo | `.env` gitignored; fixtures with `APURA_USE_FIXTURES=1` |
-| Runtime / cost | README § Reproduction (~2 min local; token cost documented) |
+| Pinned deps | `pyproject.toml` (Python ≥3.12, uv) |
+| No secrets in repo | `.env` gitignored; offline mode needs no API key |
+| Runtime / cost | ~1–2 min local; $0 offline (see `REPRODUCTION.md`) |
 
 ---
 
 ## Hot Take / Insights (5 pts)
 
-**Failure observed:** OCR-noisy gazette pages cause confident wrong extractions when the model paraphrases instead of quoting.
+**Failure observed:** OCR-noisy gazette pages and dense capital editions cause confident wrong extractions when heuristics match keywords without editorial ranking (Teresina holdout F1 0.22–0.60).
 
-**Lesson:** Deterministic validators + mandatory literal evidence beat bigger models for legal PDFs. Semantic similarity (TF-IDF / embedding) is a cheap third layer, not a replacement for excerpt grounding.
+**Lesson:** Deterministic validators + mandatory literal evidence beat bigger models for legal PDFs. Semantic similarity (TF-IDF) is a cheap third layer for human escalation, not a replacement for excerpt grounding. F1 train=1.0 with holdout=0.877 proves real gain — and honest limits.
 
 Detail: `docs/07 - Hot Takes e Falhas.md`.
 
@@ -122,11 +164,11 @@ Detail: `docs/07 - Hot Takes e Falhas.md`.
 
 | Item | Status / location |
 |---|---|
-| Full code + Improvement Changelog | Repo root; `docs/04 - Changelog de Melhoria.md` |
-| Reproduction guide | README § Reproduction |
-| Video ≤ 5 min | Link in README (problem → baseline → live run → comparison → changelog → removed experiment) |
-| Agent trajectories | `data/trajetorias/` + README reference |
-| GitHub Pages demo | URL in README |
+| Full code + Improvement Changelog | Repo root; `docs/04 - Changelog de Melhoria.md`, `CHANGELOG.md` |
+| Reproduction guide | **`REPRODUCTION.md`** + README § Reproduction |
+| Video ≤ 5 min | _Pending — link in README_ |
+| Agent trajectories | `data/trajetorias/` (14 samples) |
+| GitHub Pages demo | Workflow: `.github/workflows/pages.yml` — _URL pending push_ |
 | Obsidian vault (submodule) | `docs/` — planning, eval log, design, distribution spec |
 
 ---
@@ -146,6 +188,7 @@ Detail: `docs/07 - Hot Takes e Falhas.md`.
 | Resource | Path |
 |---|---|
 | Main README (English) | `README.md` |
+| Reproduction guide | `REPRODUCTION.md` |
 | Distribution spec | `docs/13 - Distribuição e Canais.md` |
 | Rubric checklist | `docs/12 - Checklist Rubric.md` |
 | Design spec | `docs/11 - Design da Edição Digital.md` |
