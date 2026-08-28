@@ -8,7 +8,15 @@ import os
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-FIXTURES_DIR = REPO_ROOT / "data" / "fixtures"
+DEFAULT_FIXTURES_DIR = REPO_ROOT / "data" / "fixtures" / "llm"
+
+
+def fixtures_dir() -> Path:
+    """Diretório de fixtures LLM (override via APURA_FIXTURES_DIR)."""
+    custom = os.getenv("APURA_FIXTURES_DIR")
+    if custom:
+        return Path(custom)
+    return DEFAULT_FIXTURES_DIR
 
 
 def _cache_key(prompt: str, model: str) -> str:
@@ -17,8 +25,9 @@ def _cache_key(prompt: str, model: str) -> str:
 
 
 def _fixture_path(key: str) -> Path:
-    FIXTURES_DIR.mkdir(parents=True, exist_ok=True)
-    return FIXTURES_DIR / f"{key}.json"
+    base = fixtures_dir()
+    base.mkdir(parents=True, exist_ok=True)
+    return base / f"{key}.json"
 
 
 def completar(prompt: str, *, model: str | None = None) -> str:
@@ -52,7 +61,10 @@ def completar(prompt: str, *, model: str | None = None) -> str:
     response.raise_for_status()
     content = response.json()["choices"][0]["message"]["content"]
 
-    path.write_text(json.dumps({"prompt": prompt, "model": model, "response": content}, ensure_ascii=False, indent=2))
+    path.write_text(
+        json.dumps({"prompt": prompt, "model": model, "response": content}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
     return content
 
 

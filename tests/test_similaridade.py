@@ -3,8 +3,10 @@
 from apura.similaridade import (
     LIMIAR_SIMILARIDADE,
     abaixo_limiar,
+    embedding_disponivel,
     montar_claim,
     similaridade,
+    similaridade_embedding,
     similaridade_tfidf,
 )
 
@@ -35,4 +37,15 @@ def test_abaixo_limiar():
 def test_similaridade_api():
     a = "dispensa licitação contrato aditivo"
     b = "termo aditivo dispensa licitação contrato"
-    assert similaridade(a, b) > 0.3
+    assert similaridade(a, b, usar_embedding=False) > 0.3
+
+
+def test_similaridade_embedding_fallback_tfidf():
+    a = "dispensa licitação contrato aditivo"
+    b = "termo aditivo dispensa licitação contrato"
+    score = similaridade_embedding(a, b)
+    assert 0.0 <= score <= 1.0
+
+
+def test_embedding_disponivel_bool():
+    assert isinstance(embedding_disponivel(), bool)

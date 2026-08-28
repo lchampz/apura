@@ -72,9 +72,23 @@ make site       # static edition at http://localhost:8080
 **Offline mode (default):** `make baseline` uses `--offline` → hybrid deterministic
 pipeline (rules + TF-IDF similarity). **No API key required.**
 
-**Hybrid LLM:** ambiguous blocks may call an LLM via `apura.llm`. Without
-`LLM_API_KEY`, the stub falls back to rules. With `APURA_USE_FIXTURES=1`, cached
-responses in `data/fixtures/` reproduce LLM calls offline.
+**Semantic embeddings (optional):** install MiniLM for better claim↔evidence similarity:
+
+```bash
+uv sync --extra embedding
+```
+
+Without the extra, similarity falls back to TF-IDF automatically.
+
+**Hybrid LLM demo (fixtures):** ambiguous blocks may call an LLM via `apura.llm`.
+Without `LLM_API_KEY`, the stub falls back to rules. With fixtures, reproduce LLM
+calls offline:
+
+```bash
+APURA_USE_FIXTURES=1 make baseline
+```
+
+Cached responses live in `data/fixtures/llm/` (3 Teresina ambiguous blocks).
 
 **Data:** 20 gazette editions versioned in `data/cases/` (5 D1 municipalities +
 Teresina PI + Caxias MA in R1 holdout).

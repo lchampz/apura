@@ -13,6 +13,7 @@ LIMIAR_SIMILARIDADE = 0.35
 
 _ST_MODEL = None
 _ST_DISPONIVEL: bool | None = None
+_MINILM_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 
 
 def _tokenizar(texto: str) -> list[str]:
@@ -58,6 +59,11 @@ def similaridade_tfidf(claim: str, evidencia: str) -> float:
     return round(_cosine(va, vb), 3)
 
 
+def embedding_disponivel() -> bool:
+    """True quando sentence-transformers está instalado e carregável."""
+    return _carregar_sentence_transformer() is not None
+
+
 def _carregar_sentence_transformer():
     global _ST_MODEL, _ST_DISPONIVEL
     if _ST_DISPONIVEL is not None:
@@ -65,7 +71,7 @@ def _carregar_sentence_transformer():
     try:
         from sentence_transformers import SentenceTransformer
 
-        _ST_MODEL = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
+        _ST_MODEL = SentenceTransformer(_MINILM_MODEL)
         _ST_DISPONIVEL = True
     except Exception:
         _ST_MODEL = None
@@ -115,8 +121,10 @@ def montar_claim(ato: dict) -> str:
     return " ".join(p for p in partes if p)
 
 
-def similaridade(claim: str, evidencia: str, *, usar_embedding: bool = False) -> float:
-    """API principal — TF-IDF por default; embedding se pedido e disponível."""
+def similaridade(claim: str, evidencia: str, *, usar_embedding: bool | None = None) -> float:
+    """API principal — MiniLM quando disponível; fallback TF-IDF."""
+    if usar_embedding is None:
+        usar_embedding = embedding_disponivel()
     if usar_embedding:
         return similaridade_embedding(claim, evidencia)
     return similaridade_tfidf(claim, evidencia)

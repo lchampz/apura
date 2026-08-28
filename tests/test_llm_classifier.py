@@ -1,7 +1,9 @@
 """Testes do classificador LLM híbrido."""
 
-from apura.classificador import classificar
+from pathlib import Path
+
 from apura.llm_classifier import StubClassificadorLLM, classificar_bloco, eh_ambiguo
+from apura.leitor import segmentar
 
 
 def test_eh_ambiguo_faixa_confianca():
@@ -37,3 +39,16 @@ def test_classificar_bloco_dispensa_sem_llm():
     out = classificar_bloco(bloco, data_diario="2024-02-29")
     assert out["tipo"] == "dispensa_licitacao"
     assert out.get("llm_usado") is False
+
+
+def test_classificar_bloco_teresina_com_fixture(monkeypatch):
+    monkeypatch.setenv("APURA_USE_FIXTURES", "1")
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
+
+    txt = Path("data/cases/2211001_2021-10-11.txt").read_text(encoding="utf-8")
+    bloco = segmentar(txt)[10]
+    out = classificar_bloco(bloco, data_diario="2021-10-11")
+    assert out.get("llm_usado") is True
+    assert out["classificador"] == "llm_hibrido"
+    assert out["tipo"] == "dispensa_licitacao"
+    assert out["relevante"] is True

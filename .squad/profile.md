@@ -62,7 +62,7 @@ gabarito existir — aceitável no D1 manhã; obrigatório medir no D1 tarde.
 - UI de submissão: labels EN; excertos do diário permanecem PT com camada EN.
 - Módulos flat em `src/apura/` (sem over-engineering D1).
 - Validadores determinísticos antes de LLM — token é caro, regex é grátis.
-- Fixtures LLM em `data/fixtures/` com `APURA_USE_FIXTURES=1`.
+- Fixtures LLM em `data/fixtures/llm/` com `APURA_USE_FIXTURES=1`.
 - Commits: mensagens claras; nunca secrets (.env gitignored).
 
 ## Fronteiras invioláveis
