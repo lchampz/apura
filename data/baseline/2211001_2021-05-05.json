@@ -5,28 +5,6 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "nomeacao",
-      "valor": null,
-      "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "DECRETO N° 20.928 DE 30 DE ABRIL DE 2021. O PREFEITO MUNICIPAL DE TERESINA, Estado do Piauí, no uso das atribuições legais que lhe confere o art. 71, inciso XXV, da Lei",
-      "gravidade": "baixa",
-      "confianca": 0.6,
-      "em_apuracao": true,
-      "similaridade_score": 0.0
-    },
-    {
-      "tipo": "nomeacao",
-      "valor": null,
-      "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "DECRETO N° 20.941 DE 5 DE MAIO DE 2021. O PREFEITO MUNICIPAL DE TERESINA, Estado do Piauí, no uso das atribuições legais que lhe confere o art. 71, inciso XXV, da Lei",
-      "gravidade": "baixa",
-      "confianca": 0.6,
-      "em_apuracao": true,
-      "similaridade_score": 0.0
-    },
-    {
       "tipo": "outros_relevantes",
       "valor": 655063.68,
       "contratado_cnpj": "06.554.869/0008-30",
@@ -36,17 +14,6 @@
       "confianca": 1.0,
       "em_apuracao": false,
       "similaridade_score": 0.137
-    },
-    {
-      "tipo": "dispensa_licitacao",
-      "valor": 151.2,
-      "contratado_cnpj": "28.064.926/0001-60",
-      "fundamento": null,
-      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 03/2021 – SMPM/PMT, refe- rente ao Processo LICITATÓRIO nº 00042.000087/2020-65-SEMA/ PMT. MODALIDADE DE LICITAÇÃO: Pregão Eletrônico SRP nº 050/2020 – SEMA/PMT. CONTRATANTE: Secretaria Municipal de Políticas Públicas para Mulheres – SMPM – CNPJ: 06.554.869",
-      "gravidade": "media",
-      "confianca": 1.0,
-      "em_apuracao": false,
-      "similaridade_score": 0.054
     },
     {
       "tipo": "dispensa_licitacao",
@@ -69,39 +36,6 @@
       "confianca": 1.0,
       "em_apuracao": false,
       "similaridade_score": 0.149
-    },
-    {
-      "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": "23.016.575/0001-06",
-      "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO Nº 004 AO CONTRATO Nº 036/2019. REFERENTE AO EDITAL DE CREDENCIAMENTO Nº 001/2018. EMPRESA: ENGEPLANTE CONSULTORIA E PROJE- TOS. CNPJ: 23.016.575/0001-06. CLÁUSULA II: O prazo de vigên- cia constante na CLÁUSULA TERCEIRA (DA VIGÊNCIA E EXE- CUÇÃO) será acrescido em",
-      "gravidade": "media",
-      "confianca": 1.0,
-      "em_apuracao": false,
-      "similaridade_score": 0.169
-    },
-    {
-      "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO Nº 003 AO CONTRATO Nº 085/2019. REFERENTE A CONCORRÊNCIA Nº 37/2019. EMPRE- SA: CWC CONSTRUTORA LTDA - EPP. CNPJ: 03.936.360/0001- 98. CLÁUSULA II: Os prazos de vigência e execução constantes à CLÁUSULA DÉCIMA QUARTA (DOS PRAZOS) serão acrescidos em 120 (cento vinte",
-      "gravidade": "media",
-      "confianca": 1.0,
-      "em_apuracao": false,
-      "similaridade_score": 0.031
-    },
-    {
-      "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": "23.016.575/0001-06",
-      "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO Nº 002 AO CONTRATO Nº 015/2020. REFERENTE AO CREDENCIAMENTO Nº 002/2020. EMPRESA: ENGEPLANTE CONSULTORIA E PROJETOS. CNPJ: 23.016.575/0001-06. CLÁUSULA II: Os prazos de vigência e execu- ção constantes à CLÁUSULA TERCEIRA (DA VIGÊNCIA CON- TRATUAL) serão acrescidos",
-      "gravidade": "media",
-      "confianca": 1.0,
-      "em_apuracao": false,
-      "similaridade_score": 0.167
     }
   ]
 }

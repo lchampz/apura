@@ -22,6 +22,18 @@
       "reason": "designacao_acompanhamento"
     },
     {
+      "pattern": "(?i)inqu[eé]rito administrativo",
+      "reason": "portaria_inquerito"
+    },
+    {
+      "pattern": "(?i)dispensa de chamamento p[uú]blico",
+      "reason": "dispensa_chamamento_publico"
+    },
+    {
+      "pattern": "(?i)extrato da errata.*termo aditivo",
+      "reason": "errata_aditivo"
+    },
+    {
       "kind": "republicacao_ano_anterior",
       "reason": "republicacao_dom_ou_portaria_antiga"
     }

@@ -120,3 +120,64 @@ def test_designacao_portaria_irrelevante():
     }
     ato = classificar(bloco, data_diario="2021-05-05")
     assert ato["relevante"] is False
+
+
+def test_decreto_nomeacao_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "DECRETO N° 20.928 DE 30 DE ABRIL DE 2021. "
+            "O PREFEITO MUNICIPAL DE TERESINA resolve NOMEAR para exercerem os seguintes cargos."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-05-05")
+    assert ato["relevante"] is False
+
+
+def test_aditivo_sem_valor_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "TERMO ADITIVO Nº 003 AO CONTRATO Nº 085/2019. "
+            "REFERENTE A CONCORRÊNCIA Nº 37/2019. EMPRESA: CWC CONSTRUTORA LTDA - EPP"
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-05-05")
+    assert ato["relevante"] is False
+
+
+def test_dispensa_chamamento_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "DISPENSA DE CHAMAMENTO PÚBLICO, VISANDO A CELEBRAÇÃO DE TERMOS DE FOMENTO "
+            "ENTRE O MUNICÍPIO E ORGANIZAÇÕES DA SOCIEDADE CIVIL."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-10-11")
+    assert ato["relevante"] is False
+
+
+def test_decreto_orcamentario_em_pagina_dom_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "1DOM - Teresina - Ano 2021 - nº 3.174 Quarta-feira, 22 de dezembro de 2021\n"
+            "DECRETO Nº 21.938 DE 20 DE DEZEMBRO DE 2021\n"
+            "Abre Crédito Suplementar no Orçamento-Programa vigente, no valor de R$ 300.000,00"
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-12-22")
+    assert ato["relevante"] is False
+
+
+def test_extrato_termo_aditivo_sem_valor_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "EXTRATO DO TERMO ADITIVO Nº 05 AO CONTRATO Nº 027/2020. "
+            "EMPRESA: AGRIMAZA INDUSTRIAL E MINERAÇÃO LTDA - EPP. CNPJ: 07.686.322/0001-85"
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-12-22")
+    assert ato["relevante"] is False

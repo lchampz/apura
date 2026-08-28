@@ -1,7 +1,7 @@
 {
   "schema": "apura.widget.v1",
   "edicao": "2024-03-13",
-  "gerado_em": "2026-08-28T17:41:10.741090+00:00",
+  "gerado_em": "2026-08-28T18:09:56.515500+00:00",
   "items": [
     {
       "id": "2701209_2024-03-13-01",
@@ -148,43 +148,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-12-22-04",
-      "titulo": "Personnel appointment published",
-      "resumo": "Personnel act published in the official gazette.",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-12-22",
-      "tipo": "nomeacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-12-22/1e1d97b3f02b96844822f12aa96d76567629c810.pdf",
-      "evidencia": "PORTARIA Nº 803/2021/GAB/SEMEC. O SECRETÁRIO MU- NICIPAL DE EDUCAÇÃO, no uso de suas atribuições legais, que lhe são conferidas pelo Regimento Interno da SEMEC/PMT, apro-",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-12-22-06",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "Direct procurement notice with verified excerpt from the gazette.",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-12-22",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-12-22/1e1d97b3f02b96844822f12aa96d76567629c810.pdf",
-      "evidencia": "termo aditivo nos termos da Lei Federal nº 8.666/93.20.2. As prorrogações contratuais com a assinatura dos respectivos termos aditivos deverão ser proce- didas antes do término do contrato, sob pena de nulidade. 20.3 Não haverá exigência de garantia contratual da execução, pelas",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-12-22-07",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 07.686.322/0001-85",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-12-22",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-12-22/1e1d97b3f02b96844822f12aa96d76567629c810.pdf",
-      "evidencia": "TERMO ADITIVO Nº 05 AO CONTRATO Nº 027/2020. EMPRESA: AGRIMAZA INDUSTRIAL E MINERA- ÇÃO LTDA - EPP. CNPJ: 07.686.322/0001-85. CLÁUSULA II: O valor constante na CLÁUSULA SÉTIMA (DO VALOR DO CON- TRATO) será reequilibrado em R$ 158.450,95 (cento cinqüenta oito mil, quatrocentos cin",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-12-22-08",
+      "id": "2211001_2021-12-22-01",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 12.187.423/0001-41",
       "municipio": "Teresina",
@@ -232,55 +196,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-10-11-04",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "Direct procurement notice with verified excerpt from the gazette.",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-10-11",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
-      "evidencia": "TERMO ADITIVO AO CONTRATO Nº 77/2018. ADITIVO QUE ENTRE SI CELEBRAM, MUNICÍPIO DE TERESINA, POR INTERMÉDIO DA SECRETARIA MUNI- CIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍ- TICAS INTEGRADAS – SEMCASPI, E A EMPRESA SAN- SERV SANITIZAÇÃO E SERVIÇOS LTDA, NOS TERMOS DA LEI Nº 8.666",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-10-11-05",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 92.959.006/0051-78 — FUNDAMENTAÇÃO LEGAL: ART. 30, INCISO VI DA LEI 13.019 DE 2014 E ART. 16, INCISO IV DO DECRETO MUNICIPAL N. 16.802 DE 24 ",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-10-11",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
-      "evidencia": "SINA, 11 DE OUTUBRO DE 2021. DISPENSA DE CHAMA- MENTO PÚBLICO, VISANDO A CELEBRAÇÃO DE TER- MOS DE FOMENTO ENTRE O MUNICÍPIO DE TERESINA/",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-10-11-06",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 92.792.530/0001-38 — Fundamentação legal: lei n° 8.666/93. Data: 05/10/2021. Assina pela contratante o Sr. José Roncalli Costa Paulo Filho e ",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-10-11",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
-      "evidencia": "TERMO ADITIVO Nº 11 AO CONTRATO Nº 24/2019. CON- CORRÊNCIA Nº 12/2019/SEMA/CPL/OBRAS III/ PMT. Pro- cesso Eletrônico n° 00051.001859/2021-74. Contratante: SUPERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS CENTRO – SAAD CENTRO. Con- tratada: CWC CONSTRUTORA LTDA-EPP (CWC",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-10-11-07",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 00.625.176/0001-39",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-10-11",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-10-11/5f08b47ffb654fcb7d86ed81501445f16dacecf9.pdf",
-      "evidencia": "TERMO ADITIVO Nº 001 AO CONTRATO Nº 045/2020. REFERENTE A CONCORRÊNCIA Nº 42/2019. EMPRESA: CRUZEIRO DO SUL CONSTRUTORA LTDA EPP. CNPJ: 00.625.176/0001-39. CLÁUSULA II: Os prazos de vigência e execução constantes à CLÁUSULA DÉCIMA QUAR- TA (DOS PRAZOS) serão acrescidos em 300 (tr",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-03",
+      "id": "2211001_2021-05-05-01",
       "titulo": "Relevant act in the official gazette",
       "resumo": "CNPJ 06.554.869/0008-30",
       "municipio": "Teresina",
@@ -292,19 +208,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-04",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 28.064.926/0001-60",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "evidencia": "EXTRATO DO CONTRATO Nº 03/2021 – SMPM/PMT, refe- rente ao Processo LICITATÓRIO nº 00042.000087/2020-65-SEMA/ PMT. MODALIDADE DE LICITAÇÃO: Pregão Eletrônico SRP nº 050/2020 – SEMA/PMT. CONTRATANTE: Secretaria Municipal de Políticas Públicas para Mulheres – SMPM – CNPJ: 06.554.869",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-05",
+      "id": "2211001_2021-05-05-02",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 07.137.727/0001-64",
       "municipio": "Teresina",
@@ -316,7 +220,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-06",
+      "id": "2211001_2021-05-05-03",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 34.963.306/0001-65",
       "municipio": "Teresina",
@@ -325,42 +229,6 @@
       "tipo": "dispensa_licitacao",
       "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
       "evidencia": "EXTRATO DO CONTRATO Nº 009/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 025/2020 – CPL/OBRAS II. Processo Lici- tatório Nº 042.1428/2020 – SDULESTE/PMT. EMPRESA: CONS- TRUTORA ITARARE LTDA. CNPJ: 34.963.306/0001-65. OB- JETO: PAVIMENTAÇÃO EM PARALELEPIPEDO NAS RUAS: 01. RUA SENADOR MEND",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-07",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 23.016.575/0001-06",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "evidencia": "TERMO ADITIVO Nº 004 AO CONTRATO Nº 036/2019. REFERENTE AO EDITAL DE CREDENCIAMENTO Nº 001/2018. EMPRESA: ENGEPLANTE CONSULTORIA E PROJE- TOS. CNPJ: 23.016.575/0001-06. CLÁUSULA II: O prazo de vigên- cia constante na CLÁUSULA TERCEIRA (DA VIGÊNCIA E EXE- CUÇÃO) será acrescido em",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-08",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "Direct procurement notice with verified excerpt from the gazette.",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "evidencia": "TERMO ADITIVO Nº 003 AO CONTRATO Nº 085/2019. REFERENTE A CONCORRÊNCIA Nº 37/2019. EMPRE- SA: CWC CONSTRUTORA LTDA - EPP. CNPJ: 03.936.360/0001- 98. CLÁUSULA II: Os prazos de vigência e execução constantes à CLÁUSULA DÉCIMA QUARTA (DOS PRAZOS) serão acrescidos em 120 (cento vinte",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-09",
-      "titulo": "Direct procurement published in the gazette",
-      "resumo": "CNPJ 23.016.575/0001-06",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "evidencia": "TERMO ADITIVO Nº 002 AO CONTRATO Nº 015/2020. REFERENTE AO CREDENCIAMENTO Nº 002/2020. EMPRESA: ENGEPLANTE CONSULTORIA E PROJETOS. CNPJ: 23.016.575/0001-06. CLÁUSULA II: Os prazos de vigência e execu- ção constantes à CLÁUSULA TERCEIRA (DA VIGÊNCIA CON- TRATUAL) serão acrescidos",
       "selo": "verificado"
     }
   ]

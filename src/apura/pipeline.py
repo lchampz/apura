@@ -10,6 +10,7 @@ from apura.leitor import ler_arquivo, segmentar
 from apura.llm_classifier import classificar_bloco
 from apura.fila import LIMIAR_CONFIANCA, deve_escalar
 from apura.memoria import filtrar_atos
+from apura.ranking import limitar_atos_diario
 from apura.trajetoria import Trajetoria
 from apura.validadores import formatar_cnpj, validar_data
 from apura.verificador import verificar
@@ -52,7 +53,7 @@ def _atos_internos(texto: str, *, data_diario: str, territory_id: str) -> list[d
 
     candidatos = [a for a in verificados if a.get("verificado") or a.get("em_apuracao")]
     mantidos, _ = filtrar_atos(candidatos, territory_id, data_diario=data_diario)
-    return mantidos
+    return limitar_atos_diario(mantidos, chars_diario=len(texto))
 
 
 def calcular_escalonamento(atos_internos: list[dict]) -> dict:
@@ -138,6 +139,7 @@ def processar_texto(
 
     candidatos = [a for a in atos_verificados if a.get("verificado") or a.get("em_apuracao")]
     atos_finais, suprimidos = filtrar_atos(candidatos, territory_id, data_diario=data)
+    atos_finais = limitar_atos_diario(atos_finais, chars_diario=len(texto))
     if trajetoria:
         for s in suprimidos:
             trajetoria.registrar(
