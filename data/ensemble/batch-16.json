@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "5003256_2005-02-21::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "EUCI GARGANTINI LUGLIO",
+  "excerto": "Nomeia, EUCI GARGANTI-\nNI LUGLIO,  titular da Cédula de\nIdentidade RG nº 4.000.3134-SSP/\nPR, inscrita no CPF nº\n810.298.451-15",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 115.62,
+  "quem": "EUCI GARGANTINI LUGLIO",
+  "excerto": "115,62 (cento e quinze reais e ses-\nsenta e dois centavos), a Servidora\nEUCI GARGANTINI LUGLIO, Chefe\nde Divisão Administrativo",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-011",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "EDINA FRANCISCA DA SILVA",
+  "excerto": "Nomeia, EDINA FRANCIS-\nCA DA SILVA,  titular da Cédula de\nIdentidade RG nº 001032293-SSP/\nMS, inscrita no CPF nº\n006.406.611-81",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 115.62,
+  "quem": "EDINA FRANCISCA DA SILVA",
+  "excerto": "115,62 (cento e quinze reais e ses-\nsenta e dois centavos), a Servidora\nEDINA FRANCISCA DA SILVA, Che-\nfe de Divisão Administrativo",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-013",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOELMA INÁCIO PAES",
+  "excerto": "Nomeia, JOELMA INÁCIO\nPAES,  titular da Cédula de Identi-\ndade RG nº 001437725-SSP/MS,\ninscrita no CPF nº 011.841.911-07",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 40.21,
+  "quem": "JOELMA INÁCIO PAES",
+  "excerto": "40,21 (quarenta reais e vinte e um\ncentavos), a Servidora JOELMA INÁ-\nCIO PAES",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-015",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LÁZARA KÁTIA FERREIRA SANTANA",
+  "excerto": "Nomeia LÁZARA KÁTIA\nFERREIRA SANTANA,  titular da\nC.I. nº 001414051-SSP/MS e CPF\nnº 000.755.711-61",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": 33.63,
+  "quem": "LÁZARA KÁTIA FERREIRA SANTANA",
+  "excerto": "33,63 (trinta e três reais e sessenta\ne três centavos), a Servidora LÁZA-\nRA KÁTIA FERREIRA SANTANA",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-017",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "APARECIDA CRISTIANA BARBOSA DA SILVEIRA",
+  "excerto": "Nomeia APARECIDA CRIS-\nTIANA BARBOSA DA SILVEIRA,  ti-\ntular da C.I. nº 001381807-SSP/MS\ne CPF nº 000.004.071-19",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-018",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "PUBLICA A ESTRUTURA ADMI-\nNISTRATIVA DA SECRETARIA\nMUNICIPAL DE TRANSPORTES,\nURBANIZAÇÃO E OBRAS PÚBLI-\nCAS.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Averaldo Batista de Amorim",
+  "excerto": "Nomear em primeira e\nsegunda instância a Junta de Re-\ncursos Fiscais da Prefeitura Mu-\nnicipal",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-020",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "a pessoa concursada abaixo\nrelacionada, classificada no Concur-\nso Público realizado no dia 05 de\noutubro de 2003",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto:  Contratação de Empresa\npara Prestação de serviços de\nObras e Engenharia – Execução\nde Drenagem  de Águas Pluviais\nJd Buenos Aires",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Tomada de Preços nº 001/2005\nProcesso 6.247/2005\n\nObjeto: Aquisição de 01 (um) Tra-\ntor Agrícola.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": 51000,
+  "quem": "Tago Auditoria & Assessoria S/C Ltda",
+  "excerto": "Nota de Anulação de Empenho n°\n550\nValor: R$ 51.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Delta Engenharia e Construções Ltda",
+  "excerto": "Extrato do 2° Termo Aditivo ao Con-\ntrato 341/2004\nProcesso: 5669/2004\nConvite: 019/20004",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Delta Engenharia e Construções Ltda",
+  "excerto": "Extrato do 2° Termo Aditivo ao Con-\ntrato 355/2004\nProcesso: 5999/2004\nTomada De Preços 027/2004",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-026",
+  "tipo": "dispensa_licitacao",
+  "valor": 5200,
+  "quem": "Elen Auditoria e Consultoria Ltda",
+  "excerto": "Amparo Legal: Lei n.º 8.666/93, arti-\ngo 25 Inciso II c/c o artigo 13 Inciso\nII e VI",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-027",
+  "tipo": "outros_relevantes",
+  "valor": 706967.46,
+  "quem": "Delta Engenharia e Construções Ltda",
+  "excerto": "Empresa Vencedora: Delta Engenha-\nria e Construções Ltda CNPJ nº\n01.945.088/0001-87, com preço glo-\nbal de R$ 706.967,46.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-001",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Art. 1° DESIGNAR, os servidores abaixo relacionados para atuarem no \n\nacompanhamento do Processo Licitatório n° 2030/2023 e Pregão Presencial nº 75/2023, \n\nexercendo a fiscalização da execução contratual",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 36134,
+  "quem": "ERALDO SOARES DOS SANTOS 63797798172",
+  "excerto": "Extrato de Contrato nº 5326/2023",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 151042,
+  "quem": "DANIEL RODRIGO STUQUE LTDA EPP",
+  "excerto": "Extrato de Contrato nº 5327/2023",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "OBJETO: CREDENCIAMENTO DE LEILOEIROS PARA ADMINISTRAR, ORGANIZAR, AVALIAR E CONDUZIR O LEILÃO DOS BENS MÓVEIS INSERVÍVEIS PERTENCENTES AO PATRIMONIO DO\nMUNICÍPIO DE COSTA RICA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-005",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "determinar a formalização do 2° Termo Aditivo ao Contrato n°\n4889/2022, visando a prorrogação de vigência contratual por mais 12 (doze) meses, passando de 09/12/2023 para 31/12/2024",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-006",
+  "tipo": "dispensa_licitacao",
+  "valor": 5950,
+  "quem": "RTM consultores Associados LTDA - ME",
+  "excerto": "Objeto: Prestação de Serviços de Reavaliação atuarial para o exercício de 2024",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "documentação para REABERTURA do Credenciamento objetivando o Credenciamento de instituições \nfinanceiras para prestação de serviços bancários de recebimento dos documentos de arrecadação de \nágua, esgoto e serviços afins",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-008",
+  "tipo": "dispensa_licitacao",
+  "valor": 11900,
+  "quem": "Porto Seguro Companhia de Seguros Gerais",
+  "excerto": "Objeto: Contratação de empresa especializada para fornecimento de cobertura e seguro total \n\npara 05 (cinco) veículos que compõem a frota do SAAE.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-009",
+  "tipo": "expediente",
+  "valor": 28594285.4,
+  "quem": null,
+  "excerto": "BOLETIM   DIARIO TESOURARIA 07/12/2023",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2023-12-08::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 1960010,
+  "quem": null,
+  "excerto": "CEF - ATENÇÃO PRIMÁRIA -  4920/006/624000-5 - EMENDA UNIÃO 1.960.010,00R$",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "BRUNA GONCALVES PEREIRA",
+  "excerto": "Art. 1º EXONERAR a servidora, BRUNA GONCALVES PEREIRA, CPF\n\nn° 083.******-30, matricula 599441/3, do cargo em comissão de Chefe de Divisão\n\nAdministrativa II",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "DAYCE BARBOSA MORAES",
+  "excerto": "Art. 1º EXONERAR a servidora, DAYCE BARBOSA MORAES, CPF n°\n\n023 *** ***-80, matricula 598240/2, do cargo em comissão de Chefe de Divisão\n\nAdministrativa II",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "GEOVANA LUCENA SANTOS",
+  "excerto": "Art. 1º EXONERAR a servidora, GEOVANA LUCENA SANTOS CPF n°\n\n082.******-36, matricula 600955/1, do cargo em comissão de Chefe de Divisão\n\nAdministrativos",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "CLAUDINEIDE DE SOUZA SILVA",
+  "excerto": "Art. 1º Nomear, CLAUDINEIDE DE SOUZA SILVA, CPF n° 042.***.***-\n\n93 para ocupar o cargo em comissão de Diretor de Departamento I, lotada na Secretaria \n\nMunicipal de Assistência Social",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOILLY CAROLINE GOMES DE OLIVEIRA",
+  "excerto": "Art. 1° Nomear, JOILLY CAROLINE GOMES DE OLIVEIRA, CPF n°\n\n063.******-26 para ocupar o cargo em comissão de Encarregado de Serviços Auxiliares.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "SAMANTA RODRIGUES MORILA",
+  "excerto": "Art. 1º Nomear, SAMANTA RODRIGUES MORILA, CPF n° 016.*** ***\n\n40 para ocupar o cargo em comissão de Chefe de Serviços Administrativos, lotada na Secretaria\n\nMunicipal de Saúde",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LUZIMAR DIAS COSTA",
+  "excerto": "REVOGAR, a pedido, a Resolução SEMED n. 73 79 de 02 de março de 2026, que \n\nconvoca LUZIMAR DIAS COSTA para exercício da função de Professor Temporário",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "POL Y ANA DIAS DE OLIVEIRA",
+  "excerto": "REVOGAR, a pedido, a Resolução SEMED n. 7323 de 11 de fevereiro de 2026, \n\nque convoca POL Y ANA DIAS DE OLIVEIRA para exercício da função de Professor \n\nTemporário",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CARLA FRANCINY DE SOUZA SILVA",
+  "excerto": "CONCEDER, 10 (dez) dias de férias regulares a servidora CARLA \n\nFRANCINY DE SOUZA SILVA, matrícula nº 600940/1, ocupante do cargo em comissão \n\nde Chefe de Divisão Administrativa II",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 288351.37,
+  "quem": "COMERCIAL SANMAR LTDA",
+  "excerto": "autorizo a celebração de \n\n2º Cancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a \n\nempresa COMERCIAL SANMAR LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 275538.54,
+  "quem": "BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA",
+  "excerto": "autorizo a celebração de 1º \n\nCancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a empresa \n\nBRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 203544.6,
+  "quem": "PIRES MALAQUIAS ASSESSORIA E CONSULTORIA MUNICIPAL LTDA EPP",
+  "excerto": "AUTORIZO a Inexigibilidade de Licitação epigrafada, materializada no Termo de Referência \ne demais documentos dos autos, para contratação da Empresa “PIRES MALAQUIAS ASSESSORIA \nE CONSULTORIA MUNICIPAL LTDA”, inscrita no CNPJ nº 10.512.348/0001-11, valor total de R$ \n203.544,60",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "RESULTADO DO CREDENCIAMENTO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-014",
+  "tipo": "publicacao_rubrica",
+  "valor": null,
+  "quem": "PETRÓLEO QUERÊNCIA LTDA",
+  "excerto": "EDITAL – PETRÓLEO QUERÊNCIA \n\nLTDA - torna público que requereu da \n\nSecretaria de Turismo e Meio Ambiente - \n\nSEMTMA - Município de Costa Costa/MS, \n\nLICENÇA DE OPERAÇÃO (LO)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "XXXIV – 03 e 04 de agosto – APC – Atividade Pedagógica Complementar;\" (NR)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-016",
+  "tipo": "subsidio",
+  "valor": 10000,
+  "quem": "CONSEG – Conselho Comunitário de Segurança",
+  "excerto": "ABERTURA DE PROCEDIMENTO PARA PAGAMENTO DE EMENDA \n\nPARLAMENTAR \n\nValor R$ 10.000,00 – Autor: Vereador ARTUR BAIRD (PP).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-017",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE CONVOCAÇÃO Nº 09/2026\n\nAUDIÊNCIA PÚBLICA – PLDO 2027",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5003256_2026-08-03::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": 53738.52,
+  "quem": null,
+  "excerto": "OBJETO: Contratação de empresa especializada para prestação de serviços de T.I., abrangendo \nserviços de manutenção e instalação de computadores, notebook, servidores, cabeamento estruturado, \nrede wireless e telefonia fixa",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-04::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANA PAULA NEVES LINS",
+  "excerto": "Art. 1º TORNAR SEM EFEITOS a nomeação da Sr.ª. ANA PAULA NEVES LINS, \n\natravés da Portaria “P” n. 375 de 03 de junho de 2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2026-08-04::prop-002",
+  "tipo": "expediente",
+  "valor": 16726783.02,
+  "quem": null,
+  "excerto": "BOLETIM   DIARIO TESOURARIA 31/07/2026",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2026-08-04::prop-003",
+  "tipo": "expediente",
+  "valor": 51792356.3,
+  "quem": null,
+  "excerto": "BOLETIM   DIARIO TESOURARIA 03/08/2026",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2026-08-04::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 1900000,
+  "quem": null,
+  "excerto": "B.BRASIL - CUSTEIO    EMENDA              - 38.541-7 UNIÃO 1.900.000,00",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "LEI COMPLEMENTAR Nº 176, DE 05 DE AGOSTO DE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "foi publicada erroneamente, pois havia duplicida-\nde de artigos. Sendo a Publicação da  Lei Complementar Nº 176 de 05 de Agosto \nde 2020 do diário nº 1448 Ano 7 anulada.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-003",
+  "tipo": "dispensa_licitacao",
+  "valor": 16370,
+  "quem": "AUTO ESCOLA DINÂMICA LTDA",
+  "excerto": "EXTRATO DE CONTRATO Nº 001/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 35890.92,
+  "quem": "TERESINHA LOBO GOMES",
+  "excerto": "EXTRATO DO 3º TERMO ADITIVO N° 141/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 31565.07,
+  "quem": "RSN LOGÍSTICA- LOCAÇÃO E SERVIÇOS DE MÁQUINAS E EQUIPAMENTOS LTDA",
+  "excerto": "EXTRATO DO 4º TERMO ADITIVO N° 143/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 197048.5,
+  "quem": "INOVAMED COMÉRCIO DE MEDICAMENTOS LTDA",
+  "excerto": "EXTRATO DO 1º TERMO ADITIVO N° 147/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 72586.7,
+  "quem": "ZAGO EMPREENDIMENTOS E PARTICIPAÇÕES LTDA",
+  "excerto": "EXTRATO DO 2º TERMO ADITIVO N° 149/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 152000,
+  "quem": "SANTER MED COMÉRCIO E PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO DE EQUIPAMENTOS HOSPITALARES EIRELI",
+  "excerto": "EXTRATO DE CONTRATO Nº 873/2020.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Data Abertura: 14 de agosto de 2020 às 09h. Objeto da Licitação: Aquisição de 02 \n(dois) veículos utilitários tipo pick-up",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "8º CONVOCAÇÃO POR FUNÇÃO PARA \nASSINATURA DE CONTRATO",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Secretaria Municipal de Saúde de Aparecida de Goiânia informa que a 8ª lista \ndos convocados para serem credenciados para o Edital 001/2020",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2020-08-07::prop-012",
+  "tipo": "publicacao_rubrica",
+  "valor": null,
+  "quem": "AMORA REAL COMERCIO EIRELI - ME",
+  "excerto": "torna \npúblico que requereu à Secretaria Municipal de Meio Ambiente de Aparecida de \nGoiânia a Licença Ambiental Simplificada (LAS)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 44056095.35,
+  "quem": null,
+  "excerto": "no valor de R$ 44.056.095,35 , para reforço das seguintes dotações orçamentarias:",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 3123107.45,
+  "quem": null,
+  "excerto": "inscrições em Restos a Pagar do Passivo Financeiro da Prefeitura Municipal de \nAparecida de Goiânia - Gestão 03, no valor de R$   3.123.107,45",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-003",
+  "tipo": "publicacao_rubrica",
+  "valor": null,
+  "quem": "EMPREENDIMENTO IMOBILIÁRIO JARDIM DOS IPES - SPE LTDA",
+  "excerto": "Dispõe sobre remembramento e desmembramento de imóveis situados no lotea-\nmento JARDIM IPÊ, neste município.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "loteamento denominado Marista Sul em Aparecida de Goiânia, objeto de procedi-\nmento administrativo, fica classificada como REGULARIZAÇÃO FUNDIÁRIA \nURBANA DE INTERESSE SOCIAL – REURB “S”",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-005",
+  "tipo": "decreto_emergencia",
+  "valor": null,
+  "quem": null,
+  "excerto": "Art. 1º Fica declarado ponto facultativo, no âmbito da Administração Pública Mu-\nnicipal, o dia 28 de outubro de 2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "DANYELLE CALDEIRA SILVA",
+  "excerto": "Art. 1º - Fica nomeado (a) o (a) senhor (a), DANYELLE CALDEIRA SILVA, \nCPF – 040.179.501-24, para ocupar em comissão o cargo de COORDENADOR \n(A) – CRAS III - GARAVELO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "WEILER RUEDA DA COSTA BORGO",
+  "excerto": "para ocupar em comissão o cargo de ASSESSOR \nESPECIAL III, constantes do quadro de pessoal da Administração Municipal, \ncom vencimento nível AED-1.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "INES ROSANA NEVES DE SOUZA",
+  "excerto": "para ocupar em comissão o cargo de CHEFE DE UNI-\nDADE DE SAUDE - UBS JARDIM DOS BURITIS",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MARCIUS ERNANE NUNES SILVA",
+  "excerto": "do cargo em comissão deASSESSOR ESPECIAL I, na SE-\nCRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "THATIANY DE JESUS SILVA BERNARDES",
+  "excerto": "DEMITIR O (A) SERVIDOR (A),THATIANY DE JESUS SILVA BERNAR-\nDES, POR ABANDONO DE CARGO E DÁ OUTRAS PROVIDENCIAS.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GENI MADUREIRA DE PINHO",
+  "excerto": "Art. 1º Exonerar em virtude da  APOSENTADORIA,  a partir de 01/08/2022, \no (a) servidor (a) GENI MADUREIRA DE PINHO",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JOÃO BATISTA DORNELES GOMES",
+  "excerto": "II- Aplica-se pena de ADVERTÊNCIA POR ESCRITO, por incorrer na se-\nguinte infração capitulada",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "DIONISIA ANA ROSA",
+  "excerto": "I – Conceder Licença Prêmio, remunerada ao (a) servidor (a)DIONISIA ANA \nROSA por (03) três meses",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 599040,
+  "quem": "ACTIONLASER ENGENHARIA, CONSULTORIA E \nINFORMATICA EIRELI",
+  "excerto": "VALOR: R$ 599.040,00 (quinhentos e noventa e nove mil e quarenta reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": 24506,
+  "quem": "SUPERMEDICA DISTRIBUIDORA HOSPITALAR EIRELI",
+  "excerto": "Constitui objeto do contrato a aquisição de produtos para tratamento \nde feridas, visando abastecer as unidades de saúde do Município de Aparecida de \nGoiânia-Goiás",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "B&J. COM. LTDA",
+  "excerto": "Ressaltamos que a Seinfra está totalmente sem estoque dos produtos solicitados, \ne no momento não está executando nenhum tipo de serviço de manutenção no sis-\ntema de drenagem em todo município.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5201405_2022-10-27::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "fica ADIADA para o dia 30 de novembro de 2022, às 9h, em razão da retificação \nda qualificação técnica",
+  "proposto": true,
+  "conf": "baixa"
+ }
+]

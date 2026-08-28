@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "4309209_2019-09-19::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 1851.39,
+  "quem": "Paulo Celso de Souza Sperry",
+  "excerto": "ao  servidor  Paulo  Celso  de  Souza  Sperry,  CPF  369.929.410-20,  matrícula  7732-01,  no  cargo  de  Operário",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 3320.5,
+  "quem": "Janaina Lima da Silva",
+  "excerto": "à  servidora  Janaina  Lima  da  Silva,  CPF  408.558.990-34,  matrícula\n8076-01, no cargo de Professor",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 4238.64,
+  "quem": "Evilásio Romano de Jesus Filho",
+  "excerto": "ao  servidor  Evilásio  Romano  de  Jesus  Filho,  CPF  319.754.370-04,  matrícula  8877-01,  no  cargo  de",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 10809.21,
+  "quem": "Rosane Rossoni de Souza Dalpiaz",
+  "excerto": "retifica  Portaria  203/2017  que\npassa  a  vigorar  com  a  seguinte  redação",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Designar nova composição a Comissão Permanente Inventariante de almoxarifado do IPG",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": 2488.95,
+  "quem": "Maria Claurinice Menezes",
+  "excerto": "à  servidora  Maria Claurinice Menezes,  CPF  292.899.980-91,  matrícula\n11745-01, cargo Auxiliar de Enfermagem",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 5197.71,
+  "quem": "Silvana Cristina Born",
+  "excerto": "à servidora Silvana Cristina Born, CPF 435.087.900-53, matrícula 11142-01, no cargo de Psicólogo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": 751.87,
+  "quem": "Maria Ines Ramos Pires",
+  "excerto": "à  servidora  Maria  Ines  Ramos  Pires,  CPF  238.536.030-68,  matrícula  26939-01",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": 927.32,
+  "quem": "Helenita Gonçalves Cardoso",
+  "excerto": "à  servidora  Helenita Gonçalves Cardoso,  CPF  263.807.220-68,  matrícula\n24122-01, cargo Auxiliar de Enfermagem",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": 4735.35,
+  "quem": "Iara Consuelo Gomes Paes",
+  "excerto": "à  servidora  Iara\nConsuelo  Gomes  Paes,  CPF  514.613.310-72,  matrícula  nº  6016-02,  admitida  em  03/12/2014,  no  cargo  de  Especialista  em  Educação",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARLY TERESINHA DA SILVA OLIVEIRA",
+  "excerto": "Conceder à servidora municipal MARLY TERESINHA DA SILVA OLIVEIRA, matrícula nº 5512-2, lotada na SMED, no cargo de Professora",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LUCIANA MORAES DE SOUZA",
+  "excerto": "Conceder à servidora municipal LUCIANA MORAES DE SOUZA, matrícula nº 10144-5, lotada na SMED, no cargo de Professora",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-020",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "KATIA FONSECA SOARES DO NASCIMENTO",
+  "excerto": "Instaurar Processo Administrativo Disciplinar em desfavor de servidora",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANA MARIA FREITAS DE OLIVEIRA",
+  "excerto": "Conceder Gratificação de Função, GF-1, à servidora municipal por contrato emergencial ANA MARIA FREITAS DE OLIVEIRA, matrícula nº 37698-2",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-022",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JULIANA COSTA ZETTERMANN",
+  "excerto": "Substituir o servidor MOACIR DUTRA pela servidora JULIANA COSTA ZETTERMANN, como membro da Comissão Processante",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-023",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "chama  candidatos\nclassificados  através  do  Processo  Seletivo  Simplificado,  aberto  pelo  Edital  n°  123/2018  para  ingresso  no  quadro  de\nservidores  municipais,  nos  emprego  públicos  temporários  de  Professor",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-024",
+  "tipo": "dispensa_licitacao",
+  "valor": 113.58,
+  "quem": "Livraria Cultura SA",
+  "excerto": "Dispensa de Licitação n° 189/2019 - Objeto: Livros - Fundamento legal: Artigo 24, Inc.II da Lei 8.666/1993",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-025",
+  "tipo": "dispensa_licitacao",
+  "valor": 703.71,
+  "quem": "Exito Distribuidora e Comércio de Livros Ltda",
+  "excerto": "Contratada:  Exito  Distribuidora  e  Comércio  de  Livros  Ltda  -  CNPJ:  08.065.700/0001-76  -  Valor:  R$\n703,71",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-026",
+  "tipo": "dispensa_licitacao",
+  "valor": 1661.93,
+  "quem": "A Página Distribuidora de Livros Ltda",
+  "excerto": "Contratada: A Página Distribuidora de Livros Ltda - CNPJ: 01.795.809/0001-10 - Valor: R$ 1.661,93",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-027",
+  "tipo": "dispensa_licitacao",
+  "valor": 240,
+  "quem": "Ecco Bandeiras Industria e Comercio Ltda",
+  "excerto": "Dispensa  de  Licitação  n°  190/2019  -  Objeto:  Bandeiras  -  Fundamento  legal:  Artigo  24,  Inc.II  da  Lei  8.666/1993",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-028",
+  "tipo": "dispensa_licitacao",
+  "valor": 840,
+  "quem": "N.J.L. Neubarth e Cia Ltda",
+  "excerto": "Dispensa  de  Licitação  n°  191/2019  -  Objeto:  Material  de  Consumo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-029",
+  "tipo": "dispensa_licitacao",
+  "valor": 795,
+  "quem": "R Duarte Carimbos - ME",
+  "excerto": "Dispensa  de  Licitação  n°  192/2019  -  Objeto:  Material  de  Expediente",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-030",
+  "tipo": "dispensa_licitacao",
+  "valor": 420,
+  "quem": "Sindicato do Comércio Varejista de Gravatai",
+  "excerto": "Dispensa de Licitação n° 193/2019 - Objeto: Locação de Espaço",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-031",
+  "tipo": "dispensa_licitacao",
+  "valor": 1200,
+  "quem": "Radar - Comércio de Peças Agricolas Ltda",
+  "excerto": "Dispensa  de  Licitação  n°  194/2019  -  Objeto:  Material  para  Manutenção  de  Veículo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-032",
+  "tipo": "dispensa_licitacao",
+  "valor": 4000,
+  "quem": "Imprensa Nacional",
+  "excerto": "Dispensa de Licitação n° 195/2019 - Objeto: Publicidade Legal - Fundamento legal: Artigo 24, Inc.VIII da Lei 8.666/1993",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-033",
+  "tipo": "dispensa_licitacao",
+  "valor": 130,
+  "quem": "Rosemari dos Santos Freitas",
+  "excerto": "Dispensa  de  Licitação  n°  196/2019  -  Objeto:  Material  de  Sinalização",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-034",
+  "tipo": "dispensa_licitacao",
+  "valor": 742.8,
+  "quem": "Empresa Jornalistica Caldas Junior Ltda",
+  "excerto": "Inexigibilidade  de  Licitação  n°  202/2019  -  Objeto:  Renovação  de  Assinatura  de  Jornal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-035",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "CONCORRÊNCIA PÚBLICA Nº 019/2019 \n\nObjeto: Contratação de empresa para pavimentação das ruas Coronel Bordini, Capitão Montanha, Circular e Estrada da Cavalhada",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-036",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "CONCORRÊNCIA PÚBLICA Nº 020/2019 \n\nObjeto:  Contratação  de  empresa  para  pavimentação  das  ruas  Maranhão,  Circular  e  Rio  de  Janeiro",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-037",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "S & R Distribuidora Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  296/2019  -  Contratada:  S  &  R  Distribuidora  Ltda  -  CNPJ:  04.889.315/0001-92",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-038",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Mcmed Comercio de Material Medico Hospitalar Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  306/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-039",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Pricila Ruana de Souza Silva & Cia Ltda",
+  "excerto": "Ata de Registro de Preços nº 335/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-040",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Alci N. Becker & Cia Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  338/2019  -  Contratada:  Alci  N.  Becker  &  Cia  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-041",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Pricila Ruana de Souza Silva & Cia Ltda",
+  "excerto": "Ata de Registro de Preços nº 356/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-042",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Licitare Produtos, Materiais e Serviços Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  357/2019  -  Contratada:  Licitare  Produtos,  Materiais  e  Serviços  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-043",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Bmh Materiais Hidráulicos Ltda",
+  "excerto": "Ata de Registro de Preços nº 367/2019 - Contratada: Bmh Materiais Hidráulicos Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-044",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Digiplus Tecnologia Eireli",
+  "excerto": "Ata  de  Registro  de  Preços  nº  368/2019  -  Contratada:  Digiplus  Tecnologia  Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-045",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Michels Moveis para Escritorio Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  372/2019  -  Contratada:  Michels  Moveis  para  Escritorio  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-046",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Sentinela do Vale Comercial Eireli",
+  "excerto": "Ata  de  Registro  de  Preços  nº  373/2019  -  Contratada:  Sentinela  do  Vale  Comercial  Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-047",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Boing Comercio Atacadista de Materiais Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  375/2019  -  Contratada:  Boing  Comercio  Atacadista  de  Materiais  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-048",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Dentaria e Distribuidora Hospitalar Porto Alegrense Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  378/2019  -  Contratada:  Dentaria  e  Distribuidora  Hospitalar  Porto  Alegrense  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-049",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Altermed Material Medico Hospitalar Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  380/2019  -  Contratada:  Altermed  Material  Medico  Hospitalar  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-050",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Mcmed Comercio de Material Medico Hospitalar Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  383/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-051",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Emige Materiais Odontologicos Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  384/2019  -  Contratada:  Emige  Materiais  Odontologicos  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-052",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Claudia Cristiani Oliveira Ferreira",
+  "excerto": "Ata  de  Registro  de  Preços  nº  385/2019  -  Contratada:  Claudia  Cristiani  Oliveira  Ferreira",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-053",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Dentax Comercio de Produtos Odontologicos Ltda",
+  "excerto": "Ata de Registro de Preços nº 386/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-054",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Centermedi - Comercio de Produtos Hospitalares Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  388/2019  -  Contratada:  Centermedi  -  Comercio  de  Produtos  Hospitalares  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-055",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Dentax Comercio de Produtos Odontologicos Ltda",
+  "excerto": "Ata de Registro de Preços nº 396/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-056",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Rti Locações Eireli",
+  "excerto": "Ata de Registro de Preços nº 423/2019 - Contratada: Rti Locações Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-057",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Impacto Vento Norte Produções Técnicas Eireli",
+  "excerto": "Ata de Registro de Preços nº 424/2019 - Contratada: Impacto Vento Norte Produções Técnicas Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-058",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "E T S Energia e Sonorizações Ltda",
+  "excerto": "Ata  de  Registro  de  Preços  nº  426/2019  -  Contratada:  E  T  S  Energia  e  Sonorizações  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-059",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Plasma Pavimentadora e Construtora Eireli",
+  "excerto": "Ata  de  Registro  de  Preços  nº  428/2019  -  Contratada:  Plasma  Pavimentadora  e  Construtora  Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-060",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Centro de Tradições Gaúchas Aldeia dos Anjos",
+  "excerto": "Contrato  de  Prestação  de  Serviços  nº  129/2019  -  Contratada:  Centro  de  Tradições  Gaúchas  Aldeia  dos  Anjos",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-061",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Mecanicapina Limpeza Urbana Ltda",
+  "excerto": "Contrato  de  Prestação  de  Serviços  nº  132/2019  -  Contratada:  Mecanicapina  Limpeza  Urbana  Ltda",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-062",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Cidamaq Maquinas e Implementos Agricolas Eireli",
+  "excerto": "Contrato  de  Compra  e  Venda  nº  007/2019  -  Contratada:  Cidamaq  Maquinas  e  Implementos  Agricolas  Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-063",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Construtora Bom Principio Ltda",
+  "excerto": "Contrato de Empreitada de Obra nº 014/2019 - Contratada: Construtora Bom Principio Ltda",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-064",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "Centro Educacional de Gravataí",
+  "excerto": "Termo  de  Colaboração  nº  011/2019  -  Contratada:  Centro  Educacional  de  Gravataí",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-065",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Banrisul Cartões S/A",
+  "excerto": "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  031/2015  -  Contratada:  Banrisul  Cartões  S/A",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-066",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Linlex Transportes Ltda - Me",
+  "excerto": "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  004/2016  -  Contratada:  Linlex  Transportes  Ltda  -  Me",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-067",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ISSEG- Instituto de Saude dos Servidores de Gravatai",
+  "excerto": "Termo Aditivo nº 05 do Contrato de Prestação de Serviços nº 070/2016 - Contratada: ISSEG- Instituto de Saude dos Servidores de",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-068",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Metalurgica Dumont Ltda",
+  "excerto": "Termo  Aditivo  nº  01  do  Contrato  de  Prestação  de  Serviços  nº  104/2019  -  Contratada:  Metalurgica  Dumont  Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-069",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "K R Rieth Construtora - Eireli",
+  "excerto": "Termo  Aditivo  nº  01  do  Contrato  de  Empreitada  de  Obra  nº  001/2019  -  Contratada:  K  R  Rieth  Construtora  -  Eireli",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-070",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Atacadão Comércio de Gêneros Alimentícios Ltda",
+  "excerto": "Termo de Apostilamento n° 03 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-071",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Atacadão Comércio de Gêneros Alimentícios Ltda",
+  "excerto": "Termo de Apostilamento n° 04 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-072",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CRVR - Rio Grandense Valorização de Resíduos Ltda",
+  "excerto": "Termo Apostilamento nº 05 do Contrato de Prestação de Serviços nº 027/2017 - Contratada: CRVR - Rio Grandense Valorização de",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-073",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Pricila Ruana de Souza Silva & Cia Ltda",
+  "excerto": "Termo Apostilamento nº 01 do Contrato de Prestação de Serviços nº 125/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 8321.09,
+  "quem": "MARCIA ELVIRA DE OLIVEIRA CONTE",
+  "excerto": "EXTRATO DO ADITIVO Nº 03/2022 DO CONTRATO Nº CLOC 001/2019",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-002",
+  "tipo": "dispensa_licitacao",
+  "valor": 199.75,
+  "quem": "INSTITUTO FENACON",
+  "excerto": "TERMO DE DISPENSA DE LICITAÇÃO Nº 08/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Art. 1º Fica autorizada a utilização, de forma gratuita, do transporte coletivo de passageiros por ônibus no Município de Gravataí aos eleitores",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JULIANA MÜLLER COIMBRA",
+  "excerto": "Conceder férias à servidora JULIANA MÜLLER COIMBRA",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-005",
+  "tipo": "dispensa_licitacao",
+  "valor": 99463.68,
+  "quem": "MARCIA ELVIRA DE OLIVEIRA CONTE",
+  "excerto": "Objeto Prorrogação de Locação das \nsalas 301 e  401, situadas na Rua Adolfo Inácio Barcelos 783, Centro, Gravataí-RS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-006",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "CAROLINE LOPES DA SILVA",
+  "excerto": "Homologa a avaliação do Estágio Probatório, declarando estável servidora pública municipal.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-007",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "SIMONE DE SÁ KOENING",
+  "excerto": "Oficializar a mudança de nível I para nível IV, a contar de 17 de agosto de 2022, da servidora SIMONE DE SÁ KOENING",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-008",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "LISIANE ROSALES KRENTKOWSKI",
+  "excerto": "Tornar sem efeito a Portaria nº 4.987, de 30 de agosto de 2022, que promove por merecimento a servidora municipal LISIANE ROSALES",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANA CLAUDIA DA ROSA",
+  "excerto": "Exonerar do cargo de Professora de Educação Infantil, lotada na SMED, a pedido e a contar de 30 de setembro de 2022",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-010",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "LARIANE DA SILVEIRA MACIAZEKI",
+  "excerto": "a cedência com ônus para a origem, mediante ressarcimento, da servidora",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "CLAUDIO CORREIA DOS SANTOS",
+  "excerto": "Total de tempo de serviço e contribuição averbados = 6.857 dias, correspondendo a 18 anos, 09 meses e 17 dias.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "WAGNER CRUZ WEBER",
+  "excerto": "Total de tempo de serviço e contribuição averbados = 10.010 dias, correspondendo a 27 anos, 05 meses e 05 dias.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Conceder ½ (meia) diária aos Conselheiros Municipais abaixo relacionados",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-014",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Chama candidatos classificados através do Processo Seletivo Simplificado, aberto pelo Edital n° 158/2022 para ingresso no quadro \nde servidores municipais, no emprego público temporário de Professor.",
+  "proposto": true,
+  "conf": "media"
+ }
+]

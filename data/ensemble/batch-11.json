@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "3512605_2026-08-05::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 350000,
+  "quem": "IPRECO - INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE CORONEL MACEDO",
+  "excerto": "Artigo 1º - Fica autorizado à abertura de credito adicional suplementar por Excesso de Arrecadação na importância de R$ 350.000,00 (trezentos e cinquenta mil reais) na contadoria do IPRECO - INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE CORONEL MACEDO",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "::: Balancete Final da Despesa do Mês 07/2026 do Órgão de Governo PODER LEGISLATIVO:::",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-016",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "LEI COMPLEMENTAR Nº 227/2017, DE 04 DE MAIO DE 2017 “Institui o Diário Oficial Eletrônico do Município como meio oficial de comunicação dos atos normativos e administrativos",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-001",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO RETIFICADO Nº 16/2026 PROCESSO LICITATÓRIO Nº 60/2026 EDITAL Nº 18/2026",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 43507.8,
+  "quem": "PAULO CÉSAR CARDOSO",
+  "excerto": "EXTRATO 1º TERMO DE ADITAMENTO CONTRATUAL PROCESSO LICITATÓRIO Nº 82/2025 INEXIGIBILIDADE Nº 11/2025 CONTRATO ADMINISTRATIVO Nº 52/2025 CONTRATADO: PAULO CÉSAR CARDOSO",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROSELI DE OLIVEIRA QUEIROZ",
+  "excerto": "Ficam concedidos à funcionária ROSELI DE OLIVEIRA QUEIROZ, RG: 26.773.431-X, 30 (trinta) dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ALICE DE JESUS LIMA",
+  "excerto": "Ficam concedidos à funcionária ALICE DE JESUS LIMA, RG: 57.406.588-X, 30 (trinta) dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FERNANDA NERES BARBOSA DE LIMA",
+  "excerto": "Fica concedida à funcionária FERNANDA NERES BARBOSA DE LIMA, RG: 46.834.967-4, admitida no cargo de ENFERMEIRO-II a 2ª Licença Prêmio em DESCANSO",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Jair Batagin Junior; Kairo Dias da Costa; Hudson da Silva Trindade",
+  "excerto": "DESIGNAR como gestor do contrato o servidor Jair Batagin Junior/Dirigente Municipal de Educação, e como fiscais do contrato os servidores Kairo Dias da Costa",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-007",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Processo nº 72/2026 - Dispensa nº 38/2026 – Contrato nº 57/2026, tendo por objeto a Contratação de empresa para elaboração de Projetos Elétricos Executivos",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "VITORINO BATISTA VEIGA NETO",
+  "excerto": "Fica concedida ao funcionário VITORINO BATISTA VEIGA NETO, RG: 18.111.038, admitido no cargo de MOTORISTA MUNICIPAL, a 2ª Licença Prêmio em DESCANSO",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Marta Nogueira da Silva; Rosa Maria de Almeida Dias; Juliana Cristina Silva",
+  "excerto": "Nomear COMISSÃO DE AVALIAÇÃO DE AMOSTRAS para análise e avaliação dos produtos apresentados por ocasião do processo de AQUISIÇÃO DE PRODUTOS DE HIGIENE, LIMPEZA E UTENSÍLIOS DE COZINHA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Ingra Tânia Mota Parente; Juliana Aparecida de Oliveira",
+  "excerto": "DESIGNAR como gestora do contrato a servidora Ingra Tânia Mota Parente/Agente de Gestão, e como fiscal do contrato a servidora Juliana Aparecida de Oliveira/Assistente Social Municipal",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Processo nº 69/2026 - Dispensa nº 35/2026 - Contrato nº 55/2026, tendo por objeto a Aquisição de óculos completos (lentes e armação), destinados ao atendimento de munícipes adultos e infantis",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES",
+  "excerto": "Fica concedido à funcionária municipal LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES, RG nº 29.066.624-7, CPF nº 322.501.498-28, admitida em 02/02/2026 no cargo de VICE-DIRETOR, o 4º QUINQUÊNIO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES",
+  "excerto": "Fica concedida à funcionária municipal LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES, RG nº 29.066.624-7, CPF nº 322.501.498-28, admitida em 02/02/2026 no cargo de VICE-DIRETOR, a SEXTA-PARTE",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ZELINDA FLOR DA SILVA",
+  "excerto": "Fica concedido à funcionária municipal ZELINDA FLOR DA SILVA, RG nº 27.808.426-6, CPF nº 289.061.728-93, admitida em 07/11/2011 no cargo de PROFESSOR-I, o 4º QUINQUÊNIO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ZELINDA FLOR DA SILVA",
+  "excerto": "Fica concedida à funcionária municipal ZELINDA FLOR DA SILVA, RG nº 27.808.426-6 CPF nº 289.061.728-93, admitida em 07/11/2011 no cargo de PROFESSOR-I, a SEXTA-PARTE",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "DECRETO Nº 100/2026 ... ALTERA A REDAÇÃO DO DECRETO Nº 113, DE 07 DE DEZEMBRO DE 2023, QUE REGULAMENTA ... AS CONTRATAÇÕES DIRETAS A QUE SE REFERE A LEI Nº 14.133, DE 01 DE ABRIL DE 2021",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-07::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": 37800,
+  "quem": null,
+  "excerto": "Fica alterado o Plano de Contratações Anual - PCA do Município de Coronel Macedo, para o exercício de 2026, mediante a inclusão do Item 44 - Contratação de serviços de terceiros - pessoa física",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "A CÂMARA MUNICIPAL DE MONTE MOR, Estado de São Paulo, por seu Presidente, fazendo uso de suas atribuições legais, TORNA PÚBLICO a abertura do CONCURSO PÚBLICO visando à seleção de pessoal para preenchimento de vagas no quadro de cargos efetivos da Câmara Municipal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EXTRATO DO EDITAL N. 001/2024 – ABERTURA E REGULAMENTO GERAL",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA",
+  "excerto": "O Concurso Público será realizado pela empresa EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA, encarregado do planejamento, organização, elaboração, aplicação e correção das provas",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 4729.33,
+  "quem": null,
+  "excerto": "Assistente Administrativo 02 40 h/s R$ 4.729,33 Ensino médio completo; Conhecimento de Informática; Redação Própria;",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 9959.58,
+  "quem": null,
+  "excerto": "Controlador Interno 01 40 h/s R$ 9.959,58 Ensino superior completo: em Direito, Ciências Contábeis, Economia ou Administração.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 9428.42,
+  "quem": null,
+  "excerto": "Contador CR 40 h/s R$ 9.428,42 Superior Completo em Ciências Contábeis com registro no CRC",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 850,
+  "quem": null,
+  "excerto": "Os servidores públicos municipais ativos do Poder Legislativo receberão a título de auxílio-refeição o valor de R$ 850,00 (oitocentos e cinquenta reais) mensais. (Resolução 3, de 16 de fevereiro de 2024.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 850,
+  "quem": null,
+  "excerto": "O Servidor receberá ainda o valor de R$ 850,00 (oitocentos e cinquenta reais) a título de vale alimentação.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Em atendimento a Lei Municipal nº 3156, de 07 de dezembro de 2023, ficam isentos do pagamento do valor da inscrição o candidato que:",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 47,
+  "quem": null,
+  "excerto": "TAXA DE INSCRIÇÃO ... R$ 47,00",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "com fiscalização da Comissão Avaliadora de Concurso Público da Câmara Municipal de Monte Mor nomeada pelo Chefe do Poder Legislativo Municipal.",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3531803_2024-03-27::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "O Diário Oficial Eletrônico do Município de Monte Mor (Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 883200,
+  "quem": null,
+  "excerto": "DECRETO Nº 6245 de 08 de abril de 2024  \n\n“Dispõe  sobre  Créditos  Adicionais  Suplementares  no  valor  de  R$\n883.200,00 (oitocentos e oitenta e três mil e duzentos reais).”",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 883200,
+  "quem": null,
+  "excerto": "Os  Créditos  Adicionais  abertos  serão  cobertos  com  os  recursos  proveniente  da  Anulação  de\nDotação, no valor de R$ 883.200,00",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Maria da Conceição Freitas Feitosa",
+  "excerto": "Fica  exonerada  a  pedido,  do  cargo  efetivo  de  Diretor  de  Escola,  a  Sra. Maria  da \nConceição Freitas Feitosa, matrícula n° 7825, admitida em 01/02/2024.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Karine Sanches Ribeiro Correa",
+  "excerto": "Fica exonerada a pedido, do cargo efetivo de Professor de Desenvolvimento Infantil, a \nSra. Karine Sanches Ribeiro Correa, matrícula n° 9379, admitida em 25/01/2011.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Mayara Aparecida de Pinha Steffen",
+  "excerto": "Fica exonerada a pedido, do cargo efetivo de Recepcionista, a Sra. Mayara Aparecida \nde Pinha Steffen, matrícula n° 2968, admitida em 12/05/2014.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "DIEGO BARBOSA DO NASCIMENTO",
+  "excerto": "Ficam nomeados em caráter efetivo para os cargos abaixo relacionados, os seguintes \naprovados no Concurso Público nº 01/2023:\n\nCARGO: PEDREIRO\n\nNOME:                                                                               CLASSIFICAÇÃO:\nDIEGO BARBOSA DO NASCIMENTO 04º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "RHUAN BREDOFW CARDOSO",
+  "excerto": "CARGO: PINTOR\n\nNOME:                                                                               CLASSIFICAÇÃO:\nRHUAN BREDOFW CARDOSO 01º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "IVALDENIR BUNHAK",
+  "excerto": "CARGO: EDUCADOR SOCIAL\n\nNOME:                                                                               CLASSIFICAÇÃO:\nIVALDENIR BUNHAK 01º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANDREIA PEREIRA DE OLIVEIRA PASSOS",
+  "excerto": "aprovados no Concurso Público nº 02/2023:\n\nCARGO: DIRETOR DE ESCOLA\n\nNOME:                                                                               CLASSIFICAÇÃO:\nANDREIA PEREIRA DE OLIVEIRA PASSOS 09º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "BRUNO SOARES VITORINO",
+  "excerto": "CARGO: PROFESSOR DE EDUCAÇÃO ESPECIAL / DEFICIÊNCIA INTELECTUAL\n\nNOME:                                                                               CLASSIFICAÇÃO:\nBRUNO SOARES VITORINO 02º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-011",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TAIANE MAINARA DIAS RODRIGUES",
+  "excerto": "CARGO: AUXILIAR DE SERVIÇOS\n\nNOME:                                                                               CLASSIFICAÇÃO:\nTAIANE MAINARA DIAS RODRIGUES 20º",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-012",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "AUTORIZA  a Dispensa de Licitação nº  14/2024, que tem como\nobjeto  a:  “Contratação  de  empresa  para cobertura  de  policarbonato  na  unidade  da  USF  -\nUnidade Saúde da Família do Jardim Panorama.”",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-013",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "RATIFICA a  Dispensa  de  Licitação  nº  14/2024,  que  tem  como  objeto  a  “Contratação  de\nempresa para cobertura de policarbonato na unidade da USF",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "A Comissão Organizadora das Eleições, instituída pela Portaria nº 02 de 12 de março de\n2024",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2024-04-08::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "O Diário Oficial Eletrônico do Município de Monte Mor \n(Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "José Maria Rodrigues",
+  "excerto": "Fica exonerado do cargo efetivo de PEB II Matemática o Sr. José Maria Rodrigues, matrícula nº 7852, admitido em 07 de maio de 2024, em razão de reprovação no estágio probatório",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Everaldo Pacheco",
+  "excerto": "Fica designado o Sr. Everaldo Pacheco, para a função de Coordenação da Frota da Garagem Municipal.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "S. A. S. da S. (matrícula nº 3496)",
+  "excerto": "Fica demitido do Serviço Público Municipal o servidor S. A. S. da S., matrícula nº 3496, ocupante  do  cargo  de  Agente  de  Controle  de  Endemias",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Marcos Sandro da Silva",
+  "excerto": "Exonerar, a pedido, o servidor MARCOS SANDRO DA SILVA, matrícula nº 231, do cargo de provimento comissionado de Diretor Geral da Câmara Municipal de Monte Mor, referência C-I",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Jailson Geovane Ribeiro Silva",
+  "excerto": "Exonerar o servidor JAILSON GEOVANE RIBEIRO SILVA, matrícula nº 286, do cargo de provimento comissionado de Chefe de Gabinete da Câmara Municipal de Monte Mor, referência C-II",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Jailson Geovane Ribeiro Silva",
+  "excerto": "Nomear JAILSON GEOVANE RIBEIRO SILVA, matrícula nº 286, portador do RG nº 49.XXX.XXX-5 e CPF nº 465.XXX.XXX-70, para o cargo de provimento em comissão de Diretor Geral da Câmara Municipal de Monte Mor, com vencimento classificado na referência C-I",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Vanessa Regina Martimiano de Oliveira",
+  "excerto": "Exonerar a servidora VANESSA REGINA MARTIMIANO DE OLIVEIRA, matrícula nº 304, do cargo de provimento comissionado de Assessora Parlamentar do Vereador-Presidente",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Vanessa Regina Martimiano de Oliveira",
+  "excerto": "Nomear a servidora VANESSA REGINA MARTIMIANO DE OLIVEIRA, matrícula nº 304, portadora do RG nº 40.XXX.XXX-6 e CPF nº 341.XXX.XXX-35, para ocupar o cargo de provimento em comissão de Chefe de Gabinete",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-009",
+  "tipo": "dispensa_licitacao",
+  "valor": 5720,
+  "quem": "INFO DISTRIBUIÇÃO LTDA",
+  "excerto": "Dispensa de Licitação Nº 14/2026– Processo nº 286/2026 ... Contratado: INFO DISTRIBUIÇÃO LTDA CNPJ nº 11.044.929/0001-39 Valor Global: R$ 5.720,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-010",
+  "tipo": "dispensa_licitacao",
+  "valor": 2800,
+  "quem": "RCG CONSTRUTORA – RHAYLANDER CHRISTIAN GARCIA",
+  "excerto": "Dispensa de Licitação Nº 15/2026– Processo nº 298/2026 ... Contratado: RCG CONSTRUTORA – RHAYLANDER CHRISTIAN GARCIA CNPJ nº 29.069.639/0001-05 Valor da contratação: R$ 2.800,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL Nº 71/2026, de 31 de julho de 2026 (Dispõe sobre atribuição de Turmas/Classes e Aulas aos Titulares de Cargo do Quadro do Magistério Municipal de Monte Mor, a título de Carga Suplementar",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "convoca os conselheiros e os interessados para participarem da Reunião Extraordinaria que ocorrerá no dia 06 de agosto de 2026",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL Nº 03/2026 – RETIFICAÇÃO EDITAL Nº 01/2026 - COMEMM ... Fica alterado o local de realização do pleito eleitoral",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 515532.96,
+  "quem": "Irineu Augusto Menis e Nilza Aparecida Canesin Menis",
+  "excerto": "EXTRATO DE CONTRATO Nº 161/2026 DA INEXIGIBILIDADE DE LICITAÇÃO Nº 39/2026 ... Valor Total: R$ 515.532,96 (quinhentos e quinze mil e quinhentos e trinta e dois reais e noventa e seis centavos)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-015",
+  "tipo": "contratacao_emergencial",
+  "valor": 694032,
+  "quem": "FLEXRENT SOLUÇÕES LTDA",
+  "excerto": "EXTRATO DE CONTRATO Nº 169/2026 DA DISPENSA DE LICITAÇÃO EMERGENCIAL Nº 41/2026 ... Contratada: FLEXRENT SOLUÇÕES LTDA. Valor Total: R$ 694.032,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-01::prop-016",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "O Diário Oficial Eletrônico do Município de Monte Mor (Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 1059970,
+  "quem": null,
+  "excerto": "DECRETO Nº 7004 de 31 de julho de 2026 “Dispõe sobre  abertura  de  Créditos Adicionais Suplementares no valor de  R$ 1 . 0 5 9 . 9 7 0 , 0 0",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 605692.95,
+  "quem": null,
+  "excerto": "DECRETO Nº 7005 de 03 de agosto de 2026 “Dispõe sobre  abertura  de  Créditos Adicionais Suplementares no valor de R$ 605.692,95",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 38000,
+  "quem": null,
+  "excerto": "DECRETO Nº 7006 de 03 de agosto de 2026 “Dispõe sobre  abertura  de  Crédito Adicional Suplementar no valor de R$ 3 8 . 0 0 0 , 0 0  (trinta e oito mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "E.D.S. (matrícula nº 2708)",
+  "excerto": "Art. 1º O Servidor E.D.S., matrícula nº 2708, efetivo no cargo de Operário, fica  readaptado, de acordo com suas limitações físicas e/ou mentais",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "E.R.R.M. (matrícula nº 1889)",
+  "excerto": "Art. 1º O Servidor E.R.R.M., matrícula nº 1889, efetivo no cargo de Operador de Máquina, fica readaptado",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Simone Aparecida Fernandes",
+  "excerto": "Fica autorizada a Licença Sem Remuneração, pelo período de até dois anos, para tratar de assuntos particulares, da Sra. Simone Aparecida Fernandes, efetiva no cargo de PEB II Ingês, matrícula 7221.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Simone Peixoto",
+  "excerto": "Fica autorizada a Licença Sem Remuneração, pelo período de até dois anos, para tratar de  assuntos particulares,  da  Sra. Simone  Peixoto,  efetiva  no  cargo  de  Secretária  de  Escola, matrícula 2089.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Vanderlei Soares; Maria Tereza Gomes Carneiro",
+  "excerto": "Portaria nº 9275 de 03 de agosto de 2026. “Dispõe sobre exoneração de servidores dos respectivos Cargos em Comissão",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Vanderlei Soares; Maria Tereza Gomes Carneiro; Marcos Sandro da Silva; Stephanie de Barros Souza Rodrigues",
+  "excerto": "Artigo 1º – Fica nomeados para ocuparem os cargos abaixo relacionados: VANDERLEI SOARES SECRETÁRIO MUNICIPAL DE MEIO AMBIENTE E AGRICULTURA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Gabriel Eller Correa Salomão",
+  "excerto": "Fica autorizado a dirigir veículos municipais, o Sr.  GABRIEL ELLER CORREA SALOMÃO – matricula 25128",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-011",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Marcelo Luis Silvério; Luana Fernandes Prado; Andreia Camacho Barreto",
+  "excerto": "Ficam nomeados para compor a Comissão Permanente de Sindicância Administrativa os seguintes servidores: Marcelo Luis Silvério – Presidente",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-012",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Sidney Eunis Martins",
+  "excerto": "Artigo 1º – Exonerar, do respectivo cargo em comissão, abaixo relacionado: SIDNEY EUNIS MARTINS CHEFE DE LIMPEZA URBANA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": 22408.08,
+  "quem": "VR SOLUÇÕES EM CLIMATIZAÇÃO LTDA",
+  "excerto": "3º Termo Aditivo ao Contrato nº 05/2023 ... Contratada: VR SOLUÇÕES EM CLIMATIZAÇÃO LTDA CNPJ: 44.976.402/0001-00 Valor Global: R$ 22.408,08",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-014",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Leticia Bull Machado",
+  "excerto": "Nomear LETICIA BULL MACHADO, portadora do RG nº 52.***.***-0, CPF nº 430.***.***-97, para ocupar o cargo de provimento comissionado de Assessora Parlamentar",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "INFORMA a realização da próxima reunião ordinária do Conselho: Data: 10 de agosto de 2026 (segunda-feira)",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "TERMO DE VERIFICAÇÃO E RECEBIMENTO DEFINITIVO DE OBRA - TVO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-017",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL Nº 72/2026 - PREENCHIMENTO DE VAGAS PARA PROFESSOR COORDENADOR PEDAGÓGICO NAS ESCOLAS MUNICIPAIS DE MONTE MOR",
+  "proposto": false,
+  "conf": "media"
+ }
+]

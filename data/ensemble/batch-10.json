@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "3305406_2024-12-10::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 31438.16,
+  "quem": "CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAUDE LTDA",
+  "excerto": "Fornecedor : CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA\nSAUDE LTDA - 10.377.864/0001-80",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2024-12-10::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 3288.92,
+  "quem": "KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+  "excerto": "Fornecedor : KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA - 51.685.649/0001-24",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2024-12-10::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 5632.2,
+  "quem": "GHC MED DISTRIBUIDORA LTDA",
+  "excerto": "Fornecedor : GHC MED DISTRIBUIDORA LTDA - 49.539.365/0001-88",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2024-12-10::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 9959.38,
+  "quem": "MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA",
+  "excerto": "Fornecedor : MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA - 12.212.583/0001-\n01",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Pedro Paulo Rodrigues de Mello",
+  "excerto": "RESOLVE, declarar a vacância do cargo de MOTORISTA DE VEÍCULOS LEVES, ocupado pelo servidor Pedro Paulo Rodrigues de Mello, matrícula nº 20/0435-08, em virtude de aposentadoria, com eficácia a contar de 10/12/2024",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-002",
+  "tipo": "decreto_emergencia",
+  "valor": 1179098.82,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.038 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$1.179.098,82",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-003",
+  "tipo": "decreto_emergencia",
+  "valor": 46025,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.039 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$46.025,00 (Quarenta e seis mil e vinte e cinco reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-004",
+  "tipo": "decreto_emergencia",
+  "valor": 597402.28,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.040 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$597.402,28",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-005",
+  "tipo": "decreto_emergencia",
+  "valor": 41917.66,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.041 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$41.917,66",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-006",
+  "tipo": "decreto_emergencia",
+  "valor": 165000,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.042 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$165.000,00 (Cento e sessenta e cinco mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-007",
+  "tipo": "decreto_emergencia",
+  "valor": 103212.94,
+  "quem": null,
+  "excerto": "DECRETO Nº 5.043 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$103.212,94",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 23800,
+  "quem": "JOÃO PEDRO ERTHAL CARIELLO TORRES",
+  "excerto": "EXTRATO DE CONTRATO N.15/2024 ... JOÃO PEDRO ERTHAL CARIELLO TORRES CNPJ sob o nº 46.523.438/0001-55 ... serviços de equipamentos recreativos (brinquedos infláveis) com monitores",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-009",
+  "tipo": "expediente",
+  "valor": 13116159.29,
+  "quem": null,
+  "excerto": "CÁLCULO DE SUPERÁVIT FINANCEIRO BALANCETE CONTÁBIL DE VERIFICAÇÃO EM 31/12/2023 FONTE DE RECURSO : 1.500.0000 - Impostos e Transferência de Impostos",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2024-12-11::prop-010",
+  "tipo": "expediente",
+  "valor": 1008923.38,
+  "quem": null,
+  "excerto": "Relação de Restos a Pagar ... Total Geral: 253.361,35 253.361,35 0,00 1.008.923,38",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Wecirléa Levindo da Costa Monteiro",
+  "excerto": "Conceder 90 (noventa) dia(s) de licença prêmio por assiduidade, à servidora Wecirléa Levindo da Costa Monteiro, matrícula 10/3105-04 - DOC I - Professor Ensino Fundamental - 1º Segmento",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Bianca Soares de Jesus; Maria Victória Meneguitti Belo Moura; Tiago Andrade Vieira Maciel; Graziele Ramos Charles; Victorya Jesus Xavier de Almeida; Jorge Augusto Veiga Costa; Ely Felipe Souza Barboza; Aryella Silva Martins; Humberto de Mello Gonçalves; Marcelo Silva Soares",
+  "excerto": "NOMEAR de acordo com o inciso inciso I do artigo 17 e artigos 61 a 71, da Lei Municipal nº. 2.609/2015, os candidatos aprovados no Concurso Público objeto do Edital nº. 001/2024, para o cargo efetivo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Geisilaine Silvério de Souza",
+  "excerto": "Exonerar  a pedido a servidora Geisilaine Silvério de Souza, ocupante do cargo efetivo de Auxiliar Educacional, matrícula nº 10/4539-01",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "torna público o adiamento da Licitação – Pregão Eletrônico nº 15/2026,  cujo objeto é a Formação de Registro de Preços para futura e eventual contratação de serviços especializados para manutenção preventiva e corretiva dos equipamentos médico-hospitalares",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-005",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "realizará Pregão Eletrônico nº 25/2026, cujo objeto é Formação de registro de preços para futura e eventual aquisição de suprimentos de informática em atendimento às Secretarias Municipais",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DROGARIAS SERRANA2 DE MACUCO LTDA",
+  "excerto": "ATA N.01.9/2026 – DROGARIAS SERRANA2 DE MACUCO LTDA, inscrita no CNPJ sob o nº. 28.922.328/0001-84",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 311550,
+  "quem": "ELIZÂNGELA DE OLIVEIRA PONTE FAGUNDES SERVIÇOS MÉDICOS LTDA",
+  "excerto": "ATA N.01.10/2026 – ELIZÂNGELA DE OLIVEIRA PONTE FAGUNDES SERVIÇOS MÉDICOS LTDA, inscrita no CNPJ Nº 05.439.182/0001-15",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 46047.4,
+  "quem": "DIAG RIO PRODUTOS PARA LABORATÓRIO LTDA",
+  "excerto": "TERMO ADITIVO A ATA RP N. 01.32025 – DIAG RIO PRODUTOS PARA LABORATÓRIO LTDA, inscrita no CNPJ Nº 14.878.232/0001-51",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 11250,
+  "quem": "IMUNI HOUSE DEDETIZAÇÃO LTDA",
+  "excerto": "EXTRATO DE TERMO ADITIVO  Nº 03.75/2024 ... IMUNI HOUSE DEDETIZAÇÃO LTDA CNPJ nº 36.496.065/0001-17 ... VALOR R$ 11.250,00(onze mil, duzentos e cinquenta reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-010",
+  "tipo": "dispensa_licitacao",
+  "valor": 60000,
+  "quem": "Ulysses de Oliveira Miranda Carvalho",
+  "excerto": "ADJUDICA E HOMOLOGA a Inexigibilidade nº 2/2026, processo administrativo nº. 6791/2026, que tem por objeto a locação do imóvel não residencial localizado na Rua Drº. Antônio Aguiar, nº. 109",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 4600,
+  "quem": "68.020.360 RONALDI DOS SANTOS DE CARVALHO",
+  "excerto": "ADJUDICA E HOMOLOGA a Inexigibilidade nº 3/2026, Processo Administrativo nº. 7154/2026, que tem por objeto a Contratação de empresa especializada para fornecimento e instalação de 02 (duas) portas de vidro temperado (blindex)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-012",
+  "tipo": "dispensa_licitacao",
+  "valor": 5600,
+  "quem": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+  "excerto": "Inexigibilidade nº 22/2026, Processo Administrativo nº. 7014/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Boa Sorte",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-013",
+  "tipo": "dispensa_licitacao",
+  "valor": 10900,
+  "quem": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+  "excerto": "Inexigibilidade nº 23/2026, Processo Administrativo nº. 7015/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Santa Cruz",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-014",
+  "tipo": "dispensa_licitacao",
+  "valor": 7800,
+  "quem": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+  "excerto": "Inexigibilidade nº 24/2026, Processo Administrativo nº. 7016/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada do Brogonha",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-015",
+  "tipo": "dispensa_licitacao",
+  "valor": 5900,
+  "quem": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+  "excerto": "Inexigibilidade nº 25/2026, Processo Administrativo nº. 7018/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada do Souza, Pião",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-03::prop-016",
+  "tipo": "dispensa_licitacao",
+  "valor": 2800,
+  "quem": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+  "excerto": "Inexigibilidade nº 26/2026, Processo Administrativo nº. 7019/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Minerva",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FAMA LOCACAO DE VEICULOS E PRESTACAO DE SERVICOS LTDA",
+  "excerto": "Nos termos do Edital de Licitação, modalidade Pregão Presencial nº 17/2026, Processo nº 5457/2026, que tem como objeto a Formação de Registro de Preços  para futura e eventual locação de sanitários químicos",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "torna público o adiamento do  Pregão Eletrônico nº 25/2026, cujo objeto é Formação de registro de preços para futura e eventual aquisição de suprimentos de informática em atendimento às Secretarias Municipais",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROSANE ABREU SOFFE / PRISCILA LOUZADA RAPOZO MIRANDA CARVALHO",
+  "excerto": "Art. 1º Fica autorizada, reconhecida e regulamentada a oferta da Educação Integral em Tempo Integral na Escola Municipal Dr.ª Maria de Lourdes Salomão",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROSANE PAIXÃO ABREU SOFFE",
+  "excerto": "Art. 1º Fica regulamentada a carga horária semanal dos profissionais do magistério da rede municipal de ensino de Sapucaia, observadas as disposições deste Decreto.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Conceder férias regulamentares no mês de JULHO/2026, aos servidores públicos municipais abaixo relacionados",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3305406_2026-08-05::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "José Luis da Costa",
+  "excerto": "Art. 1º - Remanejar o servidor José Luis da Costa, Agente Comunitário de Saúde, matrícula nº 10/3336-01, atualmente lotado no Gabinete do Prefeito, para o desempenho das funções do seu cargo junto à Secretaria Municipal de Defesa Civil",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 18788.25,
+  "quem": "COTITECH COMERCIAL EIRELI; MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA; CAROLINE DISQUE DA SILVA 43529436810",
+  "excerto": "ADJUDICAÇÃO PROCESSO 75/2021 PREGÃO PRESENCIAL 07/2021 ... fiz a adjudicação do objeto do presente PREGÃO ... Valor total da Licitação: R$ 18.788,25.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 3843,
+  "quem": "COTITECH COMERCIAL EIRELI",
+  "excerto": "1- COTITECH COMERCIAL EIRELI, CNPJ: 32.303.908/0001-60 com o valor de R$ 3.843,00 – Item 01",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 10265.25,
+  "quem": "MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA",
+  "excerto": "2- MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA CNPJ: 33.149.163/0001-90, com o valor de R$ 10.265,25 – Item 03- 04- 05- 06.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 4680,
+  "quem": "CAROLINE DISQUE DA SILVA 43529436810",
+  "excerto": "3- CAROLINE DISQUE DA SILVA 43529436810 CNPJ: 40.260.072/0001-92, com o valor de R$ 4.680,00 – Item 02.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 18788.25,
+  "quem": "COTITECH COMERCIAL EIRELI; MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA; CAROLINE DISQUE DA SILVA 43529436810",
+  "excerto": "TERMO DE HOMOLOGAÇÃO DE LICITAÇÃO ... HOMOLOGO o processo licitatório Pregão 07/2021 ao proponente ... Valor total da Licitação: R$ 18.788,25.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 3100,
+  "quem": "Cirúrgica Olímpio Eireli EPP",
+  "excerto": "ADITAMENTO N° 01/2021 CONTRATADO: Cirúrgica Olímpio Eireli EPP ... ASSUNTO DO ADITAMENTO: Reequilíbrio econômico já que a seringa teve grande aumento nos últimos meses ... VALOR DO ADITAMENTO: R$ 3.100,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO EDITAL N° 25/2021 TOMADA DE PREÇO Nº 07/2021 PROC. LICITATÓRIO Nº 97/2021 OBJETO: “CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE COBERTURA NO ESTACIONAMENTO DA PREFEITURA MUNICIPAL E DEPOSITO DE MATERIAIS”",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "GONÇALVEZ & DONATO – ENGENHARIA DE SEGURANÇA CONTRA INCÊNDIO LTDA",
+  "excerto": "RESULTADO FASE HABILITAÇÃO - TOMADA DE PREÇOS Nº 05/2021 ... LICITANTE HABILITADO: GONÇALVEZ & DONATO – ENGENHARIA DE SEGURANÇA CONTRA INCÊNDIO LTDA LICITANTES INABILITADOS: DIAS BUENO ENGENHARIA E SERVIÇOS LTDA.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 05/2021 PROC. LICITATÓRIO Nº 95/2021 OBJETO: Contratação de empresa para Aquisição de um Trator 0 km.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE REPUBLICAÇÃO DE CHAMADA PÚBLICA PROCESSO Nº: 86/2021 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº: 02/2021 MODALIDADE: INEXIGIBILIDADE ... Credenciamento de leiloeiro oficial, para promover leilão de bens inservíveis",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 192000,
+  "quem": "João Aparecido Bueno",
+  "excerto": "foi HOMOLOGADA a DISPENSA DE LICITAÇÃO Nº 57/2021, em favor do proprietário Senhor João Aparecido Bueno, portador do RG nº 12.805.639-3 e CPF n° 835246498/15, para a “Locação de imóvel para abrigar um Barracão de Geração de Renda",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-12::prop-012",
+  "tipo": "dispensa_licitacao",
+  "valor": 192000,
+  "quem": "JOÃO APARECIDO BUENO",
+  "excerto": "EXTRATO DE CONTRATO CONTRATO ADMINISTRATIVO Nº 46/2021 ... CONTRATADA: JOÃO APARECIDO BUENO ... VALOR TOTAL: R$192.000,00 (Cento e Noventa e Dois mil reais). MOD/LICITAÇÃO: Dispensa nº 57/2021",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO DE CHAMADA PÚBLICA \nPROCESSO Nº: 86/2021 \nCHAMADA PÚBLICA PARA CREDENCIAMENTO Nº: 02/2021 \nMODALIDADE: INEXIGIBILIDADE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-002",
+  "tipo": "dispensa_licitacao",
+  "valor": 14850,
+  "quem": "INDUSTRIA E COMERCIO DE CARDANS E PEÇAS CABEÇÃO LTDA",
+  "excerto": "CONTRATADA: INDUSTRIA E COMERCIO DE CARDANS E PEÇAS CABEÇÃO LTDA\nOBJETO: “CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM MANUTENÇÃO CORRETIVA DO CAMINHÃO FORD CARGO DBS 5507, PATRIMÔNIO 4155”. \nVALOR TOTAL: R$14.850,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 4680,
+  "quem": "CAROLINE DISQUE DA SILVA",
+  "excerto": "CONTRATADA: CAROLINE DISQUE DA SILVA 43529436810 \nCONTRATO: N° 47-2021 \nVALOR: R$ 4.680,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 10265.25,
+  "quem": "MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA",
+  "excerto": "CONTRATADA: MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA \nCONTRATO: N° 48-2021 \nVALOR: R$ 10.265,25",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 3843,
+  "quem": "COTITECH COMERCIAL EIRELI",
+  "excerto": "CONTRATADA: COTITECH COMERCIAL EIRELI \nCONTRATO: N° 49-2021 \nVALOR: R$ 3.843,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 18788.25,
+  "quem": null,
+  "excerto": "OBJETO: AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA RELACIONADOS A VÍDEO AULA E VÍDEO CONFERENCIA PARA A PREFEITURA MUNICIPAL DE CORONEL MACEDO ... VALOR TOTAL: R$ 18.788,25",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "INSTAR TEC EM INFORMATICA - COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA-ME",
+  "excerto": "3° Termo Aditivo – renovação do Contrato. \nCONTRATADO: INSTAR TEC EM INFORMATICA- COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA- ME",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JC FOODS X AGRONEGÓCIO EIRELI",
+  "excerto": "A Empresa JC FOODS X AGRONEGÓCIO EIRELI, fez a solicitação de realinhamento de preço da presente cesta básica por ela fornecida, o pedido foi indeferido",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 22000,
+  "quem": "Anbioton Importadora LTDA; Eremix Indústria de Alimentos Especiais LTDA",
+  "excerto": "fiz a adjudicação do objeto do presente PREGÃO, das seguintes empresas com os seguintes valores: \n1. Anbioton Importadora LTDA, com o valor de R$16.050,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 16050,
+  "quem": "Anbioton Importadora LTDA",
+  "excerto": "1. Anbioton Importadora LTDA, registrada no CNPJ nº 11.260.846/0001-87, situada à Rua Doze de Maio, nº 547 - Vila Galvão, na cidade de Guarulhos/SP, com o valor de R$16.050,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 5950,
+  "quem": "Eremix Indústria de Alimentos Especiais LTDA",
+  "excerto": "2. Eremix Indústria de Alimentos Especiais LTDA, registrada no CNPJ nº 26.325.797/0001-90, situada à Rua Archiles Denti, nº 86 – Bairro José Bonifácio, na cidade de Erechim/RS, com o valor de R$5.950,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GIANE DE CÁSSIA BRANDÃO",
+  "excerto": "Fica concedida a funcionária GIANE DE CÁSSIA BRANDÃO RG: 43.256.093- 2, (15) quinze dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "CLODOALDO FRANCO DOS SANTOS",
+  "excerto": "Fica concedido ao funcionário CLODOALDO FRANCO DOS SANTOS, RG: 40.985.510-8, (30) trinta dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "RODRIGO VITOR NUNES",
+  "excerto": "Fica concedido ao funcionário RODRIGO VITOR NUNES, RG: 45.564.728-8, (30) trinta dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JOSUEL DE JESUS LAUREANO DA SILVA",
+  "excerto": "Fica concedido ao funcionário JOSUEL DE JESUS LAUREANO DA SILVA, RG: 27.641.810-4, (30) trinta dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DJALMA BARBOSA DE ALMEIDA LEME JUNIOR",
+  "excerto": "Fica concedido ao funcionário DJALMA BARBOSA DE ALMEIDA LEME JUNIOR, RG: 19.767.810-5, admitido no cargo de PROFESSOR DE EDUCAÇÃO FÍSICA a 2º Licença Prêmio em DESCANSO, 90 (noventa) dias",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-017",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "RAFAEL AUGUSTO GARCIA DA VEIGA",
+  "excerto": "Fica concedido ao funcionário RAFAEL AUGUSTO GARCIA DA VEIGA, RG: 30.547.871-0, (30) trinta dias de férias regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "AMAURI ANTONIO PEREIRA",
+  "excerto": "Fica concedido ao funcionário AMAURI ANTONIO PEREIRA, RG: 29.651.142- 0, admitido no cargo de BRAÇAL a 1º Licença Prêmio em DESCANSO, 30 (trinta) dias",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2021-05-14::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "AMAURI ANTONIO PEREIRA",
+  "excerto": "Designar o funcionário AMAURI ANTONIO PEREIRA, RG: 29.651.142-0, lotado no Cargo de BRAÇAL para prestar serviço, no meio ambiente e recursos hídricos á partir do dia 13/05/2021",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 8650,
+  "quem": "MR4 CAPACITAÇÃO E CONSULTORIA LTDA",
+  "excerto": "adjudico o objeto; “Contratação de empresa para ministrar o curso “Oficina Execução Orçamentária e Financeira – Oficina EOF (teoria e prática) e Oficina CASP® (Teoria e Prática) no formato presencial, da inexigibilidade 15/2026, em favor da empresa: MR4 CAPACITAÇÃO E CONSULTORIA ",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "NAGINA FERNANDA DE CAMPOS",
+  "excerto": "ARTIGO 1º - Nomear NAGINA FERNANDA DE CAMPOS, RG: 34.503.552-5 e CPF: 293.249.788-02, para o cargo de PROFESSOR-III, do quadro de pessoal desta Prefeitura Municipal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "EMANUELY DE ASSIS SILVA",
+  "excerto": "ARTIGO 1º - Nomear EMANUELY DE ASSIS SILVA, RG: 62.449.599-1 e CPF: 515.102.898-79, para o cargo de AGENTE DE GESTÃO, do quadro de pessoal desta Prefeitura Municipal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "A. A. D. P.",
+  "excerto": "absolver a servidora A. A. D. P., matrícula funcional nº ****06, ocupante do cargo de agente de serviços municipal, ante a ausência de elementos probatórios suficientes à responsabilização funcional",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MARINA LUDMILLA GOMES TOME",
+  "excerto": "ARTIGO 1º - Nomear MARINA LUDMILLA GOMES TOME, RG: 41.030.349-5 e CPF: 383.424.408-26 para o cargo de PROFESSOR-III, do quadro de pessoal desta Prefeitura Municipal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MELISSA DE JESUS LIMA",
+  "excerto": "ARTIGO 1º - Fica exonerada, a pedido, a partir de 04/08/2026, MELISSA DE JESUS LIMA, RG: 55.426.725-1, CPF: 440.804.388-50, do cargo de AGENTE DE GESTÃO",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JULIA APARECIDA GARCIA",
+  "excerto": "Artigo 1º - DESIGNAR como gestora JULIA APARECIDA GARCIA - Coordenadora de Meio Ambiente e Recursos Hídricos e a fiscal LETÍCIA DE JESUS LIMA – Agente Sanitário, referente a indicação de servidor para funcionar como gestor e fiscal do contrato no âmbito do Processo nº 05/2026. Di",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "KLEBER VIEIRA DA SILVA",
+  "excerto": "ARTIGO 1º - Designar o funcionário KLEBER VIEIRA DA SILVA, RG: 32.053.449-2, para prestar serviços como MOTORISTA MUNICIPAL no DEPARTAMENTO DE OBRAS E SERVIÇOS",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "PEDRO LUIS ANTUNES DA SILVA COELHO",
+  "excerto": "ARTIGO 1º - Designar o funcionário PEDRO LUIS ANTUNES DA SILVA COELHO, RG: 46.835.307-0, para prestar serviços como MOTORISTA MUNICIPAL no DEPARTAMENTO DO MEIO AMBIENTE, RECURSOS HIDRICOS",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MELISSA DE JESUS LIMA",
+  "excerto": "ARTIGO 1º - Nomear MELISSA DE JESUS LIMA, RG: 55.426.725-1 e CPF: 440.804.388-50 para o cargo de AGENTE CONTROLE INTERNO, do quadro de pessoal desta Prefeitura Municipal",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "José Filgueiras Junior; Clebson Marcelo Trombini; Naiara Thaiane de Oliveira",
+  "excerto": "Art. 1º Instituir, no âmbito da Administração Pública Municipal, a Comissão de Avaliação da Prova de Conceito, para análise e avaliação dos produtos apresentados por ocasião do processo de Contratação de empresa para a locação de equipamentos com tecnologia de reconhecimento faci",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JURANDIR JOSÉ PIRES",
+  "excerto": "Fica concedida ao funcionário JURANDIR JOSÉ PIRES, RG: 25.987.880-7, admitido no cargo de AGENTE DE SERVIÇOS MUNICIPAL, a 2ª Licença Prêmio em DESCANSO, 30 (trinta) dias",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3512605_2026-08-05::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MAURO DE BARROS ANDRADE",
+  "excerto": "Fica concedida ao funcionário MAURO DE BARROS ANDRADE, RG: 12.803.842, admitido no cargo de MOTORISTA MUNICIPAL, a 2ª Licença Prêmio em DESCANSO, 30 (trinta) dias",
+  "proposto": false,
+  "conf": "media"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "2920908_2012-06-26::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 689273.37,
+  "quem": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+  "excerto": "EXTRATO DO CONTRATO N° 135/2012, REFERENTE PROCESSO ADMINISTRATIVO N° 214/2012, TOMADA DE PREÇO N° 002/2012",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2012-06-26::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Índice do diário\n\nLicitações\nLicitação - ADJ. T.P N°002/2012\nLicitação - HOM. T.P N°002/2012",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2024-03-06::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 162000,
+  "quem": "F.A.M COM. ATACADISTA DE ALIMENTOS LTDA.",
+  "excerto": "ADJUDICA os itens constantes do Processo de Licitação nº 001/2024, modalidade Pregão Eletrônico nº 001/2024, cujo objeto é a aquisição de 9.000 kg (nove mil quilogramas de peixe congelado, tipo corvina",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2024-03-06::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "VIAÇÃO ÁGUIA BRANCA S A",
+  "excerto": "2º TERMO DE APOSTILAMENTO AO CONTRATO ADMINISTRATIVO Nº. 052/2022 FMAS",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2024-03-06::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 162000,
+  "quem": null,
+  "excerto": "AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO Nº001/2024\n\nPREGÃO ELETRÔNICO N° 001/2024",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2024-03-06::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "CLÁUDIO ROBERTO SANTOS MOREIRA",
+  "excerto": "O Pregoeiro do Município de Mascote/BA, designado pelo Decreto Municipal nº 064/2021 de 26 de fevereiro de 2021",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 6861,
+  "quem": "NAIARA SANTOS ALMEIDA",
+  "excerto": "2º ADITIVO DE PRORROGAÇÃO DE VALOR 25 % E PRAZO AO CONTRATO 040/2025 FME",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 6861,
+  "quem": "NAIARA SANTOS ALMEIDA",
+  "excerto": "Valor do contrato é de R$ 6.861,00 (Seis mil oitocentos e sessenta e um reais)",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-003",
+  "tipo": "dispensa_licitacao",
+  "valor": 48000,
+  "quem": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+  "excerto": "DESPACHO DE HOMOLOGAÇÃO\nINEXIGIBILIDADE DE LICITAÇÃO Nº 018/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-004",
+  "tipo": "dispensa_licitacao",
+  "valor": 48000,
+  "quem": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+  "excerto": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 040/2026\nINEXIGIBILIDADE DE LICITAÇÃO N. 018/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-005",
+  "tipo": "dispensa_licitacao",
+  "valor": 48000,
+  "quem": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+  "excerto": "torna público o resultado do Processo n. 040/2026, \nInexigibilidade de Licitação n. 018/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-006",
+  "tipo": "dispensa_licitacao",
+  "valor": 48000,
+  "quem": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+  "excerto": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº040/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 018/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-007",
+  "tipo": "subsidio",
+  "valor": 3000,
+  "quem": "ARNOLDO FEITOSA GUIMARÃES",
+  "excerto": "LOCAÇÃO DE IMÓVEL, PARA ALUGUEL SOCIAL COM APOIO A FAMILIA EM SITUAÇÃO DE VULNERABILIDADE E RISCO SOCIAL JUNTO AO MUNICIPIO DE MASCOTE/BA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-008",
+  "tipo": "subsidio",
+  "valor": 3000,
+  "quem": "SIDALVA RODRIGUES BOMFIM",
+  "excerto": "CONTRATADO: SIDALVA RODRIGUES BOMFIM – CPF: 354.928.645-72 \nCONTRATO Nº  008/2026 - FMAS",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-009",
+  "tipo": "subsidio",
+  "valor": 3000,
+  "quem": "ARNOLDO FEITOSA GUIMARAES",
+  "excerto": "Contratado: ARNOLDO FEITOSA GUIMARAES, inscrito no CPF sob o nº \n043.416.435-68 \nBeneficiária: Luciana Oliveira de Jesus",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-010",
+  "tipo": "subsidio",
+  "valor": 3000,
+  "quem": "ARNOLDO FEITOSA GUIMARÃES",
+  "excerto": "DESPACHO/AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº050/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 026/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Mauro Leal Almeida",
+  "excerto": "fiscalização sobre a execução do presente contrato através do servidores Mauro\nLeal Almeida, portaria nº 010/2026 cadastrado no CPF sob o nº 095.472.015-65",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2920908_2026-08-03::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Alvacy Oliveira dos Santos",
+  "excerto": "Alvacy Oliveira dos Santos,\nportaria nº 010/2026 cadastrado no CPF sob o nº. 273.768.505-20",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 9810.15,
+  "quem": "VITOR DIOGO WENDLING",
+  "excerto": "CONTRATADO: VITOR  DIOGO  WENDLING,  PESSOA  JURÍDICA  DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº 23.588.621/0001-33 CONTRATO : 014/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 40311.77,
+  "quem": "OKEY MED DIST. MED. HOSP. ODONT. LTDA",
+  "excerto": "CONTRATADO: OKEY MED DIST. MED.  HOSP. ODONT. LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº 11.311.773/0001-05",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 25231.42,
+  "quem": "DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA",
+  "excerto": "CONTRATADO: DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA,  PESSOA  JURÍDICA  DE  DIREITO  PRIVADO, INSCRITA NO CNPJ Nº 40.876.269/0001-50",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 9440,
+  "quem": "MEDEIROS COSTA LTDA",
+  "excerto": "CONTRATADO: MEDEIROS COSTA LTDA, PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 52.112.686/0001-06",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 14000,
+  "quem": "BHDENTAL COMERCIAL EIRELI",
+  "excerto": "CONTRATADO: BHDENTAL COMERCIAL EIRELI,  PESSOA JURÍDICA DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.312.896/0001-26",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 16900,
+  "quem": "EVORA COMERCIO E SERVICOS DE EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA",
+  "excerto": "CONTRATADO: EVORA COMERCIO  E  SERVICOS  DE  EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA, PESSOA JURÍDICA DE  DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.736.277/0001-69",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 2800,
+  "quem": "ZOE MED COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA",
+  "excerto": "CONTRATADO: ZOE  MED  COMERCIO  DE  PRODUTOS  MEDICOS HOSPITALARES LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 53.188.966/0001-60",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-008",
+  "tipo": "dispensa_licitacao",
+  "valor": 614964.43,
+  "quem": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "excerto": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO Nº051/2026 INEXEGIBILIDADE DE LICITAÇÃO N° 027/2026 ... AUTORIZA a contratação",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-009",
+  "tipo": "dispensa_licitacao",
+  "valor": 614964.43,
+  "quem": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "excerto": "DESPACHO RESULTADO DO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... Empresa Contratada: PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-010",
+  "tipo": "dispensa_licitacao",
+  "valor": 614964.43,
+  "quem": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "excerto": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... CONTRATO:  043/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 614964.43,
+  "quem": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "excerto": "DESPACHO DE HOMOLOGAÇÃO INEXIGIBILIDADE DE LICITAÇÃO Nº 027/2026 ... homologo o procedimento constante no Processo Administrativo nº. 051/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2920908_2026-08-14::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "ÍNDICE EXTRATO EXTRATO DO CONTRATO Nº 014/2026 - AQUISIÇÃO DE AR-CONDICIONADO PARA UNIDADES BÁSICAS DE SAÚDE",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "RENATA NOGUEIRA GUIMARÃES MARINHO",
+  "excerto": "CONCEDER – à servidora RENATA NOGUEIRA GUIMARÃES MARINHO, ocupante do cargo de provimento efetivo de “Técnico Legislativo”, nomeada através do “Ato Administrativo nº 023/2004, de 31 de maio de 2004” – “ADICIONAL POR TEMPO DE SERVIÇO A TÍTULO DE QUINQUÊNIO”",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-002",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "MÔNICA ANTUNES MOREIRA",
+  "excerto": "CONCEDER “FÉRIAS REGULAMENTARES” à servidora MÔNICA ANTUNES MOREIRA, ocupante do cargo de provimento efetivo de “Agente Prático”",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-003",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "ANDRÉ FELIPE PENIDO",
+  "excerto": "ANDRÉ FELIPE PENIDO, ocupante do cargo de provimento efetivo de “Zelador Porteiro”, nomeado através do“Ato Administrativo nº 015/2004, de 23 de março de 2004”",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "MARCO ANTÔNIO GONÇALVES DE PAULA",
+  "excerto": "MARCO ANTÔNIO GONÇALVES DE PAULA, ocupante do cargo de provimento efetivo de “Técnico Contábil”, nomeado através do “Ato Administrativo  nº  009/1996",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-005",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GEISIMARA SILVA SANTOS CASSEMIRO",
+  "excerto": "GEISIMARA SILVA SANTOS CASSEMIRO, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeada através do“Ato Administrativo nº 016/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-006",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GEISIANE TELES PARREIRAS",
+  "excerto": "GEISIANE TELES PARREIRAS, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeada através do“Ato Administrativo nº 015/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-007",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "IGOR RAMOS SILVA",
+  "excerto": "IGOR RAMOS SILVA, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-008",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "MÁRIO HENRIQUE NOGUEIRA DE OLIVEIRA E MOREIRA",
+  "excerto": "MÁRIO HENRIQUE NOGUEIRA DE OLIVEIRA E MOREIRA, ocupante do cargo de provimento em comissão de “Assessor Parlamentar”, nomeado através do “Ato Administrativo  nº  002/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-009",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "BÁRBARA POLINE MENDES OLIVEIRA",
+  "excerto": "CONCEDER “RECESSO REMUNERADO” às estagiárias:\n\nA) BÁRBARA POLINE MENDES OLIVEIRA que firmou o “Termo de Compromisso de Estágio”",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-010",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "CAROLINE ASSAD SILVA MITRE",
+  "excerto": "CAROLINE ASSAD SILVA MITRE, que firmou o “Termo de Compromisso de Estágio”, com esta Casa Legislativa, com vigência a partir de 16/01/2013 a 31/03/14",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "DAIANE TEIXEIRA CAMARGOS",
+  "excerto": "DAIANE TEIXEIRA CAMARGOS,  que firmou o “Termo de Compromisso de Estágio”, com esta Casa Legislativa, com vigência a partir de 16/01/2013 a 31/12/2014",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JOSÉ WAGNER DE SOUZA",
+  "excerto": "JOSÉ WAGNER DE SOUZA, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeado através do “Ato Administrativo nº 014/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "MARCOS VINÍCIUS FERREIRA LEAL",
+  "excerto": "MARCOS VINÍCIUS FERREIRA LEAL, ocupante do cargo de provimento em comissão de “Assessor de Gabinete de Vereador”, nomeado através do “Ato Administrativo nº 018/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-014",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "GISELE DE OLIVEIRA PEIXOTO",
+  "excerto": "DESTITUIR a partir de 31 de dezembro de 2013, a servidora  GISELE DE OLIVEIRA PEIXOTO da função de confiança de “controlador”",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-015",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "RAMON DE ALMEIDA PEREIRA",
+  "excerto": "DESIGNAR e CONCEDER – a partir da janeiro de 2014 – ao  servidor RAMON DE ALMEIDA PEREIRA, ocupante do cargo de provimento efetivo de “Técnico Legislativo” ... o exercício da “função de confiança de controlador”, com a respectiva “GRATIFICAÇÃO” de 50% (cinquenta por cento)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EMENDA À LEI ORGÂNICA Nº 03/2013\n\nEstabelece o voto aberto na Câmara de Vereadores de Itaúna, alterando os artigos 58 e 71 da Lei Orgânica Municipal",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": 12500,
+  "quem": "Predial e Manutenção Ltda",
+  "excerto": "Primeiro Termo de Aditamento Contratual – acréscimo de valor contratual – ao Contrato de Prestação de Serviço nº 14/2012 celebrado entre a Câmara Municipal de Itaúna e a empresa Predial e Manutenção Ltda.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": 1236.25,
+  "quem": "META X INDÚSTRIA E COMÉRCIO LTDA",
+  "excerto": "acréscimo de 25% (vinte e cinco por cento) ao valor do Contrato de Prestação de Serviços nº 22/2013,  firmado entre as partes em 12 de setembro",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": 31549.8,
+  "quem": "Trindade Suporte e Consultoria Ltda",
+  "excerto": "Sexto Termo Aditivo de Prorrogação  ao Contrato de Prestação de Serviços nº 12/2010 celebrado entre a Câmara Municipal de Itaúna e a empresa Trindade Suporte e Consultoria Ltda.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-020",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Édio Gonçalves Pinto; Hudson Bernardes; Leonardo Santos Rosenburg",
+  "excerto": "Art. 1º Designar os vereadores abaixo relacionados para comporem a Comissão Especial que emitirá parecer sobre a Proposta de Emenda à Lei Orgânica nº 05/2013",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": 65434.86,
+  "quem": "ITAÚNA ARTE VÍDEO COMUNICAÇÃO PRODUÇÕES ARTÍSTICAS E JORNALÍSTICAS LTDA",
+  "excerto": "prorrogação do Contrato de Prestação de Serviço Nº 16/2013,  passando este a vigorar até a data de 31 de Dezembro de 2014. VALOR GLOBAL DA PRORROGAÇÃO: Dá-se à presente prorrogação de contrato o valor global estimado de R$ 65.434,86",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": 44496,
+  "quem": "PRESERVAR PRESTAÇÃO DE SERVIÇOS LTDA",
+  "excerto": "prorrogação do Contrato de Prestação de Serviço nº 20/2013,  passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$44.496,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": 7380,
+  "quem": "MAX COPY LTDA",
+  "excerto": "prorrogação do contrato em epígrafe nos termos do artigo 57, inciso IV da Lei 8.666/93 ... o valor global estimado de R$7.380,00(sete mil trezentos e oitenta reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": 50000,
+  "quem": "VANDERLEI ALVES VITOR / SMF Predial e Manutenção LTDA",
+  "excerto": "prorrogação do Contrato de Prestação de Serviço nº 14/2012,  passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$50.000,00 (cinquenta mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": 6700,
+  "quem": "JATTEL TELECOMUNICAÇÕES LTDA",
+  "excerto": "prorrogação do Contrato de Prestação de Serviço nº 10/2009,  passando este a vigorar até a data de 05 de abril de 2014 ... o valor global estimado de R$6.700,00 (seis mil e setecentos reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-026",
+  "tipo": "outros_relevantes",
+  "valor": 10950,
+  "quem": "IBTECH ASSESSORIA E TECNOLOGIA DA INFORMAÇÃO LTDA-EPP",
+  "excerto": "prorrogação do Contrato de Prestação de Serviços nº19/2009, passando este a vigorar até a data de 31 de maio de 2014 ... o valor global estimado de R$10.950,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-027",
+  "tipo": "outros_relevantes",
+  "valor": 13392,
+  "quem": "MAX COPY LTDA",
+  "excerto": "prorrogação do Contrato  de Prestação de Serviços de Locação de nº 04/2011, passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$13.392,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-028",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "RESOLUÇÃO Nº 28/2013\n\nDisciplina a concessão, de forma condicional, do benefício da Gratificação Natalina aos vereadores da Câmara Municipal de Itaúna – MG",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-029",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "RESOLUÇÃO Nº 27/2013 (Autor: Vereador Márcio Gonçalves Pinto) Altera o artigo 193 e revoga o artigo 197 do Regimento Interno da Câmara para abolir o voto secreto",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-030",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "A Sec. Munic. de Educação e Cultura torna público que fará realizar licitação na modalidade Concorrência nº 15/13. Objeto: Contratação de empresa especializada em aluguel de veículos a serem utilizados no transporte escolar",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-031",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "DETERMINAR ao Departamento de Material e Patrimônio do Município que providencie a elaboração e publicação do competente Termo de Rescisão Unilateral com fulcro no art. 79 I da Lei 8.666/93",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-032",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CONSTRUTORA E TERRAPLENAGEM VFN LTDA",
+  "excerto": "PRIMEIRO TERMO ADITIVO AO CONTRATO  Nº 49/2013.\nCONTRATANTE: MUNICÍPIO DE ITAÚNA.\nCONTRATADA:  CONSTRUTORA E TERRAPLENAGEM VFN LTDA.\nOBJETO:  O objeto deste Termo Aditivo é prorrogar o Contrato por mais 90 (noventa) dias",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-033",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Fazenda Comunicação e Marketing Ltda",
+  "excerto": "Resultado da fase de habilitação Concorrência nº08-13. Objeto:  contratação de agência de publicidade. 1ª – Fazenda Comunicação e Marketing Ltda com 95 (noventa e cinco) pontos",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-034",
+  "tipo": "outros_relevantes",
+  "valor": 95,
+  "quem": "Total Tratores do Brasil Comércio e Manutenção Ltda",
+  "excerto": "resultado do pregão Presencial nº 080-13, cujo objeto é Fornecimento de peças e acessórios novos originais, baterias, óleos, aditivos e fluidos e manutenção preventiva e corretiva",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-035",
+  "tipo": "outros_relevantes",
+  "valor": 29300,
+  "quem": "Comercial Vener Ltda",
+  "excerto": "resultado do pregão Presencial nº 088-13, cujo objeto é aquisição de SACO PARA LIXO ... Comercial Vener Ltda, por seu lance no valor de R$ 29.300,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-036",
+  "tipo": "outros_relevantes",
+  "valor": 2909.58,
+  "quem": "Construmarla Cajuru Ltda",
+  "excerto": "resultado do pregão Presencial nº 097-13, cujo objeto é aquisição de materiais diversos (ripa, pregos, cantoneira e emenda pvc) a serem utilizados na manutenção da Secretaria Municipal de Assistência Social",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-037",
+  "tipo": "dispensa_licitacao",
+  "valor": 24000,
+  "quem": "Solar Administradora de Bens Imóveis Ltda",
+  "excerto": "Reconheço e ratifico a Dispensa de Licitação, com fulcro no artigo 24, inc. X, da Lei 8.666/93 ... junto à empresa Solar administradora de Bens Imóveis Ltda, para locação de imóvel situado na rua Getúlio Vargas, nº 861",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-038",
+  "tipo": "dispensa_licitacao",
+  "valor": 12000,
+  "quem": "Nilza Pedrosa de Resende",
+  "excerto": "junto à Senhora Nilza Pedrosa de Resende, para locação de imóvel situado na rua Jacinto Ferreira, nº 161, Vila Tavares, Itaúna,  para para atender às necessidades da Secretaria Municipal de Saúde",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-039",
+  "tipo": "outros_relevantes",
+  "valor": 63794.44,
+  "quem": "CGMP – Centro de Gestão de Meios de Pagamento S/A (Via Fácil)",
+  "excerto": "Inexigibilidade de licitação, com fulcro no artigo 25, caput, da Lei 8.666/93 ... junto à empresa CGMP – Centro de Gestão de Meios de Pagamento S/A (Via Fácil), para prestação de serviços de pagamento eletrônico veicular",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-040",
+  "tipo": "outros_relevantes",
+  "valor": 14000,
+  "quem": "Associação de Cultura Vereda Tropical – ACVETRO",
+  "excerto": "Inexigibilidade de Licitação, com fulcro no artigo 25, inc. III, da Lei 8.666/93 ... junto à Associação de Cultura Vereda Tropical – ACVETRO para apresentação da Orquestra Vereda Tropical",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-041",
+  "tipo": "outros_relevantes",
+  "valor": 4000,
+  "quem": "Duarte Produções Artísticas Ltda",
+  "excerto": "junto à Produtora Teatral “Duarte Produções Artísticas Ltda”, para realizar a apresentação da peça infantil “ A Bela Adormecida”",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-042",
+  "tipo": "subsidio",
+  "valor": 14000,
+  "quem": "Associação Beneficente Lar Fraterno de Itaúna",
+  "excerto": "Extrato do Convênio nº 87/2013 ... Convenente: Associação Beneficente Lar Fraterno de Itaúna Objeto: Cooperação financeira para construção de cobertura e colocação de grama sintética",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-043",
+  "tipo": "subsidio",
+  "valor": 14100,
+  "quem": "Associação de Recuperação de Dependência Química Força e Luz",
+  "excerto": "Convenente: Associação de Recuperação de Dependência Química Força e Luz Objeto: Cooperação financeira para contratação de psicólogo e para aquisição de materiais de consumo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-044",
+  "tipo": "subsidio",
+  "valor": 24100,
+  "quem": "Obras Sociais da Paróquia Nossa Senhora da Piedade-Retiro Santa Helena",
+  "excerto": "Convenente: Obras Sociais da Paróquia Nossa Senhora da Piedade-Retiro Santa Helena Objeto: Cooperação financeira para construção de quiosque para atividades de esporte e lazer",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-045",
+  "tipo": "outros_relevantes",
+  "valor": 226000,
+  "quem": null,
+  "excerto": "DECRETO 5.933 DE 10 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 226.000,00 (Duzentos e vinte e seis mil reais) às dotações das unidades orçamentárias que menciona.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-046",
+  "tipo": "outros_relevantes",
+  "valor": 22500,
+  "quem": null,
+  "excerto": "DECRETO 5.934 DE 10 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 22.500,00 (Vinte e dois mil e quinhentos reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-047",
+  "tipo": "outros_relevantes",
+  "valor": 1622500,
+  "quem": null,
+  "excerto": "DECRETO 5.937 DE 13 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 1.622.500,00 (Hum milhão seiscentos e vinte e dois mil e quinhentos reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-048",
+  "tipo": "outros_relevantes",
+  "valor": 350000,
+  "quem": null,
+  "excerto": "DECRETO 5.939 DE 18 DE DEZEMBRO DE 2013\n\nAbre crédito especial no valor de R$ 350.000,00 (Trezentos e cinquenta mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-049",
+  "tipo": "outros_relevantes",
+  "valor": 678,
+  "quem": "MARIA DE FÁTIMA DE RESENDE",
+  "excerto": "resolve conceder a Sra. MARIA DE FÁTIMA DE RESENDE, esposa ... o benefício de PENSÃO POR MORTE ... a partir de 18/11/2013, no valor de R$ 678,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2013-12-19::prop-050",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Graziela Fernanda da Silva Matos",
+  "excerto": "Art. 1º. Designar a servidora  “Graziela Fernanda da Silva Matos “  ocupante do cargo “Coordenador  I”,  Mat. 69, para substituir interinamente, pelo período de 30 (trinta) dias",
+  "proposto": true,
+  "conf": "media"
+ }
+]

@@ -1,6 +1,6 @@
 # Revisão humana — pré-rotulagem S2
 
-Gerado: 2026-08-28T21:31:34.129Z
+Gerado: 2026-08-28T22:08:47.990Z
 
 Instruções: desmarque `[x]` → `[ ]` o que NÃO for relevante. Edite campos inline se necessário.
 Ordem: confiança **baixa** primeiro (precisa mais atenção).
@@ -946,6 +946,213 @@ do cargo/função de Gerente-Executivo"
   - justificativa: Publicação de ata de conselho — expediente
   - excerto: "Torna pública a Ata da 6ª Assembleia Geral Ordinária de 2026 do Conselho Previdenciário"
   - data_ato: 2026-08-03
+
+## 2704302_2022-05-10
+
+<!-- 2704302_2022-05-10:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: SUELENE BENTO PINTO DE BRITO | confiança: baixa
+  - justificativa: Nomeação de assessora DAS-2 no Gabinete de Governança logo após exoneração no mesmo cargo.
+  - excerto: "Art. 1º Nomear SUELENE BENTO PINTO DE BRITO, para o 
+
+cargo em comissão de Assessor, Símbolo DAS-2"
+  - cnpj_cpf: 411.799.864-15
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: FLORISVALDO QUINTELA CAVALCANTE | confiança: baixa
+  - justificativa: Nomeação de assessor DAS-1 na Superintendência de Desenvolvimento Sustentável.
+  - excerto: "Art. 1º Nomear FLORISVALDO QUINTELA CAVALCANTE, para"
+  - cnpj_cpf: 112.649.854-87
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-005 -->
+- [x] **outros_relevantes** | valor: 3185.73 | contratado: SAMSUNG ELETRÔNICA DA AMAZONIA | confiança: baixa
+  - justificativa: Procon Maceió multa a Samsung por infração ao Código de Defesa do Consumidor.
+  - excerto: "MULTA no valor de R$ 3.185,73(Três mil cento e oitenta e cinco"
+  - cnpj_cpf: 00.280.273/0001-37
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-006 -->
+- [x] **outros_relevantes** | valor: 1832.64 | contratado: EQUATORIAL ALAGOAS DISTRIBUIDORA DE ENERGIA | confiança: baixa
+  - justificativa: Procon multa a distribuidora de energia do estado — interesse jornalístico local.
+  - excerto: "APLICAÇÃO DA MULTA no valor de R$ 1.832,64"
+  - cnpj_cpf: 12.272.084/0001-00
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-007 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Grupo de trabalho da Procuradoria para viabilizar contratação de sistema de TI — ato preparatório de futura despesa.
+  - excerto: "Art. 1º CONSTITUIR e NOMEAR grupo de trabalho para viabilizar"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-009 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Cotação de preços da Educação para aquisição de colchonetes, sem valor estimado publicado.
+  - excerto: "OBJETO: AQUISIÇÃO DE COLCHONETES."
+  - data_ato: 2022-05-06
+
+<!-- 2704302_2022-05-10:prop-010 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Cotação para fornecimento de grama sintética pela Secretaria de Turismo, Esporte e Lazer.
+  - excerto: "de grama sintética, para atender a demanda desta Secretaria"
+  - data_ato: 2022-05-06
+
+<!-- 2704302_2022-05-10:prop-021 -->
+- [ ] **expediente** | valor: 200 | contratado: ADLER DE ALMEIDA PINHEIRO | confiança: baixa
+  - justificativa: Abre bloco de seis concessões de diárias de R$ 200,00 para o mesmo encontro em Recife, incluindo conselheiros do comitê de investimentos.
+  - excerto: "CONCEDER diárias em favor do servidor listado abaixo, tendo em"
+  - cnpj_cpf: 057.565.674-37
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-023 -->
+- [x] **outros_relevantes** | valor: — | contratado: INSTITUTO MARIA AUGUSTA MONTEIRO – IMAM | confiança: baixa
+  - justificativa: Sorteio de cinco vagas de apresentação em evento municipal entre bandas inscritas por um único instituto representante.
+  - excerto: "VAGAS PARA APRESENTAÇÃO DE PEQUENO PORTE para 
+
+o evento ABRIL PRA CULTURA"
+  - cnpj_cpf: 13.748.622/0001-44
+  - data_ato: 2022-04-20
+
+<!-- 2704302_2022-05-10:prop-024 -->
+- [x] **nomeacao** | valor: — | contratado: PAULO SÉRGIO DE VIVEIROS COSTA | confiança: baixa
+  - justificativa: Nomeação para cargo de natureza especial na Câmara Municipal, substituindo exonerado do mesmo símbolo.
+  - excerto: "Nomear PAULO SÉRGIO DE VIVEIROS COSTA – CPF"
+  - cnpj_cpf: 787.934.914-68
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-002 -->
+- [ ] **expediente** | valor: — | contratado: KARLA DANIELLE 
+
+DA SILVA | confiança: media
+  - justificativa: Aumento de carga horária de professora que assumiu vice-direção — rotina de pessoal com retroatividade.
+  - excerto: "aumento da carga 
+
+horária de 25(vinte e cinco) para 40(quarenta) horas semanais, a partir 
+
+de 16 de Fevereiro de 2022"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: ERIVALDO BISPO DOS SANTOS | confiança: media
+  - justificativa: Série de progressões por mérito homologadas por quebra de ordem — rotina de pessoal.
+  - excerto: "Art. 1º Homologar a progressão por mérito, referente aos Biênios"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-012 -->
+- [ ] **expediente** | valor: 1100 | contratado: MARIA SALETE DA SILVA ARAÚJO MERCEARIA – MERCADINHO | confiança: media
+  - justificativa: Multa sanitária a mercearia funcionando sem alvará — fiscalização de rotina.
+  - excerto: "R$1.100,00 (mil e cem reais), com fulcro no art. 44, inciso II e artigo"
+  - data_ato: 2022-01-12
+
+<!-- 2704302_2022-05-10:prop-014 -->
+- [x] **outros_relevantes** | valor: 258712.5 | contratado: — | confiança: media
+  - justificativa: Homologação de registro de preços de medicamentos remanescentes com seis empresas vencedoras, somando R$ 258.712,50.
+  - excerto: "Eletrônico nº. 42/2022 - tipo MENOR PREÇO, relativo ao Processo"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-017 -->
+- [x] **outros_relevantes** | valor: — | contratado: FSF TECNOLOGIA S/A | confiança: media
+  - justificativa: Contrato de link de internet por 30 meses prorrogáveis até 60, com valor não informado na súmula publicada.
+  - excerto: "serviços de empresa especializada em serviço de link de tráfego IP"
+  - cnpj_cpf: 05.680.391/0001-56
+  - data_ato: 2022-05-06
+
+<!-- 2704302_2022-05-10:prop-018 -->
+- [x] **outros_relevantes** | valor: — | contratado: CONSTRUSAT | confiança: media
+  - justificativa: Quinto termo aditivo prorroga por mais 12 meses contrato de manutenção de vias e pavimentação de 2019.
+  - excerto: "prorrogação dos prazos de vigência e execução do Contrato n°. 
+
+0156/2019, por igual período e valor"
+  - cnpj_cpf: 05.841.115/0001-22
+  - data_ato: 2022-05-05
+
+<!-- 2704302_2022-05-10:prop-020 -->
+- [x] **outros_relevantes** | valor: 39560 | contratado: — | confiança: media
+  - justificativa: Novo registro de preços para medicamentos que fracassaram em pregão anterior, somando R$ 39.560,00.
+  - excerto: "eventual aquisição de medicamentos (itens fracassados do PE nº."
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-022 -->
+- [ ] **expediente** | valor: — | contratado: MARGARETE MOTA DA FONSÊCA | confiança: media
+  - justificativa: Aposentadoria especial de professora, republicada por incorreção.
+  - excerto: "CONCEDER o benefício de aposentadoria especial de professor, com"
+  - cnpj_cpf: 828.049.314-04
+  - data_ato: 2022-04-29
+
+<!-- 2704302_2022-05-10:prop-001 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: CLAUDECI AVELINO MARTINS | confiança: alta
+  - justificativa: Reprodução por incorreção de portaria de aumento de carga horária publicada anteriormente.
+  - excerto: "*Reproduzida Por Incorreção."
+  - data_ato: 2022-05-05
+
+<!-- 2704302_2022-05-10:prop-008 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: CONCEITO – CONENGE PROJETO 02 EMPREENDIMENTO IMOBILIÁRIO SPE LTDA | confiança: alta
+  - justificativa: Bloco de autorizações ambientais concedidas a empreendimentos privados — rubrica sem despesa pública.
+  - excerto: "que concedeu a Autorização Ambiental Municipal de 
+
+IMPLANTAÇÃO N°. 031/2022"
+  - cnpj_cpf: 18.357.790/0001-22
+  - data_ato: 2022-04-20
+
+<!-- 2704302_2022-05-10:prop-013 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Pregão de maior oferta para explorar comercialmente o São João de Maceió 2022 — concessão de espaço público em evento de grande porte.
+  - excerto: "Objeto: Permissão de espaço público para exploração do evento "São"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-015 -->
+- [x] **outros_relevantes** | valor: 1690060 | contratado: A. 
+
+C. SERVIÇOS E ARTIGOS FUNERÁRIOS LTDA. - ME | confiança: alta
+  - justificativa: Registro de preços de R$ 1,69 milhão em serviços funerários da Assistência Social, com vencedora única do lote.
+  - excerto: "perfazendo o valor global de R$ 1.690.060,00 (Hum milhão, 
+
+seiscentos e noventa mil e sessenta reais)"
+  - cnpj_cpf: 09.065.969/0002-04
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-016 -->
+- [x] **outros_relevantes** | valor: 443976 | contratado: INTELIGÊNCIA EDUCACIONAL LTDA | confiança: alta
+  - justificativa: Contrato de R$ 443.976,00 para material didático sobre 'Lutas' destinado a 4.864 estudantes, com súmula publicada três meses após a assinatura.
+  - excerto: "importância de R$ 443.976,00 (Quatrocentos e quarenta e três mil, 
+
+novecentos e setenta e seis reais)."
+  - cnpj_cpf: 18.631.682/0001-04
+  - data_ato: 2022-02-11
+
+<!-- 2704302_2022-05-10:prop-019 -->
+- [x] **outros_relevantes** | valor: 1036623.65 | contratado: — | confiança: alta
+  - justificativa: Registro de preços de gêneros alimentícios homologado a três empresas, somando mais de R$ 1 milhão.
+  - excerto: "eventual aquisição de gêneros alimentícios (06), sagrando-se como"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-025 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Câmara Municipal abre chamamento público para contratar agência de publicidade — contrato de propaganda oficial.
+  - excerto: "OBJETO: Contratação de 01(uma) Agência de Publicidade para a 
+
+prestação de serviços técnicos de publicidade"
+  - data_ato: 2022-05-06
+
+<!-- 2704302_2022-05-10:prop-026 -->
+- [x] **outros_relevantes** | valor: 25000000 | contratado: CAIXA ECONOMICA FEDERAL – CEF | confiança: alta
+  - justificativa: Parecer favorável a operação de crédito de R$ 25 milhões com a Caixa e o BID, com contrapartida municipal de R$ 2,78 milhões.
+  - excerto: "R$ 25.000.000,00 (vinte e cinco milhões de reais), sendo que o 
+
+Município participará com uma contrapartida de R$ 2.777.777,76"
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-027 -->
+- [x] **outros_relevantes** | valor: 8100000 | contratado: — | confiança: alta
+  - justificativa: Crédito suplementar de R$ 8,1 milhões financiado pela anulação de dotações de reforma de unidades de saúde e de obras de drenagem do Vale do Reginaldo.
+  - excerto: "suplementar no valor de R$ 8.100.000,00 (Oito milhões e cem mil reais), para atender à programação constante do Anexo I deste Decreto."
+  - data_ato: 2022-05-09
+
+<!-- 2704302_2022-05-10:prop-028 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Lista extensa de notificações de autuação de trânsito — publicação obrigatória de rotina.
+  - excerto: "NOTIFICAR, todos os condutores infratores de trânsito, abaixo relacionados"
+  - data_ato: 2022-05-06
 
 ## 2704302_2022-06-09
 
@@ -4560,6 +4767,183 @@ INTERDIÇÃO EM VIAS ... evento  “Abertura da Quaresma de São Miguel Arcanjo�
   - excerto: "Pedal livre na capital: sistema de bicicletas compartilhadas terá acesso gratuito no domingo (16)"
   - data_ato: 2026-08-14
 
+## 3300456_2023-03-20
+
+<!-- 3300456_2023-03-20:prop-006 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Convocação da XI Conferência Municipal de Saúde, com despesas a cargo do orçamento da Secretaria de Saúde.
+  - excerto: "art. 1º - Fica convocada a Xi Conferência Municipal 
+de saúde de Belford Roxo, a se realizar no dia 31 
+de março de 2023"
+  - data_ato: 2023-03-17
+
+<!-- 3300456_2023-03-20:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: osCaR PeReiRa dos sanTos FiLHo | confiança: baixa
+  - justificativa: Licença-prêmio acumulada de quatro decênios num único servidor, incluindo períodos já vencidos em 2022.
+  - excerto: "Conceder ao servidor osCaR PeReiRa dos san-
+Tos FiLHo, ocupante do cargo de Agente Administra-"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-020 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Série de portarias substituindo membros de comissões de fiscalização de obras — ato administrativo interno.
+  - excerto: "A comissão de fiscalização será composta pelos ser-
+vidores Agrinaldo Gaia Riggard – matrícula 11/20.909 
+em substituição a Quissila Correa Meireles Rozaes"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-022 -->
+- [x] **outros_relevantes** | valor: — | contratado: ViRGinia PonTes de andRade | confiança: baixa
+  - justificativa: Cancelamento retroativo de aposentadoria concedida em 2007, com efeitos a partir de janeiro de 2023.
+  - excerto: "CanCeLaR a aposentadoria de ViRGinia PonTes 
+de andRade, CPF 670.131.807-00, concedida pela 
+Portaria 484/GP/2007"
+  - cnpj_cpf: 670.131.807-00
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-023 -->
+- [ ] **expediente** | valor: 425.1 | contratado: MaeLi LeiTe PeReiRa | confiança: baixa
+  - justificativa: Aposentadoria por invalidez cumprindo ordem judicial, com proventos de R$ 425,10.
+  - excerto: "aPosenTaR, por invalidez, MaeLi LeiTe PeReiRa,"
+  - cnpj_cpf: 006.915.657-32
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: andRÉ de oLiVeiRa FeRReiRa (andRÉ FeiJão) | confiança: media
+  - justificativa: Suplente convocado à Câmara de Belford Roxo porque o vereador titular virou secretário municipal — troca com efeito político direto.
+  - excerto: "ConVoCa o Sr. andRÉ de oLiVeiRa FeRReiRa (an-
+dRÉ FeiJão), Primeiro Suplente do PaRTido soLidaRie-
+dade"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-005 -->
+- [x] **nomeacao** | valor: — | contratado: andRÉ VieiRa (andRÉ da PResTação) | confiança: media
+  - justificativa: Sexto suplente convocado à Câmara pela nomeação do titular como secretário municipal.
+  - excerto: "ConVoCa o Sr. andRÉ VieiRa (andRÉ da PResTa-
+ção), sexto Suplente do PaRTido PMdB"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-008 -->
+- [x] **nomeacao** | valor: — | contratado: RENATA BRIATA dA CONCEIÇÃO | confiança: media
+  - justificativa: Exoneração da secretária de Agricultura, substituída no mesmo ato normativo.
+  - excerto: "RENATA BRIATA dA CONCEIÇÃO, do cargo em co-
+missão de Secretário Municipal de Agricultura"
+  - data_ato: 2023-03-18
+
+<!-- 3300456_2023-03-20:prop-014 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: dANIELLE AQUINO RIBEIRO dA SILVA | confiança: media
+  - justificativa: Republicação por incorreção de nomeação já publicada.
+  - excerto: "RePUBLiCado PoR inCoRReção"
+  - data_ato: 2023-03-17
+
+<!-- 3300456_2023-03-20:prop-015 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Oito assessores executivos DAS-4 nomeados de uma só vez na Assistência Social — expansão relevante de comissionados.
+  - excerto: "exercer o cargo em comissão de Assessor Executivo, Símbolo DAS-4, na Secretaria 
+Municipal de Assistência Social e Cidadania, da Mulher e do Combate à Fome."
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-016 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Cinco assessores técnicos DAS-5 nomeados em bloco na mesma secretaria.
+  - excerto: "exercer o cargo em comissão de Assessor Técnico, Símbolo DAS-5, na Secretaria 
+Municipal de Assistência Social e Cidadania, da Mulher e do Combate à Fome."
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-017 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Cinco gerentes FG-1 nomeados em bloco na Assistência Social.
+  - excerto: "exercer o cargo em comissão de Gerente, Símbolo FG-1, na Secretaria Municipal de 
+Assistência Social e Cidadania, da Mulher e do Combate à Fome."
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-018 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Quatro subprocuradores nomeados em bloco em ampla reestruturação da Procuradoria.
+  - excerto: "cargo em comissão de Subprocurador, Símbolo SS, da 
+Procuradoria Geral do Município."
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-019 -->
+- [x] **nomeacao** | valor: — | contratado: RAFAEL SANTOS SOARES ROCHA | confiança: media
+  - justificativa: Servidor exonerado da Saúde é promovido a subsecretário de Esporte e Lazer no mesmo dia.
+  - excerto: "RAFAEL SANTOS SOARES ROCHA, 
+para exercer o cargo em comissão de Subsecretário de 
+Esporte e Lazer, Símbolo SS"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-001 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: BOX RIO COMÉRCIO E SERVIÇOS LTdA | confiança: alta
+  - justificativa: Publicação de licença ambiental obtida por empresa privada — rubrica sem despesa pública.
+  - excerto: "A empresa BOX RIO COMÉRCIO E SERVIÇOS LTdA, 
+CNPJ 46.429.951/0001-81, torna público que recebeu da 
+Secretaria Municipal de Agricultura e Meio Ambiente SE-
+MAM"
+  - cnpj_cpf: 46.429.951/0001-81
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-002 -->
+- [x] **outros_relevantes** | valor: 110760 | contratado: WP SISTEMAS REPROGRÁFICOS E IMPRESSÃO LTdA. | confiança: alta
+  - justificativa: Câmara de Nova Iguaçu homologa locação de impressoras por R$ 110.760,00 a vencedora única de todos os itens.
+  - excerto: "homologo a Licitação nº 
+007/CMNI/2022 para a contratação de empresa para a locação 
+de impressoras multifuncionais"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-003 -->
+- [x] **outros_relevantes** | valor: 294381.36 | contratado: — | confiança: alta
+  - justificativa: Porto Real abre pregão de R$ 294.381,36 para locação de caminhão-pipa com motorista e combustível.
+  - excerto: "esPeCiaLiZada PaRa LoCação de CaMinHão 
+TanQUe PiPa, inCLUso MoToRisTa e CoMBUsTÍ-
+VeL"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-007 -->
+- [x] **nomeacao** | valor: — | contratado: JADER PEREIRA DE OLIVEIRA | confiança: alta
+  - justificativa: Secretário exonerado dos Direitos Humanos é nomeado no mesmo dia para a Agricultura — dança de cadeiras no secretariado.
+  - excerto: "JADER PEREIRA DE OLIVEIRA, para exercer o cargo 
+em comissão de Secretário Municipal de Agricultura"
+  - data_ato: 2023-03-18
+
+<!-- 3300456_2023-03-20:prop-009 -->
+- [x] **nomeacao** | valor: — | contratado: RAFAEL LUIZ dE MILAN BARROS FILHO | confiança: alta
+  - justificativa: Novo secretário de Direitos Humanos e Igualdade Racial nomeado na mesma reforma.
+  - excerto: "RAFAEL LUIZ dE MILAN BARROS FILHO, para 
+exercer o cargo em comissão de Secretário Municipal 
+de direitos Humanos e Igualdade Racial"
+  - data_ato: 2023-03-18
+
+<!-- 3300456_2023-03-20:prop-010 -->
+- [ ] **expediente** | valor: — | contratado: UBiRaCi da CUnHa | confiança: alta
+  - justificativa: Abre bloco de dezenas de licenças-prêmio concedidas no mesmo dia — rotina de pessoal.
+  - excerto: "Conceder ao servidor UBiRaCi da CUnHa, ocupante 
+do cargo de Eletricista de Alta Tensão"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-012 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Tabela de licenças para tratamento de saúde de servidores — rotina de pessoal.
+  - excerto: "ConCedeR LiCença PaRa TRaTaMenTo de saÚde"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-013 -->
+- [ ] **expediente** | valor: — | contratado: JoYCe de 
+oLiVeiRa dos 
+sanTos | confiança: alta
+  - justificativa: Concessão de licença-maternidade — rotina de pessoal.
+  - excerto: "ConCedeR LiCença MaTeRnidade"
+  - data_ato: 2023-03-20
+
+<!-- 3300456_2023-03-20:prop-021 -->
+- [x] **outros_relevantes** | valor: 178588 | contratado: LF CoMeRCio e TRansPoRTe de Gas LTda | confiança: alta
+  - justificativa: Município reconhece dívida de R$ 178.588,00 por fornecimento de gás em agosto de 2022 via termo de ajuste de contas, fora do fluxo contratual normal.
+  - excerto: "VO A LIQUIdAÇÃO E O PAGAMENTO dA IMPORTÂN-
+CIA DE R$ 178.588,00 (CENTO E SETENTA E OITO 
+MIL QUINHENTOS E OITENTA E OITO REAIS), RE-
+CONHECIdA A dÍVIdA PELO MUNICÍPIO EM FAVOR 
+dA PARTE"
+  - data_ato: 2023-03-17
+
 ## 3300456_2023-05-26
 
 <!-- 3300456_2023-05-26:prop-001 -->
@@ -6575,3 +6959,3080 @@ Escola Municipal Jean Piaget"
   - excerto: "Fica concedida a partir de 01 de julho de 2026, pensão a que faz jus, somente a companheira NEUZA DE OLIVEIRA DA SILVA"
   - cnpj_cpf: 064.***.969-**
   - data_ato: 2026-08-03
+
+## 4117453_2021-08-19
+
+<!-- 4117453_2021-08-19:prop-004 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: LDO autoriza gasto de até 2% da receita corrente com publicidade e divulgação em 2022.
+  - excerto: "e atividades municipais, não poderão ultrapassar, no ano de 2022, o limite de 2% (dois por cento) das receitas correntes 
+do mesmo período."
+  - data_ato: 2021-08-18
+
+<!-- 4117453_2021-08-19:prop-005 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: LDO autoriza concurso e contratação de pessoal em 2022, com efeito sobre o quadro e a despesa de pessoal.
+  - excerto: "Parágrafo único. Fica o Poder Executivo e Legislativo autorizado, se necessário, a realizar concurso e contratar 
+pessoal, observado os limites previstos no caput deste artigo."
+  - data_ato: 2021-08-18
+
+<!-- 4117453_2021-08-19:prop-003 -->
+- [x] **outros_relevantes** | valor: 30994100 | contratado: — | confiança: media
+  - justificativa: Anexo de Metas Fiscais projeta receita de R$ 30,99 milhões para 2022, salto de 15,87% sobre o ano anterior.
+  - excerto: "Receita Total 25.468.215,70 26.748.465,70 30.994.100,00 33.465.558,50 35.134.214,37 36.403.075,625,03 15,87 7,97 4,99 3,61"
+  - data_ato: 2021-08-18
+
+<!-- 4117453_2021-08-19:prop-006 -->
+- [ ] **outros_relevantes** | valor: 80000 | contratado: — | confiança: media
+  - justificativa: Anexo de Riscos Fiscais prevê único risco de R$ 80 mil — peça formal da LDO sem despesa autorizada.
+  - excerto: "Frustração da Receita R$ 80.000,00 Intensificar a cobrança da Dívida 
+Ativa e Combate a sonegação R$ 80.000,00"
+  - data_ato: 2021-08-18
+
+<!-- 4117453_2021-08-19:prop-007 -->
+- [x] **nomeacao** | valor: — | contratado: Claudia Regina Stiipp | confiança: media
+  - justificativa: Convocação de médica clínica geral aprovada em processo seletivo simplificado, quinta chamada do certame.
+  - excerto: "CARGO: MÉDICO CLÍNICO GERAL – T20 - PSS"
+  - data_ato: 2021-08-19
+
+<!-- 4117453_2021-08-19:prop-001 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Plano Plurianual 2022-2025 define programas e investimentos do município para quatro anos, com anexos ocupando 57 páginas do diário.
+  - excerto: "Dispõe sobre o Plano Plurianual do Município de Ouro Verde do Oeste para o período de 2022 a 2025."
+  - data_ato: 2021-08-18
+
+<!-- 4117453_2021-08-19:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Lei de Diretrizes Orçamentárias de 2022 fixa as regras de elaboração e execução do orçamento do município.
+  - excerto: "Estabelece as metas e prioridades da Administração Municipal para o exercício de 2022, além de orientações 
+à elaboração do Orçamento-Programa do Município de Ouro Verde do Oeste, para o exercício ..."
+  - data_ato: 2021-08-18
+
+## 4117453_2024-05-10
+
+<!-- 4117453_2024-05-10:prop-001 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Convocação de mais de 30 aprovados em concurso público — ampliação do quadro de pessoal com efeito fiscal direto.
+  - excerto: "O PREFEITO DO MUNICÍPIO DE OURO VERDE DO OESTE, Estado do Paraná, no uso 
+de suas atribuições legais, CONVOCA o(s) seguinte(s) aprovado(s) no Concurso Público nº 
+002/2023"
+  - data_ato: 2024-05-10
+
+<!-- 4117453_2024-05-10:prop-002 -->
+- [x] **outros_relevantes** | valor: 128800 | contratado: CONSTRUTORA FERREIRA LTDA | confiança: alta
+  - justificativa: Homologação de pregão para pintura de prédios públicos com adjudicação de R$ 128.800,00.
+  - excerto: "ADJUDICANDO em favor das 
+empresas: CONSTRUTORA FERREIRA LTDA (51482170000190) com os lotes: 2 e 4 no valor total de R$ 
+128.800,00 (cento e vinte e oito mil e oitocentos reais)."
+  - cnpj_cpf: 51482170000190
+  - data_ato: 2024-05-09
+
+<!-- 4117453_2024-05-10:prop-003 -->
+- [x] **outros_relevantes** | valor: 28000 | contratado: CONSTRUTORA DI BERTI LTDA | confiança: alta
+  - justificativa: Adjudicação de lote do Pregão Eletrônico 016/2024 no valor de R$ 28.000,00.
+  - excerto: "CONSTRUTORA DI BERTI LTDA (30956970000126) com 
+o lote: 1 no valor total de R$ 28.000,00 (vinte e oito mil reais)."
+  - cnpj_cpf: 30956970000126
+  - data_ato: 2024-05-09
+
+<!-- 4117453_2024-05-10:prop-004 -->
+- [x] **outros_relevantes** | valor: 295174.8 | contratado: INFINITE COMERCIO, CONSTRUTORA, CONSERVADORA, ASSESSORIA E SEGURANCA LTDA | confiança: alta
+  - justificativa: Maior adjudicação do dia — R$ 295.174,80 para serviços de pintura, concentrando 6 dos 9 lotes.
+  - excerto: "INFINITE COMERCIO, CONSTRUTORA, 
+CONSERVADORA, ASSESSORIA E SEGURANCA LTDA (49198011000117) com os lotes: 3, 5, 6, 7, 8 e 9 no valor 
+total de R$ 295.174,80 (duzentos e noventa e cinco mil e cento ..."
+  - cnpj_cpf: 49198011000117
+  - data_ato: 2024-05-09
+
+<!-- 4117453_2024-05-10:prop-005 -->
+- [x] **outros_relevantes** | valor: 7500 | contratado: MASTER PLANEJAMENTO E SERVIÇOS LTDA | confiança: alta
+  - justificativa: Homologação de pregão de dedetização e desratização no valor de R$ 7.500,00.
+  - excerto: "ADJUDICANDO 
+em favor da empresa: MASTER PLANEJAMENTO E SERVIÇOS LTDA (19895238000150) com o lote: 1 no valor 
+total de R$ 7.500,00 (sete mil e quinhentos reais)."
+  - cnpj_cpf: 19895238000150
+  - data_ato: 2024-05-09
+
+<!-- 4117453_2024-05-10:prop-006 -->
+- [x] **outros_relevantes** | valor: — | contratado: V & V NUTRIÇÃO HOSPITALAR LTDA | confiança: alta
+  - justificativa: Termo aditivo com reequilíbrio de 7,81% em ata de registro de preços de nutrição hospitalar — aumento de preço contratado.
+  - excerto: "CLAÚSULA PRIMEIRA – DO REEQUILÍBRIO ECONÔMICO 
+FINANCEIRO - Após o reequilíbrio econômico financeiro, fica concedido o reajuste na ordem de 7.81% sobre o 
+valor do Lote 011, passando de R$31,00 (tr..."
+  - cnpj_cpf: 38.007.920/0001-04
+  - data_ato: 2024-05-09
+
+## 4117453_2026-08-03
+
+<!-- 4117453_2026-08-03:prop-001 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Instituição de comitê consultivo com participação expressamente não remunerada — sem impacto fiscal.
+  - excerto: "Institui o Comitê Estratégico Municipal do Compromisso Nacional Criança Alfabetizada e da Política Municipal de 
+Alfabetização do Município de Ouro Verde do Oeste – Paraná e dá outras providências."
+  - data_ato: 2026-08-03
+
+<!-- 4117453_2026-08-03:prop-002 -->
+- [x] **nomeacao** | valor: — | contratado: ELIZIARA CORREA DA ROCHA | confiança: media
+  - justificativa: Exoneração de professora efetiva — vacância de cargo na rede municipal.
+  - excerto: "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora 
+
+ELIZIARA CORREA DA ROCHA, ocupante do cargo efetivo de Professor Licenciatura 
+Plena, matrícula nº 2910000-01, por motivo de ..."
+  - data_ato: 2026-08-03
+
+<!-- 4117453_2026-08-03:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: LEILA MARIA JUCOSKI | confiança: media
+  - justificativa: Exoneração de servidora efetiva — vacância de cargo.
+  - excerto: "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora 
+
+LEILA MARIA JUCOSKI, ocupante do cargo efetivo de Agente de Apoio, matrícula nº 
+18961-04, por motivo de ordem particular."
+  - data_ato: 2026-08-03
+
+<!-- 4117453_2026-08-03:prop-005 -->
+- [x] **nomeacao** | valor: — | contratado: JOICE FERNANDA FAVARÃO | confiança: media
+  - justificativa: Terceira exoneração de servidora efetiva no mesmo dia, sendo duas professoras — sinal de evasão do quadro.
+  - excerto: "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora 
+
+JOICE FERNANDA FAVARÃO, ocupante do cargo efetivo de Professor, matrícula nº 
+2910350-01, por motivo de ordem particular."
+  - data_ato: 2026-08-03
+
+<!-- 4117453_2026-08-03:prop-006 -->
+- [x] **outros_relevantes** | valor: 1000 | contratado: — | confiança: media
+  - justificativa: Edital de premiação a professores com pagamento em dinheiro (R$ 1.000,00, R$ 700,00 e R$ 500,00 por categoria) por transferência bancária.
+  - excerto: "1º lugar Placa de homenagem e prêmio no valor de R$ 
+
+1.000,00 (mil reais)."
+  - data_ato: 2026-08-03
+
+<!-- 4117453_2026-08-03:prop-007 -->
+- [x] **outros_relevantes** | valor: — | contratado: DISTRIBUIDORA DE MEDICAMENTOS BACKES EIRELI ME | confiança: media
+  - justificativa: Aditivo de ata de registro de preços de medicamentos com substituição de marca — alteração de objeto contratado.
+  - excerto: "CLAÚSULA PRIMEIRA – DA SUBSTITUIÇÃO: Fica substituída a marca do 
+produto, conforme especificado no Primeiro Termo Aditivo."
+  - cnpj_cpf: 25.279.552/0001-01
+  - data_ato: 2026-07-31
+
+<!-- 4117453_2026-08-03:prop-003 -->
+- [x] **outros_relevantes** | valor: 466.7 | contratado: RAFAEL DOS SANTOS FERREIRA | confiança: alta
+  - justificativa: Concessão de diária de R$ 466,70 a motorista da Saúde — despesa pública nominal.
+  - excerto: "A diária ora concedida tem como finalidade o transporte 
+
+de paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia 
+30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diá..."
+  - data_ato: 2026-08-03
+
+## 4117453_2026-08-13
+
+<!-- 4117453_2026-08-13:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: JAQUELINE DE OLIVEIRA DAL POZZO | confiança: media
+  - justificativa: Convocação de aprovada em concurso para cargo efetivo de Agente de Apoio — efeito em folha de pagamento.
+  - excerto: "PARA O CARGO DE AGENTE DE APOIO :"
+  - data_ato: 2026-08-13
+
+<!-- 4117453_2026-08-13:prop-008 -->
+- [x] **outros_relevantes** | valor: 493.8 | contratado: ELLIAS NUNES MOTION LTDA | confiança: media
+  - justificativa: Ata de registro de preços de R$ 493,80 para itens de cama.
+  - excerto: "Ata de Registro de Preços nº 169/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e ELLIAS NUNES MOTION LTDA."
+  - data_ato: 2026-08-13
+
+<!-- 4117453_2026-08-13:prop-009 -->
+- [x] **outros_relevantes** | valor: 272.88 | contratado: SIMONE KACIANO DE ARAUJO ME | confiança: media
+  - justificativa: Ata de registro de preços de R$ 272,88 para itens de cama.
+  - excerto: "Ata de Registro de Preços nº 170/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SIMONE KACIANO DE ARAUJO ME."
+  - data_ato: 2026-08-11
+
+<!-- 4117453_2026-08-13:prop-010 -->
+- [ ] **outros_relevantes** | valor: — | contratado: José Carlos Negrini | confiança: media
+  - justificativa: Conversão de férias em abono pecuniário de servidor da Câmara — despesa de pessoal rotineira.
+  - excerto: "CONVERTER 1/3 (um terço) das férias em Abono Pecuniário ao 
+
+Servidor, José Carlos Negrini, ocupante do Cargo de Contador desta Casa de 
+Leis"
+  - data_ato: 2026-08-12
+
+<!-- 4117453_2026-08-13:prop-001 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Decreto declara 31 vias de utilidade pública para recapeamento em convênio com a SECID — obra de grande porte, com previsão de despesa e de medidas judiciais.
+  - excerto: "Declara  de  utilidade  pública,  para  fins  de  servidão  administrativa,  vias  urbanas  nesta  cidade  de  Ouro  Verde  do  
+Oeste, destinadas à recapeamento de pavimentação."
+  - data_ato: 2026-08-13
+
+<!-- 4117453_2026-08-13:prop-002 -->
+- [x] **nomeacao** | valor: — | contratado: FERNANDA SOUZA PEREIRA | confiança: alta
+  - justificativa: Convocação por determinação judicial após o fim da validade do concurso — nomeação em caráter excepcional, de claro interesse jornalístico.
+  - excerto: "que deferiu parcialmente a tutela de urgência para determinar ao Município de Ouro Verde do 
+Oeste/PR a nomeação da candidata FERNANDA SOUZA PEREIRA, aprovada em 1º lugar para 
+o cargo de Auxiliar ..."
+  - data_ato: 2026-08-13
+
+<!-- 4117453_2026-08-13:prop-004 -->
+- [x] **outros_relevantes** | valor: 11351.24 | contratado: CHSF DISTRIBUIDORA TÊXTIL LTDA | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 11.351,24 para itens de cama, mesa e banho.
+  - excerto: "Ata de Registro de Preços nº 165/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e CHSF DISTRIBUIDORA TÊXTIL ..."
+  - data_ato: 2026-08-13
+
+<!-- 4117453_2026-08-13:prop-005 -->
+- [x] **outros_relevantes** | valor: 12417 | contratado: BEATRIZ SULZBACH CORNELIUS EIRELI | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 12.417,00 para itens de cama.
+  - excerto: "Ata de Registro de Preços nº 166/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e BEATRIZ SULZBACH CORNELIUS..."
+  - data_ato: 2026-08-12
+
+<!-- 4117453_2026-08-13:prop-006 -->
+- [x] **outros_relevantes** | valor: 3800 | contratado: COMERCIAL GETRIX EIRELI EPP | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 3.800,00 para itens de cama.
+  - excerto: "Ata de Registro de Preços nº 167/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e COMERCIAL GETRIX EIRELI EPP."
+  - data_ato: 2026-08-12
+
+<!-- 4117453_2026-08-13:prop-007 -->
+- [x] **outros_relevantes** | valor: 2315 | contratado: SCAN LIFE COMERCIAL LTDA | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 2.315,00 para itens de cama.
+  - excerto: "Ata de Registro de Preços nº 168/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade 
+Eletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SCAN LIFE COMERCIAL LTDA."
+  - data_ato: 2026-08-11
+
+<!-- 4117453_2026-08-13:prop-011 -->
+- [x] **dispensa_licitacao** | valor: 3592 | contratado: — | confiança: alta
+  - justificativa: Dispensa de licitação da Câmara para compra de 12 bandeiras, valor estimado de R$ 3.592,00.
+  - excerto: "AVISO DE CONTRATAÇÃO DIRETA
+
+CÂMARA MUNICIPAL DE OURO VERDE DO OESTE – PARANÁ
+
+DISPENSA DE LICITAÇÃO – ART. 75, INCISO II, DA LEI FEDERAL Nº 14.133/2021"
+  - data_ato: 2026-08-13
+
+## 4309209_2019-09-19
+
+<!-- 4309209_2019-09-19:prop-020 -->
+- [ ] **expediente** | valor: — | contratado: KATIA FONSECA SOARES DO NASCIMENTO | confiança: baixa
+  - justificativa: Instauração de PAD e designação de comissão processante; expediente, mas indica possível irregularidade.
+  - excerto: "Instaurar Processo Administrativo Disciplinar em desfavor de servidora"
+  - data_ato: 2019-09-10
+
+<!-- 4309209_2019-09-19:prop-022 -->
+- [ ] **expediente** | valor: — | contratado: JULIANA COSTA ZETTERMANN | confiança: baixa
+  - justificativa: Troca de membro de comissão processante — expediente.
+  - excerto: "Substituir o servidor MOACIR DUTRA pela servidora JULIANA COSTA ZETTERMANN, como membro da Comissão Processante"
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-001 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Decreto de crédito suplementar — impacto orçamentário; valor só consta no anexo em PDF.
+  - excerto: "Decreto 17460/2019, de 11/09/2019
+
+Dispõe sobre a abertura de Crédito Suplementar."
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Decreto de crédito suplementar — impacto orçamentário; valor só consta no anexo em PDF.
+  - excerto: "Decreto 17461/2019, de 11/09/2019
+
+Dispõe sobre a abertura de Crédito Suplementar."
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-003 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Decreto de crédito suplementar — impacto orçamentário; valor só consta no anexo em PDF.
+  - excerto: "Decreto 17459/2019, de 11/09/2019
+
+Dispõe sobre a abertura de Crédito Suplementar."
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-004 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Decreto de crédito suplementar — impacto orçamentário; valor só consta no anexo em PDF.
+  - excerto: "Decreto 17469/2019, de 13/09/2019
+
+Dispõe sobre a abertura de Crédito Suplementar."
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-005 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Lei de denominação de logradouros, sem impacto fiscal direto.
+  - excerto: "Lei 4119/2019, de 19/09/2019
+
+Denomina ruas do Município."
+  - data_ato: 2019-09-19
+
+<!-- 4309209_2019-09-19:prop-012 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Designação de comissão interna, sem valor financeiro.
+  - excerto: "Designar nova composição a Comissão Permanente Inventariante de almoxarifado do IPG"
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-018 -->
+- [ ] **outros_relevantes** | valor: — | contratado: MARLY TERESINHA DA SILVA OLIVEIRA | confiança: media
+  - justificativa: Licença-prêmio assiduidade — ato de pessoal rotineiro com custo indireto de substituição.
+  - excerto: "Conceder à servidora municipal MARLY TERESINHA DA SILVA OLIVEIRA, matrícula nº 5512-2, lotada na SMED, no cargo de Professora"
+  - data_ato: 2019-09-16
+
+<!-- 4309209_2019-09-19:prop-019 -->
+- [ ] **outros_relevantes** | valor: — | contratado: LUCIANA MORAES DE SOUZA | confiança: media
+  - justificativa: Licença por doença em pessoa da família — rotina de pessoal.
+  - excerto: "Conceder à servidora municipal LUCIANA MORAES DE SOUZA, matrícula nº 10144-5, lotada na SMED, no cargo de Professora"
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-021 -->
+- [x] **outros_relevantes** | valor: — | contratado: ANA MARIA FREITAS DE OLIVEIRA | confiança: media
+  - justificativa: Gratificação a servidora contratada em regime emergencial — acréscimo de despesa de pessoal.
+  - excerto: "Conceder Gratificação de Função, GF-1, à servidora municipal por contrato emergencial ANA MARIA FREITAS DE OLIVEIRA, matrícula nº 37698-2"
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-023 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Convocação para contratação temporária de professores — geração de despesa de pessoal.
+  - excerto: "chama  candidatos
+classificados  através  do  Processo  Seletivo  Simplificado,  aberto  pelo  Edital  n°  123/2018  para  ingresso  no  quadro  de
+servidores  municipais,  nos  emprego  públicos  ..."
+  - data_ato: 2019-09-19
+
+<!-- 4309209_2019-09-19:prop-035 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Aviso de concorrência pública para obra de pavimentação — valor não publicado no extrato.
+  - excerto: "CONCORRÊNCIA PÚBLICA Nº 019/2019 
+
+Objeto: Contratação de empresa para pavimentação das ruas Coronel Bordini, Capitão Montanha, Circular e Estrada da Cavalhada"
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-036 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Aviso de concorrência pública para obra de pavimentação — valor não publicado no extrato.
+  - excerto: "CONCORRÊNCIA PÚBLICA Nº 020/2019 
+
+Objeto:  Contratação  de  empresa  para  pavimentação  das  ruas  Maranhão,  Circular  e  Rio  de  Janeiro"
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-037 -->
+- [x] **outros_relevantes** | valor: — | contratado: S & R Distribuidora Ltda | confiança: media
+  - justificativa: Ata de registro de preços para aquisição de medicamentos, sem valor publicado.
+  - excerto: "Ata  de  Registro  de  Preços  nº  296/2019  -  Contratada:  S  &  R  Distribuidora  Ltda  -  CNPJ:  04.889.315/0001-92"
+  - cnpj_cpf: 04.889.315/0001-92
+  - data_ato: 2019-08-07
+
+<!-- 4309209_2019-09-19:prop-038 -->
+- [x] **outros_relevantes** | valor: — | contratado: Mcmed Comercio de Material Medico Hospitalar Ltda | confiança: media
+  - justificativa: Ata de registro de preços para equipamentos médicos, sem valor publicado.
+  - excerto: "Ata  de  Registro  de  Preços  nº  306/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda"
+  - cnpj_cpf: 10.310.873/0001-54
+  - data_ato: 2019-08-14
+
+<!-- 4309209_2019-09-19:prop-039 -->
+- [x] **outros_relevantes** | valor: — | contratado: Pricila Ruana de Souza Silva & Cia Ltda | confiança: media
+  - justificativa: ARP para manutenção e revitalização de passeios e canteiros públicos; mesma empresa aparece em outras duas atas na edição.
+  - excerto: "Ata de Registro de Preços nº 335/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda"
+  - cnpj_cpf: 08.846.833/0001-80
+  - data_ato: 2019-09-09
+
+<!-- 4309209_2019-09-19:prop-040 -->
+- [x] **outros_relevantes** | valor: — | contratado: Alci N. Becker & Cia Ltda | confiança: media
+  - justificativa: ARP para aquisição de mobiliário, sem valor publicado.
+  - excerto: "Ata  de  Registro  de  Preços  nº  338/2019  -  Contratada:  Alci  N.  Becker  &  Cia  Ltda"
+  - cnpj_cpf: 07.052.779/0001-38
+  - data_ato: 2019-08-22
+
+<!-- 4309209_2019-09-19:prop-041 -->
+- [x] **outros_relevantes** | valor: — | contratado: Pricila Ruana de Souza Silva & Cia Ltda | confiança: media
+  - justificativa: ARP para materiais elétricos com a mesma empresa de outra ata publicada na mesma edição.
+  - excerto: "Ata de Registro de Preços nº 356/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda"
+  - cnpj_cpf: 08.846.833/0001-80
+  - data_ato: 2019-08-30
+
+<!-- 4309209_2019-09-19:prop-042 -->
+- [x] **outros_relevantes** | valor: — | contratado: Licitare Produtos, Materiais e Serviços Ltda | confiança: media
+  - justificativa: ARP para aquisição de materiais elétricos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  357/2019  -  Contratada:  Licitare  Produtos,  Materiais  e  Serviços  Ltda"
+  - cnpj_cpf: 18.641.075/0001-71
+  - data_ato: 2019-08-30
+
+<!-- 4309209_2019-09-19:prop-043 -->
+- [x] **outros_relevantes** | valor: — | contratado: Bmh Materiais Hidráulicos Ltda | confiança: media
+  - justificativa: ARP para aquisição de materiais elétricos.
+  - excerto: "Ata de Registro de Preços nº 367/2019 - Contratada: Bmh Materiais Hidráulicos Ltda"
+  - cnpj_cpf: 22.850.731/0001-69
+  - data_ato: 2019-08-30
+
+<!-- 4309209_2019-09-19:prop-044 -->
+- [x] **outros_relevantes** | valor: — | contratado: Digiplus Tecnologia Eireli | confiança: media
+  - justificativa: ARP para aquisição de móveis e eletrodomésticos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  368/2019  -  Contratada:  Digiplus  Tecnologia  Eireli"
+  - cnpj_cpf: 00.478.911/0001-29
+  - data_ato: 2019-09-04
+
+<!-- 4309209_2019-09-19:prop-045 -->
+- [x] **outros_relevantes** | valor: — | contratado: Michels Moveis para Escritorio Ltda | confiança: media
+  - justificativa: ARP para aquisição de móveis e eletrodomésticos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  372/2019  -  Contratada:  Michels  Moveis  para  Escritorio  Ltda"
+  - cnpj_cpf: 15.826.354/0001-67
+  - data_ato: 2019-09-04
+
+<!-- 4309209_2019-09-19:prop-046 -->
+- [x] **outros_relevantes** | valor: — | contratado: Sentinela do Vale Comercial Eireli | confiança: media
+  - justificativa: ARP para aquisição de móveis e eletrodomésticos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  373/2019  -  Contratada:  Sentinela  do  Vale  Comercial  Eireli"
+  - cnpj_cpf: 29.843.035/0001-74
+  - data_ato: 2019-09-04
+
+<!-- 4309209_2019-09-19:prop-047 -->
+- [x] **outros_relevantes** | valor: — | contratado: Boing Comercio Atacadista de Materiais Ltda | confiança: media
+  - justificativa: ARP para aquisição de móveis e eletrodomésticos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  375/2019  -  Contratada:  Boing  Comercio  Atacadista  de  Materiais  Ltda"
+  - cnpj_cpf: 21.189.579/0001-52
+  - data_ato: 2019-09-04
+
+<!-- 4309209_2019-09-19:prop-048 -->
+- [x] **outros_relevantes** | valor: — | contratado: Dentaria e Distribuidora Hospitalar Porto Alegrense Ltda | confiança: media
+  - justificativa: ARP para materiais de odontologia.
+  - excerto: "Ata  de  Registro  de  Preços  nº  378/2019  -  Contratada:  Dentaria  e  Distribuidora  Hospitalar  Porto  Alegrense  Ltda"
+  - cnpj_cpf: 91.083.212/0001-35
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-049 -->
+- [x] **outros_relevantes** | valor: — | contratado: Altermed Material Medico Hospitalar Ltda | confiança: media
+  - justificativa: ARP para materiais de odontologia.
+  - excerto: "Ata  de  Registro  de  Preços  nº  380/2019  -  Contratada:  Altermed  Material  Medico  Hospitalar  Ltda"
+  - cnpj_cpf: 00.802.002/0001-02
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-050 -->
+- [x] **outros_relevantes** | valor: — | contratado: Mcmed Comercio de Material Medico Hospitalar Ltda | confiança: media
+  - justificativa: ARP para materiais de odontologia; segunda ata da mesma empresa nesta edição.
+  - excerto: "Ata  de  Registro  de  Preços  nº  383/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda"
+  - cnpj_cpf: 10.310.873/0001-54
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-051 -->
+- [x] **outros_relevantes** | valor: — | contratado: Emige Materiais Odontologicos Ltda | confiança: media
+  - justificativa: ARP para materiais de odontologia.
+  - excerto: "Ata  de  Registro  de  Preços  nº  384/2019  -  Contratada:  Emige  Materiais  Odontologicos  Ltda"
+  - cnpj_cpf: 71.505.564/0001-24
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-052 -->
+- [x] **outros_relevantes** | valor: — | contratado: Claudia Cristiani Oliveira Ferreira | confiança: media
+  - justificativa: ARP para materiais de odontologia com contratada pessoa física/firma individual.
+  - excerto: "Ata  de  Registro  de  Preços  nº  385/2019  -  Contratada:  Claudia  Cristiani  Oliveira  Ferreira"
+  - cnpj_cpf: 15.038.394/0001-44
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-053 -->
+- [x] **outros_relevantes** | valor: — | contratado: Dentax Comercio de Produtos Odontologicos Ltda | confiança: media
+  - justificativa: ARP para materiais de odontologia.
+  - excerto: "Ata de Registro de Preços nº 386/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda"
+  - cnpj_cpf: 21.596.355/0001-65
+  - data_ato: 2019-09-05
+
+<!-- 4309209_2019-09-19:prop-054 -->
+- [x] **outros_relevantes** | valor: — | contratado: Centermedi - Comercio de Produtos Hospitalares Ltda | confiança: media
+  - justificativa: ARP para materiais odontológicos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  388/2019  -  Contratada:  Centermedi  -  Comercio  de  Produtos  Hospitalares  Ltda"
+  - cnpj_cpf: 03.652.030/0001-70
+  - data_ato: 2019-09-10
+
+<!-- 4309209_2019-09-19:prop-055 -->
+- [x] **outros_relevantes** | valor: — | contratado: Dentax Comercio de Produtos Odontologicos Ltda | confiança: media
+  - justificativa: ARP para materiais odontológicos; segunda ata da mesma empresa nesta edição.
+  - excerto: "Ata de Registro de Preços nº 396/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda"
+  - cnpj_cpf: 21.596.355/0001-65
+  - data_ato: 2019-09-10
+
+<!-- 4309209_2019-09-19:prop-056 -->
+- [x] **outros_relevantes** | valor: — | contratado: Rti Locações Eireli | confiança: media
+  - justificativa: ARP para locação de estruturas para eventos.
+  - excerto: "Ata de Registro de Preços nº 423/2019 - Contratada: Rti Locações Eireli"
+  - cnpj_cpf: 10.423.779/0001-01
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-057 -->
+- [x] **outros_relevantes** | valor: — | contratado: Impacto Vento Norte Produções Técnicas Eireli | confiança: media
+  - justificativa: ARP para locação de estruturas para eventos, mesmo pregão da ata 423/2019.
+  - excerto: "Ata de Registro de Preços nº 424/2019 - Contratada: Impacto Vento Norte Produções Técnicas Eireli"
+  - cnpj_cpf: 08.519.719/0001-45
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-058 -->
+- [x] **outros_relevantes** | valor: — | contratado: E T S Energia e Sonorizações Ltda | confiança: media
+  - justificativa: ARP para locação de gerador para eventos.
+  - excerto: "Ata  de  Registro  de  Preços  nº  426/2019  -  Contratada:  E  T  S  Energia  e  Sonorizações  Ltda"
+  - cnpj_cpf: 11.452.649/0001-60
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-059 -->
+- [x] **outros_relevantes** | valor: — | contratado: Plasma Pavimentadora e Construtora Eireli | confiança: media
+  - justificativa: ARP para aquisição de saibro.
+  - excerto: "Ata  de  Registro  de  Preços  nº  428/2019  -  Contratada:  Plasma  Pavimentadora  e  Construtora  Eireli"
+  - cnpj_cpf: 15.030.070/0001-60
+  - data_ato: 2019-09-16
+
+<!-- 4309209_2019-09-19:prop-062 -->
+- [x] **outros_relevantes** | valor: — | contratado: Cidamaq Maquinas e Implementos Agricolas Eireli | confiança: media
+  - justificativa: Contrato de aquisição de implementos agrícolas.
+  - excerto: "Contrato  de  Compra  e  Venda  nº  007/2019  -  Contratada:  Cidamaq  Maquinas  e  Implementos  Agricolas  Eireli"
+  - cnpj_cpf: 32.396.643/0001-92
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-065 -->
+- [x] **outros_relevantes** | valor: — | contratado: Banrisul Cartões S/A | confiança: media
+  - justificativa: Quinto aditivo de prorrogação em contrato de 2015 — contrato prorrogado há mais de quatro anos.
+  - excerto: "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  031/2015  -  Contratada:  Banrisul  Cartões  S/A"
+  - cnpj_cpf: 92.934.215/0001-06
+  - data_ato: 2019-08-30
+
+<!-- 4309209_2019-09-19:prop-066 -->
+- [x] **outros_relevantes** | valor: — | contratado: Linlex Transportes Ltda - Me | confiança: media
+  - justificativa: Quinto aditivo de prorrogação publicado com quase oito meses de atraso em relação à assinatura.
+  - excerto: "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  004/2016  -  Contratada:  Linlex  Transportes  Ltda  -  Me"
+  - cnpj_cpf: 09.232.154/0001-83
+  - data_ato: 2019-01-22
+
+<!-- 4309209_2019-09-19:prop-068 -->
+- [x] **outros_relevantes** | valor: — | contratado: Metalurgica Dumont Ltda | confiança: media
+  - justificativa: Aditivo de prorrogação de prazo em contrato assinado no mesmo exercício.
+  - excerto: "Termo  Aditivo  nº  01  do  Contrato  de  Prestação  de  Serviços  nº  104/2019  -  Contratada:  Metalurgica  Dumont  Ltda"
+  - cnpj_cpf: 07.771.069/0001-68
+  - data_ato: 2019-08-09
+
+<!-- 4309209_2019-09-19:prop-069 -->
+- [x] **outros_relevantes** | valor: — | contratado: K R Rieth Construtora - Eireli | confiança: media
+  - justificativa: Aditivo de prorrogação de prazo em contrato de obra.
+  - excerto: "Termo  Aditivo  nº  01  do  Contrato  de  Empreitada  de  Obra  nº  001/2019  -  Contratada:  K  R  Rieth  Construtora  -  Eireli"
+  - cnpj_cpf: 30.680.694/0001-16
+  - data_ato: 2019-08-26
+
+<!-- 4309209_2019-09-19:prop-073 -->
+- [x] **outros_relevantes** | valor: — | contratado: Pricila Ruana de Souza Silva & Cia Ltda | confiança: media
+  - justificativa: Apostilamento de inclusão de dotação orçamentária — terceiro instrumento da mesma empresa nesta edição.
+  - excerto: "Termo Apostilamento nº 01 do Contrato de Prestação de Serviços nº 125/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda"
+  - cnpj_cpf: 08.846.833/0001-80
+  - data_ato: 2019-09-09
+
+<!-- 4309209_2019-09-19:prop-006 -->
+- [x] **outros_relevantes** | valor: 1732.94 | contratado: Valeria Molina da Silveira | confiança: alta
+  - justificativa: Concessão de aposentadoria com proventos mensais definidos — impacto previdenciário.
+  - excerto: "CONCEDE  APOSENTADORIA  POR  INVALIDEZ  PERMANENTE,  a
+contar  de  16/09/2019,  à  servidora  Valeria  Molina  da  Silveira,  CPF  452.587.240-34,  matrícula  nº  18916-01"
+  - cnpj_cpf: 452.587.240-34
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-007 -->
+- [x] **outros_relevantes** | valor: 3421.12 | contratado: Iara Consuelo Gomes Paes | confiança: alta
+  - justificativa: Concessão de aposentadoria por invalidez com proventos integrais de R$ 3.421,12.
+  - excerto: "à  servidora  Iara
+Consuelo Gomes Paes, CPF 514.613.310-72, matrícula nº 6016-01, admitida em 08/04/1998, no cargo de Professor"
+  - cnpj_cpf: 514.613.310-72
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-008 -->
+- [x] **outros_relevantes** | valor: 1851.39 | contratado: Paulo Celso de Souza Sperry | confiança: alta
+  - justificativa: Concessão de aposentadoria por tempo de contribuição com proventos de R$ 1.851,39.
+  - excerto: "ao  servidor  Paulo  Celso  de  Souza  Sperry,  CPF  369.929.410-20,  matrícula  7732-01,  no  cargo  de  Operário"
+  - cnpj_cpf: 369.929.410-20
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-009 -->
+- [x] **outros_relevantes** | valor: 3320.5 | contratado: Janaina Lima da Silva | confiança: alta
+  - justificativa: Concessão de aposentadoria por tempo de contribuição com proventos de R$ 3.320,50.
+  - excerto: "à  servidora  Janaina  Lima  da  Silva,  CPF  408.558.990-34,  matrícula
+8076-01, no cargo de Professor"
+  - cnpj_cpf: 408.558.990-34
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-010 -->
+- [x] **outros_relevantes** | valor: 4238.64 | contratado: Evilásio Romano de Jesus Filho | confiança: alta
+  - justificativa: Concessão de aposentadoria por tempo de contribuição com proventos de R$ 4.238,64.
+  - excerto: "ao  servidor  Evilásio  Romano  de  Jesus  Filho,  CPF  319.754.370-04,  matrícula  8877-01,  no  cargo  de"
+  - cnpj_cpf: 319.754.370-04
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-011 -->
+- [x] **outros_relevantes** | valor: 10809.21 | contratado: Rosane Rossoni de Souza Dalpiaz | confiança: alta
+  - justificativa: Retificação de aposentadoria com proventos integrais de R$ 10.809,21, o maior valor da edição.
+  - excerto: "retifica  Portaria  203/2017  que
+passa  a  vigorar  com  a  seguinte  redação"
+  - cnpj_cpf: 401.160.850-53
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-013 -->
+- [x] **outros_relevantes** | valor: 2488.95 | contratado: Maria Claurinice Menezes | confiança: alta
+  - justificativa: Aposentadoria voluntária por implemento de idade com proventos de R$ 2.488,95.
+  - excerto: "à  servidora  Maria Claurinice Menezes,  CPF  292.899.980-91,  matrícula
+11745-01, cargo Auxiliar de Enfermagem"
+  - cnpj_cpf: 292.899.980-91
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-014 -->
+- [x] **outros_relevantes** | valor: 5197.71 | contratado: Silvana Cristina Born | confiança: alta
+  - justificativa: Aposentadoria por tempo de contribuição com proventos integrais de R$ 5.197,71.
+  - excerto: "à servidora Silvana Cristina Born, CPF 435.087.900-53, matrícula 11142-01, no cargo de Psicólogo"
+  - cnpj_cpf: 435.087.900-53
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-015 -->
+- [x] **outros_relevantes** | valor: 751.87 | contratado: Maria Ines Ramos Pires | confiança: alta
+  - justificativa: Aposentadoria proporcional com proventos de R$ 751,87 complementados até o salário mínimo.
+  - excerto: "à  servidora  Maria  Ines  Ramos  Pires,  CPF  238.536.030-68,  matrícula  26939-01"
+  - cnpj_cpf: 238.536.030-68
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-016 -->
+- [x] **outros_relevantes** | valor: 927.32 | contratado: Helenita Gonçalves Cardoso | confiança: alta
+  - justificativa: Aposentadoria proporcional com proventos de R$ 927,32.
+  - excerto: "à  servidora  Helenita Gonçalves Cardoso,  CPF  263.807.220-68,  matrícula
+24122-01, cargo Auxiliar de Enfermagem"
+  - cnpj_cpf: 263.807.220-68
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-017 -->
+- [x] **outros_relevantes** | valor: 4735.35 | contratado: Iara Consuelo Gomes Paes | confiança: alta
+  - justificativa: Segunda aposentadoria concedida à mesma servidora (matrícula 6016-02), proventos de R$ 4.735,35 — acumulação merece verificação.
+  - excerto: "à  servidora  Iara
+Consuelo  Gomes  Paes,  CPF  514.613.310-72,  matrícula  nº  6016-02,  admitida  em  03/12/2014,  no  cargo  de  Especialista  em  Educação"
+  - cnpj_cpf: 514.613.310-72
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-024 -->
+- [x] **dispensa_licitacao** | valor: 113.58 | contratado: Livraria Cultura SA | confiança: alta
+  - justificativa: Dispensa de licitação por valor, contratada Livraria Cultura SA por R$ 113,58.
+  - excerto: "Dispensa de Licitação n° 189/2019 - Objeto: Livros - Fundamento legal: Artigo 24, Inc.II da Lei 8.666/1993"
+  - cnpj_cpf: 62.410.352/0002-53
+  - data_ato: 2019-09-17
+
+<!-- 4309209_2019-09-19:prop-025 -->
+- [x] **dispensa_licitacao** | valor: 703.71 | contratado: Exito Distribuidora e Comércio de Livros Ltda | confiança: alta
+  - justificativa: Segunda contratada da Dispensa 189/2019, R$ 703,71.
+  - excerto: "Contratada:  Exito  Distribuidora  e  Comércio  de  Livros  Ltda  -  CNPJ:  08.065.700/0001-76  -  Valor:  R$
+703,71"
+  - cnpj_cpf: 08.065.700/0001-76
+  - data_ato: 2019-09-17
+
+<!-- 4309209_2019-09-19:prop-026 -->
+- [x] **dispensa_licitacao** | valor: 1661.93 | contratado: A Página Distribuidora de Livros Ltda | confiança: alta
+  - justificativa: Terceira contratada da Dispensa 189/2019, R$ 1.661,93 — fracionamento entre três fornecedores no mesmo objeto.
+  - excerto: "Contratada: A Página Distribuidora de Livros Ltda - CNPJ: 01.795.809/0001-10 - Valor: R$ 1.661,93"
+  - cnpj_cpf: 01.795.809/0001-10
+  - data_ato: 2019-09-17
+
+<!-- 4309209_2019-09-19:prop-027 -->
+- [x] **dispensa_licitacao** | valor: 240 | contratado: Ecco Bandeiras Industria e Comercio Ltda | confiança: alta
+  - justificativa: Dispensa de licitação para aquisição de bandeiras por R$ 240,00.
+  - excerto: "Dispensa  de  Licitação  n°  190/2019  -  Objeto:  Bandeiras  -  Fundamento  legal:  Artigo  24,  Inc.II  da  Lei  8.666/1993"
+  - cnpj_cpf: 04.087.392/0001-29
+  - data_ato: 2019-09-17
+
+<!-- 4309209_2019-09-19:prop-028 -->
+- [x] **dispensa_licitacao** | valor: 840 | contratado: N.J.L. Neubarth e Cia Ltda | confiança: alta
+  - justificativa: Dispensa de licitação para material de consumo por R$ 840,00.
+  - excerto: "Dispensa  de  Licitação  n°  191/2019  -  Objeto:  Material  de  Consumo"
+  - cnpj_cpf: 03.145.819/0001-35
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-029 -->
+- [x] **dispensa_licitacao** | valor: 795 | contratado: R Duarte Carimbos - ME | confiança: alta
+  - justificativa: Dispensa de licitação para material de expediente por R$ 795,00.
+  - excerto: "Dispensa  de  Licitação  n°  192/2019  -  Objeto:  Material  de  Expediente"
+  - cnpj_cpf: 16.568.329/0001-93
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-030 -->
+- [x] **dispensa_licitacao** | valor: 420 | contratado: Sindicato do Comércio Varejista de Gravatai | confiança: alta
+  - justificativa: Dispensa de licitação para locação de espaço junto a sindicato, R$ 420,00.
+  - excerto: "Dispensa de Licitação n° 193/2019 - Objeto: Locação de Espaço"
+  - cnpj_cpf: 88.144.068/0001-95
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-031 -->
+- [x] **dispensa_licitacao** | valor: 1200 | contratado: Radar - Comércio de Peças Agricolas Ltda | confiança: alta
+  - justificativa: Dispensa de licitação para material de manutenção veicular, R$ 1.200,00.
+  - excerto: "Dispensa  de  Licitação  n°  194/2019  -  Objeto:  Material  para  Manutenção  de  Veículo"
+  - cnpj_cpf: 24.912.477/0001-01
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-032 -->
+- [x] **dispensa_licitacao** | valor: 4000 | contratado: Imprensa Nacional | confiança: alta
+  - justificativa: Dispensa de maior valor do bloco (R$ 4.000,00) para publicidade legal.
+  - excerto: "Dispensa de Licitação n° 195/2019 - Objeto: Publicidade Legal - Fundamento legal: Artigo 24, Inc.VIII da Lei 8.666/1993"
+  - cnpj_cpf: 04.196.645/0001-00
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-033 -->
+- [x] **dispensa_licitacao** | valor: 130 | contratado: Rosemari dos Santos Freitas | confiança: alta
+  - justificativa: Dispensa de licitação para material de sinalização, R$ 130,00.
+  - excerto: "Dispensa  de  Licitação  n°  196/2019  -  Objeto:  Material  de  Sinalização"
+  - cnpj_cpf: 09.425.001/0001-52
+  - data_ato: 2019-09-19
+
+<!-- 4309209_2019-09-19:prop-034 -->
+- [x] **dispensa_licitacao** | valor: 742.8 | contratado: Empresa Jornalistica Caldas Junior Ltda | confiança: alta
+  - justificativa: Inexigibilidade de licitação (art. 25, I) para assinatura de jornal, R$ 742,80.
+  - excerto: "Inexigibilidade  de  Licitação  n°  202/2019  -  Objeto:  Renovação  de  Assinatura  de  Jornal"
+  - cnpj_cpf: 92.757.798/0001-39
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-060 -->
+- [x] **outros_relevantes** | valor: — | contratado: Centro de Tradições Gaúchas Aldeia dos Anjos | confiança: alta
+  - justificativa: Contratação de entidade para organização do 24º Rodeio Internacional do MERCOSUL — evento de grande porte sem valor publicado.
+  - excerto: "Contrato  de  Prestação  de  Serviços  nº  129/2019  -  Contratada:  Centro  de  Tradições  Gaúchas  Aldeia  dos  Anjos"
+  - cnpj_cpf: 89.352.165/0001-36
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-061 -->
+- [x] **outros_relevantes** | valor: — | contratado: Mecanicapina Limpeza Urbana Ltda | confiança: alta
+  - justificativa: Contrato de operação de estação de transbordo e transporte de resíduos — serviço continuado de alto valor típico.
+  - excerto: "Contrato  de  Prestação  de  Serviços  nº  132/2019  -  Contratada:  Mecanicapina  Limpeza  Urbana  Ltda"
+  - cnpj_cpf: 02.207.800/0001-03
+  - data_ato: 2019-09-18
+
+<!-- 4309209_2019-09-19:prop-063 -->
+- [x] **outros_relevantes** | valor: — | contratado: Construtora Bom Principio Ltda | confiança: alta
+  - justificativa: Contrato de obra para finalização da UPA Morada do Vale — obra retomada, indício de contrato anterior rescindido.
+  - excerto: "Contrato de Empreitada de Obra nº 014/2019 - Contratada: Construtora Bom Principio Ltda"
+  - cnpj_cpf: 12.085.614/0001-00
+  - data_ato: 2019-09-13
+
+<!-- 4309209_2019-09-19:prop-064 -->
+- [x] **subsidio** | valor: — | contratado: Centro Educacional de Gravataí | confiança: alta
+  - justificativa: Termo de colaboração com OSC para atendimento psicossocial — repasse a entidade privada sem valor publicado.
+  - excerto: "Termo  de  Colaboração  nº  011/2019  -  Contratada:  Centro  Educacional  de  Gravataí"
+  - cnpj_cpf: 89.218.523/0001-12
+  - data_ato: 2019-09-06
+
+<!-- 4309209_2019-09-19:prop-067 -->
+- [x] **outros_relevantes** | valor: — | contratado: ISSEG- Instituto de Saude dos Servidores de Gravatai | confiança: alta
+  - justificativa: Aditivo de acréscimo (aumento de valor) em contrato de saúde dos servidores.
+  - excerto: "Termo Aditivo nº 05 do Contrato de Prestação de Serviços nº 070/2016 - Contratada: ISSEG- Instituto de Saude dos Servidores de"
+  - cnpj_cpf: 34.798.190/0001-56
+  - data_ato: 2019-09-11
+
+<!-- 4309209_2019-09-19:prop-070 -->
+- [x] **outros_relevantes** | valor: — | contratado: Atacadão Comércio de Gêneros Alimentícios Ltda | confiança: alta
+  - justificativa: Apostilamento de reequilíbrio econômico-financeiro — altera preço sem nova licitação.
+  - excerto: "Termo de Apostilamento n° 03 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios"
+  - cnpj_cpf: 90.341.561/0001-47
+  - data_ato: 2019-09-12
+
+<!-- 4309209_2019-09-19:prop-071 -->
+- [x] **outros_relevantes** | valor: — | contratado: Atacadão Comércio de Gêneros Alimentícios Ltda | confiança: alta
+  - justificativa: Segundo reequilíbrio econômico-financeiro na mesma ata e no mesmo dia — reajuste em duplicidade merece verificação.
+  - excerto: "Termo de Apostilamento n° 04 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios"
+  - cnpj_cpf: 90.341.561/0001-47
+  - data_ato: 2019-09-12
+
+<!-- 4309209_2019-09-19:prop-072 -->
+- [x] **outros_relevantes** | valor: — | contratado: CRVR - Rio Grandense Valorização de Resíduos Ltda | confiança: alta
+  - justificativa: Apostilamento de reajuste em contrato de resíduos sólidos.
+  - excerto: "Termo Apostilamento nº 05 do Contrato de Prestação de Serviços nº 027/2017 - Contratada: CRVR - Rio Grandense Valorização de"
+  - cnpj_cpf: 03.505.185/0001-84
+  - data_ato: 2019-09-13
+
+## 4309209_2022-09-30
+
+<!-- 4309209_2022-09-30:prop-002 -->
+- [x] **dispensa_licitacao** | valor: 199.75 | contratado: INSTITUTO FENACON | confiança: baixa
+  - justificativa: Dispensa de licitação de valor baixo (R$ 199,75) para certificado digital.
+  - excerto: "TERMO DE DISPENSA DE LICITAÇÃO Nº 08/2022"
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-008 -->
+- [ ] **expediente** | valor: — | contratado: LISIANE ROSALES KRENTKOWSKI | confiança: baixa
+  - justificativa: Anulação de promoção por merecimento concedida um mês antes — pode indicar erro administrativo.
+  - excerto: "Tornar sem efeito a Portaria nº 4.987, de 30 de agosto de 2022, que promove por merecimento a servidora municipal LISIANE ROSALES"
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-010 -->
+- [ ] **expediente** | valor: — | contratado: LARIANE DA SILVEIRA MACIAZEKI | confiança: baixa
+  - justificativa: Cedência de enfermeira ao Estado com ressarcimento; férias interrompidas na véspera para viabilizar a cedência.
+  - excerto: "a cedência com ônus para a origem, mediante ressarcimento, da servidora"
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-013 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Retificação de concessão de diárias a conselheiros — despesa pública de baixo valor.
+  - excerto: "Conceder ½ (meia) diária aos Conselheiros Municipais abaixo relacionados"
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-015 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Convocação de professores de AEE por processo seletivo simplificado.
+  - excerto: "Professor de Atendimento Educacional Especializado - AEE"
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-017 -->
+- [x] **dispensa_licitacao** | valor: 629.3 | contratado: J. A. MADEIREIRA E COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO LTDA | confiança: baixa
+  - justificativa: Dispensa de licitação de R$ 629,30 para material de reforma.
+  - excerto: "EXTRATO DE DISPENSA N° 539/2022"
+  - cnpj_cpf: 41.362.888/0001-90
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-018 -->
+- [x] **dispensa_licitacao** | valor: 1995 | contratado: RUBIA REGINA SCARIOT FROHLICH | confiança: baixa
+  - justificativa: Dispensa de R$ 1.995,00 para materiais gráficos de sinalização visual.
+  - excerto: "EXTRATO DE DISPENSA N° 540/2022"
+  - cnpj_cpf: 22.438.510/0001-88
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-019 -->
+- [x] **dispensa_licitacao** | valor: 269.9 | contratado: MIOLO DO PÃO COMÉRCIO DE ALIMENTOS LTDA | confiança: baixa
+  - justificativa: Dispensa de R$ 269,90 para coffee break.
+  - excerto: "EXTRATO DE DISPENSA N° 541/2022"
+  - cnpj_cpf: 44.622.133/0001-75
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-020 -->
+- [x] **dispensa_licitacao** | valor: 297 | contratado: BIOSYSTEMS COMÉRCIO E MANUTENÇÃO DE EQUIPAMENTOS MÉDICO – HOSPITALARES EIRELI | confiança: baixa
+  - justificativa: Inexigibilidade de R$ 297,00 para manutenção de câmara fria.
+  - excerto: "EXTRATO DE INEXIGIBILIDADE N° 176/2022"
+  - cnpj_cpf: 03.257.932/0001-02
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-021 -->
+- [x] **dispensa_licitacao** | valor: 1860 | contratado: IGAM CORPORATIVO CURSOS E ASSESSORIA LTDA | confiança: baixa
+  - justificativa: Inexigibilidade de R$ 1.860,00 para inscrição em curso.
+  - excerto: "EXTRATO DE INEXIGIBILIDADE N° 177/2022"
+  - cnpj_cpf: 07.675.477/0001-16
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-022 -->
+- [x] **dispensa_licitacao** | valor: 387 | contratado: L T COMERCIAL LTDA | confiança: baixa
+  - justificativa: Inexigibilidade de R$ 387,00 para carregador de bateria de radar móvel.
+  - excerto: "EXTRATO DE INEXIGIBILIDADE N° 178/2022"
+  - cnpj_cpf: 04.463.885/0001-16
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-007 -->
+- [ ] **expediente** | valor: — | contratado: SIMONE DE SÁ KOENING | confiança: media
+  - justificativa: Progressão por titulação — efeito fiscal individual e rotineiro.
+  - excerto: "Oficializar a mudança de nível I para nível IV, a contar de 17 de agosto de 2022, da servidora SIMONE DE SÁ KOENING"
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-009 -->
+- [ ] **nomeacao** | valor: — | contratado: ANA CLAUDIA DA ROSA | confiança: media
+  - justificativa: Exoneração a pedido de cargo efetivo — rotina de pessoal.
+  - excerto: "Exonerar do cargo de Professora de Educação Infantil, lotada na SMED, a pedido e a contar de 30 de setembro de 2022"
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-014 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Convocação de dezenas de professores temporários — ampliação do quadro com efeito fiscal.
+  - excerto: "Chama candidatos classificados através do Processo Seletivo Simplificado, aberto pelo Edital n° 158/2022 para ingresso no quadro 
+de servidores municipais, no emprego público temporário de Professor."
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-023 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: RESIDENCIAL PARA IDOSOS HOFFMANN LTTDA | confiança: media
+  - justificativa: Contratação de vaga em ILPI por dispensa nº 535/2022, sem valor publicado.
+  - excerto: "EXTRATO DE CPS Nº 133/2022"
+  - cnpj_cpf: 32.523.153/0001-00
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-026 -->
+- [x] **subsidio** | valor: — | contratado: SOCIEDADE MERIDIONAL DE EDUCAÇÃO SOME | confiança: media
+  - justificativa: Dois termos de colaboração com a mesma entidade assinados no mesmo dia por dispensa de chamamento.
+  - excerto: "Licitação: Dispensa de Chamamento nº 530/2022 – Objeto: Serviço de Convivência e"
+  - cnpj_cpf: 92.023.159/0054-51
+  - data_ato: 2022-09-23
+
+<!-- 4309209_2022-09-30:prop-027 -->
+- [x] **outros_relevantes** | valor: — | contratado: LN ENGENHARIA EIRELI | confiança: media
+  - justificativa: Aditivo de acréscimo e supressão em contrato de obra, sem valor publicado.
+  - excerto: "Objeto:  Acréscimo e supressão – Data da 
+Assinatura: 27/09/2022."
+  - cnpj_cpf: 39.518.520/0001-26
+  - data_ato: 2022-09-27
+
+<!-- 4309209_2022-09-30:prop-028 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: MARIO ROSA VARGAS | confiança: media
+  - justificativa: Décimo primeiro aditivo de locação originada de dispensa de 2012, com reajuste e sem valor publicado.
+  - excerto: "Termo de Aditivo nº 11 do Contrato de Locação nº 004/2012"
+  - cnpj_cpf: 135.886.800-04
+  - data_ato: 2022-09-26
+
+<!-- 4309209_2022-09-30:prop-029 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: JEFERSON AFONSO LEWIS ESSWEIN | confiança: media
+  - justificativa: Nono aditivo de locação originada de dispensa de 2014, com reajuste e sem valor publicado.
+  - excerto: "Termo de Aditivo nº 09 do Contrato de Locação nº 003/2014"
+  - cnpj_cpf: 417.262.519-34
+  - data_ato: 2022-09-26
+
+<!-- 4309209_2022-09-30:prop-030 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Anulação da dispensa de R$ 11.478,41 publicada na mesma edição em que o extrato foi divulgado.
+  - excerto: "Termo De Anulação da Dispensa Nº 513/2022 – Objeto: Mangueira para hidrojato - Data da anulação: 29/09/2022."
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-001 -->
+- [x] **dispensa_licitacao** | valor: 8321.09 | contratado: MARCIA ELVIRA DE OLIVEIRA CONTE | confiança: alta
+  - justificativa: Terceira renovação de locação por dispensa, R$ 8.321,09 mensais por 12 meses para o IPG.
+  - excerto: "EXTRATO DO ADITIVO Nº 03/2022 DO CONTRATO Nº CLOC 001/2019"
+  - data_ato: 2022-09-26
+
+<!-- 4309209_2022-09-30:prop-003 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Decreto de gratuidade do transporte coletivo no dia da eleição, por decisão judicial — alto interesse jornalístico e custo à concessionária.
+  - excerto: "Art. 1º Fica autorizada a utilização, de forma gratuita, do transporte coletivo de passageiros por ônibus no Município de Gravataí aos eleitores"
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-004 -->
+- [ ] **expediente** | valor: — | contratado: JULIANA MÜLLER COIMBRA | confiança: alta
+  - justificativa: Concessão de férias — rotina de pessoal sem impacto fiscal.
+  - excerto: "Conceder férias à servidora JULIANA MÜLLER COIMBRA"
+  - cnpj_cpf: 357.982.110-53
+  - data_ato: 2022-09-27
+
+<!-- 4309209_2022-09-30:prop-005 -->
+- [x] **dispensa_licitacao** | valor: 99463.68 | contratado: MARCIA ELVIRA DE OLIVEIRA CONTE | confiança: alta
+  - justificativa: Locação de R$ 99.463,68/ano do ISSEG com a mesma locadora que loca ao IPG no mesmo prédio, ambas por dispensa.
+  - excerto: "Objeto Prorrogação de Locação das 
+salas 301 e  401, situadas na Rua Adolfo Inácio Barcelos 783, Centro, Gravataí-RS"
+  - cnpj_cpf: 997548350-04
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-006 -->
+- [ ] **expediente** | valor: — | contratado: CAROLINE LOPES DA SILVA | confiança: alta
+  - justificativa: Homologação de estágio probatório — rotina funcional.
+  - excerto: "Homologa a avaliação do Estágio Probatório, declarando estável servidora pública municipal."
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: CLAUDIO CORREIA DOS SANTOS | confiança: alta
+  - justificativa: Averbação de tempo para aposentadoria — rotina previdenciária.
+  - excerto: "Total de tempo de serviço e contribuição averbados = 6.857 dias, correspondendo a 18 anos, 09 meses e 17 dias."
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-012 -->
+- [ ] **expediente** | valor: — | contratado: WAGNER CRUZ WEBER | confiança: alta
+  - justificativa: Averbação de tempo para aposentadoria — rotina previdenciária.
+  - excerto: "Total de tempo de serviço e contribuição averbados = 10.010 dias, correspondendo a 27 anos, 05 meses e 05 dias."
+  - data_ato: 2022-09-30
+
+<!-- 4309209_2022-09-30:prop-016 -->
+- [x] **dispensa_licitacao** | valor: 11478.41 | contratado: HENNINGS VEDAÇÃO HIDRÁULICAS | confiança: alta
+  - justificativa: Dispensa de R$ 11.478,41 anulada no dia seguinte à declaração — chama atenção.
+  - excerto: "EXTRATO DE DISPENSA N° 513/2022"
+  - cnpj_cpf: 83.748.772/0005-67
+  - data_ato: 2022-09-28
+
+<!-- 4309209_2022-09-30:prop-024 -->
+- [x] **subsidio** | valor: — | contratado: CENTRO OCUPACIONAL DOS FAMILIARES, AMIGOS E DEFICIENTES MENTAIS DE GRAVATAÍ - COFAMEG | confiança: alta
+  - justificativa: Repasse financeiro a entidade por dispensa de chamamento público, sem valor publicado.
+  - excerto: "Objeto: Repasse financeiro para a COFAMEG – Data da Assinatura: 26/09/2022."
+  - cnpj_cpf: 03.601.400/0001-40
+  - data_ato: 2022-09-26
+
+<!-- 4309209_2022-09-30:prop-025 -->
+- [x] **subsidio** | valor: — | contratado: FUNDAÇÃO CASA DOS SONHOS | confiança: alta
+  - justificativa: Repasse financeiro a fundação por dispensa de chamamento público, sem valor publicado.
+  - excerto: "Objeto: Repasse financeiro para a Fundação Casa dos Sonhos"
+  - cnpj_cpf: 04.630.415/0001-08
+  - data_ato: 2022-09-29
+
+<!-- 4309209_2022-09-30:prop-031 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: — | confiança: alta
+  - justificativa: Relatório de Gestão Fiscal publicado apenas como remissão a PDF externo.
+  - excerto: "RGF 2° QUADRIMESTRE"
+  - data_ato: 2022-09-30
+
+## 4309209_2026-08-03
+
+<!-- 4309209_2026-08-03:prop-002 -->
+- [ ] **nomeacao** | valor: — | contratado: João Vitor Ayroso de Alencastro Campos | confiança: baixa
+  - justificativa: Nomeação de conselheiros de saúde sem remuneração; revoga decreto editado dias antes.
+  - excerto: "Art. 1º São nomeados no Conselho Municipal da Saúde - CMS, representando o Sindicato dos Trabalhadores Públicos e Servidores"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: Tatiane Teixeira  Mulet | confiança: baixa
+  - justificativa: Exoneração de cargo em comissão do IPG poucos meses após a nomeação — rotatividade em cargo de confiança.
+  - excerto: "Benefícios do Instituto de Previdência dos Servidores Municipais de Gravataí, nomeada por meio do Decreto nº 24.328/2026."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-005 -->
+- [x] **nomeacao** | valor: — | contratado: Guilherme  de  Oliveira  Castanho | confiança: baixa
+  - justificativa: Exoneração de assessor jurídico tornada sem efeito três dias depois — reversão de ato de pessoal em cargo de confiança.
+  - excerto: "Castanho, matrícula nº 30190-4, do cargo em comissão de Assessor Jurídico da Procuradoria-Geral do Município"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-010 -->
+- [ ] **expediente** | valor: — | contratado: AURELISE BRAUN NEVES MOREIRA | confiança: baixa
+  - justificativa: Férias da Secretária de Educação, com duas matrículas — rotina, mas envolve autoridade.
+  - excerto: "Conceder  5  (cinco)  dias  de  férias  regulamentares,  a  partir  de  17  de  agosto  de  2026,  à  Secretária  Municipal  da  Educação,"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-018 -->
+- [ ] **nomeacao** | valor: — | contratado: JOSEANE BECKER SOARES | confiança: baixa
+  - justificativa: Exoneração a pedido de professora admitida três meses antes — rotina, mas indica evasão recente.
+  - excerto: "municipal estatutária JOSEANE BECKER SOARES, matrícula n° 31134-2, lotada na SMED, admitida em 04 de maio de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-020 -->
+- [ ] **expediente** | valor: — | contratado: JEFERSON  PAULO  INACIO  DE  MELLO | confiança: baixa
+  - justificativa: Revogação de regime de plantão reduz adicional pago ao servidor — efeito fiscal marginal.
+  - excerto: "Revogar a convocação para Regime Especial de Trabalho ? Regime de Plantão, concedida por meio da Portaria nº 4.929/2022"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-006 -->
+- [x] **dispensa_licitacao** | valor: 1500 | contratado: LIANE DA S. PEREIRA | confiança: media
+  - justificativa: Dispensa de R$ 1.500,00 do IPG para perícia social em processo de aposentadoria especial; publicação marcada como republicação.
+  - excerto: "TERMO DE DISPENSA DE LICITAÇÃO Nº 05/2026"
+  - data_ato: 2026-07-31
+
+<!-- 4309209_2026-08-03:prop-008 -->
+- [x] **outros_relevantes** | valor: — | contratado: JUAREZ PEREIRA DA SILVEIRA | confiança: media
+  - justificativa: Adesão ao PDV implica indenização ao empregado e redução de quadro — efeito fiscal direto.
+  - excerto: "Homologa a adesão ao Programa de Incentivo à Demissão Voluntária - PDV."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-021 -->
+- [x] **outros_relevantes** | valor: — | contratado: DDC  IMUNIZAÇÕES  LTDA | confiança: media
+  - justificativa: Instauração de processo de penalidade por descumprimento contratual contra fornecedora da Educação.
+  - excerto: "contratual  por  parte  da  empresa DDC  IMUNIZAÇÕES  LTDA"
+  - cnpj_cpf: 29.920.228/0001-81
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-022 -->
+- [x] **outros_relevantes** | valor: — | contratado: SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA | confiança: media
+  - justificativa: Instauração de processo de penalidade contra fornecedora de produtos de limpeza.
+  - excerto: "contratual  por  parte  da  empresa SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA"
+  - cnpj_cpf: 09.110.229/0001-53
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-024 -->
+- [x] **outros_relevantes** | valor: — | contratado: J BORELLA & BORELLA LTDA | confiança: media
+  - justificativa: Instauração de processo de penalidade contra fornecedora da Educação.
+  - excerto: "contratual por parte da empresa J BORELLA & BORELLA LTDA"
+  - cnpj_cpf: 33.393.503/001-23
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-025 -->
+- [x] **outros_relevantes** | valor: — | contratado: AMBIENTALMAX SOLUÇÕES | confiança: media
+  - justificativa: Advertência aplicada a fornecedora por descumprimento contratual.
+  - excerto: "penalidade de ADVERTÊNCIA, nos termos da decisão, à acusada."
+  - cnpj_cpf: 22.160.735/0001-15
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-026 -->
+- [x] **outros_relevantes** | valor: — | contratado: OESTE  PRODUTOS  DE  LIMPEZA  LTDA | confiança: media
+  - justificativa: Multa aplicada a fornecedora por descumprimento contratual, sem valor publicado.
+  - excerto: "apurou  a  acusação  de  descumprimento  contratual  por  parte  da  pessoa  jurídica  OESTE  PRODUTOS  DE  LIMPEZA  LTDA"
+  - cnpj_cpf: 44.639.579/0001-02
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-001 -->
+- [x] **dispensa_licitacao** | valor: 4466 | contratado: 23.450.809 VLADIMIR OLIVEIRA DO CANTO | confiança: alta
+  - justificativa: Dispensa de R$ 4.466,00 em procedimento presencial para compra de 22 cavaletes de sinalização.
+  - excerto: "DISPENSA DE LICITAÇÃO: 50/2026PROCESSO: 362/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: 23.450.809 VLADIMIR OLIVEIRA DO CANTO"
+  - cnpj_cpf: 23.450.809/0001-10
+  - data_ato: 2026-07-31
+
+<!-- 4309209_2026-08-03:prop-003 -->
+- [ ] **nomeacao** | valor: — | contratado: Noemi Cornellus Taca | confiança: alta
+  - justificativa: Nomeação de conselheiras de saúde sem remuneração.
+  - excerto: "Art. 1º São nomeadas no Conselho Municipal da Saúde - CMS, representando a Associação Unidos por Um Bem Maior - AUBEM,"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-007 -->
+- [ ] **expediente** | valor: — | contratado: Nádia Cristina dos Santos Jaques | confiança: alta
+  - justificativa: Interrupção de licença-prêmio por interesse público — rotina de pessoal.
+  - excerto: "Interromper a licença prêmio concedida à servidora Nádia Cristina dos Santos Jaques"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-009 -->
+- [ ] **expediente** | valor: — | contratado: JOEL  SANTOS  DA  SILVEIRA | confiança: alta
+  - justificativa: Concessão de licença-prêmio — rotina de pessoal.
+  - excerto: "cargo  de  Vigia  de  Escola  Municipal,  03  (três)  meses  de  Licença-Prêmio  Assiduidade"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: ROBERTA KELLER MARQUES | confiança: alta
+  - justificativa: Gozo de prêmio de folga — rotina de pessoal.
+  - excerto: "3.383/2023, à servidora ROBERTA KELLER MARQUES, matrícula n° 12682-9, lotada na SMASP, no cargo de Guarda Municipal"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-012 -->
+- [ ] **expediente** | valor: — | contratado: LILIAN GEISEKELE DA SILVA FRANCISCO | confiança: alta
+  - justificativa: Retificação de data de férias — rotina.
+  - excerto: "Retificar  a  Portaria  nº  5.727,  de  24  de  julho  de  2026,  que  concede  saldo  de  férias  regulamentares"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-013 -->
+- [ ] **expediente** | valor: — | contratado: ANA  CARINA  SANTOS  DO  NASCIMENTO | confiança: alta
+  - justificativa: Licença por doença em pessoa da família — rotina de pessoal.
+  - excerto: "SMS, no cargo de Odontóloga, Licença por motivo de doença em pessoa da família no dia 08 de julho de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-014 -->
+- [ ] **expediente** | valor: — | contratado: KARINE  DE  ALMEIDA  MULLER | confiança: alta
+  - justificativa: Licença de 32 dias por doença em pessoa da família — rotina de pessoal.
+  - excerto: "doença em pessoa da família a contar de 27 de julho de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-015 -->
+- [ ] **expediente** | valor: — | contratado: RITA DE CASSIA BALDONI DA SILVA | confiança: alta
+  - justificativa: Licença de 30 dias por doença em pessoa da família — rotina de pessoal.
+  - excerto: "cargo de Enfermeira, 30 (trinta) dias de Licença por motivo de doença em pessoa da família a contar de 28 de julho de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-016 -->
+- [ ] **expediente** | valor: — | contratado: DANIELA DAVILA DIAS CARDOSO | confiança: alta
+  - justificativa: Licença-prêmio assiduidade — rotina de pessoal.
+  - excerto: "1.  Conceder à servidora municipal  DANIELA DAVILA DIAS CARDOSO,  matrícula n° 35757-1,  lotada na SMED,"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-017 -->
+- [ ] **expediente** | valor: — | contratado: GERSON MENEZES NUNES | confiança: alta
+  - justificativa: Horário especial para servidor estudante — rotina de pessoal.
+  - excerto: "Conceder  horário  especial  de trabalho,  no período de 12/08/2026 a 23/12/2026,  ao servidor  estudante GERSON"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-019 -->
+- [ ] **nomeacao** | valor: — | contratado: LEONARDO SILVEIRA TEIXEIRA | confiança: alta
+  - justificativa: Exoneração a pedido de cargo efetivo — rotina de pessoal.
+  - excerto: "Exonerar  do  cargo  de  Agente  Administrativo  II,  a  pedido  e  a  contar  de  18  de  agosto  de  2026"
+  - data_ato: 2026-08-03
+
+<!-- 4309209_2026-08-03:prop-023 -->
+- [x] **outros_relevantes** | valor: — | contratado: REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA | confiança: alta
+  - justificativa: Quarta ocorrência da mesma empresa na edição: um novo processo instaurado e três penalidades já aplicadas.
+  - excerto: "contratual por parte da empresa REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA"
+  - cnpj_cpf: 93.920.361/0001.37
+  - data_ato: 2026-08-03
+
+## 4309209_2026-08-06
+
+<!-- 4309209_2026-08-06:prop-006 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Ordem de serviço interna do ISSEG sobre controle de ponto e banco de horas; sem valor financeiro direto, mas prevê desconto em folha.
+  - excerto: "Determina  regras  para  o  controle  do  registro  do  
+ponto dos servidores e dos estagiários."
+  - data_ato: 2026-08-05
+
+<!-- 4309209_2026-08-06:prop-008 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Homologação de inscrições de processo seletivo emergencial para contratação temporária na Educação; lista só disponível em anexo PDF.
+  - excerto: "TORNA PÚBLICO  o Resultado dos Recursos e a Homologação das Inscrições."
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-010 -->
+- [ ] **expediente** | valor: — | contratado: LARISSA ZONTA MONTICELLI | confiança: baixa
+  - justificativa: Retificação de período de férias de 5 para 19 dias; rotina de pessoal.
+  - excerto: "Retificar a Portaria nº 4.445, de 19 de junho de 2026, que concede férias regulamentares, referente à servidora"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-004 -->
+- [x] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Comissão que aprova amostras do Pregão 150/2026 de uniformes escolares — controle de qualidade de contratação em curso.
+  - excerto: "Designar  a  Comissão de Avaliação de Amostras  de Uniformes Escolares,  de acordo com Pregão nº  150/2026"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-005 -->
+- [ ] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Afastamento parcial de seis servidoras por sete meses para formação em justiça restaurativa; custo indireto de substituição.
+  - excerto: "Autorizar o afastamento das referidas servidoras das suas atividades habituais em 1 (um) turno por mês, nos meses de outubro a 
+dezembro  de  2026  e  de  fevereiro  a  maio  de  2027"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-007 -->
+- [x] **nomeacao** | valor: — | contratado: Marcos Vinicius Soares Dorneles | confiança: media
+  - justificativa: Convocação de candidato para contratação temporária como empregado público (Lei 4.988/2025), em 2ª chamada.
+  - excerto: "20° Marcos Vinicius Soares Dorneles*"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-009 -->
+- [x] **outros_relevantes** | valor: — | contratado: PERLA RODRIGUES ARAUJO | confiança: media
+  - justificativa: Majoração de adicional de insalubridade determinada por ação judicial trabalhista — aumento permanente de despesa de pessoal com potencial efeito paradigma.
+  - excerto: "Conceder  Adicional  de  Insalubridade  em  Grau  Máximo  à  servidora  municipal  celetista  PERLA  RODRIGUES"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-011 -->
+- [ ] **outros_relevantes** | valor: — | contratado: RAFAEL DOS SANTOS | confiança: media
+  - justificativa: Anulação de licença-prêmio; a portaria substituta desta mesma edição usa matrícula e cargo diferentes para o mesmo nome, divergência a conferir.
+  - excerto: "Tornar  sem  efeito  a  Portaria  nº  5.605,  de  22  de  julho  de  2026,  que  concede  Licença-Prêmio  Assiduidade  e  autoriza  o  gozo  do  
+servidor municipal RAFAEL DOS SANTOS, matrícula n° ..."
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-012 -->
+- [ ] **outros_relevantes** | valor: — | contratado: RAFAEL DOS SANTOS | confiança: media
+  - justificativa: Concessão de três meses de licença-prêmio com gozo agendado para 2027, 2028 e 2029; matrícula diverge da portaria anulada nesta edição.
+  - excerto: "Conceder ao servidor municipal RAFAEL DOS SANTOS, matrícula n° 20768-2, lotado na SMED, no cargo de"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-035 -->
+- [ ] **outros_relevantes** | valor: — | contratado: SANDRA MAXIMO CARDOSO | confiança: media
+  - justificativa: Ampliação de carga horária em regime especial de trabalho — aumento de despesa de pessoal.
+  - excerto: "municipal SANDRA MAXIMO CARDOSO, matrícula n° 11386-5, Professora de Ensino Fundamental - Anos Finais - Ciências, para 
+30 horas semanais"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-036 -->
+- [ ] **outros_relevantes** | valor: — | contratado: ANA REGINA CARDOSO | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial com efeito retroativo a 08/07/2026, quase um mês antes da publicação.
+  - excerto: "ANA REGINA CARDOSO, matrícula n° 26351-2, lotada na SMED, no cargo de Professora de Ensino Fundamental - Anos Finais -"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-037 -->
+- [ ] **outros_relevantes** | valor: — | contratado: THIAGO SALCEDO BOTELHO | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial de trabalho.
+  - excerto: "THIAGO  SALCEDO  BOTELHO,  matrícula  n°  38962-1,  lotado  na  SMED"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-038 -->
+- [ ] **outros_relevantes** | valor: — | contratado: CLAUDIO HENRIQUE SCHENK | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial de trabalho.
+  - excerto: "CLAUDIO  HENRIQUE  SCHENK,  matrícula  n°  40430-3,  lotado  na  SMED"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-039 -->
+- [ ] **outros_relevantes** | valor: — | contratado: CARLA ADRIANA DOS SANTOS MACHADO | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial de trabalho.
+  - excerto: "CARLA  ADRIANA  DOS  SANTOS  MACHADO,  matrícula  n°  13812-3,  lotada  na  SMED"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-040 -->
+- [ ] **outros_relevantes** | valor: — | contratado: SABRINA WEREN PEREIRA | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial de trabalho.
+  - excerto: "SABRINA WEREN PEREIRA, matrícula n° 32022-2, lotada na SMED, no cargo de Professora de Educação Infantil"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-041 -->
+- [ ] **outros_relevantes** | valor: — | contratado: PATRICIA LISBOA DA ROSA | confiança: media
+  - justificativa: Cancelamento de convocação em regime especial com efeito retroativo a 27/07/2026.
+  - excerto: "PATRICIA LISBOA DA ROSA, matrícula n° 25949-1, lotada na SMED, no cargo de Atendente"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-042 -->
+- [ ] **outros_relevantes** | valor: — | contratado: SIMONE ZAGONEL | confiança: media
+  - justificativa: Revogação de gratificação de função — redução de despesa de pessoal.
+  - excerto: "Revogar a Gratificação de Função, GF-1, concedida por meio da Portaria nº 2.042/2026, retificada pela Portaria n° 2.085/2026"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-043 -->
+- [ ] **outros_relevantes** | valor: — | contratado: SIMONE ZAGONEL | confiança: media
+  - justificativa: Realocação da mesma servidora que teve a gratificação revogada na portaria anterior, na mesma data.
+  - excerto: "Alterar  a  lotação  da  convocação  da  servidora  SIMONE  ZAGONEL,  matrícula  n°  36345-1,  lotada  na  SMED"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-044 -->
+- [x] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Comissão que define critérios e classificação de contratação temporária sem concurso, com revogação da comissão anterior.
+  - excerto: "Contratação Temporária de Orientadores Sociais, nos termos do Art. 5º da Lei Municipal nº 4.971/2025, com competência para a 
+aplicação dos critérios de seleção"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-045 -->
+- [ ] **outros_relevantes** | valor: — | contratado: ANNE CAROLINA SALDANHA SILVEIRA | confiança: media
+  - justificativa: Cedência por permuta com outro município, com efeito retroativo a 04/08/2026.
+  - excerto: "Oficializar  a  cedência  em  forma  de  permuta  da  servidora  municipal  ANNE  CAROLINA  SALDANHA  SILVEIRA,"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-001 -->
+- [x] **dispensa_licitacao** | valor: 39300 | contratado: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SUL | confiança: alta
+  - justificativa: Dispensa de licitação de R$ 39.300,00 com o SESC para coorganização dos Jogos Escolares, fundada no art. 75, IX da Lei 14.133/2021.
+  - excerto: "DISPENSA DE LICITAÇÃO: 52/2026PROCESSO: 366/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SULCNPJ: 03.575.238/0001-33"
+  - cnpj_cpf: 03.575.238/0001-33
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-002 -->
+- [x] **outros_relevantes** | valor: 500000 | contratado: — | confiança: alta
+  - justificativa: Crédito especial de R$ 500.000,00 para a Secretaria da Saúde, sendo R$ 499.900,00 em serviços de terceiros pessoa jurídica, custeado por excesso de arrecadação federal.
+  - excerto: "Art. 2º Fica aberto crédito especial, nas seguintes dotações orçamentárias, até o limite indicado:"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-003 -->
+- [x] **outros_relevantes** | valor: 104169.84 | contratado: — | confiança: alta
+  - justificativa: Crédito especial de R$ 104.169,84 para indenizações e restituições trabalhistas da Câmara de Vereadores, custeado por redução de vencimentos de pessoal civil.
+  - excerto: "Art. 5º Fica aberto crédito especial, na seguinte dotação orçamentária, até o limite indicado:"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-013 -->
+- [x] **nomeacao** | valor: — | contratado: CAROLINE GASPAR AGUIAR | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Educação Infantil por concurso público.
+  - excerto: "a candidata CAROLINE GASPAR AGUIAR, aprovada em 111° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-014 -->
+- [x] **nomeacao** | valor: — | contratado: ANAÍ ANTUNES DA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Ensino Fundamental por concurso público.
+  - excerto: "a candidata ANAÍ ANTUNES DA SILVA, aprovada em 121° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-015 -->
+- [x] **nomeacao** | valor: — | contratado: VITÓRIA CAROLINA BASSANI | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Ensino Fundamental por concurso público.
+  - excerto: "a candidata VITÓRIA CAROLINA BASSANI, aprovada em 122° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-016 -->
+- [x] **nomeacao** | valor: — | contratado: SUELEN DE SOUZA DUARTE | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Ensino Fundamental por concurso público.
+  - excerto: "a candidata SUELEN DE SOUZA DUARTE,  aprovada em 123° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-017 -->
+- [x] **nomeacao** | valor: — | contratado: FRANCIELLY FELCHICHER | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Ciências por concurso público.
+  - excerto: "a candidata FRANCIELLY FELCHICHER, aprovada em 20° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-018 -->
+- [x] **nomeacao** | valor: — | contratado: CAROLINA RIBEIRO ALVES | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Ciências por concurso público.
+  - excerto: "a candidata CAROLINA RIBEIRO ALVES, aprovada em 21° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-019 -->
+- [x] **nomeacao** | valor: — | contratado: FABRICIO MARTINS DA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Educação Física por concurso público.
+  - excerto: "o candidato FABRICIO MARTINS DA SILVA, aprovado em 38° lugar no Concurso Público"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-020 -->
+- [x] **nomeacao** | valor: — | contratado: KEVIN REIS ALVES | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Educação Física por concurso público.
+  - excerto: "o candidato KEVIN REIS ALVES, aprovado em 39° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-021 -->
+- [x] **nomeacao** | valor: — | contratado: ALEXSANDRO DO NASCIMENTO DA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Geografia por concurso público.
+  - excerto: "o  candidato  ALEXSANDRO DO NASCIMENTO DA SILVA,  aprovado  em 23°  lugar  no  Concurso"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-022 -->
+- [x] **nomeacao** | valor: — | contratado: ANDRÉ DA SILVEIRA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de História por concurso público.
+  - excerto: "o candidato ANDRÉ DA SILVEIRA SILVA, aprovado em 17° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-023 -->
+- [x] **nomeacao** | valor: — | contratado: LUCAS CAMERON ZANONI MOREIRA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de História por concurso público.
+  - excerto: "o candidato LUCAS CAMERON ZANONI MOREIRA, aprovado em 18° lugar no Concurso Público"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-024 -->
+- [x] **nomeacao** | valor: — | contratado: LAURA OESTE | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de História por concurso público.
+  - excerto: "a  candidata  LAURA  OESTE,  aprovada  em  19°  lugar  no  Concurso  Público  nº  02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-025 -->
+- [x] **nomeacao** | valor: — | contratado: KARINE DE SOUZA CHAVES VALMORBIDA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Língua Inglesa por concurso público.
+  - excerto: "a  candidata  KARINE  DE  SOUZA  CHAVES  VALMORBIDA,  aprovada  em  27°  lugar"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-026 -->
+- [x] **nomeacao** | valor: — | contratado: TACIA MILENA DE SOUZA FARIAS | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Língua Inglesa por concurso público.
+  - excerto: "a  candidata  TACIA  MILENA  DE  SOUZA  FARIAS,  aprovada  em  28°  lugar  no  Concurso"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-027 -->
+- [x] **nomeacao** | valor: — | contratado: ANDERSON MENDES DA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Língua Inglesa por concurso público.
+  - excerto: "o candidato ANDERSON MENDES DA SILVA, aprovado em 29° lugar no Concurso Público"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-028 -->
+- [x] **nomeacao** | valor: — | contratado: LUCIANO CARVALHO DA SILVA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Matemática por concurso público.
+  - excerto: "o  candidato  LUCIANO  CARVALHO  DA  SILVA,  aprovado  em  27°  lugar  no  Concurso"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-029 -->
+- [x] **nomeacao** | valor: — | contratado: JONATHAN LIMA HAHN | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Língua Portuguesa por concurso público.
+  - excerto: "o candidato JONATHAN LIMA HAHN, aprovado em 29° lugar no Concurso Público"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-030 -->
+- [x] **nomeacao** | valor: — | contratado: ELISA DE DEUS CUNHA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Professor de Língua Portuguesa; portaria datada de 30/07/2026, fora da sequência das demais.
+  - excerto: "a candidata ELISA DE DEUS CUNHA, aprovada em 30° lugar no Concurso Público"
+  - data_ato: 2026-07-30
+
+<!-- 4309209_2026-08-06:prop-031 -->
+- [x] **nomeacao** | valor: — | contratado: OSCAR DA SILVA RODRIGUES | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Secretário de Escola por concurso público.
+  - excerto: "candidato OSCAR DA SILVA RODRIGUES, aprovado em 13° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-032 -->
+- [x] **nomeacao** | valor: — | contratado: TIAGO REIS TOLEDO | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Vigia de Escola Municipal por concurso público.
+  - excerto: "candidato TIAGO REIS TOLEDO, aprovado em 14° lugar no Concurso Público nº 02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-033 -->
+- [x] **nomeacao** | valor: — | contratado: DOUGLAS SILVA DA CONCEIÇÃO | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Vigia de Escola Municipal por concurso público.
+  - excerto: "candidato  DOUGLAS  SILVA  DA  CONCEIÇÃO,  aprovado  em  15°  lugar  no  Concurso  Público  nº  02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-034 -->
+- [x] **nomeacao** | valor: — | contratado: EVERTON WAGNER FACHINELLI | confiança: alta
+  - justificativa: Nomeação em cargo efetivo de Vigia de Escola Municipal por concurso público.
+  - excerto: "candidato  EVERTON  WAGNER  FACHINELLI,  aprovado  em  16°  lugar  no  Concurso  Público  nº  02/2025"
+  - data_ato: 2026-08-06
+
+<!-- 4309209_2026-08-06:prop-046 -->
+- [x] **outros_relevantes** | valor: — | contratado: SOGIL | confiança: alta
+  - justificativa: Ordem de serviço determina auditoria de coeficientes tarifários e pagamentos do contrato de transporte coletivo, apontando uso de tabelas de 1998 e possíveis pagamentos a maior.
+  - excerto: "deverão adotar, de imediato, todas as providências administrativas e operacionais necessárias à revisão dos 
+controles, cálculos, coeficientes, medições, glosas, retenções e pagamentos relacionados..."
+  - data_ato: 2026-08-05
+
+<!-- 4309209_2026-08-06:prop-047 -->
+- [x] **outros_relevantes** | valor: — | contratado: SOGIL | confiança: alta
+  - justificativa: Determina aplicação de desconto contratual de 15% e apuração de valores pagos a maior à concessionária de transporte.
+  - excerto: "aplicando-se, inclusive, a regra de aplicação do desconto contratual de 15% ou ajuste nas gratuidades"
+  - data_ato: 2026-08-05
+
+<!-- 4309209_2026-08-06:prop-048 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Revisão global de subsídios e compensações do transporte coletivo cobrindo de janeiro/2022 até o contrato atual, com remessa ao TCE/RS.
+  - excerto: "Deverá ser instaurado processo administrativo (ou processos apensados por segmentos) de revisão global dos 
+coeficientes, custos, receitas, subsídios, aportes e compensações"
+  - data_ato: 2026-08-05
+
+## 4317202_2023-08-28
+
+<!-- 4317202_2023-08-28:prop-017 -->
+- [ ] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Declaração honorífica de hóspedes oficiais; pode implicar custeio de recepção, mas sem valor publicado.
+  - excerto: "DECRETO Nº 123, DE 25 DE AGOSTO DE 2023.
+Declara como hóspedes oficiais do Município de Santa Rosa a Senhora Marta Cristina Wieremiey de Motta, o"
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-002 -->
+- [x] **nomeacao** | valor: — | contratado: ANA PAULA KUCYK | confiança: media
+  - justificativa: Rescisão de contrato temporário por inassiduidade habitual — ato de pessoal com motivação disciplinar.
+  - excerto: "AVISA a servidora temporária ANA PAULA KUCYK, 
+na função de professora de educação infantil temporária, que rescindirá o contrato administrativo de serviço 
+temporário, em consonância com a cláusul..."
+  - data_ato: 2023-08-22
+
+<!-- 4317202_2023-08-28:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Convocação de três candidatos para contrato temporário — ampliação de quadro com efeito em folha.
+  - excerto: "A DIRETORA DO DEPARTAMENTO DE RECURSOS HUMANOS torna pública a CONVOCAÇÃO de candidato(a) para assumir 
+contrato temporário com a administração municipal"
+  - data_ato: 2023-08-28
+
+<!-- 4317202_2023-08-28:prop-004 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Etapa intermediária de processo seletivo simplificado, sem decisão de contratação.
+  - excerto: "torna pública a homologação preliminar das inscrições."
+  - data_ato: 2023-08-28
+
+<!-- 4317202_2023-08-28:prop-018 -->
+- [x] **outros_relevantes** | valor: — | contratado: ROBERTO VANDERLEI DAUBERMANN | confiança: media
+  - justificativa: Sanção disciplinar nominal a servidor público — interesse jornalístico local.
+  - excerto: "ADVERTE, com base no artigo 145, inciso I, da Lei Complementar n.º 37/2007, o servidor ROBERTO VANDERLEI 
+DAUBERMANN, estatutário, zelador, nível III, matrícula n.º 222941-0, lotado na Secretaria M..."
+  - data_ato: 2023-08-24
+
+<!-- 4317202_2023-08-28:prop-019 -->
+- [x] **nomeacao** | valor: — | contratado: JANAINA RAQUEL COGO | confiança: media
+  - justificativa: Exoneração a pedido de servidora efetiva — altera quadro de pessoal da educação.
+  - excerto: "EXONERA, a pedido, a servidora 
+JANAINA RAQUEL COGO, estatutária, professora de educação infantil, nível M5.C, matrícula n.º 797570-2, lotada na 
+Secretaria Municipal de Educação e Cultura."
+  - data_ato: 2023-08-28
+
+<!-- 4317202_2023-08-28:prop-001 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Dispensa de licitação para locação de estruturas de evento — contratação direta com dinheiro público.
+  - excerto: "DISPENSA DE LICITAÇÃO PARA LOCAÇÃO DE PIRÂMIDES E ARQUIBANCADAS - PROCESSO Nº 
+56740/2023"
+  - data_ato: 2023-08-28
+
+<!-- 4317202_2023-08-28:prop-005 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Divulgação de gabarito preliminar — rotina de processo seletivo sem impacto fiscal imediato.
+  - excerto: "TORNA-SE PÚBLICO A DIVULGAÇÃO DO GABARITO PRELIMINAR DO PROCESSO SELETIVO DE 
+ESTÁGIARIOS REMUNERADO N.º 02/2023, CONFORME DOCUMENTO EM ANEXO."
+  - data_ato: 2023-08-28
+
+<!-- 4317202_2023-08-28:prop-006 -->
+- [x] **outros_relevantes** | valor: 3587.5 | contratado: Bruna Alves de Souza | confiança: alta
+  - justificativa: Contrato de R$ 3.587,50 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 219/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-007 -->
+- [x] **outros_relevantes** | valor: 18872.55 | contratado: Didio Brinquedos e Playground Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 18.872,55 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 220/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-008 -->
+- [x] **outros_relevantes** | valor: 4582.5 | contratado: Exitus Comercial Produtos e Serviços Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 4.582,50 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 221/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-009 -->
+- [x] **outros_relevantes** | valor: 3955 | contratado: Fitners Comércio Digital Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 3.955,00 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 222/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-010 -->
+- [x] **outros_relevantes** | valor: 2981.4 | contratado: IRM Comércio de Equipamentos Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 2.981,40 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 223/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-011 -->
+- [x] **outros_relevantes** | valor: 9900 | contratado: Kalbrink Materiais e Equipamentos Educativos Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 9.900,00 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 224/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-012 -->
+- [x] **outros_relevantes** | valor: 1225 | contratado: Leandro Stringari - ME | confiança: alta
+  - justificativa: Contrato de R$ 1.225,00 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 225/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-013 -->
+- [x] **outros_relevantes** | valor: 3097 | contratado: Mega Licitações Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 3.097,00 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 226/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-014 -->
+- [x] **outros_relevantes** | valor: 8840 | contratado: Rika Comercial de Produtos Governamentais Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 8.840,00 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 227/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-015 -->
+- [x] **outros_relevantes** | valor: 68843.1 | contratado: Titular Comércio Materiais Esportivos Ltda. | confiança: alta
+  - justificativa: Maior contrato do lote — R$ 68.843,10 para materiais esportivos do CEU das Artes.
+  - excerto: "Extrato do Contrato nº 228/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-016 -->
+- [x] **outros_relevantes** | valor: 15664.64 | contratado: Top Esporte Comércio de Artigos Esportivos Ltda. | confiança: alta
+  - justificativa: Contrato de R$ 15.664,64 para aquisição de materiais esportivos com recurso federal.
+  - excerto: "Extrato do Contrato nº 229/2023 – Pregão Eletrônico nº 28/2023."
+  - data_ato: 2023-08-25
+
+<!-- 4317202_2023-08-28:prop-020 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Divulgação de gabarito preliminar da FUMSSAR — rotina de seleção.
+  - excerto: "PROCESSO SELETIVO PÚBLICO Nº 01/2023 - EDITAL Nº 06 – GABARITOS PRELIMINARES DA PROVA TEÓRICO-OBJETIVA"
+  - data_ato: 2023-08-28
+
+## 4317202_2023-09-19
+
+<!-- 4317202_2023-09-19:prop-012 -->
+- [ ] **outros_relevantes** | valor: — | contratado: Carlos Alberto Marchioro Nasi | confiança: baixa
+  - justificativa: Ato urbanístico em favor de particular, sem despesa pública direta.
+  - excerto: "Aprova o desmembramento de área de terras de propriedade de Carlos Alberto Marchioro Nasi, no Bairro 
+São Francisco."
+  - data_ato: 2023-09-18
+
+<!-- 4317202_2023-09-19:prop-016 -->
+- [ ] **outros_relevantes** | valor: — | contratado: THEMIS MARIA DO NASCIMENTO E SILVA | confiança: baixa
+  - justificativa: Redução de jornada com manutenção de vencimentos — ato de pessoal de rotina, mas com efeito na força de trabalho.
+  - excerto: "CONCEDE horário especial - com redução de 50% do horário na matrícula de 40 horas 
+semanais, à servidora THEMIS MARIA DO NASCIMENTO E SILVA"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-018 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Portaria publicada apenas com ementa e anexo — sem conteúdo avaliável no texto.
+  - excerto: "PORTARIA Nº 213, DE 19 DE SETEMBRO DE 2023.
+AVERBA TEMPO DE SERVIÇO"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-004 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Dispensa de licitação (art. 75, II) para aquisição de baterias da Secretaria de Mobilidade Urbana.
+  - excerto: "Aquisição de baterias para uso nos equipamentos eletrônicos da Escolinha de Trânsito - 02 (dois) mini 
+semáforos e 01 (um) mini medidor de velocidade"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-005 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Dispensa de licitação para serviço de manutenção predial.
+  - excerto: "Conserto de dois (2) ares condicionados, marca Komeco, um na sala de ISSQN (patrimônio 117101) e outro 
+no Atendimento (patrimônio 117103), ambos no Departamento de Receitas - SMAF. Dispensa de lic..."
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-008 -->
+- [x] **outros_relevantes** | valor: — | contratado: Engecon Engenharia e Construções Ltda | confiança: media
+  - justificativa: Aditivo em obra da Praça das Constelações custeada por emenda parlamentar federal.
+  - excerto: "Extrato do Contrato nº 06/2023 – Tomada de Preço  nº 65/2022 – Aditivo 2"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-009 -->
+- [x] **outros_relevantes** | valor: — | contratado: Servicons Construções Especializadas Ltda. | confiança: media
+  - justificativa: Quarto aditivo prorrogando obra de EMEI padrão Proinfância até dezembro de 2024 — atraso relevante.
+  - excerto: "Extrato do Contrato nº 214/2021 – Aditivo 4 – Concorrência nº 05/2021"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-014 -->
+- [x] **nomeacao** | valor: — | contratado: REJANE SCHULZ DRESCH | confiança: media
+  - justificativa: Exoneração a pedido de professora efetiva — altera quadro de pessoal da educação.
+  - excerto: "EXONERA, a pedido, a servidora REJANE 
+SCHULZ DRESCH, estatutária, professora de educação infantil, nível M4, matrícula n.º 885215-1, lotada na Secretaria 
+Municipal de Educação e Cultura"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-015 -->
+- [ ] **outros_relevantes** | valor: — | contratado: OSMAR MEDEIROS RAMOS | confiança: media
+  - justificativa: Averbação de tempo de contribuição para aposentadoria — rotina previdenciária de pessoal.
+  - excerto: "AVERBA tempo de contribuição do servidor OSMAR MEDEIROS RAMOS, estatutário, motorista Q.S., matrícula n.º 
+95591-0, lotado na Secretaria Municipal de Educação e Cultura"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-017 -->
+- [ ] **outros_relevantes** | valor: — | contratado: ALICE NOELI KLEIN | confiança: media
+  - justificativa: Licença de dois anos sem remuneração a técnica de enfermagem — rotina de pessoal.
+  - excerto: "CONCEDE LICENÇA PARA TRATAR DE ASSUNTOS PARTICULARES, no período de 13 de setembro de 2023 a 
+12 de setembro de 2025, à servidora ALICE NOELI KLEIN, técnica de enfermagem, nível IV, matrícula 823597"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-001 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Contratação direta por dispensa para conserto de maquinário municipal.
+  - excerto: "Aquisição de peças (02 braços de direção e bateria selada) para conserto da retroescavadeira Massey 
+Ferguson, modelo MF86, ano 2002, patrimônio 17900, da Secretaria Municipal de Serviços Urbanos e..."
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-002 -->
+- [x] **outros_relevantes** | valor: 30240 | contratado: J. L. MADALOZZO DA ROSA & CIA LTDA - ME | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 30.240,00 para lonas, cumeeiras e telhas.
+  - excerto: "79/2023 – J. L. MADALOZZO DA ROSA & CIA LTDA - ME - R$ 30.240,00"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-003 -->
+- [x] **outros_relevantes** | valor: 105025 | contratado: TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA | confiança: alta
+  - justificativa: Ata de registro de preços de R$ 105.025,00 — maior parcela do total de R$ 135.265,00 registrado.
+  - excerto: "80/2023 – TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA - R$ 105.025,00"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-006 -->
+- [x] **outros_relevantes** | valor: 14715 | contratado: ITR INDUSTRIA DE TRANSFORMADORES RODEIO LTDA | confiança: alta
+  - justificativa: Inexigibilidade de R$ 14.715,00 para conserto de transformador do Palácio 14 de Julho.
+  - excerto: "Espécie: Inexigibilidade de licitação com fundamento no artigo 25, inciso I, da Lei Federal n.° 8.666/93. Contratante: 
+MUNICÍPIO DE SANTA ROSA, RS. Contratada: ITR INDUSTRIA DE TRANSFORMADORES ROD..."
+  - cnpj_cpf: 07.639.809/0001-07
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-007 -->
+- [x] **outros_relevantes** | valor: 24000 | contratado: CINE GLOBO EXIBIÇÕES CINEMATOGRÁFICAS LTDA (FILIAL) | confiança: alta
+  - justificativa: Inexigibilidade de R$ 24.000,00 para compra de combos de cinema — contratação direta com forte apelo jornalístico.
+  - excerto: "Objeto: Contratação para o fornecimento de até 800 combos cinema para o 
+projeto “UM OLHAR PARA O FUTURO DE SANTA ROSA”"
+  - cnpj_cpf: 14.805.201/0003-32
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-010 -->
+- [x] **outros_relevantes** | valor: 81171.48 | contratado: Abase Sistemas e Soluções Ltda | confiança: alta
+  - justificativa: Prorrogação de contrato de TI no valor de R$ 81.171,48.
+  - excerto: "Extrato do Contrato nº 111/2020 – Pregão Presencial nº 38/2020 – Aditivo 4 - Prorrogação"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-011 -->
+- [x] **outros_relevantes** | valor: 1171223.46 | contratado: IPM Sistemas Ltda | confiança: alta
+  - justificativa: Sexto aditivo de contrato de TI no valor de R$ 1.171.223,46 — maior despesa do dia.
+  - excerto: "Extrato do Contrato nº 110/2020 – Pregão Presencial nº 38/2020 – Aditivo 6 - Prorrogação"
+  - data_ato: 2023-09-19
+
+<!-- 4317202_2023-09-19:prop-013 -->
+- [x] **outros_relevantes** | valor: 780500 | contratado: — | confiança: alta
+  - justificativa: Crédito adicional suplementar de R$ 780.500,00 para a fundação de saúde — remanejamento orçamentário relevante.
+  - excerto: "Abre crédito adicional suplementar no montante de R$ 780.500,00, para a Fundação Municipal de Saúde de 
+Santa Rosa – FUMSSAR."
+  - data_ato: 2023-09-19
+
+## 4317202_2026-08-03
+
+<!-- 4317202_2026-08-03:prop-004 -->
+- [ ] **outros_relevantes** | valor: — | contratado: LIANE NOEMIA MARX | confiança: media
+  - justificativa: Concessão de adicional de 25% sobre o vencimento — despesa de pessoal, mas rotina estatutária.
+  - excerto: "CONCEDE à servidora LIANE 
+NOEMIA MARX, estatutária,  ajudante de serviços públicos Q.S. ,  nível  II,  matrícula n.º  204854-0,  lotada na 
+Secretaria  Municipal  de  Educação  e  Cultura,  ADICIO..."
+  - data_ato: 2026-07-30
+
+<!-- 4317202_2026-08-03:prop-005 -->
+- [ ] **outros_relevantes** | valor: — | contratado: FABIANE DUTRA REIMANN | confiança: media
+  - justificativa: Licença-prêmio de professora — rotina de pessoal sem despesa nova publicada.
+  - excerto: "CONCEDE 1 MÊS DE LICENÇA PRÊMIO EM GOZO à servidora FABIANE DUTRA REIMANN, 
+estatutária,  professora  de  séries  e/ou  anos  finais,  nível  M4.B,  matrícula  n.º  875457-0"
+  - data_ato: 2026-07-30
+
+<!-- 4317202_2026-08-03:prop-006 -->
+- [ ] **outros_relevantes** | valor: — | contratado: MARIA SIRLEI PERASSOLO LIMA | confiança: media
+  - justificativa: Averbação de tempo de contribuição para aposentadoria — rotina previdenciária.
+  - excerto: "AVERBA  tempo  de  contribuição  da  servidora  MARIA  SIRLEI  
+PERASSOLO  LIMA,  estatutária,  professora  de  educação  infantil,  nível  M4.A,  na  função  de  Assessora  de  
+Políticas  para  a..."
+  - data_ato: 2026-07-30
+
+<!-- 4317202_2026-08-03:prop-007 -->
+- [x] **contratacao_emergencial** | valor: — | contratado: — | confiança: media
+  - justificativa: Convocação de cinco candidatas para contratos temporários de professora de educação infantil — efeito em folha.
+  - excerto: "EDITAL DE CONVOCAÇÃO N.º 69/2026
+CONTRATO TEMPORÁRIO"
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-013 -->
+- [x] **nomeacao** | valor: — | contratado: MAGALÍ LARSON | confiança: media
+  - justificativa: Exoneração a pedido de técnica em enfermagem da atenção primária — altera quadro da saúde.
+  - excerto: "EXONERA,  a  pedido,  a  servidora  MAGALÍ  LARSON,  estatutária,  Técnica  em"
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-001 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Dispensa para aquisição de peça de escavadeira hidráulica da Secretaria de Agricultura.
+  - excerto: "Dispensa de Licitação n° 283/2026"
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-002 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Dispensa para aquisição de peças de retroescavadeira da Secretaria de Agricultura.
+  - excerto: "Dispensa de Licitação n° 284/2026"
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-003 -->
+- [x] **outros_relevantes** | valor: 410901.06 | contratado: Carpenedo & Cia Ltda | confiança: alta
+  - justificativa: Aditivo de supressão em contrato de pavimentação de R$ 410.901,06 — redução de escopo de obra relevante.
+  - excerto: "Extrato do Contrato nº 167/2024 – Concorrência nº 18/2024 – Aditivo 2 (Supressão)"
+  - data_ato: 2026-07-31
+
+<!-- 4317202_2026-08-03:prop-008 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Dispensa eletrônica para aquisição de larvicida biológico de controle vetorial — compra de saúde pública.
+  - excerto: "DISPENSA ELETRÔNICA Nº 07/2026."
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-009 -->
+- [x] **outros_relevantes** | valor: 39485.4 | contratado: UNIFIQUE TELECOMUNICACOES S/A | confiança: alta
+  - justificativa: Contrato anual de telefonia móvel da FUMSSAR no valor de R$ 39.485,40/ano.
+  - excerto: "CONTRATO N°52/2026"
+  - cnpj_cpf: 02.255.187/0001-08
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-010 -->
+- [x] **outros_relevantes** | valor: 914484.5 | contratado: ALPHAENERGY COMERCIO VAREJISTA DE MATERIAIS ELETRICOS LTDA | confiança: alta
+  - justificativa: Aditivo de serviços de manutenção no valor de R$ 914.484,50/ano — maior despesa do dia.
+  - excerto: "TERMO ADITIVO N°115/2026"
+  - cnpj_cpf: 44.139.800/0001- 63
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-011 -->
+- [x] **outros_relevantes** | valor: 633600 | contratado: MEDENF IVOTI SERVIÇOS MEDICOS E DE ENFERMAGEM LTDA | confiança: alta
+  - justificativa: Aditivo de serviços médicos de até R$ 633.600,00/ano para a fundação de saúde.
+  - excerto: "TERMO ADITIVO N°114/2026"
+  - cnpj_cpf: 29.843.841.0001-42
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-012 -->
+- [x] **outros_relevantes** | valor: 181056.6 | contratado: FULL TIME LOGÍSTICA | confiança: alta
+  - justificativa: Aditivo de transporte de material biológico no valor de R$ 181.056,60/ano.
+  - excerto: "TERMO ADITIVO N°107/2026"
+  - cnpj_cpf: 15.865.630/0001-04
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-014 -->
+- [x] **outros_relevantes** | valor: 2209.44 | contratado: ALEXANDRE CHAVES MACHADO | confiança: alta
+  - justificativa: Aposentadoria especial com proventos integrais de R$ 2.209,44 custeada pelo PREVIROSA.
+  - excerto: "CONCEDE  APOSENTADORIA  ESPECIAL,  a  contar  de  03/08/2026,  ao  servidor  ALEXANDRE  
+CHAVES  MACHADO,  matrícula  582077-00,  cargo  de  Ajudante  de  serviços  públicos  Q.S.,  nível  II"
+  - data_ato: 2026-08-03
+
+<!-- 4317202_2026-08-03:prop-015 -->
+- [x] **outros_relevantes** | valor: 4633.33 | contratado: CLAUDIO ANTONIO COGO | confiança: alta
+  - justificativa: Aposentadoria com proventos integrais de R$ 4.633,33 custeada pelo PREVIROSA.
+  - excerto: "CONCEDE  APOSENTADORIA  POR  TEMPO  DE  CONTRIBUIÇÃO,  a  
+contar  de  03/08/2026,  ao  servidor  CLAUDIO  ANTONIO  COGO,  matrícula  358860-00,  cargo  de  Motorista,  
+nível  VI"
+  - data_ato: 2026-08-03
+
+## 4317202_2026-08-06
+
+<!-- 4317202_2026-08-06:prop-005 -->
+- [ ] **outros_relevantes** | valor: — | contratado: Izaias da Veiga Souza | confiança: baixa
+  - justificativa: Adoção de área verde por particular sem contrapartida financeira do município.
+  - excerto: "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 25109/2026 
+Requerente: 824658 – Izaias da Veiga Souza Assunto: Adoção de área pública, denominada área verde"
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-006 -->
+- [ ] **outros_relevantes** | valor: — | contratado: Mara Elisabete da Siva | confiança: baixa
+  - justificativa: Adoção de canteiro central por particular sem contrapartida financeira do município.
+  - excerto: "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 52727/2026 
+Requerente: 1734733 – Mara Elisabete da Siva Assunto: Adoção de área pública, denominada canteiro 
+central"
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Seleção de livreiros habilitados a receber o vale-livro municipal — define quem recebe recurso público.
+  - excerto: "EXTRATO DE DIVULGAÇÃO DE SORTEADOS/SELECIONADOS – SELEÇÃO DE LIVREIROS PARA A 21ª 
+FEIRA DO LIVRO DE SANTA ROSA – EDITAL DE CHAMAMENTO PÚBLICO Nº 02/2026"
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-007 -->
+- [x] **contratacao_emergencial** | valor: — | contratado: — | confiança: media
+  - justificativa: Homologação de processo seletivo emergencial para contratação temporária de professores — efeito fiscal em folha.
+  - excerto: "torna  pública  a  HOMOLOGAÇÃO  do  resultado  final  e  demais  
+atos  do  Processo  Seletivo  Simplificado  n.º  07/2026,  em  caráter  emergencial,  por  tempo  determinado,  de  
+profissionais ..."
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-001 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Aquisição de equipamentos por dispensa de licitação (art. 75, II, Lei 14.133/2021) autorizada pelo ordenador de despesas.
+  - excerto: "Dispensa de Licitação n° 288/2026"
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-003 -->
+- [x] **outros_relevantes** | valor: 85229.24 | contratado: Enphase Pavimentações Ltda | confiança: alta
+  - justificativa: Contrato de obra de drenagem de R$ 85.229,24 com recurso da Cessão Onerosa Pré-sal.
+  - excerto: "Contratada: Enphase Pavimentações Ltda, representada pelo Sr. Rafael Dilly Chitolina.
+Objeto: Contratação de empresa para execução de drenagem na Estrada Municipal Vilibaldo Karling, Bairro 
+Guia  ..."
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-004 -->
+- [x] **subsidio** | valor: 34325.52 | contratado: Associação de Familiares e Amigos de Pessoas com Necessidades Especiais | confiança: alta
+  - justificativa: Repasse de R$ 34.325,52 a entidade privada por inexigibilidade — transferência de valor público a terceiro.
+  - excerto: "Extrato do Termo de Fomento nº 108/2026 – Inexigibilidade nº 67/2026"
+  - data_ato: 2026-08-06
+
+<!-- 4317202_2026-08-06:prop-008 -->
+- [x] **outros_relevantes** | valor: 5622.7 | contratado: PORTO SEGURO CIA DE SERVIÇOS GERAIS | confiança: alta
+  - justificativa: Aditivo com acréscimo de R$ 5.622,70 em contrato de seguro veicular da fundação de saúde.
+  - excerto: "TERMO ADITIVO N°116/2026
+CONTRATANTE:  Fundação  Municipal  de  Saúde  de  Santa  Rosa  –  FUMSSAR.  OBJETO:  Seguro  veicular;  
+PROCESSO  ADMINISTRATIVO:  88003/2025  –  CONTRATADO:  PORTO  SEGUR..."
+  - cnpj_cpf: 61.198.164/0001-60
+  - data_ato: 2026-08-06
+
+## 5003256_2005-02-21
+
+<!-- 5003256_2005-02-21:prop-006 -->
+- [x] **outros_relevantes** | valor: — | contratado: Confederação Nacional de Municípios | confiança: baixa
+  - justificativa: Decreto elege por ato próprio um provedor único de sistema de compras, sem menção a procedimento licitatório para essa escolha.
+  - excerto: "IV – a Confederação Nacional de
+Municípios é a entidade respon-
+sável pelo apoio técnico e opera-
+cional, que atuará como provedo-
+ra do sistema eletrônico de com-
+pras denominado Cidadecompras;"
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Além da doação em dinheiro, o município assume execução de terraplanagem para obra de outro ente — despesa adicional não quantificada.
+  - excerto: "Fica ainda, o Município
+de Costa Rica, por intermédio da
+Prefeitura Municipal autorizado a
+fazer serviços de terraplanagem
+no terreno onde será edificada a
+obra do Fórum Judiciário."
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-005 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Decreto que regulamenta o pregão eletrônico municipal — define as regras de todas as compras futuras do município.
+  - excerto: "DISPÕE SOBRE A MODALIDADE
+DE LICITAÇÃO DENOMINADA
+PREGÃO PARA AQUISIÇÃO DE
+BENS E SERVIÇOS"
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-007 -->
+- [ ] **outros_relevantes** | valor: 10.12 | contratado: LAURA VIVIANE GOMES DE OLIVEIRA | confiança: media
+  - justificativa: Gratificação complementar de exclusividade de valor irrisório; rotina de pessoal.
+  - excerto: "no valor de R$
+10,12 (dez reais e doze centavos), a
+Servidora LAURA VIVIANE GOMES
+DE OLIVEIRA, Chefe de Divisão
+Administrativo"
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-008 -->
+- [ ] **outros_relevantes** | valor: 70 | contratado: CLAUDETE TEODORO DE SOUZA PAULINO | confiança: media
+  - justificativa: Gratificação complementar de assiduidade de baixo valor; rotina de pessoal.
+  - excerto: "no valor de R$ 70,00
+(setenta reais), a Servidora CLAU-
+DETE TEODORO DE SOUZA PAU-
+LINO"
+  - cnpj_cpf: 860.806.441-34
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-010 -->
+- [ ] **outros_relevantes** | valor: 115.62 | contratado: EUCI GARGANTINI LUGLIO | confiança: media
+  - justificativa: Gratificação de exclusividade concedida no mesmo dia da nomeação da servidora.
+  - excerto: "115,62 (cento e quinze reais e ses-
+senta e dois centavos), a Servidora
+EUCI GARGANTINI LUGLIO, Chefe
+de Divisão Administrativo"
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-012 -->
+- [ ] **outros_relevantes** | valor: 115.62 | contratado: EDINA FRANCISCA DA SILVA | confiança: media
+  - justificativa: Gratificação de exclusividade concedida no mesmo dia da nomeação da servidora.
+  - excerto: "115,62 (cento e quinze reais e ses-
+senta e dois centavos), a Servidora
+EDINA FRANCISCA DA SILVA, Che-
+fe de Divisão Administrativo"
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-014 -->
+- [ ] **outros_relevantes** | valor: 40.21 | contratado: JOELMA INÁCIO PAES | confiança: media
+  - justificativa: Gratificação de exclusividade concedida no mesmo dia da nomeação da servidora.
+  - excerto: "40,21 (quarenta reais e vinte e um
+centavos), a Servidora JOELMA INÁ-
+CIO PAES"
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-016 -->
+- [ ] **outros_relevantes** | valor: 33.63 | contratado: LÁZARA KÁTIA FERREIRA SANTANA | confiança: media
+  - justificativa: Gratificação de exclusividade concedida no mesmo dia da nomeação em cargo efetivo.
+  - excerto: "33,63 (trinta e três reais e sessenta
+e três centavos), a Servidora LÁZA-
+RA KÁTIA FERREIRA SANTANA"
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-018 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Publicação de organograma de secretaria; expediente sem valor financeiro.
+  - excerto: "PUBLICA A ESTRUTURA ADMI-
+NISTRATIVA DA SECRETARIA
+MUNICIPAL DE TRANSPORTES,
+URBANIZAÇÃO E OBRAS PÚBLI-
+CAS."
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-019 -->
+- [x] **nomeacao** | valor: — | contratado: Averaldo Batista de Amorim | confiança: media
+  - justificativa: Nomeação da Junta de Recursos Fiscais, que julga processos administrativos fiscais; o presidente nomeado também preside a Comissão Permanente de Licitação nesta mesma edição.
+  - excerto: "Nomear em primeira e
+segunda instância a Junta de Re-
+cursos Fiscais da Prefeitura Mu-
+nicipal"
+  - data_ato: 2005-02-17
+
+<!-- 5003256_2005-02-21:prop-020 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Convocação de aprovados em concurso para posse em cargos de Auxiliar de Serviços Diversos — geração de despesa de pessoal.
+  - excerto: "a pessoa concursada abaixo
+relacionada, classificada no Concur-
+so Público realizado no dia 05 de
+outubro de 2003"
+  - data_ato: 2005-02-18
+
+<!-- 5003256_2005-02-21:prop-022 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Republicação por incorreção de licitação para aquisição de trator, com prorrogação anunciada para 14 de março de 2004 — data anterior à publicação, provável erro material.
+  - excerto: "Tomada de Preços nº 001/2005
+Processo 6.247/2005
+
+Objeto: Aquisição de 01 (um) Tra-
+tor Agrícola."
+  - data_ato: 2005-02-18
+
+<!-- 5003256_2005-02-21:prop-001 -->
+- [x] **subsidio** | valor: — | contratado: Tribunal de Justiça de Mato Grosso do Sul | confiança: alta
+  - justificativa: Lei autoriza doação de recursos municipais ao Poder Judiciário estadual equivalente a 20% do valor licitado da obra do Fórum, sem teto nominal.
+  - excerto: "para repasse de recursos, a titulo de
+doação, com a finalidade especifica
+para construção da sede do Fórum"
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: LÁZARA KÁTIA FERREIRA SANTANA | confiança: alta
+  - justificativa: Exoneração de cargo em comissão com efeitos retroativos a 01/02/2005; a mesma pessoa é nomeada em cargo efetivo na Portaria 065/2005 desta edição.
+  - excerto: "Exonerar, LÁZARA KÁ-
+TIA FERREIRA SANTANA, portado-
+ra da Cédula de Identidade RG n.º
+001414051-SSP/MS e CPF n.º
+000.755.711-61"
+  - cnpj_cpf: 000.755.711-61
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: APARECIDA CRISTIANA BARBOSA DA SILVEIRA | confiança: alta
+  - justificativa: Exoneração de cargo em comissão com efeito retroativo; a mesma pessoa é nomeada em cargo efetivo na Portaria 067/2005 desta edição.
+  - excerto: "Exonerar, APARECIDA
+CRISTIANA BARBOSA DA SILVEI-
+RA, portadora da Cédula de Identi-
+dade RG n.º 001381807-SSP/MS e
+CPF n.º 000.004.071-19"
+  - cnpj_cpf: 000.004.071-19
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-009 -->
+- [x] **nomeacao** | valor: — | contratado: EUCI GARGANTINI LUGLIO | confiança: alta
+  - justificativa: Nomeação para cargo em comissão de Chefe de Divisão Administrativo com efeito retroativo a 01/02/2005.
+  - excerto: "Nomeia, EUCI GARGANTI-
+NI LUGLIO,  titular da Cédula de
+Identidade RG nº 4.000.3134-SSP/
+PR, inscrita no CPF nº
+810.298.451-15"
+  - cnpj_cpf: 810.298.451-15
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-011 -->
+- [x] **nomeacao** | valor: — | contratado: EDINA FRANCISCA DA SILVA | confiança: alta
+  - justificativa: Nomeação para cargo em comissão de Chefe de Divisão Administrativo com efeito retroativo.
+  - excerto: "Nomeia, EDINA FRANCIS-
+CA DA SILVA,  titular da Cédula de
+Identidade RG nº 001032293-SSP/
+MS, inscrita no CPF nº
+006.406.611-81"
+  - cnpj_cpf: 006.406.611-81
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-013 -->
+- [x] **nomeacao** | valor: — | contratado: JOELMA INÁCIO PAES | confiança: alta
+  - justificativa: Nomeação para cargo em comissão de Chefe de Serviços Administrativos com efeito retroativo.
+  - excerto: "Nomeia, JOELMA INÁCIO
+PAES,  titular da Cédula de Identi-
+dade RG nº 001437725-SSP/MS,
+inscrita no CPF nº 011.841.911-07"
+  - cnpj_cpf: 011.841.911-07
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-015 -->
+- [x] **nomeacao** | valor: — | contratado: LÁZARA KÁTIA FERREIRA SANTANA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo por concurso da mesma servidora exonerada de comissão pelo Decreto 3365/2005, ambos na mesma data.
+  - excerto: "Nomeia LÁZARA KÁTIA
+FERREIRA SANTANA,  titular da
+C.I. nº 001414051-SSP/MS e CPF
+nº 000.755.711-61"
+  - cnpj_cpf: 000.755.711-61
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-017 -->
+- [x] **nomeacao** | valor: — | contratado: APARECIDA CRISTIANA BARBOSA DA SILVEIRA | confiança: alta
+  - justificativa: Nomeação em cargo efetivo por concurso da mesma servidora exonerada de comissão pelo Decreto 3366/2005, ambos na mesma data.
+  - excerto: "Nomeia APARECIDA CRIS-
+TIANA BARBOSA DA SILVEIRA,  ti-
+tular da C.I. nº 001381807-SSP/MS
+e CPF nº 000.004.071-19"
+  - cnpj_cpf: 000.004.071-19
+  - data_ato: 2005-02-10
+
+<!-- 5003256_2005-02-21:prop-021 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Aviso de licitação de obra de drenagem na modalidade convite, que tem o menor limite de valor e a menor exigência de publicidade.
+  - excerto: "Objeto:  Contratação de Empresa
+para Prestação de serviços de
+Obras e Engenharia – Execução
+de Drenagem  de Águas Pluviais
+Jd Buenos Aires"
+  - data_ato: 2005-02-21
+
+<!-- 5003256_2005-02-21:prop-023 -->
+- [x] **outros_relevantes** | valor: 51000 | contratado: Tago Auditoria & Assessoria S/C Ltda | confiança: alta
+  - justificativa: Distrato de contrato de auditoria com anulação de empenho de R$ 51.000,00 — rescisão de contrato de serviços técnicos.
+  - excerto: "Nota de Anulação de Empenho n°
+550
+Valor: R$ 51.000,00"
+  - data_ato: 2005-01-26
+
+<!-- 5003256_2005-02-21:prop-024 -->
+- [x] **outros_relevantes** | valor: — | contratado: Delta Engenharia e Construções Ltda | confiança: alta
+  - justificativa: Segundo aditivo de prazo em contrato de obra firmado por convite; a mesma empresa recebe outro aditivo e vence licitação de R$ 706.967,46 nesta edição.
+  - excerto: "Extrato do 2° Termo Aditivo ao Con-
+trato 341/2004
+Processo: 5669/2004
+Convite: 019/20004"
+  - data_ato: 2005-02-04
+
+<!-- 5003256_2005-02-21:prop-025 -->
+- [x] **outros_relevantes** | valor: — | contratado: Delta Engenharia e Construções Ltda | confiança: alta
+  - justificativa: Segundo aditivo de prazo em outro contrato de obra da mesma empresa.
+  - excerto: "Extrato do 2° Termo Aditivo ao Con-
+trato 355/2004
+Processo: 5999/2004
+Tomada De Preços 027/2004"
+  - data_ato: 2005-02-15
+
+<!-- 5003256_2005-02-21:prop-026 -->
+- [x] **dispensa_licitacao** | valor: 5200 | contratado: Elen Auditoria e Consultoria Ltda | confiança: alta
+  - justificativa: Contrato do Serviço de Previdência Municipal por inexigibilidade de licitação, R$ 5.200,00 anuais para locação de sistema.
+  - excerto: "Amparo Legal: Lei n.º 8.666/93, arti-
+go 25 Inciso II c/c o artigo 13 Inciso
+II e VI"
+  - data_ato: 2005-01-18
+
+<!-- 5003256_2005-02-21:prop-027 -->
+- [x] **outros_relevantes** | valor: 706967.46 | contratado: Delta Engenharia e Construções Ltda | confiança: alta
+  - justificativa: Maior valor da edição: R$ 706.967,46 para construção de prédio anexo à Prefeitura, vencido por empresa que já detém dois contratos aditivados publicados nesta mesma edição.
+  - excerto: "Empresa Vencedora: Delta Engenha-
+ria e Construções Ltda CNPJ nº
+01.945.088/0001-87, com preço glo-
+bal de R$ 706.967,46."
+  - cnpj_cpf: 01.945.088/0001-87
+  - data_ato: 2005-02-21
+
+## 5003256_2023-12-08
+
+<!-- 5003256_2023-12-08:prop-010 -->
+- [ ] **outros_relevantes** | valor: 1960010 | contratado: — | confiança: baixa
+  - justificativa: Saldo de R$ 1,96 milhão de emenda federal para atenção primária parado em conta — indício de recurso não executado, mas é linha de boletim.
+  - excerto: "CEF - ATENÇÃO PRIMÁRIA -  4920/006/624000-5 - EMENDA UNIÃO 1.960.010,00R$"
+  - data_ato: 2023-12-07
+
+<!-- 5003256_2023-12-08:prop-001 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Designação de nove fiscais de contrato — ato administrativo de rotina, sem valor.
+  - excerto: "Art. 1° DESIGNAR, os servidores abaixo relacionados para atuarem no 
+
+acompanhamento do Processo Licitatório n° 2030/2023 e Pregão Presencial nº 75/2023, 
+
+exercendo a fiscalização da execução cont..."
+  - data_ato: 2023-12-08
+
+<!-- 5003256_2023-12-08:prop-004 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Credenciamento por inexigibilidade de leiloeiros para alienar patrimônio municipal.
+  - excerto: "OBJETO: CREDENCIAMENTO DE LEILOEIROS PARA ADMINISTRAR, ORGANIZAR, AVALIAR E CONDUZIR O LEILÃO DOS BENS MÓVEIS INSERVÍVEIS PERTENCENTES AO PATRIMONIO DO
+MUNICÍPIO DE COSTA RICA"
+  - data_ato: 2023-12-05
+
+<!-- 5003256_2023-12-08:prop-005 -->
+- [x] **dispensa_licitacao** | valor: — | contratado: — | confiança: media
+  - justificativa: Segundo aditivo prorrogando por 12 meses contrato originado de dispensa de licitação, sem valor publicado.
+  - excerto: "determinar a formalização do 2° Termo Aditivo ao Contrato n°
+4889/2022, visando a prorrogação de vigência contratual por mais 12 (doze) meses, passando de 09/12/2023 para 31/12/2024"
+  - data_ato: 2023-12-08
+
+<!-- 5003256_2023-12-08:prop-007 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Credenciamento de bancos arrecadadores do SAAE por inexigibilidade.
+  - excerto: "documentação para REABERTURA do Credenciamento objetivando o Credenciamento de instituições 
+financeiras para prestação de serviços bancários de recebimento dos documentos de arrecadação de 
+água, ..."
+  - data_ato: 2023-12-08
+
+<!-- 5003256_2023-12-08:prop-009 -->
+- [ ] **expediente** | valor: 28594285.4 | contratado: — | confiança: media
+  - justificativa: Boletim diário de tesouraria — publicação de transparência recorrente, sem ato decisório.
+  - excerto: "BOLETIM   DIARIO TESOURARIA 07/12/2023"
+  - data_ato: 2023-12-07
+
+<!-- 5003256_2023-12-08:prop-002 -->
+- [x] **outros_relevantes** | valor: 36134 | contratado: ERALDO SOARES DOS SANTOS 63797798172 | confiança: alta
+  - justificativa: Contrato de R$ 36.134,00 com pessoa física/MEI para manutenção elétrica em prédios públicos.
+  - excerto: "Extrato de Contrato nº 5326/2023"
+  - data_ato: 2023-12-06
+
+<!-- 5003256_2023-12-08:prop-003 -->
+- [x] **outros_relevantes** | valor: 151042 | contratado: DANIEL RODRIGO STUQUE LTDA EPP | confiança: alta
+  - justificativa: Contrato de R$ 151.042,00 para manutenção elétrica, mesmo objeto e mesmo dia do contrato anterior.
+  - excerto: "Extrato de Contrato nº 5327/2023"
+  - data_ato: 2023-12-06
+
+<!-- 5003256_2023-12-08:prop-006 -->
+- [x] **dispensa_licitacao** | valor: 5950 | contratado: RTM consultores Associados LTDA - ME | confiança: alta
+  - justificativa: Dispensa de licitação de R$ 5.950,00 para reavaliação atuarial do regime próprio de previdência.
+  - excerto: "Objeto: Prestação de Serviços de Reavaliação atuarial para o exercício de 2024"
+  - data_ato: 2023-12-06
+
+<!-- 5003256_2023-12-08:prop-008 -->
+- [x] **dispensa_licitacao** | valor: 11900 | contratado: Porto Seguro Companhia de Seguros Gerais | confiança: alta
+  - justificativa: Contrato de seguro de R$ 11.900,00 firmado por dispensa de licitação nº 16/2023.
+  - excerto: "Objeto: Contratação de empresa especializada para fornecimento de cobertura e seguro total 
+
+para 05 (cinco) veículos que compõem a frota do SAAE."
+  - data_ato: 2023-11-30
+
+## 5003256_2026-08-03
+
+<!-- 5003256_2026-08-03:prop-017 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Convocação de audiência pública sobre a LDO 2027 — expediente legislativo, mas de interesse orçamentário.
+  - excerto: "EDITAL DE CONVOCAÇÃO Nº 09/2026
+
+AUDIÊNCIA PÚBLICA – PLDO 2027"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-007 -->
+- [x] **nomeacao** | valor: — | contratado: LUZIMAR DIAS COSTA | confiança: media
+  - justificativa: Revogação de convocação de professor temporário — reduz quadro da educação.
+  - excerto: "REVOGAR, a pedido, a Resolução SEMED n. 73 79 de 02 de março de 2026, que 
+
+convoca LUZIMAR DIAS COSTA para exercício da função de Professor Temporário"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-008 -->
+- [x] **nomeacao** | valor: — | contratado: POL Y ANA DIAS DE OLIVEIRA | confiança: media
+  - justificativa: Revogação de convocação de professora temporária — reduz quadro da educação.
+  - excerto: "REVOGAR, a pedido, a Resolução SEMED n. 7323 de 11 de fevereiro de 2026, 
+
+que convoca POL Y ANA DIAS DE OLIVEIRA para exercício da função de Professor 
+
+Temporário"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-013 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Credenciamento por inexigibilidade de quatro pessoas jurídicas para serviços de pedreiro, pintor e eletricista em todas as secretarias.
+  - excerto: "RESULTADO DO CREDENCIAMENTO"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-001 -->
+- [x] **nomeacao** | valor: — | contratado: BRUNA GONCALVES PEREIRA | confiança: alta
+  - justificativa: Exoneração de cargo em comissão — altera quadro de pessoal com efeito fiscal.
+  - excerto: "Art. 1º EXONERAR a servidora, BRUNA GONCALVES PEREIRA, CPF
+
+n° 083.******-30, matricula 599441/3, do cargo em comissão de Chefe de Divisão
+
+Administrativa II"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-002 -->
+- [x] **nomeacao** | valor: — | contratado: DAYCE BARBOSA MORAES | confiança: alta
+  - justificativa: Exoneração de cargo em comissão no mesmo memorando das demais — movimentação em bloco na Secretaria de Administração.
+  - excerto: "Art. 1º EXONERAR a servidora, DAYCE BARBOSA MORAES, CPF n°
+
+023 *** ***-80, matricula 598240/2, do cargo em comissão de Chefe de Divisão
+
+Administrativa II"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: GEOVANA LUCENA SANTOS | confiança: alta
+  - justificativa: Terceira exoneração de comissionada da Secretaria de Administração no mesmo dia.
+  - excerto: "Art. 1º EXONERAR a servidora, GEOVANA LUCENA SANTOS CPF n°
+
+082.******-36, matricula 600955/1, do cargo em comissão de Chefe de Divisão
+
+Administrativos"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-004 -->
+- [x] **nomeacao** | valor: — | contratado: CLAUDINEIDE DE SOUZA SILVA | confiança: alta
+  - justificativa: Nomeação para cargo em comissão de direção na Assistência Social.
+  - excerto: "Art. 1º Nomear, CLAUDINEIDE DE SOUZA SILVA, CPF n° 042.***.***-
+
+93 para ocupar o cargo em comissão de Diretor de Departamento I, lotada na Secretaria 
+
+Municipal de Assistência Social"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-005 -->
+- [x] **nomeacao** | valor: — | contratado: JOILLY CAROLINE GOMES DE OLIVEIRA | confiança: alta
+  - justificativa: Nomeação para cargo em comissão na Secretaria de Saúde.
+  - excerto: "Art. 1° Nomear, JOILLY CAROLINE GOMES DE OLIVEIRA, CPF n°
+
+063.******-26 para ocupar o cargo em comissão de Encarregado de Serviços Auxiliares."
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-006 -->
+- [x] **nomeacao** | valor: — | contratado: SAMANTA RODRIGUES MORILA | confiança: alta
+  - justificativa: Nomeação para cargo em comissão na Secretaria de Saúde.
+  - excerto: "Art. 1º Nomear, SAMANTA RODRIGUES MORILA, CPF n° 016.*** ***
+
+40 para ocupar o cargo em comissão de Chefe de Serviços Administrativos, lotada na Secretaria
+
+Municipal de Saúde"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-009 -->
+- [ ] **outros_relevantes** | valor: — | contratado: CARLA FRANCINY DE SOUZA SILVA | confiança: alta
+  - justificativa: Concessão de férias regulares — rotina de pessoal sem impacto fiscal novo.
+  - excerto: "CONCEDER, 10 (dez) dias de férias regulares a servidora CARLA 
+
+FRANCINY DE SOUZA SILVA, matrícula nº 600940/1, ocupante do cargo em comissão 
+
+de Chefe de Divisão Administrativa II"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-010 -->
+- [x] **outros_relevantes** | valor: 288351.37 | contratado: COMERCIAL SANMAR LTDA | confiança: alta
+  - justificativa: Cancelamento integral de ata de registro de preços de R$ 288.351,37, zerando o valor global da empresa — anomalia contratual relevante.
+  - excerto: "autorizo a celebração de 
+
+2º Cancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a 
+
+empresa COMERCIAL SANMAR LTDA"
+  - cnpj_cpf: 50.663.922/0001-57
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-011 -->
+- [x] **outros_relevantes** | valor: 275538.54 | contratado: BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA | confiança: alta
+  - justificativa: Segundo cancelamento integral de ata do mesmo pregão, de R$ 275.538,54 — dois fornecedores zerados no mesmo dia.
+  - excerto: "autorizo a celebração de 1º 
+
+Cancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a empresa 
+
+BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-012 -->
+- [x] **outros_relevantes** | valor: 203544.6 | contratado: PIRES MALAQUIAS ASSESSORIA E CONSULTORIA MUNICIPAL LTDA EPP | confiança: alta
+  - justificativa: Inexigibilidade de R$ 203.544,60 para consultoria e assessoria — contratação direta de serviço intelectual, foco clássico de fiscalização.
+  - excerto: "AUTORIZO a Inexigibilidade de Licitação epigrafada, materializada no Termo de Referência 
+e demais documentos dos autos, para contratação da Empresa “PIRES MALAQUIAS ASSESSORIA 
+E CONSULTORIA MUNIC..."
+  - cnpj_cpf: 10.512.348/0001-11
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-014 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: PETRÓLEO QUERÊNCIA LTDA | confiança: alta
+  - justificativa: Publicação paga de requerimento de licença ambiental por particular.
+  - excerto: "EDITAL – PETRÓLEO QUERÊNCIA 
+
+LTDA - torna público que requereu da 
+
+Secretaria de Turismo e Meio Ambiente - 
+
+SEMTMA - Município de Costa Costa/MS, 
+
+LICENÇA DE OPERAÇÃO (LO)"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-015 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Errata de calendário escolar — sem impacto fiscal.
+  - excerto: "XXXIV – 03 e 04 de agosto – APC – Atividade Pedagógica Complementar;" (NR)"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-016 -->
+- [x] **subsidio** | valor: 10000 | contratado: CONSEG – Conselho Comunitário de Segurança | confiança: alta
+  - justificativa: Emenda impositiva de R$ 10.000,00 do presidente da Câmara repassada ao CONSEG para reforma de muro em quartel — transferência com autor político identificado.
+  - excerto: "ABERTURA DE PROCEDIMENTO PARA PAGAMENTO DE EMENDA 
+
+PARLAMENTAR 
+
+Valor R$ 10.000,00 – Autor: Vereador ARTUR BAIRD (PP)."
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-03:prop-018 -->
+- [x] **outros_relevantes** | valor: 53738.52 | contratado: — | confiança: alta
+  - justificativa: Pregão do SAAE com valor estimado de R$ 53.738,52 para serviços de TI.
+  - excerto: "OBJETO: Contratação de empresa especializada para prestação de serviços de T.I., abrangendo 
+serviços de manutenção e instalação de computadores, notebook, servidores, cabeamento estruturado, 
+rede..."
+  - data_ato: 2026-08-03
+
+## 5003256_2026-08-04
+
+<!-- 5003256_2026-08-04:prop-004 -->
+- [ ] **outros_relevantes** | valor: 1900000 | contratado: — | confiança: baixa
+  - justificativa: Saldo de R$ 1,9 milhão de emenda parlamentar de custeio parado em conta da Saúde — indício de recurso não executado, mas é linha de boletim, não ato.
+  - excerto: "B.BRASIL - CUSTEIO    EMENDA              - 38.541-7 UNIÃO 1.900.000,00"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-04:prop-002 -->
+- [ ] **expediente** | valor: 16726783.02 | contratado: — | confiança: media
+  - justificativa: Boletim diário de tesouraria com saldos por conta — publicação de transparência recorrente, sem ato decisório.
+  - excerto: "BOLETIM   DIARIO TESOURARIA 31/07/2026"
+  - data_ato: 2026-07-31
+
+<!-- 5003256_2026-08-04:prop-003 -->
+- [ ] **expediente** | valor: 51792356.3 | contratado: — | confiança: media
+  - justificativa: Segundo boletim de tesouraria, com saldo consolidado de R$ 51.792.356,30 incluindo convênios — rotina de transparência.
+  - excerto: "BOLETIM   DIARIO TESOURARIA 03/08/2026"
+  - data_ato: 2026-08-03
+
+<!-- 5003256_2026-08-04:prop-001 -->
+- [x] **nomeacao** | valor: — | contratado: ANA PAULA NEVES LINS | confiança: alta
+  - justificativa: Anulação de nomeação de professora aprovada pela Prova Nacional Docente por não comparecimento à posse — vaga de professor de Geografia segue aberta.
+  - excerto: "Art. 1º TORNAR SEM EFEITOS a nomeação da Sr.ª. ANA PAULA NEVES LINS, 
+
+através da Portaria “P” n. 375 de 03 de junho de 2026"
+  - data_ato: 2026-08-04
+
+## 5201405_2020-08-07
+
+<!-- 5201405_2020-08-07:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Anulação da publicação anterior da lei do plano diretor por duplicidade de artigos.
+  - excerto: "foi publicada erroneamente, pois havia duplicida-
+de de artigos. Sendo a Publicação da  Lei Complementar Nº 176 de 05 de Agosto 
+de 2020 do diário nº 1448 Ano 7 anulada."
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-009 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Abertura de pregão para compra de duas picapes para a assistência social.
+  - excerto: "Data Abertura: 14 de agosto de 2020 às 09h. Objeto da Licitação: Aquisição de 02 
+(dois) veículos utilitários tipo pick-up"
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: media
+  - justificativa: Aviso remetendo a lista de credenciamento publicada no site — comunicação administrativa.
+  - excerto: "Secretaria Municipal de Saúde de Aparecida de Goiânia informa que a 8ª lista 
+dos convocados para serem credenciados para o Edital 001/2020"
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-001 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Altera o plano diretor: parâmetros de eixo econômico, percentual de área pública em loteamentos e dispensa de parcelamento para empresas em glebas — alto interesse jornalístico.
+  - excerto: "LEI COMPLEMENTAR Nº 176, DE 05 DE AGOSTO DE"
+  - data_ato: 2020-08-05
+
+<!-- 5201405_2020-08-07:prop-003 -->
+- [x] **dispensa_licitacao** | valor: 16370 | contratado: AUTO ESCOLA DINÂMICA LTDA | confiança: alta
+  - justificativa: Dispensa de R$ 16.370,00 para mudança de categoria de CNH de bombeiros militares, custeada pelo fundo municipal.
+  - excerto: "EXTRATO DE CONTRATO Nº 001/2020."
+  - cnpj_cpf: 01.540.839/0001-85
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-004 -->
+- [x] **outros_relevantes** | valor: 35890.92 | contratado: TERESINHA LOBO GOMES | confiança: alta
+  - justificativa: Terceira prorrogação de locação de imóvel para conselho tutelar, R$ 35.890,92 por 12 meses.
+  - excerto: "EXTRATO DO 3º TERMO ADITIVO N° 141/2020."
+  - cnpj_cpf: 878.723.311- 87
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-005 -->
+- [x] **outros_relevantes** | valor: 31565.07 | contratado: RSN LOGÍSTICA- LOCAÇÃO E SERVIÇOS DE MÁQUINAS E EQUIPAMENTOS LTDA | confiança: alta
+  - justificativa: Quarto aditivo de reajuste em contrato de roçagem de lotes baldios, R$ 31.565,07.
+  - excerto: "EXTRATO DO 4º TERMO ADITIVO N° 143/2020."
+  - cnpj_cpf: 02.340.985/0001-20
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-006 -->
+- [x] **outros_relevantes** | valor: 197048.5 | contratado: INOVAMED COMÉRCIO DE MEDICAMENTOS LTDA | confiança: alta
+  - justificativa: Aditivo de R$ 197.048,50 em contrato de antimicrobianos e medicamentos de controle especial, com reequilíbrio econômico.
+  - excerto: "EXTRATO DO 1º TERMO ADITIVO N° 147/2020."
+  - cnpj_cpf: 12.889.035/0001- 02
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-007 -->
+- [x] **outros_relevantes** | valor: 72586.7 | contratado: ZAGO EMPREENDIMENTOS E PARTICIPAÇÕES LTDA | confiança: alta
+  - justificativa: Prorrogação de locação de R$ 72.586,70/ano para abrigar delegacia estadual de homicídios, paga pelo município.
+  - excerto: "EXTRATO DO 2º TERMO ADITIVO N° 149/2020."
+  - cnpj_cpf: 07.529.243/0001- 60
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-008 -->
+- [x] **outros_relevantes** | valor: 152000 | contratado: SANTER MED COMÉRCIO E PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO DE EQUIPAMENTOS HOSPITALARES EIRELI | confiança: alta
+  - justificativa: Contrato de R$ 152.000,00 por pregão eletrônico para manutenção de equipamentos odontológicos da saúde.
+  - excerto: "EXTRATO DE CONTRATO Nº 873/2020."
+  - cnpj_cpf: 26.862.704/0001-67
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-010 -->
+- [x] **nomeacao** | valor: — | contratado: — | confiança: alta
+  - justificativa: Oitava convocação de cerca de 200 técnicos de enfermagem credenciados como pessoa física em plena pandemia — efeito fiscal e de pessoal relevante.
+  - excerto: "8º CONVOCAÇÃO POR FUNÇÃO PARA 
+ASSINATURA DE CONTRATO"
+  - data_ato: 2020-08-07
+
+<!-- 5201405_2020-08-07:prop-012 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: AMORA REAL COMERCIO EIRELI - ME | confiança: alta
+  - justificativa: Publicação de requerimento de licença ambiental por particular — rubrica sem despesa pública.
+  - excerto: "torna 
+público que requereu à Secretaria Municipal de Meio Ambiente de Aparecida de 
+Goiânia a Licença Ambiental Simplificada (LAS)"
+  - cnpj_cpf: 23.273.145/0001-61
+  - data_ato: 2020-08-07
+
+## 5201405_2022-10-27
+
+<!-- 5201405_2022-10-27:prop-004 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Regularização fundiária de interesse social de 21 lotes ocupados por famílias de baixa renda, com titulação a beneficiários.
+  - excerto: "loteamento denominado Marista Sul em Aparecida de Goiânia, objeto de procedi-
+mento administrativo, fica classificada como REGULARIZAÇÃO FUNDIÁRIA 
+URBANA DE INTERESSE SOCIAL – REURB “S”"
+  - data_ato: 2022-10-13
+
+<!-- 5201405_2022-10-27:prop-005 -->
+- [x] **decreto_emergencia** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Ponto facultativo em toda a administração municipal — afeta atendimento ao público, não é declaração de emergência.
+  - excerto: "Art. 1º Fica declarado ponto facultativo, no âmbito da Administração Pública Mu-
+nicipal, o dia 28 de outubro de 2022"
+  - data_ato: 2022-10-25
+
+<!-- 5201405_2022-10-27:prop-008 -->
+- [x] **nomeacao** | valor: — | contratado: INES ROSANA NEVES DE SOUZA | confiança: baixa
+  - justificativa: Nomeação de chefia de unidade básica de saúde.
+  - excerto: "para ocupar em comissão o cargo de CHEFE DE UNI-
+DADE DE SAUDE - UBS JARDIM DOS BURITIS"
+  - cnpj_cpf: 553.779.205-20
+  - data_ato: 2022-10-14
+
+<!-- 5201405_2022-10-27:prop-009 -->
+- [x] **nomeacao** | valor: — | contratado: MARCIUS ERNANE NUNES SILVA | confiança: baixa
+  - justificativa: Abre a série de exonerações de comissionados publicadas com efeito retroativo, algumas de mais de três semanas.
+  - excerto: "do cargo em comissão deASSESSOR ESPECIAL I, na SE-
+CRETARIA MUNICIPAL DE ADMINISTRAÇÃO"
+  - cnpj_cpf: 018.263.351-96
+  - data_ato: 2022-10-03
+
+<!-- 5201405_2022-10-27:prop-012 -->
+- [x] **outros_relevantes** | valor: — | contratado: JOÃO BATISTA DORNELES GOMES | confiança: baixa
+  - justificativa: Punição disciplinar a guarda civil municipal decidida em processo da Corregedoria.
+  - excerto: "II- Aplica-se pena de ADVERTÊNCIA POR ESCRITO, por incorrer na se-
+guinte infração capitulada"
+  - data_ato: 2022-10-26
+
+<!-- 5201405_2022-10-27:prop-017 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Concorrência pública adiada sine die por retificação de qualificação técnica.
+  - excerto: "fica ADIADA para o dia 30 de novembro de 2022, às 9h, em razão da retificação 
+da qualificação técnica"
+  - data_ato: 2022-10-27
+
+<!-- 5201405_2022-10-27:prop-006 -->
+- [x] **nomeacao** | valor: — | contratado: DANYELLE CALDEIRA SILVA | confiança: media
+  - justificativa: Nomeação para coordenar CRAS revogando decreto de nomeação anterior feito uma semana antes, publicada um mês depois.
+  - excerto: "Art. 1º - Fica nomeado (a) o (a) senhor (a), DANYELLE CALDEIRA SILVA, 
+CPF – 040.179.501-24, para ocupar em comissão o cargo de COORDENADOR 
+(A) – CRAS III - GARAVELO"
+  - cnpj_cpf: 040.179.501-24
+  - data_ato: 2022-09-28
+
+<!-- 5201405_2022-10-27:prop-007 -->
+- [x] **nomeacao** | valor: — | contratado: WEILER RUEDA DA COSTA BORGO | confiança: media
+  - justificativa: Integra um bloco de nomeações de assessores especiais sem indicação de lotação, todas com mandato até 31/12/2024.
+  - excerto: "para ocupar em comissão o cargo de ASSESSOR 
+ESPECIAL III, constantes do quadro de pessoal da Administração Municipal, 
+com vencimento nível AED-1."
+  - cnpj_cpf: 837.141.381-53
+  - data_ato: 2022-10-14
+
+<!-- 5201405_2022-10-27:prop-010 -->
+- [x] **nomeacao** | valor: — | contratado: THATIANY DE JESUS SILVA BERNARDES | confiança: media
+  - justificativa: Demissão de servidora por abandono de cargo, com interesse jornalístico local.
+  - excerto: "DEMITIR O (A) SERVIDOR (A),THATIANY DE JESUS SILVA BERNAR-
+DES, POR ABANDONO DE CARGO E DÁ OUTRAS PROVIDENCIAS."
+  - data_ato: 2022-10-17
+
+<!-- 5201405_2022-10-27:prop-015 -->
+- [x] **outros_relevantes** | valor: 24506 | contratado: SUPERMEDICA DISTRIBUIDORA HOSPITALAR EIRELI | confiança: media
+  - justificativa: Quatro contratos simultâneos de produtos para tratamento de feridas somando cerca de R$ 24,5 mil, todos do mesmo pregão de 2021.
+  - excerto: "Constitui objeto do contrato a aquisição de produtos para tratamento 
+de feridas, visando abastecer as unidades de saúde do Município de Aparecida de 
+Goiânia-Goiás"
+  - cnpj_cpf: 06.065.614/0001-38
+  - data_ato: 2022-10-27
+
+<!-- 5201405_2022-10-27:prop-018 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Abertura de pregão para pneus do transporte escolar, sem valor estimado publicado no aviso.
+  - excerto: "de empresa para fornecimento de pneus para frota de veículos da Secretaria de 
+Educação, que compõem o Transporte Escolar."
+  - data_ato: 2022-10-27
+
+<!-- 5201405_2022-10-27:prop-019 -->
+- [ ] **expediente** | valor: — | contratado: Cássia Regina Mendes da Silva | confiança: media
+  - justificativa: Bloco de acórdãos do Colegiado de Recursos Tributários sobre multas formais de obras — contencioso administrativo de rotina.
+  - excerto: "reduzir a 
+multa formal aplicado ao valor equivalente de 62,50 UVFA’s."
+  - cnpj_cpf: 479.294.991-20
+  - data_ato: 2022-09-22
+
+<!-- 5201405_2022-10-27:prop-020 -->
+- [x] **outros_relevantes** | valor: 264629.1 | contratado: MAXLAB PRODUTOS PARA DIAGNOSTICOS E 
+PESQUISAS LTDA | confiança: media
+  - justificativa: Dois termos retificam ata e contrato de R$ 264,6 mil em saneantes hospitalares apenas para trocar marca de item.
+  - excerto: "Valor total de R$: 264.629,10 (duzentos e sessenta e quatro mil, seiscentos e vinte e nove reais e dez 
+centavos)"
+  - cnpj_cpf: 04.724.729/0001-61
+  - data_ato: 2022-10-27
+
+<!-- 5201405_2022-10-27:prop-001 -->
+- [x] **outros_relevantes** | valor: 44056095.35 | contratado: — | confiança: alta
+  - justificativa: Decreto orçamentário abre R$ 44 milhões em créditos suplementares, publicado quase dois meses após a assinatura.
+  - excerto: "no valor de R$ 44.056.095,35 , para reforço das seguintes dotações orçamentarias:"
+  - data_ato: 2022-08-31
+
+<!-- 5201405_2022-10-27:prop-002 -->
+- [x] **outros_relevantes** | valor: 3123107.45 | contratado: — | confiança: alta
+  - justificativa: Cancela R$ 3,12 milhões em restos a pagar de 24 empenhos, a maioria de construtoras, por prescrição.
+  - excerto: "inscrições em Restos a Pagar do Passivo Financeiro da Prefeitura Municipal de 
+Aparecida de Goiânia - Gestão 03, no valor de R$   3.123.107,45"
+  - data_ato: 2022-08-02
+
+<!-- 5201405_2022-10-27:prop-003 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: EMPREENDIMENTO IMOBILIÁRIO JARDIM DOS IPES - SPE LTDA | confiança: alta
+  - justificativa: Abre um bloco de cerca de quinze decretos de desmembramento e remembramento de lotes particulares, sem despesa pública.
+  - excerto: "Dispõe sobre remembramento e desmembramento de imóveis situados no lotea-
+mento JARDIM IPÊ, neste município."
+  - cnpj_cpf: 29.180.983/0001-77
+  - data_ato: 2022-10-13
+
+<!-- 5201405_2022-10-27:prop-011 -->
+- [ ] **expediente** | valor: — | contratado: GENI MADUREIRA DE PINHO | confiança: alta
+  - justificativa: Vacância de cargo por aposentadoria — rotina de pessoal repetida em vários decretos.
+  - excerto: "Art. 1º Exonerar em virtude da  APOSENTADORIA,  a partir de 01/08/2022, 
+o (a) servidor (a) GENI MADUREIRA DE PINHO"
+  - cnpj_cpf: 837.909.931-15
+  - data_ato: 2022-10-07
+
+<!-- 5201405_2022-10-27:prop-013 -->
+- [ ] **expediente** | valor: — | contratado: DIONISIA ANA ROSA | confiança: alta
+  - justificativa: Abre bloco de licenças-prêmio e revogações de licença sem impacto fiscal relevante.
+  - excerto: "I – Conceder Licença Prêmio, remunerada ao (a) servidor (a)DIONISIA ANA 
+ROSA por (03) três meses"
+  - data_ato: 2022-10-26
+
+<!-- 5201405_2022-10-27:prop-014 -->
+- [x] **outros_relevantes** | valor: 599040 | contratado: ACTIONLASER ENGENHARIA, CONSULTORIA E 
+INFORMATICA EIRELI | confiança: alta
+  - justificativa: Contrato de R$ 599 mil para manutenção de climatização firmado por adesão a ata de registro de preços de pregão da Educação de 2021, sem licitação própria.
+  - excerto: "VALOR: R$ 599.040,00 (quinhentos e noventa e nove mil e quarenta reais)."
+  - cnpj_cpf: 00.083.334/0001-76
+  - data_ato: 2022-10-27
+
+<!-- 5201405_2022-10-27:prop-016 -->
+- [x] **outros_relevantes** | valor: — | contratado: B&J. COM. LTDA | confiança: alta
+  - justificativa: Notificação extrajudicial por descumprimento de contrato deixou a cidade sem manutenção de drenagem — forte interesse jornalístico.
+  - excerto: "Ressaltamos que a Seinfra está totalmente sem estoque dos produtos solicitados, 
+e no momento não está executando nenhum tipo de serviço de manutenção no sis-
+tema de drenagem em todo município."
+  - cnpj_cpf: 14.394.884/0001-32
+  - data_ato: 2022-10-25
+
+<!-- 5201405_2022-10-27:prop-021 -->
+- [x] **outros_relevantes** | valor: 24688586.32 | contratado: VALE NORTE CONSTRUTORA LTDA | confiança: alta
+  - justificativa: Sétimo aditivo do contrato de coleta de lixo: mais R$ 24,7 milhões e valor global acumulado de R$ 103 milhões desde 2018.
+  - excerto: "prorrogando seu 
+prazo de vigência por mais 12 (doze) meses, ou seja, do dia 15 de outubro de 2022 
+a 15 de outubro de 2023."
+  - cnpj_cpf: 09.528.940/0001-22
+  - data_ato: 2022-09-13
+
+<!-- 5201405_2022-10-27:prop-022 -->
+- [x] **dispensa_licitacao** | valor: 253458.24 | contratado: BJ CONSTRUTORA EIRELI | confiança: alta
+  - justificativa: Município paga R$ 253 mil por locação de máquinas executada sem cobertura contratual, indenizando com base em vedação de enriquecimento ilícito.
+  - excerto: "serviços essenciais por sua natureza, podendo-se destacar: Operações tapa bu-
+racos, pavimentação asfáltica pela administração direta, recapeamento das vias 
+pavimentadas (nos locais onde os serviç..."
+  - cnpj_cpf: 33.380.006/0001-90
+  - data_ato: 2022-10-05
+
+<!-- 5201405_2022-10-27:prop-023 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Editais de notificação de autuação e penalidade de trânsito ocupam a maior parte do diário — publicação obrigatória de rotina.
+  - excerto: "EDITAL DE NOTIFICAÇÃO DA AUTUAÇÃO POR 
+INFRAÇÃO DE TRÂNSITO Nº 63/2022"
+  - data_ato: 2022-10-27
+
+## 5201405_2026-08-03
+
+<!-- 5201405_2026-08-03:prop-006 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Revogação de pregão custeado por emendas parlamentares para equipar CRAS — jornalista local publicaria.
+  - excerto: "torna públi-
+ca a REVOGAÇÃO do Pregão Eletrônico nº 065/2026, Processo nº 2025.385.408, 
+destinado à aquisição de mobiliário para as unidades do CRAS Garavelo e do 
+CRAS Vera cruz"
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-001 -->
+- [x] **nomeacao** | valor: — | contratado: AMANDA OLIVEIRA MARTINS | confiança: alta
+  - justificativa: Exoneração de cargo em comissão na Procuradoria Geral — altera quadro de pessoal com efeito fiscal.
+  - excerto: "AMANDA OLIVEIRA MARTINS, CPF nº ***.337.411-**, do cargo em comis-
+são de ASSESSORA JURIDICA, nível CC-1, lotada na PROCURADORIA GE-
+RAL DO MUNICÍPIO, com efeitos a partir de 22 de abril de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-002 -->
+- [x] **nomeacao** | valor: — | contratado: THIAGO FERREIRA DE ALMEIDA | confiança: alta
+  - justificativa: Exoneração de cargo em comissão na Procuradoria Geral — altera quadro de pessoal com efeito fiscal.
+  - excerto: "THIAGO FERREIRA DE ALMEIDA, CPF nº ***.992.591-**, do cargo em co-
+missão de ASSESSOR JURIDICO, nível CC-1, lotado na PROCURADORIA GE-
+RAL DO MUNICÍPIO, com efeitos a partir de 31 de julho de 2026."
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-003 -->
+- [x] **nomeacao** | valor: — | contratado: ZÉLIA SOARES DA SILVA | confiança: alta
+  - justificativa: Exoneração de ofício de assessora especial na Secretaria de Governo — relevância política e de pessoal.
+  - excerto: "ZÉLIA SOARES DA SILVA, CPF nº ***.757.661-**, do cargo em comissão de 
+ASSESSORA ESPECIAL IV, nível AEC-1, lotada na SECRETARIA MUNICI-
+PAL DE GOVERNO, a partir da data de publicação deste Decreto."
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-004 -->
+- [x] **outros_relevantes** | valor: 22000 | contratado: Alzeni Cardoso de Cirqueira | confiança: alta
+  - justificativa: Adiantamento de R$ 22.000,00 a servidora para despesa de pronto pagamento — dinheiro público em regime de exceção à licitação.
+  - excerto: "Fica autorizada a entrega de um adiantamento no valor de 22.000,00 (vinte dois 
+mil reais) à servidora Alzeni Cardoso de Cirqueira, ocupante do cargo Técnico 
+Administrativo"
+  - cnpj_cpf: 785.xxx.261-00
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-005 -->
+- [x] **outros_relevantes** | valor: 7176.35 | contratado: Joana D´Arc de Almeida | confiança: alta
+  - justificativa: Revisão de aposentadoria decorrente de decisão judicial elevando proventos para R$ 7.176,35 — impacto previdenciário.
+  - excerto: "procede-se à REVISÃO da Portaria Nº 277 
+de 08 de Setembro de 2021 que concedeu Aposentadoria Especial do Professor, 
+com proventos integrais"
+  - cnpj_cpf: 434.XXX.XXX-87
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-007 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: AR MARMORARIA LTDA | confiança: alta
+  - justificativa: Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.
+  - excerto: "DENOMINADA AR MARMORARIA LTDA INSCRITA NO CNPJ: 
+20.176.050/0001-31 torna  público que requer a secretária municipal de meio am-
+biente (semma), de aparecida de goiânia – go a licença ambiental sim..."
+  - cnpj_cpf: 20.176.050/0001-31
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-008 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: IMPERKING IMPERMEABILIZANTES LTDA | confiança: alta
+  - justificativa: Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.
+  - excerto: "IMPERKING IMPERMEABILIZANTES LTDA, INSCRITA NO CNPJ SOB O 
+Nº 45.725.555/0001-39, torna público que requereu à secretaria municipal de meio 
+ambiente e sustentabilidade (semma) de aparecida de goiâ..."
+  - cnpj_cpf: 45.725.555/0001-39
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-009 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: AXIALOG TRANSPORTES LTDA | confiança: alta
+  - justificativa: Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.
+  - excerto: "AXIALOG TRANSPORTES LTDA, CNPJ: 62.391.067/0001-51, torna público 
+que requereu à secretaria municipal de meio ambiente de aparecida de goiânia 
+– semma, a licença ambiental simplificada (las)"
+  - cnpj_cpf: 62.391.067/0001-51
+  - data_ato: 2026-08-03
+
+<!-- 5201405_2026-08-03:prop-010 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: alta
+  - justificativa: Cabeçalho de expediente com relação de secretários — conteúdo fixo do diário.
+  - excerto: "EXPEDIENTE
+
+Aparecida de Goiânia,
+03 de Agosto de 2026, Segunda - Feira
+
+Leandro Vilela Velloso
+Prefeito Municipal"
+  - data_ato: 2026-08-03
+
+## 5201405_2026-08-04
+
+<!-- 5201405_2026-08-04:prop-001 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Mensagem de veto parcial a projeto de origem parlamentar; ato legislativo sem impacto fiscal direto.
+  - excerto: "a decisão de vetar parcialmente, por inconstitucionalidade formal, os arts. 4º e 5º 
+do Autógrafo de Lei nº 185, de 19 de junho de 2026"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-003 -->
+- [ ] **expediente** | valor: — | contratado: — | confiança: baixa
+  - justificativa: Mensagem de veto integral a projeto de lei parlamentar; ato legislativo sem impacto fiscal direto.
+  - excerto: "a decisão de vetar integralmente, por inconstitucionalidade, o Autógrafo de Lei nº 
+193, de 22 de outubro de 2025"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-002 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Lei que institui programa de adoção de escolas por pessoas físicas e jurídicas, com recebimento de bens e serviços de privados sem procedimento definido em lei (arts. 4º e 5º vetados).
+  - excerto: "Art. 1º Fica instituído, no âmbito do Município de Aparecida de Goiânia, o Progra-
+ma"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-005 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Imóvel público municipal (matrícula 316.945) destinado a empreendimento habitacional.
+  - excerto: "I Residencial Agenor Modesto Lote 01, da Quadra 02-04 316.945 567766"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-006 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Imóvel público municipal (matrícula 319.040) destinado a empreendimento habitacional.
+  - excerto: "II Residencial Campos Elísios Lote 01B da Quadra 29A 319.040 568229"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-007 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Área pública municipal (APM, matrícula 316.895) destinada a empreendimento habitacional.
+  - excerto: "III Jardim Florença APM 04A1 316.895 567340"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-008 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Área pública municipal (APM, matrícula 316.031) destinada a empreendimento habitacional.
+  - excerto: "IV Setor Comendador Walmor APM 01 316.031 564453"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-014 -->
+- [x] **nomeacao** | valor: — | contratado: Priscila Gomide Santana de Andrade | confiança: media
+  - justificativa: Designação de gestora de contrato custeado por emenda parlamentar e convênio estadual — indica execução de recurso vinculado.
+  - excerto: "Nomear para GESTORA DO CONTRATO de Investimento na área da educa-
+ção no CMEI Buriti Sereno, com recurso da EMENDA PARLAMENTAR Nº 
+886.1/2026 CONVÊNIO 096/2026/SEDUC, a servidora, Priscila Gomide S..."
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-015 -->
+- [x] **nomeacao** | valor: — | contratado: Ana Karolina Teles Carvalho dos Santos | confiança: media
+  - justificativa: Designação de fiscal do mesmo contrato custeado por emenda parlamentar.
+  - excerto: "Nomear para FISCAL DO CONTRATO de Investimento na área da educação no 
+CMEI Buriti Sereno"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-029 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Aviso de pregão para concreto usinado pela Secretaria de Infraestrutura, um dia após outro pregão de objeto muito semelhante.
+  - excerto: "Objeto da Licitação: Contratação de 
+empresa para fornecimento de materiais de consumo-insumos (concreto usinado 
+e materiais)."
+  - data_ato: 2026-08-19
+
+<!-- 5201405_2026-08-04:prop-030 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: media
+  - justificativa: Segundo aviso de pregão para concreto usinado, desta vez pela Secretaria de Desenvolvimento Urbano — possível fracionamento entre pastas.
+  - excerto: "Objeto da Licitação: Aquisição de 
+concreto usinado bombeável com FCK = 20 MPA."
+  - data_ato: 2026-08-18
+
+<!-- 5201405_2026-08-04:prop-033 -->
+- [x] **outros_relevantes** | valor: — | contratado: CIDADE ADMINISTRAÇÃO E SERVIÇOS LTDA | confiança: media
+  - justificativa: Retificação altera retroativamente as datas de vigência de locação de imóvel para o Serviço de Atenção Domiciliar, sem valor publicado.
+  - excerto: "OBJETO DA RETIFICAÇÃO: Retificação do Contrato nº 763/2024 e 1º Termo 
+Aditivo nº 385/2025, que tem por finalidade a retificação da data de vigência."
+  - cnpj_cpf: 01.082.803/0001-03
+  - data_ato: 2026-07-22
+
+<!-- 5201405_2026-08-04:prop-004 -->
+- [x] **outros_relevantes** | valor: — | contratado: — | confiança: alta
+  - justificativa: Decreto destina quatro áreas públicas municipais a empreendimentos do Minha Casa Minha Vida — afetação de patrimônio público sem valor declarado.
+  - excerto: "Delimita Áreas Especiais de Interesse Social – AEIS destinadas à implantação 
+de empreendimentos habitacionais de interesse social."
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-009 -->
+- [x] **nomeacao** | valor: — | contratado: RICARDO CARDOSO DA SILVA | confiança: alta
+  - justificativa: Exoneração de cargo em comissão na Secretaria de Habitação, no mesmo dia do decreto que delimita as AEIS habitacionais.
+  - excerto: "Exonerar RICARDO CARDOSO DA SILVA, CPF nº ***.295.881-**, do 
+cargo em comissão de ASSESSOR ESPECIAL IV, nível AEC-1, lotado na SE-
+CRETARIA MUNICIPAL DE HABITAÇÃO."
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-010 -->
+- [x] **nomeacao** | valor: — | contratado: MATHEUS BARROS CORREIA | confiança: alta
+  - justificativa: Nomeação para cargo em comissão AEC-1 na Secretaria Municipal de Habitação.
+  - excerto: "Nomear MATHEUS BARROS CORREIA, CPF nº ***.911.801-**, para 
+exercer o cargo em comissão de ASSESSOR ESPECIAL IV, nível AEC-1"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-011 -->
+- [x] **nomeacao** | valor: — | contratado: ROSANGELA NEVES DOS SANTOS FERREIRA | confiança: alta
+  - justificativa: Segunda exoneração de cargo comissionado na Secretaria de Habitação na mesma data — troca simultânea de duas chefias na pasta.
+  - excerto: "Exonerar ROSANGELA NEVES DOS SANTOS FERREIRA, CPF nº 
+***.626.241-**, do cargo em comissão de CHEFE DE GABINETE, nível CC-2"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-012 -->
+- [x] **nomeacao** | valor: — | contratado: PRISCILLA CAPRICCI GONÇALVES CHEDIAK | confiança: alta
+  - justificativa: Nomeação para Chefe de Gabinete CC-2 da Secretaria Municipal de Habitação.
+  - excerto: "Nomear PRISCILLA CAPRICCI GONÇALVES CHEDIAK, CPF nº 
+***.890.291-**, para exercer o cargo em comissão de CHEFE DE GABINETE,"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-013 -->
+- [x] **nomeacao** | valor: — | contratado: ALEX JOSÉ DOS ANJOS FERNANDES | confiança: alta
+  - justificativa: Exoneração de coordenador CC-1 sem nomeação de substituto no mesmo decreto.
+  - excerto: "ALEX JOSÉ DOS ANJOS FERNANDES, CPF nº ***.049.661-**, do cargo em 
+comissão de COORDENADOR, nível CC-1, lotado na SECRETARIA MUNICI-
+PAL DE ESPORTE, LAZER E JUVENTUDE"
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-016 -->
+- [x] **outros_relevantes** | valor: 2088 | contratado: MEDSHOP HOSPITALAR LTDA | confiança: alta
+  - justificativa: Homologação do pregão eletrônico 052/2026 para insumos de saúde, item 03.
+  - excerto: "MEDSHOP HOSPI-
+TALAR LTDA, CNPJ: 54.541.915/0001-33 sobre o item de nº 03 no valor total de 
+R$ 2.088,00"
+  - cnpj_cpf: 54.541.915/0001-33
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-017 -->
+- [x] **outros_relevantes** | valor: 22920 | contratado: C.A. HOSPITALAR LTDA | confiança: alta
+  - justificativa: Homologação do pregão eletrônico 052/2026 para insumos de saúde, item 05.
+  - excerto: "C.A. HOSPITALAR LTDA, CNPJ: 
+26.457.348/0001-04 sobre o item nº 5 no valor total de R$ 22.920,00"
+  - cnpj_cpf: 26.457.348/0001-04
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-018 -->
+- [x] **outros_relevantes** | valor: 830000 | contratado: BRASIF S/A EXPORTACAO IMPORTACAO | confiança: alta
+  - justificativa: Homologação de R$ 830.000,00 para fornecimento de maquinário pesado no pregão 056/2026.
+  - excerto: "BRASIF S/A EXPORTACAO IMPORTACAO, 
+CNPJ: 52.226.073/0014-14 sobre o item de nº 01 no valor total de R$ 830.000,00"
+  - cnpj_cpf: 52.226.073/0014-14
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-019 -->
+- [x] **outros_relevantes** | valor: 418000 | contratado: B&F NEGOCIOS E EMPREENDIMENTOS LTDA | confiança: alta
+  - justificativa: Homologação de R$ 418.000,00 no pregão 056/2026 para maquinário.
+  - excerto: "B&F NEGOCIOS E EMPREENDIMENTOS LTDA, 
+CNPJ: 26.166.156/0001-30 sobre o item nº 02 no valor total R$ 418.000,00"
+  - cnpj_cpf: 26.166.156/0001-30
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-020 -->
+- [x] **outros_relevantes** | valor: 710000 | contratado: BELCAR CAMINHOES E MAQUINAS LTDA | confiança: alta
+  - justificativa: Homologação de R$ 710.000,00 no pregão 056/2026 para caminhão prancha.
+  - excerto: "BELCAR CAMINHOES E MAQUINAS LTDA, 
+CNPJ: 02.212.918/0001-20 sobre o item nº 03 no valor total R$ 710.000,00"
+  - cnpj_cpf: 02.212.918/0001-20
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-021 -->
+- [x] **outros_relevantes** | valor: 236650 | contratado: REDE GOIANIA VEICULOS, LOCACOES E SERVICOS LTDA | confiança: alta
+  - justificativa: Homologação de R$ 236.650,00 pelo Fundo do Idoso para transporte, estadia, alimentação, bebida e camisas — objeto heterogêneo em item único.
+  - excerto: "REDE GOIANIA VEICU-
+LOS, LOCACOES E SERVICOS LTDA, CNPJ: 03.561.619/0001-63 sobre o item 
+de nº 01 no valor total de R$ 236.650,00"
+  - cnpj_cpf: 03.561.619/0001-63
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-022 -->
+- [x] **outros_relevantes** | valor: 2088 | contratado: MEDSHOP HOSPITALAR LTDA | confiança: alta
+  - justificativa: Ata de registro de preços decorrente do pregão 052/2026, validade de 1 ano prorrogável.
+  - excerto: "EXTRATO DE ATA DE REGISTRO 
+DE PREÇOS Nº 105/2026 – SEL. REFERENTE"
+  - cnpj_cpf: 54.541.915/0001-33
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-023 -->
+- [x] **outros_relevantes** | valor: 22920 | contratado: C.A. HOSPITALAR LTDA | confiança: alta
+  - justificativa: Ata de registro de preços decorrente do pregão 052/2026, validade de 1 ano prorrogável.
+  - excerto: "EXTRATO DE ATA DE REGISTRO 
+DE PREÇOS Nº 106/2026 – SEL. REFERENTE"
+  - cnpj_cpf: 26.457.348/0001-04
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-024 -->
+- [x] **outros_relevantes** | valor: 3221123.33 | contratado: Consórcio CGP DRENAGENS - C.S.A. CONSTRUTORA LTDA. | confiança: alta
+  - justificativa: Maior contrato da edição: R$ 3.221.123,33 para revitalização contínua de drenagem pluvial, com cláusula que admite prorrogação até dez anos.
+  - excerto: "CONTRATADA: Consórcio CGP DRENAGENS – Empresa líder: C.S.A. 
+CONSTRUTORA LTDA."
+  - cnpj_cpf: 10.839.043/0001-19
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-025 -->
+- [x] **outros_relevantes** | valor: 830000 | contratado: BRASIF S/A EXPORTACAO IMPORTACAO | confiança: alta
+  - justificativa: Contrato de R$ 830.000,00 custeado por emenda parlamentar nº 202540830012 para aquisição de maquinário.
+  - excerto: "EXTRATO DE CONTRATO Nº 1.287/2026
+
+PROCESSO ADMINISTRATIVO Nº 2025.468.631"
+  - cnpj_cpf: 52.226.073/0014-14
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-026 -->
+- [x] **outros_relevantes** | valor: 418000 | contratado: B&F NEGOCIOS E EMPREENDIMENTOS LTDA | confiança: alta
+  - justificativa: Contrato de R$ 418.000,00 custeado pela mesma emenda parlamentar.
+  - excerto: "EXTRATO DE CONTRATO Nº 1.288/2026
+
+PROCESSO ADMINISTRATIVO Nº 2025.468.631"
+  - cnpj_cpf: 26.166.156/0001-30
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-027 -->
+- [x] **outros_relevantes** | valor: 710000 | contratado: BELCAR CAMINHOES E MAQUINAS LTDA | confiança: alta
+  - justificativa: Contrato de R$ 710.000,00 custeado pela mesma emenda parlamentar; os três contratos somam R$ 1.958.000,00 no mesmo processo.
+  - excerto: "EXTRATO DE CONTRATO Nº 1.289/2026
+
+PROCESSO ADMINISTRATIVO Nº 2025.468.631"
+  - cnpj_cpf: 02.212.918/0001-20
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-028 -->
+- [x] **outros_relevantes** | valor: 236650 | contratado: REDE GOIANIA VEICULOS, LOCACOES E SERVICOS LTDA | confiança: alta
+  - justificativa: Contrato do Fundo Municipal do Idoso de R$ 236.650,00 para transporte, estadia, alimentação e bebida.
+  - excerto: "EXTRATO DE CONTRATO Nº 1.295/2026
+
+PROCESSO ADMINISTRATIVO Nº 2026.012.352"
+  - cnpj_cpf: 03.561.619/0001-63
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-031 -->
+- [x] **outros_relevantes** | valor: 22656765.6 | contratado: BURITI SERVIÇOS EMPRESARIAIS S/A | confiança: alta
+  - justificativa: Aditivo eleva o valor global do contrato de terceirização em R$ 8,4 milhões (cerca de 59%), com efeitos financeiros retroativos a janeiro de 2026.
+  - excerto: "promover o reajuste do valor global do contrato, que passa de R$ 14.229.109,44 
+para R$ 22.656.765,60"
+  - cnpj_cpf: 02.011.310/0001-37
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-032 -->
+- [x] **outros_relevantes** | valor: 702304.68 | contratado: BURITI SERVIÇOS EMPRESARIAIS S/A | confiança: alta
+  - justificativa: Custo mensal de R$ 8.360,77 por posto para 84 merendeiras terceirizadas — valor unitário elevado para a função.
+  - excerto: "O valor mensal do contrato passa a ser de R$ 702.304,68"
+  - cnpj_cpf: 02.011.310/0001-37
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-034 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: FASTEN TELECOMUNICAÇÕES LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular; não é ato de despesa pública.
+  - excerto: "FASTEN TELECOMUNICAÇÕES LTDA, INSCRITA NO CNPJ SOB Nº 
+32.314.824/0001-22, vem tornar público que requereu junto a semma de aparecida 
+de goiânia a licença ambietal simplificada"
+  - cnpj_cpf: 32.314.824/0001-22
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-035 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: RLE EMPREENDIMENTOS LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "RLE EMPREENDIMENTOS LTDA, INSCRITA COM CNPJ N° 47.404.727/0001-
+06 torna a público que requereu à secretaria municipal de meio ambiente"
+  - cnpj_cpf: 47.404.727/0001-06
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-036 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: GO 040 7 UTILIDADES LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "GO 040 7 UTILIDADES LTDA CNPJ N° 66.735.984/0001-67, torna público que 
+requereu à secretaria municipal de meio ambiente de aparecida de goiânia a licen-
+ça ambiental simplificada (las)"
+  - cnpj_cpf: 66.735.984/0001-67
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-037 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: FRUTAL ALIMENTOS LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "FRUTAL ALIMENTOS LTDA, CNPJ 34.779.877/0001-44, torna publico que re-
+quereu à secretaria municipal de meio ambiente"
+  - cnpj_cpf: 34.779.877/0001-44
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-038 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: PORTAS PRONTAS FR LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "PORTAS PRONTAS FR LTDA, CNPJ N° 21.872.447/0001-20, torna público 
+que requereu à secretaria municipal de meio ambiente"
+  - cnpj_cpf: 21.872.447/0001-20
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-039 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: STA - DISTRIBUIDORA DE ALIMENTOS LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de renovação de licença ambiental por particular.
+  - excerto: "STA - DISTRIBUIDORA DE ALIMENTOS LTDA, INSCRITA NO CNPJ: 
+07.546.521/0001-98, torna público que requereu à secretaria municipal de meio 
+ambiente"
+  - cnpj_cpf: 07.546.521/0001-98
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-040 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: JPF CENTRO AUTOMOTIVO LTDA | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "JPF CENTRO AUTOMOTIVO LTDA, CNPJ N° 66.715.700/0001-70, torna pú-
+blico que requereu à secretaria municipal de meio ambiente"
+  - cnpj_cpf: 66.715.700/0001-70
+  - data_ato: 2026-08-04
+
+<!-- 5201405_2026-08-04:prop-041 -->
+- [ ] **publicacao_rubrica** | valor: — | contratado: DANIELLI CRISTINA VICARI | confiança: alta
+  - justificativa: Publicação obrigatória de pedido de licença ambiental por particular.
+  - excerto: "DANIELLI CRISTINA VICARI CNPJ 13630113/0001-12, torna publico que re-
+quereu a secretaria municipal de meio ambiente"
+  - cnpj_cpf: 13630113/0001-12
+  - data_ato: 2026-08-04

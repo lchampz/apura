@@ -1,0 +1,107 @@
+{
+  "total": 1417,
+  "consensoSim": 647,
+  "consensoNao": 488,
+  "divergentes": 282,
+  "concordancia": [
+    "composer x grok: 83.9% (1417 atos)",
+    "composer x opus: 93.8% (80 atos)",
+    "composer x sonnet: 90.7% (1417 atos)",
+    "grok x opus: 67.5% (80 atos)",
+    "grok x sonnet: 85.6% (1417 atos)",
+    "opus x sonnet: 93.8% (80 atos)"
+  ],
+  "juizesPorLote": {
+    "10": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "11": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "12": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "13": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "14": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "15": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "16": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "17": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "00": [
+      "composer",
+      "grok",
+      "opus",
+      "sonnet"
+    ],
+    "01": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "02": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "03": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "04": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "05": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "06": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "07": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "08": [
+      "composer",
+      "grok",
+      "sonnet"
+    ],
+    "09": [
+      "composer",
+      "grok",
+      "sonnet"
+    ]
+  }
+}

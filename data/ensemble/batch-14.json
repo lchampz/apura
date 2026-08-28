@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "4309209_2022-09-30::prop-015",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Professor de Atendimento Educacional Especializado - AEE",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-016",
+  "tipo": "dispensa_licitacao",
+  "valor": 11478.41,
+  "quem": "HENNINGS VEDAÇÃO HIDRÁULICAS",
+  "excerto": "EXTRATO DE DISPENSA N° 513/2022",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-017",
+  "tipo": "dispensa_licitacao",
+  "valor": 629.3,
+  "quem": "J. A. MADEIREIRA E COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO LTDA",
+  "excerto": "EXTRATO DE DISPENSA N° 539/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-018",
+  "tipo": "dispensa_licitacao",
+  "valor": 1995,
+  "quem": "RUBIA REGINA SCARIOT FROHLICH",
+  "excerto": "EXTRATO DE DISPENSA N° 540/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-019",
+  "tipo": "dispensa_licitacao",
+  "valor": 269.9,
+  "quem": "MIOLO DO PÃO COMÉRCIO DE ALIMENTOS LTDA",
+  "excerto": "EXTRATO DE DISPENSA N° 541/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-020",
+  "tipo": "dispensa_licitacao",
+  "valor": 297,
+  "quem": "BIOSYSTEMS COMÉRCIO E MANUTENÇÃO DE EQUIPAMENTOS MÉDICO – HOSPITALARES EIRELI",
+  "excerto": "EXTRATO DE INEXIGIBILIDADE N° 176/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-021",
+  "tipo": "dispensa_licitacao",
+  "valor": 1860,
+  "quem": "IGAM CORPORATIVO CURSOS E ASSESSORIA LTDA",
+  "excerto": "EXTRATO DE INEXIGIBILIDADE N° 177/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-022",
+  "tipo": "dispensa_licitacao",
+  "valor": 387,
+  "quem": "L T COMERCIAL LTDA",
+  "excerto": "EXTRATO DE INEXIGIBILIDADE N° 178/2022",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-023",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": "RESIDENCIAL PARA IDOSOS HOFFMANN LTTDA",
+  "excerto": "EXTRATO DE CPS Nº 133/2022",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-024",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "CENTRO OCUPACIONAL DOS FAMILIARES, AMIGOS E DEFICIENTES MENTAIS DE GRAVATAÍ - COFAMEG",
+  "excerto": "Objeto: Repasse financeiro para a COFAMEG – Data da Assinatura: 26/09/2022.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-025",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "FUNDAÇÃO CASA DOS SONHOS",
+  "excerto": "Objeto: Repasse financeiro para a Fundação Casa dos Sonhos",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-026",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "SOCIEDADE MERIDIONAL DE EDUCAÇÃO SOME",
+  "excerto": "Licitação: Dispensa de Chamamento nº 530/2022 – Objeto: Serviço de Convivência e",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-027",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LN ENGENHARIA EIRELI",
+  "excerto": "Objeto:  Acréscimo e supressão – Data da \nAssinatura: 27/09/2022.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-028",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": "MARIO ROSA VARGAS",
+  "excerto": "Termo de Aditivo nº 11 do Contrato de Locação nº 004/2012",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-029",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": "JEFERSON AFONSO LEWIS ESSWEIN",
+  "excerto": "Termo de Aditivo nº 09 do Contrato de Locação nº 003/2014",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-030",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Termo De Anulação da Dispensa Nº 513/2022 – Objeto: Mangueira para hidrojato - Data da anulação: 29/09/2022.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2022-09-30::prop-031",
+  "tipo": "publicacao_rubrica",
+  "valor": null,
+  "quem": null,
+  "excerto": "RGF 2° QUADRIMESTRE",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 4466,
+  "quem": "23.450.809 VLADIMIR OLIVEIRA DO CANTO",
+  "excerto": "DISPENSA DE LICITAÇÃO: 50/2026PROCESSO: 362/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: 23.450.809 VLADIMIR OLIVEIRA DO CANTO",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "João Vitor Ayroso de Alencastro Campos",
+  "excerto": "Art. 1º São nomeados no Conselho Municipal da Saúde - CMS, representando o Sindicato dos Trabalhadores Públicos e Servidores",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Noemi Cornellus Taca",
+  "excerto": "Art. 1º São nomeadas no Conselho Municipal da Saúde - CMS, representando a Associação Unidos por Um Bem Maior - AUBEM,",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Tatiane Teixeira  Mulet",
+  "excerto": "Benefícios do Instituto de Previdência dos Servidores Municipais de Gravataí, nomeada por meio do Decreto nº 24.328/2026.",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Guilherme  de  Oliveira  Castanho",
+  "excerto": "Castanho, matrícula nº 30190-4, do cargo em comissão de Assessor Jurídico da Procuradoria-Geral do Município",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-006",
+  "tipo": "dispensa_licitacao",
+  "valor": 1500,
+  "quem": "LIANE DA S. PEREIRA",
+  "excerto": "TERMO DE DISPENSA DE LICITAÇÃO Nº 05/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-007",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "Nádia Cristina dos Santos Jaques",
+  "excerto": "Interromper a licença prêmio concedida à servidora Nádia Cristina dos Santos Jaques",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JUAREZ PEREIRA DA SILVEIRA",
+  "excerto": "Homologa a adesão ao Programa de Incentivo à Demissão Voluntária - PDV.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-009",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JOEL  SANTOS  DA  SILVEIRA",
+  "excerto": "cargo  de  Vigia  de  Escola  Municipal,  03  (três)  meses  de  Licença-Prêmio  Assiduidade",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-010",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "AURELISE BRAUN NEVES MOREIRA",
+  "excerto": "Conceder  5  (cinco)  dias  de  férias  regulamentares,  a  partir  de  17  de  agosto  de  2026,  à  Secretária  Municipal  da  Educação,",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "ROBERTA KELLER MARQUES",
+  "excerto": "3.383/2023, à servidora ROBERTA KELLER MARQUES, matrícula n° 12682-9, lotada na SMASP, no cargo de Guarda Municipal",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "LILIAN GEISEKELE DA SILVA FRANCISCO",
+  "excerto": "Retificar  a  Portaria  nº  5.727,  de  24  de  julho  de  2026,  que  concede  saldo  de  férias  regulamentares",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "ANA  CARINA  SANTOS  DO  NASCIMENTO",
+  "excerto": "SMS, no cargo de Odontóloga, Licença por motivo de doença em pessoa da família no dia 08 de julho de 2026.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "KARINE  DE  ALMEIDA  MULLER",
+  "excerto": "doença em pessoa da família a contar de 27 de julho de 2026.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "RITA DE CASSIA BALDONI DA SILVA",
+  "excerto": "cargo de Enfermeira, 30 (trinta) dias de Licença por motivo de doença em pessoa da família a contar de 28 de julho de 2026.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-016",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "DANIELA DAVILA DIAS CARDOSO",
+  "excerto": "1.  Conceder à servidora municipal  DANIELA DAVILA DIAS CARDOSO,  matrícula n° 35757-1,  lotada na SMED,",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-017",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GERSON MENEZES NUNES",
+  "excerto": "Conceder  horário  especial  de trabalho,  no período de 12/08/2026 a 23/12/2026,  ao servidor  estudante GERSON",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-018",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOSEANE BECKER SOARES",
+  "excerto": "municipal estatutária JOSEANE BECKER SOARES, matrícula n° 31134-2, lotada na SMED, admitida em 04 de maio de 2026.",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LEONARDO SILVEIRA TEIXEIRA",
+  "excerto": "Exonerar  do  cargo  de  Agente  Administrativo  II,  a  pedido  e  a  contar  de  18  de  agosto  de  2026",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-020",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "JEFERSON  PAULO  INACIO  DE  MELLO",
+  "excerto": "Revogar a convocação para Regime Especial de Trabalho ? Regime de Plantão, concedida por meio da Portaria nº 4.929/2022",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DDC  IMUNIZAÇÕES  LTDA",
+  "excerto": "contratual  por  parte  da  empresa DDC  IMUNIZAÇÕES  LTDA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA",
+  "excerto": "contratual  por  parte  da  empresa SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA",
+  "excerto": "contratual por parte da empresa REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "J BORELLA & BORELLA LTDA",
+  "excerto": "contratual por parte da empresa J BORELLA & BORELLA LTDA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "AMBIENTALMAX SOLUÇÕES",
+  "excerto": "penalidade de ADVERTÊNCIA, nos termos da decisão, à acusada.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-03::prop-026",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "OESTE  PRODUTOS  DE  LIMPEZA  LTDA",
+  "excerto": "apurou  a  acusação  de  descumprimento  contratual  por  parte  da  pessoa  jurídica  OESTE  PRODUTOS  DE  LIMPEZA  LTDA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 39300,
+  "quem": "SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SUL",
+  "excerto": "DISPENSA DE LICITAÇÃO: 52/2026PROCESSO: 366/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SULCNPJ: 03.575.238/0001-33",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 500000,
+  "quem": null,
+  "excerto": "Art. 2º Fica aberto crédito especial, nas seguintes dotações orçamentárias, até o limite indicado:",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 104169.84,
+  "quem": null,
+  "excerto": "Art. 5º Fica aberto crédito especial, na seguinte dotação orçamentária, até o limite indicado:",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Designar  a  Comissão de Avaliação de Amostras  de Uniformes Escolares,  de acordo com Pregão nº  150/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Autorizar o afastamento das referidas servidoras das suas atividades habituais em 1 (um) turno por mês, nos meses de outubro a \ndezembro  de  2026  e  de  fevereiro  a  maio  de  2027",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-006",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Determina  regras  para  o  controle  do  registro  do  \nponto dos servidores e dos estagiários.",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Marcos Vinicius Soares Dorneles",
+  "excerto": "20° Marcos Vinicius Soares Dorneles*",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-008",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "TORNA PÚBLICO  o Resultado dos Recursos e a Homologação das Inscrições.",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "PERLA RODRIGUES ARAUJO",
+  "excerto": "Conceder  Adicional  de  Insalubridade  em  Grau  Máximo  à  servidora  municipal  celetista  PERLA  RODRIGUES",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-010",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "LARISSA ZONTA MONTICELLI",
+  "excerto": "Retificar a Portaria nº 4.445, de 19 de junho de 2026, que concede férias regulamentares, referente à servidora",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "RAFAEL DOS SANTOS",
+  "excerto": "Tornar  sem  efeito  a  Portaria  nº  5.605,  de  22  de  julho  de  2026,  que  concede  Licença-Prêmio  Assiduidade  e  autoriza  o  gozo  do  \nservidor municipal RAFAEL DOS SANTOS, matrícula n° 20826-2",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "RAFAEL DOS SANTOS",
+  "excerto": "Conceder ao servidor municipal RAFAEL DOS SANTOS, matrícula n° 20768-2, lotado na SMED, no cargo de",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-013",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "CAROLINE GASPAR AGUIAR",
+  "excerto": "a candidata CAROLINE GASPAR AGUIAR, aprovada em 111° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-014",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANAÍ ANTUNES DA SILVA",
+  "excerto": "a candidata ANAÍ ANTUNES DA SILVA, aprovada em 121° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-015",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "VITÓRIA CAROLINA BASSANI",
+  "excerto": "a candidata VITÓRIA CAROLINA BASSANI, aprovada em 122° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-016",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "SUELEN DE SOUZA DUARTE",
+  "excerto": "a candidata SUELEN DE SOUZA DUARTE,  aprovada em 123° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-017",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "FRANCIELLY FELCHICHER",
+  "excerto": "a candidata FRANCIELLY FELCHICHER, aprovada em 20° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-018",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "CAROLINA RIBEIRO ALVES",
+  "excerto": "a candidata CAROLINA RIBEIRO ALVES, aprovada em 21° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "FABRICIO MARTINS DA SILVA",
+  "excerto": "o candidato FABRICIO MARTINS DA SILVA, aprovado em 38° lugar no Concurso Público",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-020",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "KEVIN REIS ALVES",
+  "excerto": "o candidato KEVIN REIS ALVES, aprovado em 39° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-021",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ALEXSANDRO DO NASCIMENTO DA SILVA",
+  "excerto": "o  candidato  ALEXSANDRO DO NASCIMENTO DA SILVA,  aprovado  em 23°  lugar  no  Concurso",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-022",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANDRÉ DA SILVEIRA SILVA",
+  "excerto": "o candidato ANDRÉ DA SILVEIRA SILVA, aprovado em 17° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-023",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LUCAS CAMERON ZANONI MOREIRA",
+  "excerto": "o candidato LUCAS CAMERON ZANONI MOREIRA, aprovado em 18° lugar no Concurso Público",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-024",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LAURA OESTE",
+  "excerto": "a  candidata  LAURA  OESTE,  aprovada  em  19°  lugar  no  Concurso  Público  nº  02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-025",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "KARINE DE SOUZA CHAVES VALMORBIDA",
+  "excerto": "a  candidata  KARINE  DE  SOUZA  CHAVES  VALMORBIDA,  aprovada  em  27°  lugar",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-026",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TACIA MILENA DE SOUZA FARIAS",
+  "excerto": "a  candidata  TACIA  MILENA  DE  SOUZA  FARIAS,  aprovada  em  28°  lugar  no  Concurso",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-027",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANDERSON MENDES DA SILVA",
+  "excerto": "o candidato ANDERSON MENDES DA SILVA, aprovado em 29° lugar no Concurso Público",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-028",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LUCIANO CARVALHO DA SILVA",
+  "excerto": "o  candidato  LUCIANO  CARVALHO  DA  SILVA,  aprovado  em  27°  lugar  no  Concurso",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-029",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JONATHAN LIMA HAHN",
+  "excerto": "o candidato JONATHAN LIMA HAHN, aprovado em 29° lugar no Concurso Público",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-030",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ELISA DE DEUS CUNHA",
+  "excerto": "a candidata ELISA DE DEUS CUNHA, aprovada em 30° lugar no Concurso Público",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-031",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "OSCAR DA SILVA RODRIGUES",
+  "excerto": "candidato OSCAR DA SILVA RODRIGUES, aprovado em 13° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-032",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TIAGO REIS TOLEDO",
+  "excerto": "candidato TIAGO REIS TOLEDO, aprovado em 14° lugar no Concurso Público nº 02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-033",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "DOUGLAS SILVA DA CONCEIÇÃO",
+  "excerto": "candidato  DOUGLAS  SILVA  DA  CONCEIÇÃO,  aprovado  em  15°  lugar  no  Concurso  Público  nº  02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-034",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "EVERTON WAGNER FACHINELLI",
+  "excerto": "candidato  EVERTON  WAGNER  FACHINELLI,  aprovado  em  16°  lugar  no  Concurso  Público  nº  02/2025",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-035",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SANDRA MAXIMO CARDOSO",
+  "excerto": "municipal SANDRA MAXIMO CARDOSO, matrícula n° 11386-5, Professora de Ensino Fundamental - Anos Finais - Ciências, para \n30 horas semanais",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-036",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANA REGINA CARDOSO",
+  "excerto": "ANA REGINA CARDOSO, matrícula n° 26351-2, lotada na SMED, no cargo de Professora de Ensino Fundamental - Anos Finais -",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-037",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "THIAGO SALCEDO BOTELHO",
+  "excerto": "THIAGO  SALCEDO  BOTELHO,  matrícula  n°  38962-1,  lotado  na  SMED",
+  "proposto": false,
+  "conf": "media"
+ }
+]

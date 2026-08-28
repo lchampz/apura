@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "3133808_2026-08-03::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREGÃO ELETRÔNICO - EDITAL N.º 28/2026 ... para a aquisição de grupo gerador de energia, de 32 a 50Kva",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-016",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREGÃO ELETRÔNICO - EDITAL N.º 33/2026 ... visando o registro de preços para a aquisição de registros de corte",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": 65201.3,
+  "quem": "3 PODERES COMÉRCIO LTDA",
+  "excerto": "Ata de Registro de Preço nº54/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: 3 PODERES COMÉRCIO LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": 37999.98,
+  "quem": "BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA",
+  "excerto": "Ata de Registro de Preço nº55/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": 7300,
+  "quem": "MAIS COMÉRCIO E ASSESSORIA LTDA",
+  "excerto": "Ata de Registro de Preço nº58/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MAIS COMÉRCIO E ASSESSORIA LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-020",
+  "tipo": "outros_relevantes",
+  "valor": 208100,
+  "quem": "MERCEARIA CAMPOS E RABELO LTDA",
+  "excerto": "Ata de Registro de Preço nº59/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MERCEARIA CAMPOS E RABELO LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": 74089.5,
+  "quem": "NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA",
+  "excerto": "Ata de Registro de Preço nº60/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "L. N. P. LTDA.",
+  "excerto": "designa os servidores a seguir relacionados para compor Comissão de Processo Administrativo com a finalidade de apurar eventual responsabilidade da empresa L. N. P. LTDA.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "determina a abertura de Processo Seletivo Simplificado visando à contratação temporária de profissionais para atender às necessidades do Serviço Autônomo de Água e Esgoto - SAAE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-03::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": 37998.84,
+  "quem": "PONTUAL LOC CAR LTDA",
+  "excerto": "2º Termo Aditivo ao Contrato nº 74/2025 (Pregão Eletrônico nº 01/2025). Objeto: locação de veículos leves. Contratada: PONTUAL LOC CAR LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 15000,
+  "quem": "MAURA PICOLI CONSULTORIA E ASSESSORIA LTDA.",
+  "excerto": "ADJUDICA E HOMOLOGA a Contratação Direta por Dispensa de Licitação nº 011/2026, Processo nº 107/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-002",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "torna pública a DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 014/2026 – PROCESSO 119/2026. Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE MONITORAÇÃO INDIVIDUAL DE RADIAÇÃO IONIZANTE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 8200,
+  "quem": "CMM SISTEMAS DE INFORMAÇÃO E SERVIÇOS LTDA",
+  "excerto": "ERRATA AO TERCEIRO TERMO DE APOSTILAMENTO AO CONTRATO Nº 387/2023\nCONTRATANTE: MUNICÍPIO DE ITAÚNA\nCONTRATADA: CMM SISTEMAS DE INFORMAÇÃO E SERVIÇOS LTDA",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 52337.61,
+  "quem": "INSTITUTO DE ACREDITAÇÃO E GESTÃO, CONSULTORIA E SISTEMAS DE INFORMAÇÃO LTDA",
+  "excerto": "TERCEIRO TERMO ADITIVO AO CONTRATO Nº 427/2023 ... VALOR: ao presente termo é dado o valor global anual de R$52.337,61",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 572830.91,
+  "quem": "MAX COPY LTDA",
+  "excerto": "OITAVO TERMO ADITIVO AO CONTRATO Nº 524/2023 ... VALOR: ao presente termo é dado o valor global anual atualizado de R$572.830,91",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-006",
+  "tipo": "subsidio",
+  "valor": 10000,
+  "quem": "Associação Desportiva Souza Moreira",
+  "excerto": "Valor total do repasse: R$ 10.000,00 (dez mil reais) provenientes da Emenda Impositiva nº 263/2025.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-007",
+  "tipo": "subsidio",
+  "valor": 10000,
+  "quem": "Associação Desportiva Souza Moreira",
+  "excerto": "declaro inexigível o chamamento público para a celebração do Termo de Fomento entre a Prefeitura Municipal de Itaúna e a Associação Desportiva Souza Moreira",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Cristiano Ronaldo da Silva",
+  "excerto": "a gestão das parcerias será exercida pelo servidor Sr. Cristiano Ronaldo da Silva, matrícula nº 4.665, ocupante do cargo de Chefe de Setor Administrativo, designado por meio da Portaria nº 2, de 24 de julho de 2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-009",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Hudson Roberto Soares",
+  "excerto": "Comissão de Monitoramento e Avaliação da Prefeitura Municipal de Itaúna, instituída pela Portaria nº 6.183, de 11 de março de 2025, alterada pela Portaria nº 6.229, de 11 de fevereiro de 2026",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-010",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Bruno Duarte",
+  "excerto": "designar os seguintes servidores como Fiscais do Contrato: Bruno Duarte, Gerente de Regulação em Saúde, matrícula nº 115622-4, e Adriana Maria Teles, Chefe de Setor, matrícula nº 115628-0",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Alexandre Magela Ferreira",
+  "excerto": "PORTARIA nº 032, de 18 de agosto de 2026. O Diretor-Geral do Serviço Autônomo de Água e Esgoto-SAAE, no uso de suas atribuições legais, revoga a Portaria nº 002, de 12 de fevereiro de 2026, que concede ao servidor estável Alexandre Magela Ferreira, Mat. 2050, licença para tratar ",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Licitação na modalidade de Pregão Eletrônico – Edital n.º 30/2026, cujo objeto é a aquisição de materiais para o cercamento de nascentes, foi adjudicada e homologada",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3133808_2026-08-18::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE PUBLICAÇÃO 059-2026 JULGAMENTO DE RECURSOS – 1ª INSTÂNCIA – JARI",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PROCESSO SELETIVO 001/2024 PARA PROVIMENTO DOS CARGOS DE AGENTE COMUNITÁRIO DE SAÚDE E AGENTE DE COMBATE A ENDEMIAS RESULTADO FINAL E CLASSIFICAÇÃO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ITA MARTINS DE OLIVEIRA",
+  "excerto": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE\nTRABALHO POR PRAZO DETERMINADO Nº. 248/2024 firmado entre\no Município de Juatuba e ITA MARTINS DE OLIVEIRA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "HIGO PINHEIRO VILAS BOAS",
+  "excerto": "SEXTO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO\nPOR PRAZO DETERMINADO Nº. 279/2020 firmado entre o Município\nde Juatuba e HIGO PINHEIRO VILAS BOAS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 2965460.85,
+  "quem": "ELITE CONSTRUCOES LTDA",
+  "excerto": "HOMOLOGO o procedimento licitatório para a contratação da empresa ELITE CONSTRUCOES LTDA, com o valor total de R$ 2.965.460,85",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 614450,
+  "quem": "BOM SABOR CESTA BÁSICA DE ALIMENTOS LTDA",
+  "excerto": "HOMOLOGO o\nprocedimento licitatório para a contratação da empresa: BOM SABOR\nCESTA BÁSICA DE ALIMENTOS LTDA, com o valor total da\ncontratação estimado em R$614.450,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 1636825,
+  "quem": "ITABRITA – BRITADORA ITATIAIUÇU LTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA & DAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E COMÉRCIO LTDA",
+  "excerto": "HOMOLOGO o procedimento licitatório para a\ncontratação das empresas: ITABRITA – BRITADORA ITATIAIUÇU\nLTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA &\nDAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E\nCOMÉRCIO LTDA, com o valor total da contratação estimado em\nR$1.636.825,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA APARECIDA PACHECO",
+  "excerto": "MARIA APARECIDA PACHECO, matrícula nº 001767, inscrita no\nCPF sob o nº 531.875.206-34, PIS/PASEP sob o nº 121.06867.38.9,\ndetentora do cargo efetivo de AUXILIAR DE SERVIÇOS GERAIS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-03::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARISTELA MOREIRA DA SILVA",
+  "excerto": "MARISTELA MOREIRA DA SILVA, matrícula nº 000361, inscrita no\nCPF sob o nº 000.495.346-02, PIS/PASEP sob o nº 124.64168.18.3,\ndetentora do cargo efetivo de PROFESSOR II",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-13::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOSE LUIZ RODRIGUES",
+  "excerto": "Art.1º Determinar o retorno do (a) Servidor (a) JOSE\nLUIZ RODRIGUES da  Licença Para Desempenho de Mandato\nClassista, conforme Artigo 99 da LC 227/2024, a partir de 06/06/2024.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2024-06-13::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MARIA APARECIDA PACHECO",
+  "excerto": "Art.1º - Exonerar por Motivo de Aposentadoria, conforme Artigo 32º\nda LC 227/2024, o (a) Servidor (a) MARIA APARECIDA PACHECO\ncargo de AUXILIAR DE SERVIÇOS GERAIS, matrícula 001767",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2024-06-13::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 150000,
+  "quem": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+  "excerto": "Ratifico a Adesão á ata de\nregistro de preços para a contratação da empresa PRIME\nCONSULTORIA E ASSESSORIA EMPRESARIAL LTDA- CNPJ:\n05.340.639/0001- para prestação de serviços por empresa\nespecializada em gerenciamento e controle de manutenção preventiva\ne corretiva",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-001",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "ASSOCIAÇÃO DE SERVIÇOS COMPOSTOS INTEGRADOS A PARCERIAS PÚBLICAS PRIVADAS",
+  "excerto": "fica HOMOLOGADO o presente certame, convocando-se a OSC vencedora para a assinatura do Termo de Colaboração, nos termos do Edital.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JAQUELINE FILOMENA FERREIRA DA SILVA",
+  "excerto": "Art.1º - Nomear o (a) Servidor (a) JAQUELINE FILOMENA FERREIRA DA SILVA, inscrito no CPF: XXX.XXX.XXX-XX no cargo de ASSESSOR I lotado (a) na SECRETARIA MUNICIPAL DE GOVERNO E COMUNICAÇÃO a partir de 08/07/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "FRANCIELE CRISTINA MORAIS",
+  "excerto": "Art.1º - Nomear o (a) Servidor (a) FRANCIELE CRISTINA MORAIS, inscrito no CPF: XXX.XXX.XXX-XX no cargo de ASSESSOR II lotado (a) na SECRETARIA MUNICIPAL DE ADMINISTRACAO a partir de 02/07/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LOHRANY ARIEL DOS SANTOS",
+  "excerto": "Conceder Prorrogação da Licença Para Tratar de Interesse Particular sem remuneração, conforme artigo 98 da Lei Complementar nº 227 de 03 de abril de 2024",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LIRIAN ANGELICA REZENDE DE MORAES",
+  "excerto": "Art.1º - Exonerar a pedido o (a) Servidor (a) LIRIAN ANGELICA REZENDE DE MORAES no cargo de PEDAGOGO DA EDUCACAO BASICA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-006",
+  "tipo": "contratacao_emergencial",
+  "valor": 2124.95,
+  "quem": "RAELLY GONCALVES ROCHA",
+  "excerto": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 426/2026 Firmado entre o Município de Juatuba e RAELLY GONCALVES ROCHA Objeto: Prestação de Serviços na função de MONITOR CUIDADOR Valor: R$ 2.124,95",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-007",
+  "tipo": "contratacao_emergencial",
+  "valor": 8047.6,
+  "quem": "LIDIANE MARA DOS SANTOS",
+  "excerto": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 427/2026 Firmado entre o Município de Juatuba e LIDIANE MARA DOS SANTOS Objeto: Prestação de Serviços na função de ENFERMEIRO PSF",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "RODRIGO GODINHO VIANA MAIA",
+  "excerto": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 394/2024 firmado entre o Município de Juatuba e RODRIGO GODINHO VIANA MAIA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "THYAGO SANTOS GONCALVES",
+  "excerto": "TERCEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 032/2025 firmado entre o Município de Juatuba e THYAGO SANTOS GONCALVES",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "AGNUS DE OLIVEIRA E SILVA",
+  "excerto": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 475/2025 firmado entre o Município de Juatuba e AGNUS DE OLIVEIRA E SILVA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Pregão Eletrônico nº 90058/2026, PA 177/2026 – Prestação de serviços de locação de terminal de controle de acesso com autenticação multibiométrica",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-012",
+  "tipo": "subsidio",
+  "valor": 170000,
+  "quem": "Associação de Pais e Amigos dos Excepcionais de Juatuba – APAE",
+  "excerto": "Aprovar o Plano de Trabalho da Associação de Pais e Amigos dos Excepcionais de Juatuba – APAE referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de 170.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-013",
+  "tipo": "subsidio",
+  "valor": 80000,
+  "quem": "Centro Social dos Bairros Unidos do Distrito de Francelinos",
+  "excerto": "Aprovar o Plano de Trabalho do Centro Social dos Bairros Unidos do Distrito de Francelinos referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 80.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-014",
+  "tipo": "subsidio",
+  "valor": 200000,
+  "quem": "AMADEC - Associação dos Moradores dos Bairros Diamantina e Carioca",
+  "excerto": "Aprovar o Plano de Trabalho da Associação dos Moradores dos Bairros Diamantina e Carioca, referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 200.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-015",
+  "tipo": "subsidio",
+  "valor": 150000,
+  "quem": "Associação Comunitária do Bairro Cidade Satélite",
+  "excerto": "Aprovar o Plano de Trabalho da Associação Comunitária do Bairro Cidade Satélite,  referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 150.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANDREA FERNANDES TAMPIERI",
+  "excerto": "Conceder aposentadoria voluntária por idade com PROVENTOS PROPORCIONAIS a contar de 01 DE AGOSTO DE 2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA APARECIDA SANTOS SOARES",
+  "excerto": "MARIA APARECIDA SANTOS SOARES, matrícula nº 001710 inscrito(a) no CPF sob o nº 0XX.XXX.XXX-XX, PIS/PASEP sob o nº XXX.XXX.XXX-X1, detentor(a) do cargo efetivo de AGENTE DE SERVIÇOS ESCOLARES DA ED. BASICA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-03::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JOSE DOS SANTOS GUIMARAES",
+  "excerto": "JOSE DOS SANTOS GUIMARAES, matrícula nº 001582 inscrito(a) no CPF sob o nº XXX.XXX.2XX-XXX, PIS/PASEP sob o nº 1XX.XXXXX.XX.4, detentor(a) do cargo efetivo de GUARDA PATRIMONIAL",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Marcus Vinicius Andrade de Jesus e Luciana Donizete Souza Lima Andrade",
+  "excerto": "Ao Sr. Marcus Vinicius Andrade de Jesus, inscrito no CPF n°:955.064.626-20, CI: MG-5.698.549, brasileiro, motorista de caminhão e sua esposa, a Sra. Luciana Donizete Souza Lima Andrade, inscrita no CPF n°: 000.765.636-00",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Notificação do Processo de Regularização Fundiária do Bairro Nossa Senhora de Fátima, instaurado pelo Decreto Municipal nº 3.332/2026 nos termos da Lei Federal 13.465/2017.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Leandro Lucas Moreira de Sá Franzin",
+  "excerto": "Ao Sr. Leandro Lucas Moreira de Sá Franzin, brasileiro, solteiro, bancário, RG 1.911.260 SSP/ES, CPF 076.416.696-46, residente e domiciliado na Rua Moacir Jardim, n° 146",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Terezinha Baeta de Melo",
+  "excerto": "À Sra. Terezinha Baeta de Melo, inscrita no CPF n° 140.713.396-91, brasileira, solteira, maior, contabilista, residente na Rua Costa Senna, n° 1075, Padre Eustaquio, Belo Horizonte – MG",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Thiago José da Silva Santos e Camila Fernandes da Silva Santos",
+  "excerto": "Ao Thiago José da Silva Santos, inscrito no CPF sob o nº071.470.546-28, casado sob o regime de comunhão parcial de bens em 11/10/2013, com Camila Fernandes da Silva Santos, inscrita no CPF sob o nº084.894.966-84",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Notificação do Processo de Regularização Fundiária do Bairro Vila Maria Regina, instaurado pelo Decreto Municipal nº 3.333/2026 nos termos da Lei Federal 13.465/2017.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Fidelice Maria Clara Moreira",
+  "excerto": "À Fidelice Maria Clara Moreira, inscrita no CPF sob o nº780.222.666-04, residente e domiciliada na Rua Rio Sacramento, n°841, Novo Riacho, Contagem/MG",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Guilherme Alves Moreira",
+  "excerto": "Ao Guilherme Alves Moreira, inscrito no CPF sob o nº094.473.226-70, residente e domiciliado na Rua Professora Acidália Lott, n°93, Casa Branca, Belo Horizonte/MG",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Maria Rita da Costa Brito e Jader Gonçalves Brito",
+  "excerto": "À Maria Rita da Costa Brito, inscrita no CPF sob o nº001.610.696-22, casada sob o regime de comunhão parcial de bens em 24/07/2015, com Jader Gonçalves Brito, inscrito no CPF sob o nº030.589.957-09",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Imobiliária Ferreira Maia LTDA",
+  "excerto": "À Imobiliária Ferreira Maia LTDA, inscrita no CNPJ sob o nº02.651.205/0001-62, na qualidade de proprietária da Matrícula nº 36.393, SRI do Município de Mateus Leme",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "DECRETO Nº 3.396, DE 03 DE AGOSTO DE 2026. Regulamenta a Lei Complementar nº 227, de 2024, para instituir o regime de Banco de Horas no âmbito da Administração Pública Direta, Autárquica e Fundacional do Município de Juatuba-MG",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Ocorrendo exoneração, demissão, aposentadoria ou falecimento do servidor sem que tenha havido a compensação integral do saldo positivo de horas, o crédito remanescente será convertido em indenização pecuniária.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-013",
+  "tipo": "decreto_emergencia",
+  "valor": null,
+  "quem": null,
+  "excerto": "DECRETO Nº 3.398, DE 04 DE AGOSTO DE 2026. Dispõe sobre o expediente excepcional e a jornada de trabalho temporária na repartição pública situada na sede da Prefeitura Municipal de Juatuba no dia 07 de agosto de 2026, em razão de procedimento de dedetização e sanitização predial",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 90045/2026, PA 154/2026 – nº comprasnet 16 - Registro de Preços - Prestação de serviços de locação, montagem, operação e desmontagem de equipamento de iluminação profissional.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3136652_2026-08-04::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 59/2026, PA 151/2026 – Aquisição de aparelhos eletrônicos (NOTEBOOK, TABLET e SMARTHWACH) para premiação de estudantes destaques da rede de ensino pública municipal.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 4000,
+  "quem": "SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO SANTO – SINDIUPES",
+  "excerto": "fixou multa diária de R$ 4.000,00 para o caso de não cumprimento da decisão liminar",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "KATIANE ZANELATO NOVAIS",
+  "excerto": "KATIANE ZANELATO NOVAIS do cargo de Assistente de Educação Infantil, matrícula n° 571574, lotado na SEME, a contar de 27.02.2018.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "SILENE CRISTINA CRAVO",
+  "excerto": "SILENE CRISTINA CRAVO do cargo de Assistente de Educação Infantil, matrícula n° 597399, lotado na SEME, a contar de 19.02.2018.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "RAQUEL CECILIA GUERRA DE AZEVEDO",
+  "excerto": "RAQUEL CECILIA GUERRA DE AZEVEDO do cargo de Médico-Clínico Geral, matrícula n° 603248, lotado na SEMUS, a contar de 01.03.2018.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CLAUDIA ISADORA SANTOS NASCIMENTO",
+  "excerto": "ao Assistente Administrativo CLAUDIA ISADORA SANTOS NASCIMENTO, matrícula n° 579184, lotado na SEME, pelo período de 02 (dois) anos, a contar de 27.02.2018",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LUANA CAMPOS PENIDO",
+  "excerto": "ao Agente de Vigilância Sanitária LUANA CAMPOS PENIDO, matrícula n° 614185, lotado na SEMUS, a contar de 31.01.2018, pelo período de 06 (seis) meses",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "WAGNER SILVA NETO",
+  "excerto": "do Agente Comunitário de Segurança WAGNER SILVA NETO, matrícula n° 580990, lotado na SEMSU, para participar do Campeonato Sul-Americano de Remo, no Chile",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARINETE CARVALHO DE SOUZA",
+  "excerto": "o Professor PEB II MARINETE CARVALHO DE SOUZA, matrícula n° 528174, lotado na SEME, a contar de 01.02.2018",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Fronzio Calheira Mota",
+  "excerto": "Fica delegada ao Secretário Municipal de Segurança Urbana a prerrogativa pela assinatura e acompanhamento referente ao Acordo de Cooperação Técnica firmado entre a Secretaria Nacional de Segurança Pública – SENASP e o Município de Vitória",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-03::prop-010",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "Luciano Santos Rezende",
+  "excerto": "EXPEDIENTE\n\nPrefeito Municipal\nVice-Prefeito\n\nSecretário de Governo\nGerente de Documentação Oficial\n\nLuciano Santos Rezende",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "3205309_2018-04-12::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREGÃO ELETRÔNICO Nº 093/2018 - PROCESSO Nº 1133300/2018\nOBJETO: REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS PRESTAÇÕES DE SERVIÇOS DE ARBITRAGEM (MODALIDADES: FUTEBOL DE AREIA, CAMPO E SALÃO).",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-12::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PREGÃO ELETRONICO Nº 094/2018 – PROCESSO Nº 7676233/2017\nObjeto: AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE (dispensador de senhas, canetas, pincéis atômicos e outros).",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "3205309_2018-04-12::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Pregão Eletrônico nº 021/2018 O Município de Vitória torna público que a licitação em referência, processo nº: 7629405/2017, que tem como objeto o REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EPI’s PARA USO MÉDICO-HOSPITALAR",
+  "proposto": false,
+  "conf": "media"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "3531803_2026-08-03::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL RESUMIDO PREGÃO ELETRÔNICO Nº 31/2026 ... REGISTRO DE PREÇO PARA AQUISIÇÃO DE CAFÉ TORRADO E MOÍDO E FILTROS DE PAPEL PARA CAFÉ",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Veronica Freitas Pereira Faleiros",
+  "excerto": "CONVOCA o candidato Classificado e Aprovado no Concurso Público nº 001/2023 ... ENTREVISTADOR DE CADASTRO ÚNICO – Nº DE VAGAS: 01 VERONICA FREITAS PEREIRA FALEIROS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-020",
+  "tipo": "outros_relevantes",
+  "valor": 52042.2,
+  "quem": "Camargo Assessoria Contábil Eireli",
+  "excerto": "Contratada: Camargo Assessoria Contábil Eireli Objeto: Contratação de empresa para assessoria contábil especializada em Regime Próprio de Previdência. Valor do global do contrato: R$ 52.042,20",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-021",
+  "tipo": "dispensa_licitacao",
+  "valor": 132000,
+  "quem": "APOIOPLUS CONSULTORIA E SERVIÇOS ADMINISTRATIVOS LTDA/ME",
+  "excerto": "EXTRATO DE CONTRATO Nº 157/2026 DA INEXIGIBILIDADE DE LICITAÇÃO Nº 33/2026 ... Contratado: APOIOPLUS CONSULTORIA E SERVIÇOS ADMINISTRATIVOS LTDA/ME. Valor Total: R$ 132.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "3531803_2026-08-03::prop-022",
+  "tipo": "dispensa_licitacao",
+  "valor": 64800,
+  "quem": "S. M. KEKES LOCAÇÕES EIRELI",
+  "excerto": "EXTRATO DE CONTRATO Nº 160/2026 DA DISPENSA DE LICITAÇÃO Nº 83/2026 ... Contratada: S. M. KEKES LOCAÇÕES EIRELI. Valor Total: R$ 64.800,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Antonia de Fátima do Nascimento da França",
+  "excerto": "Art. 1º Reintegrar ao cargo a servidora Antonia de Fátima do Nascimento da França, Matricula 1164/9, portadora do RG 1.808.358 SSP/PR e CPF 453.060.879-49, cargo Professora F",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 2000,
+  "quem": null,
+  "excerto": "Abrir no orçamento programado do Município, para o exercício de 2021, Crédito Adicional Suplementar, no valor de R$ 2.000,00 (dois mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Polyana Michels Marinello",
+  "excerto": "Art. 1º Conceder Licença Maternidade em conformidade com Atestado Médico à servidora abaixo relacionada",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "CONCURSO PÚBLICO 001/2021 – GERAL - COMUNICADO 01",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-005",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL Nº 163/2021",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Cícera Correia da Conceição",
+  "excerto": "Art. 1º Revogar benefício de pensão por morte de Cícera Correia da Conceição, Matrícula n° 25/6, portador(a) da Cédula de Identidade Civil RG. n.º 5.157.617-9 SSP/PR, inscrita no CPF n° 502.677.799-68",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 2500,
+  "quem": "Associação Comunitária Bairro Cazella",
+  "excerto": "Associação Comunitária Bairro Cazella 01 2.500,00 Apto",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-008",
+  "tipo": "subsidio",
+  "valor": 4300,
+  "quem": "Yasmin Bernardi Braz",
+  "excerto": "Yasmin Bernardi Braz 04 4.300,00 Apto",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-009",
+  "tipo": "subsidio",
+  "valor": 2500,
+  "quem": "Matheus Welington Picolli MEI",
+  "excerto": "Matheus Welington Picolli MEI 01 2.500,00 Apto",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE CHAMAMENTO PÚBLICO Nº 009/2021\nRESULTADO DE HABILITAÇÃO, JULGAMENTO.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2021-12-02::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 18000,
+  "quem": "EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA – DATAPREV S.A.",
+  "excerto": "INEXIGIBILIDADE de licitação para Contratação do sistema COMPREV da Previdência para Fundo de Previdência do município, com base no artigo 25 inciso I da Lei Federal nº 8.666/93",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-09::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 20831.04,
+  "quem": null,
+  "excerto": "DECRETO N.º 5075/2021\n \nSÚMULA: Dispõe sobre Abertura de Crédito Adicional Suplementar e estabelece outras providências.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-09::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 3750,
+  "quem": "ANDREIA SORNBERGER DE MORAES ME",
+  "excerto": "resolvem aditar o quantitativo do contrato, bem como a cláusula do valor em 10,34% (dez virgula trinta e quatro por cento) ou R$ 3.750,00 (três mil setecentos e cinquenta reais), passando o valor total de R$ 36.250,00 (trinta e seis mil duzentos e cinquenta reais) para R$ 40.000,",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2021-12-09::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Comunicamos a alteração do aviso de homologação e extrato do contrato da licitação acima, datado de 07.12.2021, publicado no Diário Oficial Eletrônico do Município, Edição nº 148 de 08.12.2021 fls. 04",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE DISPENSA LICITAÇÃO .......................................................................................................... 2",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 89782,
+  "quem": null,
+  "excerto": "Art. 1º Transferir no orçamento programado no Município para o exercício de 2026, realocações de recursos entre categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho, que não oneram o limite autorizado pelo Artigo 6º da Lei Municipal nº 1662/202",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TACIANE FERREIRA",
+  "excerto": "Contratado (a) TACIANE FERREIRA\n\nObjeto Extrato Termo  Contratual\n\nData da Prorrogação 03/08/2026\n\nData de Demissão 18/12/2026\n\nCargo Professor P.S",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Art. 1º A rede pública de saúde do Município de Guaraniaçu deverá fornecer medicamentos prescritos por profissionais médicos legalmente habilitados, mesmo quando não vinculados ao Sistema Único de Saúde – SUS",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "DEBORA CARNEIRO",
+  "excerto": "Art. 1º Designar para assumir período extraordinário, em regime suplementar para substituição temporária - 20 horas semanais, o professor abaixo relacionado:",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LUIZA RIBEIRO DIAS",
+  "excerto": "35674/2\n LUIZA \nRIBEIRO \nDIAS\n\nProfessora A\n\n03/08/2026\n\nA\n\n31/08/2026\n\nEscola Municipal Jean Piaget",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Luiz Carlos Fogaça",
+  "excerto": "Art. 1º Fica revogada a partir de 03 de agosto de 2026, a Portaria n.º 5638/2025, que nomeia Luiz Carlos Fogaça, portador da Cédula de Identidade Civil RG n.º 1.***.375-* SSP/PR e CPF n.º ***.153.***-87, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes Interin",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Paulo Cezar dos Santos",
+  "excerto": "Art. 1º Nomear Paulo Cezar dos Santos, portador da Cédula de Identidade Civil RG n.º 6.***.185-* SSP/PR e CPF n.º ***.137.***-15, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes  do Município de Guaraniaçu, a partir de 03 de agosto de 2026.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-009",
+  "tipo": "dispensa_licitacao",
+  "valor": 34850,
+  "quem": "HOTEL CANTARELLI LTDA",
+  "excerto": "torna público a INEXIGIBILIDADE de licitação para o Contratação de serviços de hotelaria em Guaraniaçu-PR, pela inviabilidade de competição visto que o referido é o único estabelecimento do ramo no município",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 4180,
+  "quem": "J.J.A. ENXOVAIS LTDA",
+  "excerto": "resolvem aditar a cláusula do vencimento, passando de 01.08.2026 para 01.08.2027. Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 185,00 (cento e oitenta e cinco reais) a título de equilíbrio econômico financeiro",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 12122,
+  "quem": "COMERCIAL HIGI TEX LTDA",
+  "excerto": "Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 540,00 (quinhentos e quarenta reais) a título de equilíbrio econômico financeiro, com base no IPCA, passando o total do contrato de R$ 11.582,00 (onze mil e quinhentos e oiten",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-03::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 55019.42,
+  "quem": "D. LEVISKI SERVIÇOS DESPACHANTE",
+  "excerto": "resolvem aditar o prazo de execução do referido contrato, passando a vigência de 25.07.2026 para 25.07.2027. Aplica-se ao valor total do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento) ou R$ 2.439,46 (dois mil quatrocentos e trinta e nove reais quarent",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-001",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 44/2026 “REGISTRO DE PREÇOS - SRP”",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 8405,
+  "quem": "TOLEQUIP VENDAS LTDA",
+  "excerto": "Contratado: TOLEQUIP VENDAS LTDA (59764011000190) com os lotes: 2, 3, 5, 6, 7 e 8 no valor total de R$ 8.405,00 (oito mil e quatrocentos e cinco reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 6130,
+  "quem": "AVANTI OFFICE LTDA",
+  "excerto": "Contratado: AVANTI OFFICE LTDA (46186229000163) com os lotes: 1 e 4 no valor total de R$ 6.130,00 (seis mil e cento e trinta reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 8405,
+  "quem": "TOLEQUIP VENDAS LTDA",
+  "excerto": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1402, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 6130,
+  "quem": "AVANTI OFFICE LTDA",
+  "excerto": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1403, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 2926.12,
+  "quem": "NEUZA DE OLIVEIRA DA SILVA",
+  "excerto": "Fica concedida a partir de 01 de julho de 2026, pensão a que faz jus, somente a companheira NEUZA DE OLIVEIRA DA SILVA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Luiz Carlos Fogaça; Volnei Antonio Dall’Agnolo; Paulo Cezar dos Santos; Luiz Moraes de Jesus; Rosangela Maria Anghinoni Ramos; David Silveira; Soelany Corso Pozzan; Valcir Antonio Guarda; Marcia Malanchem",
+  "excerto": "Art. 1º Alterar os Gestores de Contratos, por área de atuação, como representantes da Administração",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-008",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "João Pedro Daniel Belaver; Gabriela Marinello; Eronildes Josefi de Oliveira; Andrey Felipe Busatta; Thais Barbiero Denega; entre outros",
+  "excerto": "Art. 3º Designar os seguintes Fiscais de Contratos, por área de atuação, com atribuições administrativas",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "RELATÓRIO DE DIÁRIAS JULHO/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "RELATÓRIO DE DIÁRIAS JULHO/2026 - CMG",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4109302_2026-08-04::prop-011",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "Fabiane T. de Barba Moreto",
+  "excerto": "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Dispõe sobre o Plano Plurianual do Município de Ouro Verde do Oeste para o período de 2022 a 2025.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Estabelece as metas e prioridades da Administração Municipal para o exercício de 2022, além de orientações \nà elaboração do Orçamento-Programa do Município de Ouro Verde do Oeste, para o exercício de 2022.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 30994100,
+  "quem": null,
+  "excerto": "Receita Total 25.468.215,70 26.748.465,70 30.994.100,00 33.465.558,50 35.134.214,37 36.403.075,625,03 15,87 7,97 4,99 3,61",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "e atividades municipais, não poderão ultrapassar, no ano de 2022, o limite de 2% (dois por cento) das receitas correntes \ndo mesmo período.",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Parágrafo único. Fica o Poder Executivo e Legislativo autorizado, se necessário, a realizar concurso e contratar \npessoal, observado os limites previstos no caput deste artigo.",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 80000,
+  "quem": null,
+  "excerto": "Frustração da Receita R$ 80.000,00 Intensificar a cobrança da Dívida \nAtiva e Combate a sonegação R$ 80.000,00",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2021-08-19::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "Claudia Regina Stiipp",
+  "excerto": "CARGO: MÉDICO CLÍNICO GERAL – T20 - PSS",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "O PREFEITO DO MUNICÍPIO DE OURO VERDE DO OESTE, Estado do Paraná, no uso \nde suas atribuições legais, CONVOCA o(s) seguinte(s) aprovado(s) no Concurso Público nº \n002/2023",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 128800,
+  "quem": "CONSTRUTORA FERREIRA LTDA",
+  "excerto": "ADJUDICANDO em favor das \nempresas: CONSTRUTORA FERREIRA LTDA (51482170000190) com os lotes: 2 e 4 no valor total de R$ \n128.800,00 (cento e vinte e oito mil e oitocentos reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 28000,
+  "quem": "CONSTRUTORA DI BERTI LTDA",
+  "excerto": "CONSTRUTORA DI BERTI LTDA (30956970000126) com \no lote: 1 no valor total de R$ 28.000,00 (vinte e oito mil reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 295174.8,
+  "quem": "INFINITE COMERCIO, CONSTRUTORA, CONSERVADORA, ASSESSORIA E SEGURANCA LTDA",
+  "excerto": "INFINITE COMERCIO, CONSTRUTORA, \nCONSERVADORA, ASSESSORIA E SEGURANCA LTDA (49198011000117) com os lotes: 3, 5, 6, 7, 8 e 9 no valor \ntotal de R$ 295.174,80 (duzentos e noventa e cinco mil e cento e setenta e quatro reais e oitenta centavos).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 7500,
+  "quem": "MASTER PLANEJAMENTO E SERVIÇOS LTDA",
+  "excerto": "ADJUDICANDO \nem favor da empresa: MASTER PLANEJAMENTO E SERVIÇOS LTDA (19895238000150) com o lote: 1 no valor \ntotal de R$ 7.500,00 (sete mil e quinhentos reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2024-05-10::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "V & V NUTRIÇÃO HOSPITALAR LTDA",
+  "excerto": "CLAÚSULA PRIMEIRA – DO REEQUILÍBRIO ECONÔMICO \nFINANCEIRO - Após o reequilíbrio econômico financeiro, fica concedido o reajuste na ordem de 7.81% sobre o \nvalor do Lote 011, passando de R$31,00 (trinta e um reais) para R$ 33,42 (trinta e três reais e quarenta e dois \ncentavos).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-001",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Institui o Comitê Estratégico Municipal do Compromisso Nacional Criança Alfabetizada e da Política Municipal de \nAlfabetização do Município de Ouro Verde do Oeste – Paraná e dá outras providências.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ELIZIARA CORREA DA ROCHA",
+  "excerto": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nELIZIARA CORREA DA ROCHA, ocupante do cargo efetivo de Professor Licenciatura \nPlena, matrícula nº 2910000-01, por motivo de ordem particular.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 466.7,
+  "quem": "RAFAEL DOS SANTOS FERREIRA",
+  "excerto": "A diária ora concedida tem como finalidade o transporte \n\nde paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia \n30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diária e 30% de 1(uma) diária, no \nvalor total de R$ 466,70",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LEILA MARIA JUCOSKI",
+  "excerto": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nLEILA MARIA JUCOSKI, ocupante do cargo efetivo de Agente de Apoio, matrícula nº \n18961-04, por motivo de ordem particular.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-005",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOICE FERNANDA FAVARÃO",
+  "excerto": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nJOICE FERNANDA FAVARÃO, ocupante do cargo efetivo de Professor, matrícula nº \n2910350-01, por motivo de ordem particular.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 1000,
+  "quem": null,
+  "excerto": "1º lugar Placa de homenagem e prêmio no valor de R$ \n\n1.000,00 (mil reais).",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-03::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DISTRIBUIDORA DE MEDICAMENTOS BACKES EIRELI ME",
+  "excerto": "CLAÚSULA PRIMEIRA – DA SUBSTITUIÇÃO: Fica substituída a marca do \nproduto, conforme especificado no Primeiro Termo Aditivo.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Declara  de  utilidade  pública,  para  fins  de  servidão  administrativa,  vias  urbanas  nesta  cidade  de  Ouro  Verde  do  \nOeste, destinadas à recapeamento de pavimentação.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "FERNANDA SOUZA PEREIRA",
+  "excerto": "que deferiu parcialmente a tutela de urgência para determinar ao Município de Ouro Verde do \nOeste/PR a nomeação da candidata FERNANDA SOUZA PEREIRA, aprovada em 1º lugar para \no cargo de Auxiliar de Farmácia no Concurso Público nº 001/2023, cujo prazo de validade se \nencerrou em",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JAQUELINE DE OLIVEIRA DAL POZZO",
+  "excerto": "PARA O CARGO DE AGENTE DE APOIO :",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 11351.24,
+  "quem": "CHSF DISTRIBUIDORA TÊXTIL LTDA",
+  "excerto": "Ata de Registro de Preços nº 165/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e CHSF DISTRIBUIDORA TÊXTIL LTDA.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 12417,
+  "quem": "BEATRIZ SULZBACH CORNELIUS EIRELI",
+  "excerto": "Ata de Registro de Preços nº 166/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e BEATRIZ SULZBACH CORNELIUS EIRELI.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 3800,
+  "quem": "COMERCIAL GETRIX EIRELI EPP",
+  "excerto": "Ata de Registro de Preços nº 167/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e COMERCIAL GETRIX EIRELI EPP.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 2315,
+  "quem": "SCAN LIFE COMERCIAL LTDA",
+  "excerto": "Ata de Registro de Preços nº 168/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SCAN LIFE COMERCIAL LTDA.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 493.8,
+  "quem": "ELLIAS NUNES MOTION LTDA",
+  "excerto": "Ata de Registro de Preços nº 169/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e ELLIAS NUNES MOTION LTDA.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 272.88,
+  "quem": "SIMONE KACIANO DE ARAUJO ME",
+  "excerto": "Ata de Registro de Preços nº 170/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SIMONE KACIANO DE ARAUJO ME.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "José Carlos Negrini",
+  "excerto": "CONVERTER 1/3 (um terço) das férias em Abono Pecuniário ao \n\nServidor, José Carlos Negrini, ocupante do Cargo de Contador desta Casa de \nLeis",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4117453_2026-08-13::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 3592,
+  "quem": null,
+  "excerto": "AVISO DE CONTRATAÇÃO DIRETA\n\nCÂMARA MUNICIPAL DE OURO VERDE DO OESTE – PARANÁ\n\nDISPENSA DE LICITAÇÃO – ART. 75, INCISO II, DA LEI FEDERAL Nº 14.133/2021",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Decreto 17460/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Decreto 17461/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Decreto 17459/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Decreto 17469/2019, de 13/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-005",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Lei 4119/2019, de 19/09/2019\n\nDenomina ruas do Município.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 1732.94,
+  "quem": "Valeria Molina da Silveira",
+  "excerto": "CONCEDE  APOSENTADORIA  POR  INVALIDEZ  PERMANENTE,  a\ncontar  de  16/09/2019,  à  servidora  Valeria  Molina  da  Silveira,  CPF  452.587.240-34,  matrícula  nº  18916-01",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2019-09-19::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 3421.12,
+  "quem": "Iara Consuelo Gomes Paes",
+  "excerto": "à  servidora  Iara\nConsuelo Gomes Paes, CPF 514.613.310-72, matrícula nº 6016-01, admitida em 08/04/1998, no cargo de Professor",
+  "proposto": true,
+  "conf": "alta"
+ }
+]

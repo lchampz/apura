@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "1718808_2024-03-04::prop-001",
+  "tipo": "subsidio",
+  "valor": 3000.4,
+  "quem": "LÁZARO DHONY OLIVEIRA FREIRE",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 001/2024\nTERMO Nº: 001/2024\nPARTES:  PREFEITURA  MUNICIPAL  DE  SAMPAIO ... E  AGENTE  CULTURAL LÁZARO DHONY OLIVEIRA FREIRE ... VALOR: R$ 3.000,40",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-002",
+  "tipo": "subsidio",
+  "valor": 3000.4,
+  "quem": "MARCOS ALVES DE ALMEIDA",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 002/2024 ... E  AGENTE  CULTURAL MARCOS ALVES DE ALMEIDA ... VALOR: R$ 3.000,40",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-003",
+  "tipo": "subsidio",
+  "valor": 7000,
+  "quem": "LÁZARO DHONY OLIVEIRA FREIRE",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 003/2024 ... PROJETO  CULTURAL  A  HISTÓRIA  DE  SAMPAIO/TO ... VALOR: R$ 7.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-004",
+  "tipo": "subsidio",
+  "valor": 7000,
+  "quem": "LEONILDO LAGO MATOS",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 004/2024 ... E  AGENTE  CULTURAL LEONILDO LAGO MATOS ... VALOR: R$ 7.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-005",
+  "tipo": "subsidio",
+  "valor": 7000,
+  "quem": "MARCOS ALVES DE ALMEIDA",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 005/2024 ... PROJETO  CULTURAL  ARRAIÁ  DOS  CABACINHAS ... VALOR: R$ 7.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-006",
+  "tipo": "subsidio",
+  "valor": 4800.55,
+  "quem": "MANOEL DA LUZ FERREIRA DA COSTA",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 006/2024 ... PROJETO CULTURAL MEU TOCANTINS, CONTEMPLADO NO EDITAL Nº 002/2023 ... VALOR: R$ 4.800,55",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-007",
+  "tipo": "subsidio",
+  "valor": 6246.97,
+  "quem": "FRANCINEIDE DA SILVA SANTOS",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 007/2024 ... PROJETO  CULTURAL  CINEMA  PARA  TODOS ... VALOR: R$ 6.246,97",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-008",
+  "tipo": "subsidio",
+  "valor": 6246.97,
+  "quem": "FRANRILMA ALVES DA SILVA MATOS",
+  "excerto": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 008/2024 ... PROJETO SESSÃO CINEMA, CONTEMPLADO NO EDITAL Nº 002/2023 ... VALOR: R$ 6.246,97",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PORTARIA Nº 036/2024, DE 04 DE MARÇO DE 2024.\nDispõe sobre a Homologação do Resultado Final da Avaliação e Seleção  dos  Projetos  Habilitados  do  Edital  nº  001/2023  – FOMENTO  LEI  PAULO  GUSTAVO  2023",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PORTARIA Nº 037/2024, DE 04 DE MARÇO DE 2024.\nDispõe sobre a Homologação do Resultado Final da Avaliação e Seleção  dos  Projetos  Habilitados  do  Edital  nº  002/2023  – FOMENTO  LEI  PAULO  GUSTAVO  2023, DE  APOIO  A PRODUÇÃO AUDIOVISUAL",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-011",
+  "tipo": "nomeacao",
+  "valor": 25000,
+  "quem": "MARIANA LOPES CARDOSO",
+  "excerto": "EXTRATO  DO  CONTRATO  DE  Nº  030/2024,  proveniente  do pregão  presencial  nº  001/2024;  CONTRATANTE:  FUNDO MUNICIPAL DE SAÚDE DE SAMPAIO - TO ... a Profissional MARIANA LOPES CARDOSO,  inscrita  no  CPF  nº  740.009.001-10 ... Valor: R$ 25.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-012",
+  "tipo": "nomeacao",
+  "valor": 25000,
+  "quem": "ISAQUE FREIRE DOS SANTOS MONTEIRO",
+  "excerto": "EXTRATO  DO  CONTRATO  DE  Nº  028/2024,  proveniente  do pregão  presencial  nº  001/2024 ... o Profissional ISAQUE FREIRE DOS SANTOS MONTEIRO, inscrita  no  CPF  nº  022.274.921-04. Objeto:  Contratação  de  Profissional  da  Área  da  Psicologia",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "RESULTADO FINAL\nEDITAL Nº 001/2023\nFOMENTO LEI PAULO GUSTAVO 2023, DE APOIO ÀS LINGUAGENS ARTÍSTICAS E CULTURAIS DO MUNICÍPIO SAMPAIO/TO",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "RESULTADO FINAL\nEDITAL Nº 002/2023\nFOMENTO LEI PAULO GUSTAVO 2023, DE APOIO A PRODUÇÃO AUDIOVISUAL DO MUNICÍPIO DE SAMPAIO/TO",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2024-03-04::prop-015",
+  "tipo": "subsidio",
+  "valor": 6246.97,
+  "quem": "FABIANA ALVES DA SILVA ALCANTARA",
+  "excerto": "U M\nC I N E M A\nPARA UM\nDIA FELIZ\nF A B I A N A\nA L V E S  D A\nS I L V A\nALCANTARA\nSAMPAIO/TO R $\n6.246,97\n55,0 APROVADO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "1718808_2024-03-11::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": 39302.7,
+  "quem": "N C C DA FONSECA COMERCIO LTDA",
+  "excerto": "EXTRATO  DE  CONTRATO  Nº  047/2024,  assinado  em 08/03/2024. Objeto: Contratação de empresa para fornecimento de  materiais  visando  à  realização  da  manutenção  dos  poços artesianos do Município de Sampaio – TO. Processo Administrativo nº 046/2024. Modalidade: Dispensa sem",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2026-08-12::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TAYMARA COSTA LIMA DE MELO",
+  "excerto": "Art. 1º Nomear, a partir de 09 de fevereiro de 2026, a Sra. TAYMARA COSTA LIMA DE MELO, inscrita no CPF sob nº XXX.XXX.XX1-64, no Cargo Comissionado de Secretária Executiva dos Conselhos",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2026-08-12::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 5000,
+  "quem": "SELCIANO MARTINS DE SOUSA",
+  "excerto": "EXTRATO DE TERMO ADITIVO AO CONTRATO Nº 140/2025, assinado em 05/08/2026. Objeto: Primeiro Termo Aditivo de Prazo ao Contrato de nº 140/2025 cujo objeto é a Locação de imóvel Urbano para instalação de almoxarifado",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2026-08-12::prop-003",
+  "tipo": "dispensa_licitacao",
+  "valor": 5000,
+  "quem": "SELCIANO MARTINS DE SOUSA",
+  "excerto": "Processo Administrativo nº 134/2025. Modalidade: Inexigibilidade nº 028/2025. CONTRATANTE: Secretaria de Educação, CNPJ nº 29.989.975/0001-76",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2026-08-12::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Diário Oficial do Município INSTITUÍDO PELA LEI MUNICIPAL N° 064/2014  Rua Manoel Matos nº 210, Centro, CEP: 77.980-000 – Sampaio - TO",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2026-08-18::prop-001",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANTÔNIO WEVERTHON ALVES FERREIRA GRAJAÚ",
+  "excerto": "DECRETO Nº 0125/2026, DE 18 DE AGOSTO DE 2026.\n\nDispõe  sobre  a  Convocação  para  Posse  de  Excedentes  no\nConcurso Público, concernente ao Edital nº 001/2023",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "1718808_2026-08-18::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "CONSIDERANDO o Decreto Municipal nº 0124/2026, de 17 de agosto de 2026, que Dispõe sobre a Nomeação de Excedentes no Concurso Público",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2026-08-18::prop-003",
+  "tipo": "decreto_emergencia",
+  "valor": null,
+  "quem": null,
+  "excerto": "Art.  1º  Fica  Decretado  FERIADO  MUNICIPAL  no  âmbito  da\nAdministração Pública Municipal, órgãos públicos, sociedade de\neconomia mista federal, empresas públicas, privadas, federais e\nbancos,  o  dia  21/08/2026,  em  comemoração  ao  “Dia  do\nEvangélico”",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "1718808_2026-08-18::prop-004",
+  "tipo": "dispensa_licitacao",
+  "valor": 54000,
+  "quem": "TRIBUTARI ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA",
+  "excerto": "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO Nº\n148/2025,  assinado  em  18/08/2026. [...] Modalidade: Dispensa sem Disputa nº 038/2025. [...] Valor  Global:  R$ 54.000,00 (cinquenta  e\nquatro mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 265000,
+  "quem": null,
+  "excerto": "DECRETO Nº 6.569, \n DE 28 DE JUNHO DE 2022\n\nAbre Crédito Suplementar no valor de R$ R$ 265.000,00 para os fins que especifica e dá outras providências.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ÁUREA SANDRA ROBERTO",
+  "excerto": "Art. 1º Fica concedida à servidora ÁUREA SANDRA\nROBERTO, professora, a progressão funcional para a\nClasse VII no vínculo 1 e para a Classe V no vínculo 2 da\ncarreira, do cargo de professora",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "GILVANETE LIMA BEZERRA",
+  "excerto": "§ 1º dispensar a servidora JOANA LOPES BEZERRA\nNETA e designar GILVANETE LIMA BEZERRA para\nsubstituí-la.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "LEI N° 3.957, DE 28 DE JUNHO DE 2022\n\nDispõe sobre a denominação dos logradouros públicos no\nloteamento Condomínio das Américas.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": 1575,
+  "quem": "PEDRO HENRIQUE BEZERRA MIRANDA",
+  "excerto": "Art. 1º - Conceder 4.5  (QUATRO DIÁRIAS E MEIA)\nao Sr. PEDRO HENRIQUE BEZERRA MIRANDA,\nmatricula nº 507652, ocupante do cargo/função de\nAssessor Especial",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FRANCINEIDE GOMES DE MEDEIROS",
+  "excerto": "Art. 1º CONCEDER Adicional de Titulação, em razão da\nconclusão no curso de Mestrado, no percentual de 25%\n(vinte e cinco por cento) incidente sobre o vencimento-\nbase da servidora FRANCINEIDE GOMES DE\nMEDEIROS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LIDUINA MARIA DA ROCHA",
+  "excerto": "Art. 1º - AFASTAR do vínculo laboral a servidora\nLIDUINA MARIA DA ROCHA, matrícula nº 0055449-\n1, ocupante do cargo de Professora, lotada na Secretaria\nMunicipal de Educação, em razão da concessão de sua\nAposentadoria por Tempo de Contribuição",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CLÁUDIA MARIA AZEVEDO XAVIER",
+  "excerto": "Art. 1º - CONCEDER Licença Especial, por tempo de\nserviço e assiduidade, pelo período de 03 (três) meses,\nreferente ao respectivo período aquisitivo de 05-2002\na  05-2007, à  servidora  CLÁUDIA MARIA AZEVEDO\nXAVIER",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ALMIR GOMES DA SILVEIRA",
+  "excerto": "NOTIFICAÇÃO DE TOMBAMENTO Nº 01 ... dirige-se a Vossa Senhoria ALMIR\nGOMES DA SILVEIRA, inscrito sob CPF/CNPJ n°\n056.275.324-91 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 01/2022, o\ntombamento do imóvel denominado MANSÃO\nCATETINHO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "AURI NUNES DE MEDEIROS",
+  "excerto": "dirige-se a Vossa Senhoria AURI\nNUNES DE MEDEIROS, inscrito sob CPF/CNPJ n°\n090.470.774-15 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 02/2022, o\ntombamento do imóvel denominado CAFÉ  MOSSORÓ",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE",
+  "excerto": "UNIVERSIDADE DO ESTADO DO RIO GRANDE\nDO NORTE, inscrito sob CPF/CNPJ n°\n08.258.295/0001-02 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 03/2022, o\ntombamento do imóvel denominado ACEU",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ZILMA ALVES DINIZ SOARES",
+  "excerto": "ZILMA\nALVES DINIZ SOARES, inscrito sob CPF/CNPJ n°\n315.695.954-53 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 04/2022, o\ntombamento do imóvel denominado CINE PAX",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JOSÉ ANTÔNIO FERNANDES LOPES",
+  "excerto": "JOSÉ  ANTÔNIO FERNANDES LOPES, inscrito sob\nCPF/CNPJ n° 107.128.524-68 para lhe NOTIFICAR que\nestá promovendo por meio do Processo nº 05/2022, o\ntombamento do imóvel denominado CASARÃO\nQUINCA DE CRAVO - SANDUBAR",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANTÔNIO NUNES DE MIRANDA",
+  "excerto": "ANTÔNIO NUNES DE MIRANDA, inscrito\nsob CPF/CNPJ n° 011.617.504-44 para lhe NOTIFICAR\nque está promovendo por meio do Processo nº 06/2022, o\ntombamento do imóvel denominado RESEBO - CASA\nDR JOÃO MARCELINO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA VANDA DE MEDEIROS JÁCOME",
+  "excerto": "MARIA\nVANDA DE MEDEIROS JÁCOME, inscrito sob\nCPF/CNPJ n° 663.917.924-53 para lhe NOTIFICAR que\nestá promovendo por meio do Processo nº 07/2022, o\ntombamento do imóvel denominado CASA AUGUSTO\nSEVERO 283",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LEODÉCIO FERNANDES NÉO",
+  "excerto": "LEODÉCIO\nFERNANDES NÉO, inscrito sob CPF/CNPJ n°\n003.646.734-00 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 08/2022, o\ntombamento do imóvel denominado CASARÃO\nANTONIO FERREIRA NÉO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ODONTO NEWS",
+  "excerto": "dirige-se a  Vossa Senhoria ODONTO\nNEWS, inscrito sob CPF/CNPJ n° para lhe NOTIFICAR\nque está promovendo por meio do Processo nº 09/2022, o\ntombamento do imóvel denominado RESIDÊNCIA\nBENEDITO VERAS SALDANHA",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LENITA ROSADO MAIA BATISTA",
+  "excerto": "LENITA\nROSADO MAIA BATISTA, inscrito sob CPF/CNPJ n°\n904.508.844-49 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 10/2022, o\ntombamento do imóvel denominado CONSERVATÓRIO\nDE MÚSICA DALVA STELLA",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROGÉRIO NOGUEIRA",
+  "excerto": "ROGÉRIO\nNOGUEIRA, inscrito sob CPF/CNPJ n° 378.189.534-34\npara lhe NOTIFICAR que está promovendo por meio do\nProcesso nº 11/2022, o tombamento do imóvel\ndenominado CASARÃO NOGUEIRA SOBRINHO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-020",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "WYLLY VARELA DA ROCHA",
+  "excerto": "WYLLY\nVARELA DA ROCHA, inscrito sob CPF/CNPJ n°\n056.906.704-99 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 12/2022, o\ntombamento do imóvel denominado CASA ALÍPIO\nBANDEIRA 2060",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FRANCISCO ISAÍAS DE MEDEIROS SILVA",
+  "excerto": "FRANCISCO ISAÍAS DE MEDEIROS SILVA, inscrito\nsob CPF/CNPJ n° 051.370.884-71 para lhe NOTIFICAR\nque está promovendo por meio do Processo nº 13/2022, o\ntombamento do imóvel denominado CASARÃO DA\nGUARDA CIVIL",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FRANCISCO HONÓRIO DE MEDEIROS",
+  "excerto": "FRANCISCO HONÓRIO DE MEDEIROS, inscrito sob\nCPF/CNPJ n° para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 14/2022, o\ntombamento do imóvel denominado CASA DR.\nFRANCISCO RAMALHO, 153",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LIGA OPERÁRIA DE MOSSORÓ",
+  "excerto": "LIGA\nOPERÁRIA DE MOSSORÓ, inscrito sob CPF/CNPJ n°\n08.395.691/0001-81 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 15/2022, o\ntombamento do imóvel denominado LIGA OPERÁRIA\nDE MOSSORÓ",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "WILSON DANTAS FERNANDES",
+  "excerto": "WILSON\nDANTAS FERNANDES, inscrito sob CPF/CNPJ n°\n357.978.194-49 para lhe NOTIFICAR que está\npromovendo por meio do Processo nº 16/2022, o\ntombamento do imóvel denominado EDIFÍCIO THIER\nROCHA",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LIGA MOSSOROENSE DE EST. E COMBATE AO CÂNCER",
+  "excerto": "LIGA\nMOSSOROENSE DE EST. E COMBATE AO\nCÂNCER, inscrito sob CPF/CNPJ n° 04.026.039/0001-\n39 para lhe NOTIFICAR que está promovendo por meio\ndo Processo nº 17/2022, o tombamento do imóvel\ndenominado CAPELINHA DO HOSPITAL DUARTE\nFILHO",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-026",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DIOCESE DE SANTA LUZIA DE MOSSORO",
+  "excerto": "DIOCESE\nDE SANTA LUZIA DE MOSSORO, inscrito sob\nCPF/CNPJ n° 08.264.111/0001-17 para lhe\nNOTIFICAR que está promovendo por meio do Processo\nnº 18/2022, o tombamento do imóvel denominado\nIGREJA DO BOM JESUS",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-027",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ZULEIDE VIEIRA DE SA",
+  "excerto": "ZULEIDE\nVIEIRA DE SA, inscrito sob CPF/CNPJ n° 043.748.274-\n04 para lhe NOTIFICAR que está promovendo por meio\ndo Processo nº 19/2022, o tombamento do imóvel\ndenominado CASA CORONEL GURGEL 254",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-028",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MAURA GALVÃO DE SABÓIA E SILVA",
+  "excerto": "MAURA\nGALVÃO DE SABÓIA E SILVA, inscrito sob\nCPF/CNPJ n° 011.837.104-53 para lhe NOTIFICAR que\nestá promovendo por meio do Processo nº 20/2022, o\ntombamento do imóvel denominado Casa Rio Branco,\n1624",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-029",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE CONVOCAÇÃO CONJUNTA Nº 019/2022.\n\nPROCESSO SELETIVO SIMPLIFICADO (PSS) PARA CONTRATAÇÃO TEMPORÁRIA E FORMAÇÃO DE CADASTRO DE RESERVA DE PROFESSORES E\nSUPERVISORES PEDAGÓGICOS. DÉCIMA CONVOCAÇÃO DOS CANDIDATOS APROVADOS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-030",
+  "tipo": "outros_relevantes",
+  "valor": 225000,
+  "quem": null,
+  "excerto": "Art. 1º - Remanejar o valor de R$ 225.000,00 (duzentos e vinte e cinco mil reais) constante no QDD - Quadro de Detalhamento das Despesas aprovado desta prefeitura, para reforço\nda dotação orçamentária especificada no Anexo I desta Portaria.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-031",
+  "tipo": "outros_relevantes",
+  "valor": 50000,
+  "quem": "EBB-Empresa Brasileira de Bebidas LTDA",
+  "excerto": "Contrato n° 33/2022\n\nEMPRESA: EBB-Empresa Brasileira de Bebidas LTDA\n\nCNPJ nº 08.811.556/0001-70.\n\nValor: 50.000,00 (cinquenta mil reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-032",
+  "tipo": "outros_relevantes",
+  "valor": 500000,
+  "quem": "Brisanet Serviços de Telecomunicações S.A.",
+  "excerto": "Contrato n° 32/2022\n\nEMPRESA: Brisanet Serviços de Telecomunicações S.A.\n\nCNPJ.º 04.601.397/0001-28\n\nValor: R$ 500.000,00 (quinhentos mil reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-033",
+  "tipo": "outros_relevantes",
+  "valor": 100000,
+  "quem": "M X Formiga Frota",
+  "excerto": "Contrato n° 70/2022\n\nEMPRESA: M X Formiga Frota\n\nCNPJ nº 02.230574/0001-23\n\nValor: 100.00,00 (cem mil reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-034",
+  "tipo": "outros_relevantes",
+  "valor": 250000,
+  "quem": "Programadora Canal TCM LTDA",
+  "excerto": "Contrato n° 31/2022.\n\nEMPRESA: Programadora Canal TCM LTDA.\n\nCNPJ nº 04.209.895/0001-20.\n\nValor: R$ R$ 250.000,00 (duzentos e cinquenta mil\nreais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-035",
+  "tipo": "outros_relevantes",
+  "valor": 50000,
+  "quem": "APEC – Sociedade Potiguar de Educação e Cultura LTDA",
+  "excerto": "Contrato n° 30/2022\n\nEMPRESA: APEC – Sociedade Potiguar de Educação e\nCultura LTDA\n\nCNPJ nº 08.480.071/0001-40\n\nValor: R$ 50.000,00 (cinquenta mil reais).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-036",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "COMUNICADO Nº 01, DE 28 DE JUNHO DE 2022.\n\nLei Aldir Blanc: considerações acerca dos prazos e\nprocedimentos para prestações de contas, conforme\nprevisto no art. 14-E da Lei nº 14.017/2020.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-037",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ADALGISA LOPES DE SOUSA",
+  "excerto": "CONTRATO Nº 99/2021\n\nLOCADOR: ADALGISA LOPES DE SOUSA\n\nOBJETO:locação de imóvel localizado na Rua Aldo\nDamião, 163, Redenção, Mossoró/RN, para abrigar as\ninstalações da Unidade de Educação Infantil Rosalba\nMonteiro Ciarlini.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-038",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CLPT CONSTRUTORA EIRELI",
+  "excerto": "Art. 1º. Designar o servidor MIGUEL ROGERIO MELO\nGURGEL para atuar como GESTOR DE CONTRATO\nn° 018/2022, firmado entre a PREFEITURA\nMUNICIPAL DE MOSSORÓ e a empresa CLPT\nCONSTRUTORA EIRELI",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-039",
+  "tipo": "outros_relevantes",
+  "valor": 12398803.16,
+  "quem": "POLY CONSTRUÇÕES & EMPREENDIMENTOS EIRELI",
+  "excerto": "Valor Global: R$ 12.398.803,16 (doze milhões trezentos\ne noventa e oito mil oitocentos e três reais e dezesseis\ncentavos). Empresas: POLY CONSTRUÇÕES &\nEMPREENDIMENTOS EIRELI - CNPJ:\n05.806.903/0001-88.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-040",
+  "tipo": "outros_relevantes",
+  "valor": 1350,
+  "quem": "DHYÊGO AUGUSTO RODRIGO RODRIGUES SILVEIRA RAMOS",
+  "excerto": "Art. 1º Conceder 4.5 (QUATRO DIÁRIAS E MEIA) ao\nSr. DHYÊGO AUGUSTO RODRIGO RODRIGUES\nSILVEIRA RAMOS , matricula nº 050754-7, ocupante\ndo cargo/função de Gerente-Executivo",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-28::prop-041",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE NOTIFICAÇÃO DA AUTUAÇÃO POR\nINFRAÇÃO DE TRÂNSITO Nº 137/2022.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 2888100.72,
+  "quem": null,
+  "excerto": "Abre Crédito Suplementar por Excesso de Arrecadação no valor de R$ R$ 2.888.100,72 para os fins que especifica e dá outras providências.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 700000,
+  "quem": null,
+  "excerto": "Art. 1º Fica aberto, no corrente exercício, Crédito Suplementar por Excesso de Arrecadação no valor de R$ R$ 700.000,00 (setecentos mil reais)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MARCOS ANTONIO BEZERRA DE MEDEIROS",
+  "excerto": "EXONERAR,   a pedido, o  servidor  MARCOS ANTONIO BEZERRA DE MEDEIROS  do cargo em comissão de Diretor-Executivo, símbolo CC3",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 3000,
+  "quem": "JACQUELINE MORGANA DANTAS MONTENEGRO",
+  "excerto": "Conceder 4.0  (QUATRO DIÁRIAS) à  Sra. JACQUELINE MORGANA DANTAS MONTENEGRO, matricula nº 507784",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MAQUEZIA EMILIA DE MORAIS",
+  "excerto": "CONCEDER o afastamento, para gozo da LICENÇA-MATERNIDADE, à servidora MAQUEZIA EMILIA DE MORAIS, matrícula nº 5096669-1",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ADRIANA DE SOUZA E SILVA",
+  "excerto": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROSÂNGELA MARIA SILVA DO NASCIMENTO",
+  "excerto": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses, referente ao respectivo período aquisitivo de 05-2004 a  05-2009",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANA LÚCIA ROCHA DA COSTA",
+  "excerto": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses, referente ao respectivo período aquisitivo de 09-1989 a  09-1994",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA MARLEIDE DA CUNHA MATIAS",
+  "excerto": "CONCEDER Licença para Atividade Política, com remuneração, à servidora MARIA MARLEIDE DA CUNHA MATIAS matrícula n.º 0081027-1",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Pregão Eletrônico Nº 04/2022 - SEMAD+ ... Objeto:  futura e eventual contratação de empresa especializada em serviços de fornecimento e entrega de água mineral acondicionada em garrafão de 20L",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Pregão Eletrônico Nº 05/2022 - SEMAD+ ... Objeto:  registro de preços para aquisição de café, açúcar e chá para atender às necessidades das Secretarias do Município de Mossoró/RN",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-012",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Constitui a subcomissão de coordenadores (as) que irão organizar as modalidades esportivas do XXIII Jogos Escolares de Mossoró - JEMs.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-013",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": "ANTONIA ROSÂNGELA LOPES",
+  "excerto": "referente a Dispensa nº 02/2022, , tem como objeto: Locação de um terreno medindo 720,00 m2, com área coberta de 365,00 m2, localizado a Rua Aderaldo F. Bezerra",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "TORNA PÚBLICO que será(ão) julgados em segunda instância administrativa, na sessão ordinária do dia 05 de julho de 2022",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2408003_2022-06-30::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": 2400,
+  "quem": "RICHARDESON FAGNER DE OLIVEIRA GRANGEIRO",
+  "excerto": "Conceder 4,0 (QUATRO  DIÁRIAS) ao Sr. RICHARDESON FAGNER DE OLIVEIRA GRANGEIRO, Matricula nº 120898-2",
+  "proposto": true,
+  "conf": "alta"
+ }
+]

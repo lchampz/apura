@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "4309209_2026-08-06::prop-038",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CLAUDIO HENRIQUE SCHENK",
+  "excerto": "CLAUDIO  HENRIQUE  SCHENK,  matrícula  n°  40430-3,  lotado  na  SMED",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-039",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CARLA ADRIANA DOS SANTOS MACHADO",
+  "excerto": "CARLA  ADRIANA  DOS  SANTOS  MACHADO,  matrícula  n°  13812-3,  lotada  na  SMED",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-040",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SABRINA WEREN PEREIRA",
+  "excerto": "SABRINA WEREN PEREIRA, matrícula n° 32022-2, lotada na SMED, no cargo de Professora de Educação Infantil",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-041",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "PATRICIA LISBOA DA ROSA",
+  "excerto": "PATRICIA LISBOA DA ROSA, matrícula n° 25949-1, lotada na SMED, no cargo de Atendente",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-042",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SIMONE ZAGONEL",
+  "excerto": "Revogar a Gratificação de Função, GF-1, concedida por meio da Portaria nº 2.042/2026, retificada pela Portaria n° 2.085/2026",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-043",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SIMONE ZAGONEL",
+  "excerto": "Alterar  a  lotação  da  convocação  da  servidora  SIMONE  ZAGONEL,  matrícula  n°  36345-1,  lotada  na  SMED",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-044",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "Contratação Temporária de Orientadores Sociais, nos termos do Art. 5º da Lei Municipal nº 4.971/2025, com competência para a \naplicação dos critérios de seleção",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-045",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ANNE CAROLINA SALDANHA SILVEIRA",
+  "excerto": "Oficializar  a  cedência  em  forma  de  permuta  da  servidora  municipal  ANNE  CAROLINA  SALDANHA  SILVEIRA,",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-046",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SOGIL",
+  "excerto": "deverão adotar, de imediato, todas as providências administrativas e operacionais necessárias à revisão dos \ncontroles, cálculos, coeficientes, medições, glosas, retenções e pagamentos relacionados ao CPS nº 029/2026 e ao Programa Pró-",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-047",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SOGIL",
+  "excerto": "aplicando-se, inclusive, a regra de aplicação do desconto contratual de 15% ou ajuste nas gratuidades",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4309209_2026-08-06::prop-048",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Deverá ser instaurado processo administrativo (ou processos apensados por segmentos) de revisão global dos \ncoeficientes, custos, receitas, subsídios, aportes e compensações",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "DISPENSA DE LICITAÇÃO PARA LOCAÇÃO DE PIRÂMIDES E ARQUIBANCADAS - PROCESSO Nº \n56740/2023",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-002",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "ANA PAULA KUCYK",
+  "excerto": "AVISA a servidora temporária ANA PAULA KUCYK, \nna função de professora de educação infantil temporária, que rescindirá o contrato administrativo de serviço \ntemporário, em consonância com a cláusula quinta, por inassiduidade habitual.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "A DIRETORA DO DEPARTAMENTO DE RECURSOS HUMANOS torna pública a CONVOCAÇÃO de candidato(a) para assumir \ncontrato temporário com a administração municipal",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-004",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "torna pública a homologação preliminar das inscrições.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-005",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "TORNA-SE PÚBLICO A DIVULGAÇÃO DO GABARITO PRELIMINAR DO PROCESSO SELETIVO DE \nESTÁGIARIOS REMUNERADO N.º 02/2023, CONFORME DOCUMENTO EM ANEXO.",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 3587.5,
+  "quem": "Bruna Alves de Souza",
+  "excerto": "Extrato do Contrato nº 219/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 18872.55,
+  "quem": "Didio Brinquedos e Playground Ltda.",
+  "excerto": "Extrato do Contrato nº 220/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 4582.5,
+  "quem": "Exitus Comercial Produtos e Serviços Ltda.",
+  "excerto": "Extrato do Contrato nº 221/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 3955,
+  "quem": "Fitners Comércio Digital Ltda.",
+  "excerto": "Extrato do Contrato nº 222/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 2981.4,
+  "quem": "IRM Comércio de Equipamentos Ltda.",
+  "excerto": "Extrato do Contrato nº 223/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 9900,
+  "quem": "Kalbrink Materiais e Equipamentos Educativos Ltda.",
+  "excerto": "Extrato do Contrato nº 224/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 1225,
+  "quem": "Leandro Stringari - ME",
+  "excerto": "Extrato do Contrato nº 225/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": 3097,
+  "quem": "Mega Licitações Ltda.",
+  "excerto": "Extrato do Contrato nº 226/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 8840,
+  "quem": "Rika Comercial de Produtos Governamentais Ltda.",
+  "excerto": "Extrato do Contrato nº 227/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": 68843.1,
+  "quem": "Titular Comércio Materiais Esportivos Ltda.",
+  "excerto": "Extrato do Contrato nº 228/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": 15664.64,
+  "quem": "Top Esporte Comércio de Artigos Esportivos Ltda.",
+  "excerto": "Extrato do Contrato nº 229/2023 – Pregão Eletrônico nº 28/2023.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "DECRETO Nº 123, DE 25 DE AGOSTO DE 2023.\nDeclara como hóspedes oficiais do Município de Santa Rosa a Senhora Marta Cristina Wieremiey de Motta, o",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROBERTO VANDERLEI DAUBERMANN",
+  "excerto": "ADVERTE, com base no artigo 145, inciso I, da Lei Complementar n.º 37/2007, o servidor ROBERTO VANDERLEI \nDAUBERMANN, estatutário, zelador, nível III, matrícula n.º 222941-0, lotado na Secretaria Municipal de Mobilidade \nUrbana",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-019",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JANAINA RAQUEL COGO",
+  "excerto": "EXONERA, a pedido, a servidora \nJANAINA RAQUEL COGO, estatutária, professora de educação infantil, nível M5.C, matrícula n.º 797570-2, lotada na \nSecretaria Municipal de Educação e Cultura.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-08-28::prop-020",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "PROCESSO SELETIVO PÚBLICO Nº 01/2023 - EDITAL Nº 06 – GABARITOS PRELIMINARES DA PROVA TEÓRICO-OBJETIVA",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Aquisição de peças (02 braços de direção e bateria selada) para conserto da retroescavadeira Massey \nFerguson, modelo MF86, ano 2002, patrimônio 17900, da Secretaria Municipal de Serviços Urbanos e Obras \n– SMSUO. Dispensa de licitação, artigo 75, § 7°, da Lei 14.133/2021.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 30240,
+  "quem": "J. L. MADALOZZO DA ROSA & CIA LTDA - ME",
+  "excerto": "79/2023 – J. L. MADALOZZO DA ROSA & CIA LTDA - ME - R$ 30.240,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 105025,
+  "quem": "TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA",
+  "excerto": "80/2023 – TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA - R$ 105.025,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-004",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Aquisição de baterias para uso nos equipamentos eletrônicos da Escolinha de Trânsito - 02 (dois) mini \nsemáforos e 01 (um) mini medidor de velocidade",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-005",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Conserto de dois (2) ares condicionados, marca Komeco, um na sala de ISSQN (patrimônio 117101) e outro \nno Atendimento (patrimônio 117103), ambos no Departamento de Receitas - SMAF. Dispensa de licitação, \nartigo 75, inciso II, da Lei 14.133/2021.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": 14715,
+  "quem": "ITR INDUSTRIA DE TRANSFORMADORES RODEIO LTDA",
+  "excerto": "Espécie: Inexigibilidade de licitação com fundamento no artigo 25, inciso I, da Lei Federal n.° 8.666/93. Contratante: \nMUNICÍPIO DE SANTA ROSA, RS. Contratada: ITR INDUSTRIA DE TRANSFORMADORES RODEIO LTDA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 24000,
+  "quem": "CINE GLOBO EXIBIÇÕES CINEMATOGRÁFICAS LTDA (FILIAL)",
+  "excerto": "Objeto: Contratação para o fornecimento de até 800 combos cinema para o \nprojeto “UM OLHAR PARA O FUTURO DE SANTA ROSA”",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Engecon Engenharia e Construções Ltda",
+  "excerto": "Extrato do Contrato nº 06/2023 – Tomada de Preço  nº 65/2022 – Aditivo 2",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Servicons Construções Especializadas Ltda.",
+  "excerto": "Extrato do Contrato nº 214/2021 – Aditivo 4 – Concorrência nº 05/2021",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 81171.48,
+  "quem": "Abase Sistemas e Soluções Ltda",
+  "excerto": "Extrato do Contrato nº 111/2020 – Pregão Presencial nº 38/2020 – Aditivo 4 - Prorrogação",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 1171223.46,
+  "quem": "IPM Sistemas Ltda",
+  "excerto": "Extrato do Contrato nº 110/2020 – Pregão Presencial nº 38/2020 – Aditivo 6 - Prorrogação",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Carlos Alberto Marchioro Nasi",
+  "excerto": "Aprova o desmembramento de área de terras de propriedade de Carlos Alberto Marchioro Nasi, no Bairro \nSão Francisco.",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": 780500,
+  "quem": null,
+  "excerto": "Abre crédito adicional suplementar no montante de R$ 780.500,00, para a Fundação Municipal de Saúde de \nSanta Rosa – FUMSSAR.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-014",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "REJANE SCHULZ DRESCH",
+  "excerto": "EXONERA, a pedido, a servidora REJANE \nSCHULZ DRESCH, estatutária, professora de educação infantil, nível M4, matrícula n.º 885215-1, lotada na Secretaria \nMunicipal de Educação e Cultura",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "OSMAR MEDEIROS RAMOS",
+  "excerto": "AVERBA tempo de contribuição do servidor OSMAR MEDEIROS RAMOS, estatutário, motorista Q.S., matrícula n.º \n95591-0, lotado na Secretaria Municipal de Educação e Cultura",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "THEMIS MARIA DO NASCIMENTO E SILVA",
+  "excerto": "CONCEDE horário especial - com redução de 50% do horário na matrícula de 40 horas \nsemanais, à servidora THEMIS MARIA DO NASCIMENTO E SILVA",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ALICE NOELI KLEIN",
+  "excerto": "CONCEDE LICENÇA PARA TRATAR DE ASSUNTOS PARTICULARES, no período de 13 de setembro de 2023 a \n12 de setembro de 2025, à servidora ALICE NOELI KLEIN, técnica de enfermagem, nível IV, matrícula 823597",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2023-09-19::prop-018",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "PORTARIA Nº 213, DE 19 DE SETEMBRO DE 2023.\nAVERBA TEMPO DE SERVIÇO",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Dispensa de Licitação n° 283/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-002",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Dispensa de Licitação n° 284/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 410901.06,
+  "quem": "Carpenedo & Cia Ltda",
+  "excerto": "Extrato do Contrato nº 167/2024 – Concorrência nº 18/2024 – Aditivo 2 (Supressão)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LIANE NOEMIA MARX",
+  "excerto": "CONCEDE à servidora LIANE \nNOEMIA MARX, estatutária,  ajudante de serviços públicos Q.S. ,  nível  II,  matrícula n.º  204854-0,  lotada na \nSecretaria  Municipal  de  Educação  e  Cultura,  ADICIONAL  de  25%  sobre  seu  vencimento  básico",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FABIANE DUTRA REIMANN",
+  "excerto": "CONCEDE 1 MÊS DE LICENÇA PRÊMIO EM GOZO à servidora FABIANE DUTRA REIMANN, \nestatutária,  professora  de  séries  e/ou  anos  finais,  nível  M4.B,  matrícula  n.º  875457-0",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA SIRLEI PERASSOLO LIMA",
+  "excerto": "AVERBA  tempo  de  contribuição  da  servidora  MARIA  SIRLEI  \nPERASSOLO  LIMA,  estatutária,  professora  de  educação  infantil,  nível  M4.A,  na  função  de  Assessora  de  \nPolíticas  para  as  Mulheres  –  FG4",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-007",
+  "tipo": "contratacao_emergencial",
+  "valor": null,
+  "quem": null,
+  "excerto": "EDITAL DE CONVOCAÇÃO N.º 69/2026\nCONTRATO TEMPORÁRIO",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-008",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "DISPENSA ELETRÔNICA Nº 07/2026.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": 39485.4,
+  "quem": "UNIFIQUE TELECOMUNICACOES S/A",
+  "excerto": "CONTRATO N°52/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": 914484.5,
+  "quem": "ALPHAENERGY COMERCIO VAREJISTA DE MATERIAIS ELETRICOS LTDA",
+  "excerto": "TERMO ADITIVO N°115/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": 633600,
+  "quem": "MEDENF IVOTI SERVIÇOS MEDICOS E DE ENFERMAGEM LTDA",
+  "excerto": "TERMO ADITIVO N°114/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 181056.6,
+  "quem": "FULL TIME LOGÍSTICA",
+  "excerto": "TERMO ADITIVO N°107/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-013",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MAGALÍ LARSON",
+  "excerto": "EXONERA,  a  pedido,  a  servidora  MAGALÍ  LARSON,  estatutária,  Técnica  em",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-014",
+  "tipo": "outros_relevantes",
+  "valor": 2209.44,
+  "quem": "ALEXANDRE CHAVES MACHADO",
+  "excerto": "CONCEDE  APOSENTADORIA  ESPECIAL,  a  contar  de  03/08/2026,  ao  servidor  ALEXANDRE  \nCHAVES  MACHADO,  matrícula  582077-00,  cargo  de  Ajudante  de  serviços  públicos  Q.S.,  nível  II",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-03::prop-015",
+  "tipo": "outros_relevantes",
+  "valor": 4633.33,
+  "quem": "CLAUDIO ANTONIO COGO",
+  "excerto": "CONCEDE  APOSENTADORIA  POR  TEMPO  DE  CONTRIBUIÇÃO,  a  \ncontar  de  03/08/2026,  ao  servidor  CLAUDIO  ANTONIO  COGO,  matrícula  358860-00,  cargo  de  Motorista,  \nnível  VI",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-001",
+  "tipo": "dispensa_licitacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "Dispensa de Licitação n° 288/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "EXTRATO DE DIVULGAÇÃO DE SORTEADOS/SELECIONADOS – SELEÇÃO DE LIVREIROS PARA A 21ª \nFEIRA DO LIVRO DE SANTA ROSA – EDITAL DE CHAMAMENTO PÚBLICO Nº 02/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 85229.24,
+  "quem": "Enphase Pavimentações Ltda",
+  "excerto": "Contratada: Enphase Pavimentações Ltda, representada pelo Sr. Rafael Dilly Chitolina.\nObjeto: Contratação de empresa para execução de drenagem na Estrada Municipal Vilibaldo Karling, Bairro \nGuia  Lopes",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-004",
+  "tipo": "subsidio",
+  "valor": 34325.52,
+  "quem": "Associação de Familiares e Amigos de Pessoas com Necessidades Especiais",
+  "excerto": "Extrato do Termo de Fomento nº 108/2026 – Inexigibilidade nº 67/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Izaias da Veiga Souza",
+  "excerto": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 25109/2026 \nRequerente: 824658 – Izaias da Veiga Souza Assunto: Adoção de área pública, denominada área verde",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Mara Elisabete da Siva",
+  "excerto": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 52727/2026 \nRequerente: 1734733 – Mara Elisabete da Siva Assunto: Adoção de área pública, denominada canteiro \ncentral",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-007",
+  "tipo": "contratacao_emergencial",
+  "valor": null,
+  "quem": null,
+  "excerto": "torna  pública  a  HOMOLOGAÇÃO  do  resultado  final  e  demais  \natos  do  Processo  Seletivo  Simplificado  n.º  07/2026,  em  caráter  emergencial,  por  tempo  determinado,  de  \nprofissionais  para  desempenhar  a  função  pública  equivalente  a  exercida  no  cargo  de  PR",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "4317202_2026-08-06::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 5622.7,
+  "quem": "PORTO SEGURO CIA DE SERVIÇOS GERAIS",
+  "excerto": "TERMO ADITIVO N°116/2026\nCONTRATANTE:  Fundação  Municipal  de  Saúde  de  Santa  Rosa  –  FUMSSAR.  OBJETO:  Seguro  veicular;  \nPROCESSO  ADMINISTRATIVO:  88003/2025  –  CONTRATADO:  PORTO  SEGURO  CIA  DE  SERVIÇOS  \nGERAIS; CNPJ: 61.198.164/0001-60; Acréscimo de R$ 5.622,70",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-001",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": "Tribunal de Justiça de Mato Grosso do Sul",
+  "excerto": "para repasse de recursos, a titulo de\ndoação, com a finalidade especifica\npara construção da sede do Fórum",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Fica ainda, o Município\nde Costa Rica, por intermédio da\nPrefeitura Municipal autorizado a\nfazer serviços de terraplanagem\nno terreno onde será edificada a\nobra do Fórum Judiciário.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-003",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LÁZARA KÁTIA FERREIRA SANTANA",
+  "excerto": "Exonerar, LÁZARA KÁ-\nTIA FERREIRA SANTANA, portado-\nra da Cédula de Identidade RG n.º\n001414051-SSP/MS e CPF n.º\n000.755.711-61",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "APARECIDA CRISTIANA BARBOSA DA SILVEIRA",
+  "excerto": "Exonerar, APARECIDA\nCRISTIANA BARBOSA DA SILVEI-\nRA, portadora da Cédula de Identi-\ndade RG n.º 001381807-SSP/MS e\nCPF n.º 000.004.071-19",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "DISPÕE SOBRE A MODALIDADE\nDE LICITAÇÃO DENOMINADA\nPREGÃO PARA AQUISIÇÃO DE\nBENS E SERVIÇOS",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "Confederação Nacional de Municípios",
+  "excerto": "IV – a Confederação Nacional de\nMunicípios é a entidade respon-\nsável pelo apoio técnico e opera-\ncional, que atuará como provedo-\nra do sistema eletrônico de com-\npras denominado Cidadecompras;",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": 10.12,
+  "quem": "LAURA VIVIANE GOMES DE OLIVEIRA",
+  "excerto": "no valor de R$\n10,12 (dez reais e doze centavos), a\nServidora LAURA VIVIANE GOMES\nDE OLIVEIRA, Chefe de Divisão\nAdministrativo",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "5003256_2005-02-21::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": 70,
+  "quem": "CLAUDETE TEODORO DE SOUZA PAULINO",
+  "excerto": "no valor de R$ 70,00\n(setenta reais), a Servidora CLAU-\nDETE TEODORO DE SOUZA PAU-\nLINO",
+  "proposto": false,
+  "conf": "media"
+ }
+]

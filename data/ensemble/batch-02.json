@@ -1,0 +1,722 @@
+[
+ {
+  "uid": "2704302_2022-06-09::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "FORA DE MODA PROD ARTISTICAS EIRELI",
+  "excerto": "gestor e fiscal do contrato nº 083/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa FORA DE MODA PROD ARTISTICAS EIRELI, inscrita no CNPJ sob nº 20.031.950/0001-90, cujo objeto é a contratação do artista Gustavo Mioto",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DAE GRAVACOES E EDICOES MUSICAIS LTDA",
+  "excerto": "gestor e fiscal do contrato nº 084/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa DAE GRAVACOES E EDICOES MUSICAIS LTDA, inscrita no CNPJ sob nº 44.644.972/00001-94, cujo objeto é a contratação da Banda Limão com Mel",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-020",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LUAL PRODUÇÕES ARTÍSTICAS LTDA",
+  "excerto": "gestor e fiscal do contrato nº 086/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa LUAL PRODUÇÕES ARTÍSTICAS LTDA, inscrita no CNPJ sob nº 30.658.048/0001-52, cujo objeto é a contratação da artista Lucy Alves",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "TATY GIRL GRAVACOES, EDICOES MUSICAIS E EVENTOS LTDA ME",
+  "excerto": "gestor e fiscal do contrato nº 087/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa TATY GIRL GRAVACOES, EDICOES MUSICAIS E EVENTOS LTDA ME, inscrita no CNPJ sob nº 23.268.243/0001-00",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "PAZ E BEM EDIÇÕES MUSICAIS LTDA",
+  "excerto": "gestor e fiscal do contrato nº 089/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa PAZ E BEM EDIÇÕES MUSICAIS LTDA, inscrita no CNPJ sob nº 12.050.776/0001-03, cujo objeto é a contratação de Thiaguinho e Banda",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA DE FATIMA GOMES DA COSTA LIBÉLULA PRODUÇÕES ARTÍSTICAS",
+  "excerto": "gestor e fiscal do contrato nº 095/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa MARIA DE FATIMA GOMES DA COSTA LIBÉLULA PRODUÇÕES ARTÍSTICAS, inscrita no CNPJ sob nº 13.319.291/0001-27",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MABR PRODUÇÕES ARTÍSTICAS LTDA",
+  "excerto": "gestor e fiscal do contrato nº 098/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa MABR PRODUÇÕES ARTÍSTICAS LTDA, inscrita no CNPJ sob nº 41.330.732/0001-27, cujo objeto é a contratação da artista Michele Andrade",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "NATTAN PRODUÇÕES ARTISTICAS LTDA",
+  "excerto": "gestor e fiscal do contrato nº 056/2022, firmado entre o Município de Maceió, através da Fundação Municipal de Ação Cultural – FMAC e a empresa NATTAN PRODUÇÕES ARTISTICAS LTDA, inscrita no CNPJ sob nº 41.775.478/0001-70, cujo objeto é a contratação do artista Nattan",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-026",
+  "tipo": "outros_relevantes",
+  "valor": 1180000,
+  "quem": null,
+  "excerto": "ABRE CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 1.180.000,00 (HUM MILHÃO, CENTO E OITENTA MIL REAIS).",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2022-06-09::prop-027",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EXPEDIENTE: DIÁRIO OFICIAL ELETRÔNICO DO MUNICÍPIO DE MACEIÓ",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "WASHINGTON RIOS DO NASCIMENTO",
+  "excerto": "Art. 1º Exonerar, a Pedido, WASHINGTON RIOS DO NASCIMENTO, do cargo em comissão de Assessor de Apoio I, Símbolo DAS-1, CPF n°. 777.151.104-00, vinculado à SECRETARIA MUNICIPAL DE GESTÃO DE PESSOAS E PATRIMÔNIO - SEMGE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "MARIA SALETE DE ALBUQUERQUE TAVARES",
+  "excerto": "Art. 1º Exonerar, a Pedido, MARIA SALETE DE ALBUQUERQUE TAVARES, do cargo em comissão de Assessor Especial I, Símbolo DAS-5, CPF n°. 453.748.484-53",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA",
+  "excerto": "Art. 1º Exonerar, a Pedido, EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA, do cargo em comissão de Assessor Técnico I, Símbolo DAS-3, CPF n°. 096.781.494-43",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ROMEU DE ANDRADE BEZERRA JÚNIOR",
+  "excerto": "Art. 1º Exonerar, a Pedido, ROMEU DE ANDRADE BEZERRA JÚNIOR, do cargo em comissão de Assessor Técnico II, Símbolo DAS-4, CPF n°. 024.734.434-67",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-005",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JOHANN ALTIVINO ANDRADE MACEDO GOMES",
+  "excerto": "Art. 1º Exonerar, a pedido, JOHANN ALTIVINO ANDRADE MACEDO GOMES, do cargo em comissão de Assessor Técnico I da Assessoria Técnica Jurídico-Legislativa, Símbolo DAS-3, CPF n°. 081.206.874-26, do(a) AUTARQUIA MUNICIPAL DE DESENVOLVIMENTO SUSTENTÁVEL E LIMPEZA URBANA - ALURB",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-006",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "KATHIA MARIA LIMA CRUZ",
+  "excerto": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal KATHIA MARIA LIMA CRUZ, ocupante do cargo Apoio Administrativo, sob a matrícula de nº 22893-1",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-007",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "ÉRICA MALI ROSAS SILVA",
+  "excerto": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal ÉRICA MALI ROSAS SILVA, ocupante do cargo Professora – História, sob a matrícula de nº 923373-3",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "SANDRA MARIA PONTES",
+  "excerto": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipalSANDRA MARIA PONTES, ocupante do cargo Professora – Educação Física, sob a matrícula de nº 22917-2",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "JOSENILDA CÍCERA DA SILVA RIOS",
+  "excerto": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal JOSENILDA CÍCERA DA SILVA RIOS, ocupante do cargo Serviços Administrativos, sob a matrícula de nº 943956-0",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "LINDALVA BARBOSA DOS SANTOS MACHADO",
+  "excerto": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal LINDALVA BARBOSA DOS SANTOS MACHADO, ocupante do cargo Professora – Educação Infantil, sob a matrícula de nº 22408-1",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-011",
+  "tipo": "dispensa_licitacao",
+  "valor": 1068852.35,
+  "quem": "INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE",
+  "excerto": "DISPENSA DE CHAMAMENTO PÚBLICO ... Termo de Fomento celebrado como INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE,organização da sociedade civil, doravante denominada OSC, inscrita no CNPJ/MF sob o nº. 24.472.029/0001-34 ... no valor de R$ 1.068.852,35",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": 24386136,
+  "quem": null,
+  "excerto": "ABRE CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 24.386.136,00 (VINTE E QUATRO MILHÕES, TREZENTOS E OITENTA E SEIS MIL, CENTO E TRINTA E SEIS REAIS)",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-05::prop-013",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "EXPEDIENTE DIÁRIO OFICIAL ELETRÔNICO DO MUNICÍPIO DE MACEIÓ RODRIGO SANTOS CUNHA PREFEITO DE MACEIÓ",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 98000,
+  "quem": null,
+  "excerto": "Informou-se ainda a destinação de R$ 98.000,00 para consultoria especializada visando à elaboração do PLAMSAN",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 1053000,
+  "quem": null,
+  "excerto": "a implantação da Cozinha Comunitária contará com investimento de R$ 1.053.000,00, encontrando-se em andamento os processos de locação do imóvel e aquisição de equipamentos",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": 216000,
+  "quem": null,
+  "excerto": "Quanto ao Centro de Educação Alimentar e Nutricional (CEAN), foi informado investimento de R$ 216.000,00",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-004",
+  "tipo": "outros_relevantes",
+  "valor": 81000,
+  "quem": null,
+  "excerto": "Registrou-se também aporte adicional de R$ 81.000,00 para a realização de cursos de Educação Alimentar e Nutricional",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-005",
+  "tipo": "subsidio",
+  "valor": 500000,
+  "quem": null,
+  "excerto": "Destacou-se a aprovação de R$ 500.000,00 para execução do Programa de Aquisição de Alimentos (PAA), na modalidade Compra com Doação Simultânea, conforme a Portaria SESAN/MDS nº 80/2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-006",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "TATIANA BOIA MAGALHÃES",
+  "excerto": "DESIGNAR a servidora pública municipal, Sra. TATIANA BOIA MAGALHÃES, matrícula nº 0974448-7, ocupante do cargo em comissão de Superintendente de Governança e Gestão Interna, Símbolo DAS-6",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-007",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "WILLIAM RICARDO DE ALCÂNTARA EXPERIDIÃO",
+  "excerto": "DESIGNAR o servidor público municipal, Sr. WILLIAM RICARDO DE ALCÂNTARA EXPERIDIÃO, matrícula nº 0976673-1, ocupante do cargo em comissão de Diretor Técnico de Tecnologia da Informação, Símbolo DAS-4",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-008",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "EMPRESA SYNERGY LTDA",
+  "excerto": "responder como GESTORA do Contrato pactuado entre a SECRETARIA MUNICIPAL DE ESTRATÉGIAS DISRUPTIVAS E ECONOMIA DIGITAL - SEDIGI e a EMPRESA SYNERGY LTDA, no Processo Administrativo nº.13000.40876.2026",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-009",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "REGULAMENTA A LEI Nº. 7.766, DE 04 DE AGOSTO DE 2026, QUE INSTITUI O PROGRAMA DE RECUPERAÇÃO FISCAL — PREFIS, DESTINADO À REGULARIZAÇÃO DE CRÉDITOS TRIBUTÁRIOS E NÃO TRIBUTÁRIOS DO MUNICÍPIO DE MACEIÓ",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-010",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DE ALAGOAS – CREA/AL",
+  "excerto": "O presente termo aditivo tem por objeto a prorrogação do prazo de vigência do Contrato nº. 035/2024/SEMINFRA por mais 12(doze) meses, a partir de 02 de agosto de 2026 até 02 de agosto de 2027",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-011",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CONSÓRCIO MERCADOS BENEDITO BENTES E JACINTINHO",
+  "excerto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DAS OBRAS DE REFORMA DOS MERCADOS DOS BAIRROS DO BENEDITO BENTES E JACINTINHO, EM MACEIÓ/AL – LOTE 02",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-012",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "METRO ENGENHARIA E CONSULTORIA LTDA.",
+  "excerto": "prorrogação dos prazos de vigência e de execução do Contrato nº. 0304/2022, cujo objeto consiste na Contratação de empresa de engenharia para execução das obras de contenção de encosta e estabilização de taludes, na Encosta do Mirante São Rafael",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-013",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CONSÓRCIO DCH (EMPRESAS DP BARROS, HIDROTÉCNICA E COHIDRO)",
+  "excerto": "Pelo presente ficam acrescidos 04(quatro) meses ao prazo de vigência do contrato ora aditado, contado a partir da data de seu vencimento, em 01 de julho de 2026, levando o vencimento para 01 de novembro de 2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-014",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "EMANUEL LIMA BINA",
+  "excerto": "Modificar, de forma permanente, o período de gozo das férias regulamentares do servidor abaixo nominado, anteriormente previsto para o mês de abril, para o mês de junho",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-015",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "RETOMAR os prazos processuais do Processo Administrativo Disciplinar nº 13000.48445/2024 a partir da data desta publicação",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-016",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto: APARELHO DE CPAP + MÁSCARA NASAL, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-017",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "VANESSA MARIA DE ARAÚJO ALBUQUERQUE PIMENTEL",
+  "excerto": "acolho o Relatório final da CDP/PGM, para aplicar à servidora VANESSA MARIA DE ARAÚJO ALBUQUERQUE PIMENTEL, Assistente/Serv. Administrativos, matrícula Nº 943165-9, a penalidade de ADVERTÊNCIA",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-018",
+  "tipo": "outros_relevantes",
+  "valor": 3603,
+  "quem": "J W ALVES TEOTONIO LTDA - EPP",
+  "excerto": "decido pela penalidade de MULTA no valor de R$ 3.603,00 (três mil seiscentos e três reais), com fulcro no artigo 42, inciso III da Lei 5.318",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-019",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PROCESSO Nº 5800.128912.2025 / AUTOS Nº 0738216-81.2025.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-020",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "PROCESSO Nº 5800.37827.2026 / AUTOS Nº 802149-94.2026.8.02.0000\n\n Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-021",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto: Cadeira de rodas adaptada, para atender a Secretaria Municipal de Saúde.\n  \n  Prazo para envio das propostas com máxima urgência de 48(quarenta e oito) horas",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-022",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto: Prótese transtibial com encaixe TSWB em fibra de carbono, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-023",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto: CLORIDRATO DE PONATINIBE 15MG, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-024",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Objeto: FACECTOMIA COM IMPLANTE DE LENTE INTRA-OCULAR EM OLHO ESQUERDO, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-025",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Processo nº 5800.88581.2026 / AUTOS Nº 0728379-65.2026.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-026",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Processo nº 5800.88585.2026 / AUTOS Nº 0721515-112026.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-027",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "Processo nº5800.88590.2026/ AUTOS N° 0721516-93.2026.8.02.0001\n  \n  Objeto: HOME CAREpara atender a Secretaria Municipal de Saúde.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-028",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "EWERTON RUAN ALVES",
+  "excerto": "Quantidade de diárias: 04 e ½ (quatro e meia) diárias\nPeríodo de deslocamento: 10/08/2026 a 14/08/2026\nDestino: Foz do Iguaçu/PR\nObjetivo do deslocamento: Curso de capacitação e imersão em compliance previdenciário",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-029",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CLAUDINEY VITORINO DA SILVA",
+  "excerto": "Nome do Beneficiário: CLAUDINEY VITORINO DA SILVA\nCPF nº.107.476.764-02\nMatrícula nº. 980185-5\nCargo: Coordenador Geral de Planejamento, Orçamento e Finanças\nQuantidade de diárias: 04 e ½ (quatro e meia) diárias",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-030",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "MOTORAL INVESTIMENTOS LTDA",
+  "excerto": "notifica o proprietário (a): MOTORAL INVESTIMENTOS LTDA - CPF/CNPJ: 12314902/0001-81 referente ao imóvel situado na: AV. FERNANDES LIMA Nº 3595",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-031",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "IGREJA EVANGÉLICA DE DEUS NO ESTADO DE ALAGOAS",
+  "excerto": "notifica o proprietário (a): IGREJA EVANGÉLICA DE DEUS NO ESTADO DE ALAGOAS - CPF/CNPJ: 12157467/0001-29 referente ao imóvel situado na: AV. MOREIRA LMA Nº 476",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-032",
+  "tipo": "outros_relevantes",
+  "valor": 1.99,
+  "quem": "BIONDI & BUSCH MATERIAIS HOSPITALARES LTDA. - EPP",
+  "excerto": "registro de preços para futura e eventual contratação de empresa especializada no fornecimento de correlatos integrantes da RECOR/2024 ((itens fracassados do PE nº 030/2026",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-033",
+  "tipo": "outros_relevantes",
+  "valor": 6.15,
+  "quem": "CALIXTO MEDICAMENTOS LTDA",
+  "excerto": "Registro de preços para a eventual contratação de empresa especializada no FORNECIMENTO DE MEDICAMENTOS que fazem parte do rol de medicamentos padronizados, integrantes da REMUME 2024",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-034",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "JOSIVALDO SERAFIM DA SILVA",
+  "excerto": "DESIGNAR o servidor público municipal Sr.JOSIVALDO SERAFIM DA SILVA, inscrito no CPF/MF sob o nº. 485.293.384-72, bem como o servidor público municipal Sr.REINALDO ANTÔNIO DA SILVA JÚNIOR",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-035",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DARIO FARIA CORDEIRO",
+  "excerto": "Credenciamento de Microempreendedores Individuais – MEI´S para a prestação de serviços de pintor, para pequenos reparos em prédios públicos utilizados pela PREFEITURA MUNICIPAL DE MACEIÓ",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-036",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "DROGAFONTE LTDA",
+  "excerto": "O prazo de vigência da Ata de Registro de Preços nº. 0427/2025 fica prorrogada por mais 12(doze) meses, contados a partir de 04/08/2026 a 04/08/2027",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-037",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "PORTAL COMÉRCIO DE ALIMENTOS LTDA. - ME",
+  "excerto": "O presente Termo Aditivo tem como objeto a prorrogação da vigência contratual por um lapso temporal de mais 12(doze) meses, mantendo-se as demais cláusulas do instrumento.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-038",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "CONSERG EMPREENDIMENTOS E SERVIÇOS AMBIENTAIS LTDA",
+  "excerto": "Constitui objeto do presente Termo Aditivo a PRORROGAÇÃO EXCEPCIONAL da vigência do Termo do Contrato nº. 049/2021.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-039",
+  "tipo": "outros_relevantes",
+  "valor": 100000,
+  "quem": "PJ REFEIÇÕES COLETIVAS LTDA",
+  "excerto": "registro de preços para a eventual contratação de empresa especializada na execução de SERVIÇOS DE BUFFET, para atender à necessidade dos órgãos e entidades da Prefeitura Municipal de Maceió",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-040",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "TERMO DE ERRATA PARA RETIFICAÇÃO DO NÚMERO DO CNPJ DA SEMED DA CHAMADA PÚBLICA AGRICULTURA FAMILIAR Nº. 001/2026.",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-041",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "LUIZ WALTER DE ARAÚJO BORGES JÚNIOR",
+  "excerto": "ALTERAR a COMISSÃO PERMANENTE DE LICITAÇÃO, instituida por Portaria nº. 024/2024 de 21.08.2024, publicada no DOEM em 22.08.2024, para processamento e julgamento dos procedimentos de licitação realizados pela COMARHP",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-042",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "informa que está recebendo cotações para CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE COMBUSTÍVEL (GASOLINA COMUM)",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-043",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "DISPÕE SOBRE DIRETRIZES PARA A POSSÍVEL ADESÃO DO MUNICÍPIO DE MACEIÓ À PLATAFORMA CONTRATA+BRASIL, DO GOVERNO FEDERAL, COMO INSTRUMENTO DE FOMENTO À CONTRATAÇÃO DIRETA DE MICROEMPREENDEDORES INDIVIDUAIS (MEIS)",
+  "proposto": true,
+  "conf": "media"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-044",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "WINKLER ALBERT LEÇA VIANA",
+  "excerto": "Exonerar WINKLER ALBERT LEÇA VIANA – CPF 025.795.784-71, do cargo em comissão de TÉCNICO PARLAMENTAR, símbolo TP03, do gabinete do(a) Vereador(a) LEONARDO DIAS.",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-045",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "ODONTOFACE MACEIÓ LTDA. - EPP",
+  "excerto": "Torna público que requereu ao INSTITUTO DE PESQUISA, PLANEJAMENTO E LICENCIAMENTO URBANO E AMBIENTAL DE MACEIÓ - (IPLAM) - Maceió/AL, a RENOVAÇÃO da AUTORIZAÇÃO AMBIENTAL MUNICIPAL",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-046",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "GRANO RESTAURANTE LTDA. - EPP",
+  "excerto": "a AUTORIZAÇÃO AMBIENTAL MUNICIPAL de ―REGULARIZAÇÃO DE OPERAÇÃO‖, para o empreendimento denominado ―GRANO‖",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-047",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": "RESTAURANTE BAR V VANDERLEY FORNECIMENTO DE ALIMENTOS LTDA. - ME",
+  "excerto": "Torna público que requereu ao INSTITUTO DE PESQUISA, PLANEJAMENTO E LICENCIAMENTO URBANO E AMBIENTAL DE MACEIÓ - (IPLAM) - Maceió/AL, a AUTORIZAÇÃO AMBIENTAL MUNICIPAL de ―REGULARIZAÇÃO DE OPERAÇÃO‖",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-048",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESERVA PARA A CARREIRA DE GUARDA CIVIL MUNICIPAL",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2704302_2026-08-06::prop-049",
+  "tipo": "expediente",
+  "valor": null,
+  "quem": null,
+  "excerto": "NOTIFICAR, todos os CONDUTORES INFRATORES DE TRÂNSITO, abaixo relacionados, consoante o que dispõe o Art. 281, Parágrafo Único, Inciso II, da Lei nº. 9.503/1997(CTB).",
+  "proposto": false,
+  "conf": "alta"
+ },
+ {
+  "uid": "2804102_2023-05-24::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": 4699000,
+  "quem": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+  "excerto": "ATA DE REGISTRO DE PREÇO Nº 37/2023 PMMB REGISTRO DE PREÇOS PARA PAVIMENTAÇÃO ASFÁLTICA EM DIVERSAS RUAS DO MUNICIPIO DE MOITA BONITA/SE",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2804102_2023-05-24::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": 4699000,
+  "quem": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+  "excerto": "EXTRATO DE ATA REGISIRO DE PREçO N\" 3712023 PREGÃO ELETRÔMCO NO í5/2023 ... TOTAL REGISTRADO: R$ 4.699.000,00",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2804102_2023-05-24::prop-003",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": "VAGNER COSTA DA CUNHA",
+  "excerto": "representado pelo sêu Gestor, o Sr. VAGNER COSTA OA CUNHA, casado, ínaior, poÍtador do CPF Àlo 6Ít2.669.865-49",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2804102_2023-05-24::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": null,
+  "excerto": "fica a sêr designado via poÍtaÍia o Ges{or da Ata de Regisfo de Preços um seMdor para acompanhar e fiscalizar a emissão das OÍdens de Fomecimênto",
+  "proposto": false,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2804102_2024-02-23::prop-001",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "LEI 578/2024  - TOMBA COMO PATRIMÔNIO HISTÓRICO E ARTÍSTICO A QUEIMA DO JUDAS NO POVADO SAQUINHO, NO MUNICÍPIO DE MOITA BONITA/SE.",
+  "proposto": false,
+  "conf": "media"
+ },
+ {
+  "uid": "2804102_2024-02-23::prop-002",
+  "tipo": "outros_relevantes",
+  "valor": null,
+  "quem": null,
+  "excerto": "AVISO DE LICITAÇÃO\nPREGÃO ELETRÔNICO Nº 01/2024 - FMAS ... OBJETO: AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (PEIXE IN NATURA, ARROZ E COCO) PARA DISTRIBUIÇÃO GRATUITA ÀS FAMILIAS ATENDIDAS PELOS PROGRAMAS ASSISTENCIAIS",
+  "proposto": true,
+  "conf": "alta"
+ },
+ {
+  "uid": "2804102_2024-02-23::prop-003",
+  "tipo": "subsidio",
+  "valor": null,
+  "quem": null,
+  "excerto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (PEIXE IN NATURA, ARROZ E COCO) PARA DISTRIBUIÇÃO GRATUITA ÀS FAMÍLIAS ATENDIDAS PELOS PROGRAMAS ASSISTENCIAIS DO MUNICÍPIO DE MOITA BONITA, EM DECORRÊNCIA DA SEMANA SANTA",
+  "proposto": true,
+  "conf": "baixa"
+ },
+ {
+  "uid": "2804102_2024-02-23::prop-004",
+  "tipo": "nomeacao",
+  "valor": null,
+  "quem": "MARIA DOS PASSOS SANTOS DIAS",
+  "excerto": "A PREGOEIRA JUNTAMENTE COM A EQUIPE DE APOIO DA PREFEITURA MUNICIPAL DE MOITA BONITA, ESTADO DE SERGIPE, designado pela Portaria n° 19/2024",
+  "proposto": false,
+  "conf": "baixa"
+ }
+]
