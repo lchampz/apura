@@ -57,7 +57,9 @@ gabarito existir — aceitável no D1 manhã; obrigatório medir no D1 tarde.
 
 ## Convencoes
 
-- Português BR em docs, UI e comentários de negócio.
+- Português BR em docs internos do vault e comentários de negócio; **README,
+  SUBMISSION.md e spec de distribuição (`docs/13`) em inglês** para juízes estrangeiros.
+- UI de submissão: labels EN; excertos do diário permanecem PT com camada EN.
 - Módulos flat em `src/apura/` (sem over-engineering D1).
 - Validadores determinísticos antes de LLM — token é caro, regex é grátis.
 - Fixtures LLM em `data/fixtures/` com `APURA_USE_FIXTURES=1`.
@@ -76,6 +78,8 @@ gabarito existir — aceitável no D1 manhã; obrigatório medir no D1 tarde.
 - **Usuários:** observatórios sociais, jornalistas regionais, vereadores.
 - **Gargalo:** PDF caótico diário que ninguém lê.
 - **Números:** 2.504 desertos de notícia; 20,66 mi pessoas (Atlas v7).
+- **Distribuição:** mobile-first — WhatsApp share, email digest, widget embed;
+  gate humano antes de envio (ADR-005).
 
 ## Comandos uteis
 
@@ -90,4 +94,5 @@ make download-cases
 
 ## Documentacao
 
-Plano e specs: `docs/01a - Plano de Execução.md`, `docs/08`–`docs/11`.
+Plano e specs: `docs/01a - Plano de Execução.md`, `docs/08`–`docs/13`.
+Submissão juízes: `README.md`, `SUBMISSION.md` (EN).

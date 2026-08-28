@@ -1,76 +1,94 @@
 # Apura (`apura.ai`)
 
-Agente-jornalista que lê diários oficiais municipais e produz boletim
-jornalístico verificável — cada achado com trecho literal, link para o PDF
-original e confiança calibrada.
+Agent-journalist that reads municipal official gazettes and produces a **verified,
+citable bulletin** — every finding with a literal excerpt, link to the original PDF,
+and calibrated confidence.
 
-## Quem tem o problema
+## Who has this problem
 
-**2.504 municípios brasileiros** (45% do total) são desertos de notícia — nenhum
-veículo de jornalismo local ativo. **20,66 milhões de pessoas** vivem neles
-(Atlas da Notícia, 7ª ed., jul/2025). Usuários: observatórios sociais,
-jornalistas regionais e vereadores sem estrutura.
+**2,504 Brazilian municipalities** (45% of the total) are **news deserts** — no active
+local journalism outlet. **20.66 million people** live in them (Atlas da Notícia, 7th ed.,
+Jul 2025). Concrete users: social observatories, regional journalists, and city
+councillors without newsroom support.
 
-## O gargalo
+## The bottleneck
 
-A prefeitura publica atos com efeito legal (dispensa de licitação, contratação
-emergencial, nomeação) no diário oficial em PDF caótico — e ninguém lê.
-Fiscalizar um município exige dezenas de páginas por dia.
+City halls publish legally binding acts (procurement waivers, emergency contracts,
+appointments, subsidies) in chaotic daily PDF gazettes — and **nobody reads them**.
+Auditing one municipality means dozens of PDF pages per day.
 
-## O valor
+## The value
 
-Boletim diário verificável que transforma silêncio administrativo em notícia
-citável, com fila humana só para o incerto ou grave.
+A daily verified bulletin that turns administrative silence into citable news, with a
+human queue only for uncertain or high-severity items.
 
-## Documentação completa
+**Mobile-first delivery:** audiences in news deserts consume on phones — WhatsApp,
+email, NGO site widgets — not newspaper homepages. See § Distribution below.
 
-Raciocínio, plano, arquitetura e changelog vivem no vault Obsidian linkado como
-submódulo `docs/`:
+## Distribution channels
+
+| Channel | What it does | Human gate |
+|---|---|---|
+| **WhatsApp share** | Shareable link with OG preview; `wa.me` opens pre-filled digest | No auto-send; human approves before share is enabled |
+| **Email digest** | HTML template per municipality/day | Preview/export only in hackathon; no automated SMTP |
+| **Embeddable widget** | `<iframe>` for observatory / NGO sites | Read-only; UI in EN, gazette excerpts in PT |
+| **Static site** | Editorial demo + source of truth | "Under review" queue blocks sharing until cleared |
+
+Full spec: `docs/13 - Distribuição e Canais.md` (Obsidian vault submodule).
+
+**Language:** README and submission docs are in English for international judges.
+Gazette excerpts stay in Portuguese (Brazil) with an English summary layer on cards.
+
+## Full documentation
+
+Planning, architecture, eval log, and design live in the Obsidian vault linked as
+submodule `docs/`:
 
 ```bash
 git submodule update --init docs
 ```
 
-Ver `docs/00 - Índice.md` no vault.
+See `docs/00 - Índice.md` in the vault. Judge-facing summary: **SUBMISSION.md**.
 
-## Reprodução
+## Reproduction
 
-Reproduzir o pipeline completo offline, sem API key:
+Reproduce the full pipeline offline, without an API key:
 
 ```bash
 make setup      # uv sync — Python 3.12 (via uv)
-make test       # 35 testes determinísticos
-make eval       # F1 vs gabarito (20 casos; esperado ~0.775 global)
-make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split em data/gabarito/HOLDOUT.md
-make baseline   # roda pipeline em data/cases/ → data/baseline/
-make boletim    # gera site/edicao.json do baseline
-make trajetorias # exporta 3 trajetórias exemplo em data/trajetorias/
-make site       # jornal estático em http://localhost:8080
+make test       # deterministic validators
+make eval       # F1 vs ground truth (20 cases; ~0.775 global expected)
+make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split in data/gabarito/HOLDOUT.md
+make baseline   # run pipeline on data/cases/ → data/baseline/
+make boletim    # generate site/edicao.json from baseline
+make trajetorias # export sample agent trajectories to data/trajetorias/
+make site       # static edition at http://localhost:8080
 ```
 
-**Requisitos:** `uv` instalado. **Tempo total:** ~2 minutos em máquina local.
+**Requirements:** `uv` installed. **Total time:** ~2 minutes on a local machine.
 
-**Modo offline (padrão):** `make baseline` usa `--offline` → pipeline híbrido
-determinístico (regras + TF-IDF similaridade). **API key não necessária.**
+**Offline mode (default):** `make baseline` uses `--offline` → hybrid deterministic
+pipeline (rules + TF-IDF similarity). **No API key required.**
 
-**LLM híbrido:** blocos ambíguos podem consultar LLM via `apura.llm`. Sem
-`LLM_API_KEY`, o stub cai nas regras. Com `APURA_USE_FIXTURES=1`, respostas
-cacheadas em `data/fixtures/` permitem reproduzir chamadas LLM offline.
+**Hybrid LLM:** ambiguous blocks may call an LLM via `apura.llm`. Without
+`LLM_API_KEY`, the stub falls back to rules. With `APURA_USE_FIXTURES=1`, cached
+responses in `data/fixtures/` reproduce LLM calls offline.
 
-**Dados:** 20 diários versionados em `data/cases/` (5 municípios D1 + Teresina PI
-+ Caxias MA no holdout R1).
+**Data:** 20 gazette editions versioned in `data/cases/` (5 D1 municipalities +
+Teresina PI + Caxias MA in R1 holdout).
 
-## Estrutura
+## Structure
 
 ```
-src/apura/     pipeline do agente
-eval/          compara baseline vs solução
-data/cases/    diários versionados (CC-BY Querido Diário)
-site/          edição digital de demo
-docs/          second brain (submódulo Obsidian)
+src/apura/     agent pipeline
+eval/          baseline vs solution comparison
+data/cases/    versioned gazettes (CC-BY Querido Diário)
+site/          static edition demo + distribution surfaces
+docs/          second brain (Obsidian submodule)
+SUBMISSION.md  rubric-aligned summary for judges
 ```
 
-## Licenças
+## Licenses
 
-- Código deste repo: a definir na submissão.
-- Dados Querido Diário: CC-BY · código OKBR MIT.
+- Code in this repo: TBD at submission.
+- Querido Diário data: CC-BY · OKBR code MIT.
