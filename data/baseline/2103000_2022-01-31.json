@@ -5,13 +5,13 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "nomeacao",
-      "valor": null,
+      "tipo": "outros_relevantes",
+      "valor": 140000.0,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "CNPJ: 05.281.738/0001-98, Prefeito Fábio José Gentil Pereira Rosa Endereço: Praça Dias Carneiro, 600, Centro Telefone: (99) 3521-3025 e-mail: ti@caxias.ma.gov.br",
-      "gravidade": "baixa",
-      "confianca": 0.6,
+      "evidencia_trecho": "DECRETO MUNICIPAL Nº 420 DE 01 DE DEZEMBRO DE 2021. ABRE NO ORÇAMENTO VIGENTE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS O PREFEITO MUNICIPAL DE CAXIAS, ESTADO DO MARANHÃO, Fábio José Gentil Pereira Rosa, no uso de suas atribuições que lhe confere o artigo 65, inciso",
+      "gravidade": "media",
+      "confianca": 0.75,
       "em_apuracao": true,
       "similaridade_score": 0.0
     }

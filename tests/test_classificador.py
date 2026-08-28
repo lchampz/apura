@@ -78,3 +78,45 @@ def test_aviso_inexigibilidade_autorizada_relevante():
     ato = classificar(bloco, data_diario="2024-03-04")
     assert ato["tipo"] == "dispensa_licitacao"
     assert ato["relevante"] is True
+
+
+def test_nota_informativa_covid_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "NOTA INFORMATIVA ASSUNTO: SUSPENSÃO DAS CIRURGIAS ELETIVAS "
+            "DEVIDO AO AUMENTO DE CASOS POSITIVOS PARA COVID-19. "
+            "CONSIDERANDO a avaliação epidemiológica do Comitê de Enfrentamento à COVID-19."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2022-02-01")
+    assert ato["relevante"] is False
+
+
+def test_decreto_orcamentario_relevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "DECRETO MUNICIPAL Nº 420 DE 01 DE DEZEMBRO DE 2021. "
+            "ABRE NO ORÇAMENTO VIGENTE CRÉDITO ADICIONAL SUPLEMENTAR. "
+            "Art. 1.º Fica aberto crédito adicional na importância de R$140.000,00"
+        ),
+    }
+    ato = classificar(bloco, data_diario="2022-01-31")
+    assert ato["tipo"] == "outros_relevantes"
+    assert ato["relevante"] is True
+    assert ato["valor"] == 140000.0
+    assert ato["contratado_cnpj"] is None
+    assert "DECRETO MUNICIPAL" in (ato["evidencia_trecho"] or "")
+
+
+def test_designacao_portaria_irrelevante():
+    bloco = {
+        "indice": 0,
+        "texto": (
+            "EXTRATO DE PUBLICAÇÃO DA PORTARIA Nº 22/2021, DE 04 DE MAIO DE 2021. "
+            "DESIGNA SERVIDORES PARA ACOMPANHAR E FISCALIZAR A PARCERIA."
+        ),
+    }
+    ato = classificar(bloco, data_diario="2021-05-05")
+    assert ato["relevante"] is False

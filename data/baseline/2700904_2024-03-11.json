@@ -6,25 +6,25 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": null,
+      "valor": 228000.0,
       "contratado_cnpj": "00.362.695/0001-51",
       "fundamento": null,
-      "evidencia_trecho": "EXTRATO DE CONTRATO - 3º TERMO ADITIVO 3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no",
-      "gravidade": "media",
+      "evidencia_trecho": "TERMO ADITIVO 3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no CNPJ/MF nº 00.362.695/0001-51; Objeto: Prestação de serviços de Contabilidade Pública ao Município de Belo Monte/Al; Amparo: Inexigibilidade 03/2021",
+      "gravidade": "alta",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.053
+      "similaridade_score": 0.138
     },
     {
       "tipo": "dispensa_licitacao",
       "valor": null,
       "contratado_cnpj": "45.805.083/0001-24",
       "fundamento": null,
-      "evidencia_trecho": "SEJA MAIS EDUCAÇÃO E CULTURA LTDA, inscrita no CNPJ sob nº 45.805.083/0001-24; Objeto: Contratação/Aquisição de LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº",
+      "evidencia_trecho": "LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº 15/2024; Processo Administrativo: 02060004/2024; Vigência: 07/03/2024 até 30/12/2024; Valor Global Registrado R$: 366.500,00;",
       "gravidade": "media",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.293
+      "similaridade_score": 0.025
     }
   ]
 }

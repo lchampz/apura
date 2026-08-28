@@ -3,17 +3,5 @@
   "territory_id": "2103000",
   "date": "2022-02-01",
   "modo": "pipeline_hibrido_v1",
-  "atos": [
-    {
-      "tipo": "contratacao_emergencial",
-      "valor": null,
-      "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "CNPJ: 05.281.738/0001-98, Prefeito Fábio José Gentil Pereira Rosa Endereço: Praça Dias Carneiro, 600, Centro Telefone: (99) 3521-3025 e-mail:",
-      "gravidade": "baixa",
-      "confianca": 0.75,
-      "em_apuracao": true,
-      "similaridade_score": 0.0
-    }
-  ]
+  "atos": []
 }

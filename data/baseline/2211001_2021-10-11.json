@@ -6,14 +6,80 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": "06.554.869/0007-50",
-      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSI- NAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: Edivaldo Leite de Araújo. EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65",
-      "evidencia_trecho": "nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO OBJETO: Fornecimento de material de consumo (Água Mine-",
+      "valor": 20010.0,
+      "contratado_cnpj": "00.557.774/0001-18",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSI- NAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: Edivaldo Leite de Araújo.",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN- TE: Secretaria Municipal de Administração e Recursos Huma- nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEIT",
       "gravidade": "media",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.229
+      "similaridade_score": 0.1
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 4752.25,
+      "contratado_cnpj": "06.611.446/0001-39",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro mil, setecentos e cinquenta e dois reais e vinte e cinco centavos); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Te- souro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSINAM: PELA CONTRA- TANTE: Leonardo Silva Freitas; PELA CONTRATADA: Ana Paula Carvalho Amorim.",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN- TE: Secretaria Municipal de Administração e Recursos Huma- nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: L.G. CARVALHO &",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.091
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 3079.3,
+      "contratado_cnpj": "02.939.111/0001-93",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Muni- cipal - Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSINAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: José Rodrigues Pessoa Filho. EXTRATO DA ERRATA AO CONTRATO Nº. 06/2021- SEMA; CONTRATANTE: Secretaria Municipal de Adminis- tração e Recursos Humanos – SEMA; CONTRATADA: J. R. PESSOA FILHO EIRELI.; MODALIDADE: PREGÃO ELE- TRÔNICO Nº 015/2021-PMT/SEMA; A SECRETARIA MU- NICIPAL DE ADMINISTRAÇÃO E RECURSOS HUMANOS",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: J R PES- SOA FILHO EIRE",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.089
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 77/2018. ADITIVO QUE ENTRE SI CELEBRAM, MUNICÍPIO DE TERESINA, POR INTERMÉDIO DA SECRETARIA MUNI- CIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍ- TICAS INTEGRADAS – SEMCASPI, E A EMPRESA SAN- SERV SANITIZAÇÃO E SERVIÇOS LTDA, NOS TERMOS DA LEI Nº 8.666",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.031
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 100000.0,
+      "contratado_cnpj": "92.959.006/0051-78",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: ART. 30, INCISO VI DA LEI 13.019 DE 2014 E ART. 16, INCISO IV DO DECRETO MUNICIPAL N. 16.802 DE 24 DE ABRIL DE 2017. RESUMO DA JUSTIFICATIVA: VERIFICA-SE A EXE- QUIBILIDADE DA DISPENSA DO CHAMAMENTO, COM BASE JURÍDICA SUPRACITADA, HAJA VISTA, TRATAR- -SE DE ORGANIZAÇÃO DA SOCIEDADE CIVIL PREVIA- MENTE CADASTRADA E QUE DESENVOLVE ATIVIDA- DES VOLTADAS AO SERVIÇO DE ASSISTÊNCIA SOCIAL. O MUNICÍPIO TEM O DEVER, ATRAVÉS DE UM CONJUN- TO INTEGRADO DE AÇÕES, DE GARANTIR O ATENDI- MENTO ÀS NECESSIDADES BÁSICAS, PROMOVENDO E INCENTIVANDO A COLABORAÇÃO DA SOCIEDADE, VI- SANDO O PLENO DESENVOLVIMENTO DA PESSOA, SEU PREPARO PARA O EXERCÍCIO DA CIDADANIA E SUA QUALIFICAÇÃO PARA O TRABALHO. A FORMALIZA- ÇÃO DA DISPENSA DO CHAMAMENTO PÚBLICO FUN- DAMENTA-SE NO ART. 32 DA LEI 13.019 DE 2014 E DO § 4º DO ART. 10 DO DECRETO MUNICIPAL 16.802/2017. CON- FORME O QUADRO: PROCESSO N.º00049.008469/2021-87. ENTIDADE: CENTRO SOCIAL PADRE ARRUPE, C.N.P.J: 92.959.006/0051-78. VALOR: R$ 100.000,00 (CEM MIL REAIS). MARCIO ALLAN CAVALCANTE MOREIRA, SE- CRETARIO MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS. TERESINA, 30 DE AGOSTO DE 2021. EDITAL DE SELEÇÃO DE IDEIAS INOVADORAS Nº 01/2021. CONCURSO SE LIGA NA IDEIA.  A Prefeitura Mu- nicipal de Teresina, por meio da Secretaria Municipal de Juven- tude - SEMJUV, Gabinete da Secretária, torna público o presente EDITAL DE SELEÇÃO de Ideias Inovadoras da Juventude, o “CONCURSO SE LIGA NA IDEIA”, destinado exclusivamen- te para jovens com idade entre 15 a 29 anos, que residam nos 13 bairros contemplados pelo programa Lagoas do Norte, ou os jovens cujas famílias foram submetidas a intervenção direta do programa através de reassentamento, com o intuito de envolver as Juventudes na promoção das Políticas Públicas através de ideias inovadoras para serem executadas em seu território. 1. DO OBJETO: 1.1. Constitui objeto do presente Edital a seleção de 15 (quinze) ideias inovadoras propostas por jovens com idade entre 15 e 29 anos, moradores nos 13 bairros contemplados pelo progra- ma Lagoas do Norte, ou os jovens cujas famílias foram submeti- das a intervenção direta do programa através de reassentamento, com a finalidade de fomentar ações relacionadas ao seguinte eixo da Política Municipal de Juventude de Teresina: EMPREENDE- DORISMO, CULTURA E ARTE, ESPORTE E INOVAÇÃO TECNOLÓGICA. 1. Estimular, reconhecer, divulgar e apoiar os talentos juvenis com Ideias Inovadoras; 2. Selecionar, premiar e executar Ideias Inovadoras com potencial de gerar benefícios e desenvolvimento da juventude de Teresina. 2. DA NATUREZA DOS RECURSOS: 2.1 As despesas decorrentes da execução dos projetos selecionados, objeto deste edital correrão  à conta de cré- dito do Acordo de Empréstimo nº 8586 – BR celebrado com Ban- co Internacional para Reconstrução de Desenvolvimento - BIRD consignados no Orçamento da Prefeitura Municipal de Teresina - PMT para o exercício e  exercícios seguintes, durante a vigên- cia do contrato indicado na classificação a seguir: Classificação Orçamentária 06004.082 44.0029.1017; Fontes de recursos: 9206515 (acordo de empréstimo com o BIRD); elemento de des- pesa 44.90.51. 3. CONDIÇÕES DE PARTICIPAÇÃO: 3.1 Pode- rão se inscrever para participar deste EDITAL jovens com idade entre 15 e 29 anos, moradores nos 13 bairros contemplados pelo programa Lagoas do Norte, ou os jovens cujas famílias foram submetidas a intervenção direta do programa através de reassen- tamento, confirmado através de comprovante de residência. 4. DA DEFINIÇÃO DE IDEIAS INOVADORAS: 4.1. O conceito de Ideias Inovadoras para fins deste edital significa a introdução de novidades ou aperfeiçoamentos no ambiente produtivo e/ou social que resulte em novos produtos, processos e/ou serviços que promovam a cultura de paz, emancipação e autonomia em que os principais beneficiários sejam os jovens da comunidade. 5. DAS CONDIÇÕES GERAIS: 5.1. O Concurso terá as seguin- tes etapas: ETAPA I",
+      "evidencia_trecho": "SINA, 11 DE OUTUBRO DE 2021. DISPENSA DE CHAMA- MENTO PÚBLICO, VISANDO A CELEBRAÇÃO DE TER- MOS DE FOMENTO ENTRE O MUNICÍPIO DE TERESINA/",
+      "gravidade": "alta",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.269
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "92.792.530/0001-38",
+      "fundamento": "Fundamentação legal: lei n° 8.666/93. Data: 05/10/2021. Assina pela contratante o Sr. José Roncalli Costa Paulo Filho e pela Contratada, o Sra .Maria Ge- racy Lustoza Melo. APOSTILA Nº 01 AO CONTRATO Nº 49/2020. Proces- so Eletrônico nº 00050.001010/2021-58. Contratante: SU- PERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS CENTRO – SAAD CENTRO. Con- tratada:  CONSTRUFORT LTDA-ME (CONSTRUFORT). Ob- jeto: Reajuste de Preço (CLÁUSULA DÉCIMA SEGUNDA), do Contrato Nº 49/2020, de acordo com a solicitação do Superin- tendente de Ações Administrativas Descentralizadas, a vigorar com a seguinte alteração: Reajuste equivalente ao percentual de 9,367% (nove vírgula trezentos e sessenta e sete por cento) do valor inicialmente contratado. Mantidas as demais condições. Fundamentação legal: lei n° 8.666/93. Data 08/10/2021. Assina pela contratante o Sr. José Roncalli Costa Paulo Filho.",
+      "evidencia_trecho": "TERMO ADITIVO Nº 11 AO CONTRATO Nº 24/2019. CON- CORRÊNCIA Nº 12/2019/SEMA/CPL/OBRAS III/ PMT. Pro- cesso Eletrônico n° 00051.001859/2021-74. Contratante: SUPERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS CENTRO – SAAD CENTRO. Con- tratada: CWC CONSTRUTORA LTDA-EPP (CWC",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.092
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "00.625.176/0001-39",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO Nº 001 AO CONTRATO Nº 045/2020. REFERENTE A CONCORRÊNCIA Nº 42/2019. EMPRESA: CRUZEIRO DO SUL CONSTRUTORA LTDA EPP. CNPJ: 00.625.176/0001-39. CLÁUSULA II: Os prazos de vigência e execução constantes à CLÁUSULA DÉCIMA QUAR- TA (DOS PRAZOS) serão acrescidos em 300 (tr",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.173
     }
   ]
 }

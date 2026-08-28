@@ -59,6 +59,7 @@ RE_VALOR = re.compile(
     r"(?i)(?:VALOR|import[aâ]ncia de|DO PRE[CÇ]O|montante no valor de)[:\s]*R\$\s*([\d.,]+)"
 )
 RE_CABECALHO_INST = re.compile(r"(?i)(prefeito municipal|prefeitura municipal|cnpj:\s*\d{2}\.)")
+RE_DESIGNACAO = re.compile(r"(?i)extrato de publicação da portaria.*designa")
 
 
 def _parse_data_diario(data_str: str | None) -> date | None:
@@ -107,6 +108,15 @@ def eh_decreto_orcamentario(bloco: str) -> bool:
     return bool(RE_DECRETO_ORCAMENTARIO.search(bloco))
 
 
+def eh_designacao_servidor(bloco: str) -> bool:
+    """Portaria que designa fiscal — sem despesa nova."""
+    return bool(RE_DESIGNACAO.search(bloco.replace("\n", " ")))
+
+
+def eh_termo_colaboracao(bloco: str) -> bool:
+    return bool(RE_TERMO_COLABORACAO.search(bloco))
+
+
 def eh_republicacao(bloco: str, data_diario: date | None) -> bool:
     """Ato original anterior ao diário — republicação rotineira, não notícia nova."""
     if data_diario is None:
@@ -150,13 +160,25 @@ def _extrair_cnpj_contratado(bloco: str) -> str | None:
 
 
 def _evidencia_trecho(bloco: str) -> str:
-    """Trecho literal contíguo a partir da primeira linha-sinal."""
+    """Trecho literal contíguo a partir da linha-sinal mais relevante."""
+    texto_flat = re.sub(r"\s+", " ", bloco)
+    for pattern in (
+        r"(?i)decreto municipal n[º°].*?cr[eé]dito adicional",
+        r"(?i)cr[eé]dito adicional suplementar",
+        r"(?i)extrato do contrato",
+        r"(?i)extrato de publicação do .+ aditivo",
+        r"(?i)termo aditivo",
+        r"(?i)procedimento de contrata",
+    ):
+        m = re.search(pattern, texto_flat)
+        if m:
+            return texto_flat[m.start() : m.start() + 280].strip()
+
     linhas = [ln.strip() for ln in bloco.splitlines() if ln.strip()]
     start_idx = None
     for i, ln in enumerate(linhas):
         if re.search(
-            r"(?i)(termo aditivo|extrato do contrato|extrato de publicação|procedimento de contrata|"
-            r"contratado:|cnpj|portaria|dispensa|inexigibilidade|nomear|decreto n|cr[eé]dito adicional)",
+            r"(?i)(contratado:|dispensa|inexigibilidade|nomear|decreto n|portaria n)",
             ln,
         ):
             start_idx = i
@@ -175,7 +197,7 @@ def _evidencia_trecho(bloco: str) -> str:
 def _classificar_tipo(bloco: str) -> str:
     if eh_decreto_orcamentario(bloco):
         return "outros_relevantes"
-    if RE_TERMO_COLABORACAO.search(bloco):
+    if eh_termo_colaboracao(bloco) and not eh_designacao_servidor(bloco):
         return "outros_relevantes"
     if RE_DISPENSA.search(bloco):
         return "dispensa_licitacao"
@@ -198,6 +220,8 @@ def _eh_apenas_cabecalho(bloco: str) -> bool:
         or RE_TERMO_COLABORACAO.search(bloco)
         or RE_CONTRATACAO_CONCRETIZADA.search(bloco)
         or RE_NOMEACAO.search(bloco)
+        or RE_APOSENTADORIA.search(bloco)
+        or re.search(r"(?i)decreto n", bloco)
     )
 
 
@@ -208,11 +232,12 @@ def classificar(bloco: dict, *, data_diario: str | None = None) -> dict:
     convocatoria = eh_convocatoria(texto)
     nota_saude = eh_nota_informativa_saude(texto)
     cabecalho = _eh_apenas_cabecalho(texto)
+    designacao = eh_designacao_servidor(texto)
     tipo = _classificar_tipo(texto)
     republicado = eh_republicacao(texto, data)
     valor = _extrair_valor(texto)
 
-    if nota_saude or cabecalho:
+    if nota_saude or cabecalho or designacao:
         relevante = False
         confianca = 0.95
         tipo = "expediente"
@@ -224,8 +249,12 @@ def classificar(bloco: dict, *, data_diario: str | None = None) -> dict:
         relevante = False
         confianca = 0.95
     elif tipo in ("dispensa_licitacao", "contratacao_emergencial", "decreto_emergencia", "outros_relevantes"):
-        relevante = True
-        confianca = 0.85
+        if tipo == "outros_relevantes" and eh_termo_colaboracao(texto) and valor is None:
+            relevante = False
+            confianca = 0.85
+        else:
+            relevante = True
+            confianca = 0.85
     elif tipo == "nomeacao" and not republicado:
         relevante = True
         confianca = 0.7
@@ -238,7 +267,8 @@ def classificar(bloco: dict, *, data_diario: str | None = None) -> dict:
 
     cnpj = None
     if relevante and tipo in ("dispensa_licitacao", "outros_relevantes"):
-        cnpj = _extrair_cnpj_contratado(texto)
+        if not eh_decreto_orcamentario(texto):
+            cnpj = _extrair_cnpj_contratado(texto)
 
     gravidade = "media"
     if tipo == "dispensa_licitacao" and valor and valor >= 100_000:

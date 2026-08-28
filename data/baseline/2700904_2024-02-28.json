@@ -6,36 +6,36 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": null,
+      "valor": 1050750.0,
       "contratado_cnpj": "26.824.455/0001-15",
       "fundamento": null,
-      "evidencia_trecho": "CNPJ/MF n.º 26.824.455/0001-15; Objeto: Prestação de serviços de locação de máquinas e veículos pesados por hora, para atender as",
-      "gravidade": "media",
+      "evidencia_trecho": "Alagoas , 28 de Fevereiro de 2024   •   Diário Oficial dos Municípios do Estado de Alagoas   •    ANO XI | Nº 2246\nESTADO DE ALAGOAS\nPREFEITURA MUNICIPAL DE BELO MONTE\nPREFEITURA MUNICIPAL DE BELO MONTE\nEXTRATO DE CONTRATO\nContrato nº 03130008-03/2023, firmado em 05/09/2023, com a\nempresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no\nCNPJ/MF n.º 26.824.455/0001-15; Objeto: Prestação de serviços ",
+      "gravidade": "alta",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.202
+      "similaridade_score": 0.105
     },
     {
       "tipo": "dispensa_licitacao",
       "valor": null,
       "contratado_cnpj": "26.824.455/0001-15",
       "fundamento": null,
-      "evidencia_trecho": "Espécie: 2º Termo Aditivo ao Contrato nº 62/2021, firmado em 31/12/2021, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto:",
+      "evidencia_trecho": "Termo Aditivo ao Contrato nº 62/2021, firmado em 31/12/2021, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto: prorrogação do prazo de vigência do contrato até 30/12/2023; Fundamento Legal: art. 57, inc. II, da Lei nº 8.666/1993",
       "gravidade": "media",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.226
+      "similaridade_score": 0.19
     },
     {
       "tipo": "dispensa_licitacao",
-      "valor": null,
+      "valor": 2452750.0,
       "contratado_cnpj": "29.276.874/0001-58",
       "fundamento": null,
-      "evidencia_trecho": "empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que",
-      "gravidade": "media",
+      "evidencia_trecho": "5FCC6B87\nPREFEITURA MUNICIPAL DE BELO MONTE\nEXTRATOS DE CONTRATOS\nContrato nº 12180004-01/2024, firmado em 07/02/2024, com a\nempresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ\nsob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que\nserão destinados a atender a demanda de consumo da frota de veículos\npróprios e agregados da Secretaria Municipal de Administração de\nBelo Monte/AL, duran",
+      "gravidade": "alta",
       "confianca": 1.0,
       "em_apuracao": false,
-      "similaridade_score": 0.234
+      "similaridade_score": 0.093
     }
   ]
 }
