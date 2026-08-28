@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Stats from "./components/Stats";
 import CTAs from "./components/CTAs";
 import LiveTicker from "./components/LiveTicker";
+import SocialProof from "./components/SocialProof";
 import Proof from "./components/Proof";
 import Footer from "./components/Footer";
 
@@ -16,6 +17,7 @@ export default function App() {
           <Hero />
           <Stats />
           <CTAs />
+          <SocialProof />
         </section>
         <LiveTicker />
       </main>

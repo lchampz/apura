@@ -38,18 +38,27 @@ function sincronizarUrlCidade() {
 }
 
 async function carregar() {
-  const resp = await fetch("edicao.json");
-  edicao = await resp.json();
-  popularFiltros();
-  const deepLinked = aplicarDeepLink();
-  renderizar();
-  if (deepLinked) {
-    document.querySelector(".filtros")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  const skeleton = document.getElementById("loading-skeleton");
+  try {
+    const resp = await fetch("edicao.json");
+    edicao = await resp.json();
+    if (skeleton) skeleton.hidden = true;
+    popularFiltros();
+    const deepLinked = aplicarDeepLink();
+    renderizar();
+    if (deepLinked) {
+      document.querySelector(".filtros")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+    configurarCompartilhamentoEdicao();
+    document.getElementById("data-edicao").textContent = formatarData(edicao.edicao);
+    document.getElementById("versao-pipeline").textContent = `Pipeline ${edicao.meta.versao_pipeline}`;
+    initStickyShare();
+  } catch (err) {
+    if (skeleton) {
+      skeleton.innerHTML = '<p class="loading-error">Could not load edition — run <code>make boletim</code>.</p>';
+    }
+    console.error(err);
   }
-  configurarCompartilhamentoEdicao();
-  document.getElementById("data-edicao").textContent = formatarData(edicao.edicao);
-  document.getElementById("versao-pipeline").textContent = `Pipeline ${edicao.meta.versao_pipeline}`;
-  initStickyShare();
 }
 
 function formatarData(iso) {
@@ -82,9 +91,21 @@ function popularFiltros() {
 
   select.addEventListener("change", () => {
     sincronizarUrlCidade();
-    renderizar();
+    transicionarRender();
   });
-  document.getElementById("filtro-tipo").addEventListener("change", renderizar);
+  document.getElementById("filtro-tipo").addEventListener("change", transicionarRender);
+}
+
+function transicionarRender() {
+  const feed = document.getElementById("feed");
+  const destaque = document.getElementById("destaque");
+  [feed, destaque].forEach((el) => el?.classList.add("is-filtering"));
+  window.requestAnimationFrame(() => {
+    renderizar();
+    window.requestAnimationFrame(() => {
+      [feed, destaque].forEach((el) => el?.classList.remove("is-filtering"));
+    });
+  });
 }
 
 function filtrar() {
@@ -282,7 +303,7 @@ function renderizar() {
 
   const feed = document.getElementById("feed");
   if (feed) {
-    feed.innerHTML = "";
+    feed.replaceChildren();
     noticias.slice(destaqueEl?.hidden ? 0 : 1).forEach((n, i) => {
       const art = document.createElement("article");
       art.className = "card";

@@ -7,5 +7,11 @@ export default defineConfig({
   build: {
     outDir: "../site/landing",
     emptyOutDir: true,
+    cssMinify: true,
+    rollupOptions: {
+      output: {
+        manualChunks: undefined,
+      },
+    },
   },
 });

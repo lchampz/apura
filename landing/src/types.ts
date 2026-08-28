@@ -18,6 +18,7 @@ export interface Edicao {
 }
 
 export type TickerState =
+  | { status: "idle" }
   | { status: "loading" }
   | { status: "ready"; noticia: Noticia }
   | { status: "empty" }

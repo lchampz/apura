@@ -22,7 +22,10 @@
     </select>
 
     <div id="embed-feed" class="embed-feed" aria-live="polite">
-      <p class="embed-empty">Loading verified items…</p>
+      <div class="embed-skeleton" aria-hidden="true">
+        <div class="embed-skeleton-card"></div>
+        <div class="embed-skeleton-card"></div>
+      </div>
     </div>
 
     <footer class="embed-footer">
@@ -115,29 +118,32 @@
         });
 
         function renderEmbed() {
-          const filtro = select.value;
-          const items = data.items
-            .filter((item) => !filtro || `${item.municipio}|${item.uf}` === filtro)
-            .slice(0, 3);
+          feed.classList.add("is-filtering");
+          window.requestAnimationFrame(() => {
+            const filtro = select.value;
+            const items = data.items
+              .filter((item) => !filtro || `${item.municipio}|${item.uf}` === filtro)
+              .slice(0, 3);
 
-          if (!items.length) {
-            feed.innerHTML = "<p class=\"embed-empty\">No verified items for this filter.</p>";
-            return;
-          }
-
-          feed.innerHTML = items
-            .map(
-              (item) => `
-            <article class="embed-card">
-              <h3 class="embed-card-title">${item.titulo}</h3>
-              <p class="embed-card-mun">${item.municipio}, ${item.uf} · ${formatarData(item.data)} · ${TIPO_LABEL[item.tipo] || item.tipo}</p>
-              <p class="embed-card-resumo">${item.resumo}</p>
-              <blockquote class="embed-card-evidencia" lang="pt-BR">${item.evidencia}</blockquote>
-              <a class="embed-card-link" href="${item.pdf_url}" target="_blank" rel="noopener">View source PDF →</a>
-            </article>
-          `
-            )
-            .join("");
+            if (!items.length) {
+              feed.innerHTML = '<p class="embed-empty">No verified items for this filter.</p>';
+            } else {
+              feed.innerHTML = items
+                .map(
+                  (item) => `
+                <article class="embed-card">
+                  <h3 class="embed-card-title">${item.titulo}</h3>
+                  <p class="embed-card-mun">${item.municipio}, ${item.uf} · ${formatarData(item.data)} · ${TIPO_LABEL[item.tipo] || item.tipo}</p>
+                  <p class="embed-card-resumo">${item.resumo}</p>
+                  <blockquote class="embed-card-evidencia" lang="pt-BR">${item.evidencia}</blockquote>
+                  <a class="embed-card-link" href="${item.pdf_url}" target="_blank" rel="noopener">View source PDF →</a>
+                </article>
+              `
+                )
+                .join("");
+            }
+            window.requestAnimationFrame(() => feed.classList.remove("is-filtering"));
+          });
         }
 
         select.addEventListener("change", renderEmbed);
