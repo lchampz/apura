@@ -1,0 +1,57 @@
+{
+  "case_id": "2701209_2024-02-29",
+  "territory_id": "2701209",
+  "date": "2024-02-29",
+  "modo": "baseline_llm_v1",
+  "atos": [
+    {
+      "tipo": "Contrato por dispensa de licitação (Lei 14.133/2021, Art. 75, II)",
+      "valor": "R$ 53.000,00 (cinquenta e três mil reais)",
+      "contratado_cnpj": "11.693.245/0001-68",
+      "fundamento": "M F ASSISTENCIA TECNICA EM EQUIPAMENTOS ELETROELETRONICOS LTDA",
+      "evidencia_trecho": "Contrato Nº 003/2024 – Processo de Dispensa nº 001/2024– Contratação: Dispensa 002/2024 – Fundamentação Legal: Lei Federal nº 14.133/2021 (Art. 75, inciso II) – Contratado: M F ASSISTENCIA TECNICA EM EQUIPAMENTOS ELETROELETRONICOS LTDA, pessoa jurídica de direito privado, inscrita no CNPJ/MF nº 11.693.245/0001-68, com sede na Rua Moacy de Alencar Barreto Filho, nº 19, Santos Dumont, Maceió (AL), CEP 57.075-495, – Objeto: prestação de serviços continuados de empresa especializada em manutenção corretiva e preventiva de equipamentos e periféricos odontológicos, a fim de que seja prestada assistência técnica mensal nos consultórios odontológicos das unidades básicas de saúde do município de Cacimbinhas – Valor do Contrato: R$ 53.000,00 (cinquenta e três mil reais) – Vigência: 365 dias."
+    },
+    {
+      "tipo": "Julgamento de habilitação em licitação (Concorrência nº 001/2023) – habilitação de empresas",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "UNICON CONSTRUÇÕES; PERFIL ENGENHARIA; CP CONSTRUÇÕES",
+      "evidencia_trecho": "Concluída a fase de análise técnica e julgamentos preliminar dos documentos de habilitação apresentados no dia e hora marcados para abertura do certame, resta habilitada as empresas: UNICON CONSTRUÇÕES, PERFIL ENGENHARIA, CP CONSTRUÇÕES, por atenderem com todas as exigências do edital do certame."
+    },
+    {
+      "tipo": "Julgamento de habilitação em licitação (Concorrência nº 001/2023) – inabilitação de empresas",
+      "valor": null,
+      "contratado_cnpj": "BRENO NUNES MONTEIRO CONSTRUTORA: 48.477.037/0001-31; INOVA CONSTRUÇÕES: 28.660.503/0001-02; MDM DOS SANTOS ENGENHARIA EIRELI: 17.872.922/0001-91; CONSTRUTORA FERNANDES LTDA.: 39.547.343/0001-06",
+      "fundamento": "SCT CONSTRUÇÕES LTDA; BRENO NUNES MONTEIRO CONSTRUTORA; CONSTRUTORA TERRA NORDESTE; INOVA CONSTRUÇÕES; JC3 ENGENHARIA; R J DOS SANTOS - EIRELI; DVL CONSTRUÇÃO CIVIL E LOCAÇÃO LTDA.; MDM DOS SANTOS ENGENHARIA EIRELI; PONTUAL ENGENHARIA; CONSTRUTORA FERNANDES LTDA.; MIRAMAR CONSTRUTORA LTDA.; MACRO ENGENHARIA M.A. PIRES FERREIRA ENGENHARIA – EPP",
+      "evidencia_trecho": "II – Pela inabilitação das empresas: a) SCT CONSTRUÇÕES LTDA ... b) BRENO NUNES MONTEIRO CONSTRUTORA ... c) CONSTRUTORA TERRA NORDESTE ... d) INOVA CONSTRUÇÕES ... e) JC3 ENGENHARIA ... f) R J DOS SANTOS - EIRELI ... g) DVL CONSTRUÇÃO CIVIL E LOCAÇÃO LTDA. ... h) MDM DOS SANTOS ENGENHARIA EIRELI ... i) PONTUAL ENGENHARIA ... j) CONSTRUTORA FERNANDES LTDA. ... l) MIRAMAR CONSTRUTORA LTDA. ... m) MACRO ENGENHARIA M.A. PIRES FERREIRA ENGENHARIA – EPP"
+    },
+    {
+      "tipo": "Designação de data para reabertura de certame e abertura de propostas de preços (Concorrência nº 001/2023)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Desta feita, designa-se a data de 08 de março de 2024, para a reabertura do Certame que ocorrerá às 10h00min (dez horas) na Sala de Reuniões da Prefeitura, situada na sede administrativa do Município de Cacimbinhas (AL) e considerando o disposto do art. 43, inciso V, da Lei Federal nº 8.666/93, proceder abertura dos envelopes contendo a proposta de preços inscrita com vista franqueada a todos os interessados."
+    },
+    {
+      "tipo": "Julgamento de habilitação em licitação (Tomada de Preços nº 003/2023) – habilitação de empresas",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "PERFIL ENGENHARIA; INJETEC CONSTRUÇÕES E SERVIÇOS LTDA; PONTUAL ENGENHARIA CONSTRUÇÕES E SERVIÇOS LTDA – EPP; INOVA CONSTRUÇÕES, SERVIÇOS E TELEC. LTDA – EPP; SOLAR CONSTRUÇOES; CONSTRUTORA TAMBAÚ; LUCENA ENGENHARIA LTDA",
+      "evidencia_trecho": "Concluída a fase de análise técnica e julgamentos preliminar dos documentos de habilitação apresentados no dia e hora marcados para abertura do certame, resta habilitada as empresas: PERFIL ENGENHARIA, INJETEC CONSTRUÇÕES E SERVIÇOS LTDA, PONTUAL ENGENHARIA CONSTRUÇÕES E SERVIÇOS LTDA – EPP, INOVA CONSTRUÇÕES, SERVIÇOS E TELEC. LTDA – EPP, SOLAR CONSTRUÇOES, CONSTRUTORA TAMBAÚ, LUCENA ENGENHARIA LTDA por atenderem com todas as exigências do edital do certame."
+    },
+    {
+      "tipo": "Julgamento de habilitação em licitação (Tomada de Preços nº 003/2023) – inabilitação de empresas",
+      "valor": null,
+      "contratado_cnpj": "BRENO NUNES MONTEIRO CONSTRUTORA: 48.477.037/0001-31",
+      "fundamento": "BRENO NUNES MONTEIRO CONSTRUTORA; MED CONSTRUTORA",
+      "evidencia_trecho": "II – Pela inabilitação das empresas: a) BRENO NUNES MONTEIRO CONSTRUTORA ... Julgamento: Não apresentou as quantidades mínimas exigida por serviço dos itens de maior relevância, conforme consta no quadro de análises, parte integrante do relatório do setor de engenharia, sendo assim a empresa inabilitada pelo não cumprimento item 7.4.3.2 do edital. b) MED CONSTRUTORA ... Julgamento: Não atendeu com as exigências previstas do item 7.4.3.4 e 7.4.3.5 do edital, sendo assim a empresa inabilitada pelo não cumprimento deste item."
+    },
+    {
+      "tipo": "Designação de data para reabertura de certame e abertura de propostas de preços (Tomada de Preços nº 003/2023)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Desta feita, designa-se a data de 08 de março de 2024, para a reabertura do Certame que ocorrerá às 14h00min (quatorze horas) na Sala de Reuniões da Prefeitura, situada na sede administrativa do Município de Cacimbinhas (AL) e considerando o disposto do art. 43, inciso V, da Lei Federal nº 8.666/93, proceder abertura dos envelopes contendo a proposta de preços inscrita com vista franqueada a todos os interessados."
+    }
+  ]
+}

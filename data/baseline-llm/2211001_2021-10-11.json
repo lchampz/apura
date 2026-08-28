@@ -1,0 +1,141 @@
+{
+  "case_id": "2211001_2021-10-11",
+  "territory_id": "2211001",
+  "date": "2021-10-11",
+  "modo": "baseline_llm_v1",
+  "atos": [
+    {
+      "tipo": "Contrato (Pregão Eletrônico SRP nº 015/2021-PMT/SEMA)",
+      "valor": "R$ 20.010,00",
+      "contratado_cnpj": "00.557.774/0001-18",
+      "fundamento": "TEIXEIRA E LEITE LTDA",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO OBJETO: Fornecimento de material de consumo (Água Mineral - copo 200 ml e galão 20l) visando atender as necessidades da SEMA/PMT; [...] DO PREÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais)"
+    },
+    {
+      "tipo": "Contrato (Pregão Eletrônico SRP nº 015/2021-PMT/SEMA)",
+      "valor": "R$ 4.752,25",
+      "contratado_cnpj": "06.611.446/0001-39",
+      "fundamento": "L.G. CARVALHO & CIA LTDA",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. [...] CONTRATADA: L.G. CARVALHO & CIA LTDA, CNPJ: 06.611.446/0001-39; DO OBJETO: Fornecimento de material de consumo (Copo Descartável 180 ml e Café 250g) visando atender as necessidades da SEMA/PMT; [...] DO PREÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro mil, setecentos e cinquenta e dois reais e vinte e cinco centavos)"
+    },
+    {
+      "tipo": "Contrato (Pregão Eletrônico nº 015/2021-PMT/SEMA)",
+      "valor": "R$ 3.079,30",
+      "contratado_cnpj": "02.939.111/0001-93",
+      "fundamento": "J R PESSOA FILHO EIRELI",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. [...] CONTRATADA: J R PESSOA FILHO EIRELI, CNPJ: 02.939.111/0001-93; DO OBJETO: Fornecimento de material de consumo (Açúcar 1kg, Copo Descartável 50 ml e Cajuína) [...] DO PREÇO: A contratada receberá a importância de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos)"
+    },
+    {
+      "tipo": "Errata a contrato (retificação de valor unitário e valor global)",
+      "valor": "De R$ 3.070,30 para R$ 3.079,30",
+      "contratado_cnpj": "02.939.111/0001-93",
+      "fundamento": "J. R. PESSOA FILHO EIRELI",
+      "evidencia_trecho": "EXTRATO DA ERRATA AO CONTRATO Nº. 06/2021-SEMA; [...] Altera a Cláusula Terceira – Do Preço - Onde se lê: 3. O valor do presente Contrato é de R$ 3.070,30 (Três mil, setenta reais e trinta centavos); Leia-se: 3. O valor do presente Contrato é de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos); Data da assinatura: 06.10.2021. Assina: Leonardo Silva Freitas."
+    },
+    {
+      "tipo": "Termo aditivo de prorrogação contratual (Quarto Termo Aditivo ao Contrato nº 77/2018)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "SANSERV SANITIZAÇÃO E SERVIÇOS LTDA",
+      "evidencia_trecho": "QUARTO TERMO ADITIVO AO CONTRATO Nº 77/2018. ADITIVO QUE ENTRE SI CELEBRAM, MUNICÍPIO DE TERESINA, POR INTERMÉDIO DA SECRETARIA MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS – SEMCASPI, E A EMPRESA SANSERV SANITIZAÇÃO E SERVIÇOS LTDA [...] TEM COMO OBJETO A PRORROGAÇÃO DA VIGÊNCIA CONTRATUAL POR MAIS 12 (DOZE) MESES [...] A CONTAR DE 09/10/2021 A 09/10/2022"
+    },
+    {
+      "tipo": "Dispensa de chamamento público para celebração de termo de fomento (repasse a OSC)",
+      "valor": "R$ 100.000,00",
+      "contratado_cnpj": "92.959.006/0051-78",
+      "fundamento": "CENTRO SOCIAL PADRE ARRUPE",
+      "evidencia_trecho": "DESPACHO 913/2021 - ASS-TEC-ESP-SEMCASPI. [...] DISPENSA DE CHAMAMENTO PÚBLICO, VISANDO A CELEBRAÇÃO DE TERMOS DE FOMENTO ENTRE O MUNICÍPIO DE TERESINA/PI, POR INTERMÉDIO DA SECRETARIA MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS – SEMCASPI. FUNDAMENTAÇÃO LEGAL: ART. 30, INCISO VI DA LEI 13.019 DE 2014 [...] PROCESSO N.º00049.008469/2021-87. ENTIDADE: CENTRO SOCIAL PADRE ARRUPE, C.N.P.J: 92.959.006/0051-78. VALOR: R$ 100.000,00 (CEM MIL REAIS)."
+    },
+    {
+      "tipo": "Edital de premiação/subsídio (Concurso Se Liga na Ideia – Edital de Seleção nº 01/2021)",
+      "valor": "R$ 1.000,00 por proponente e R$ 10.000,00 para execução, para 15 ideias (total estimado R$ 165.000,00), com recursos do Acordo de Empréstimo nº 8586-BR (BIRD)",
+      "contratado_cnpj": null,
+      "fundamento": "Jovens de 15 a 29 anos moradores dos 13 bairros do programa Lagoas do Norte (beneficiários a definir)",
+      "evidencia_trecho": "11. DA PREMIAÇÃO: 11.1. Serão premiadas as quinze melhores ideias com o prêmio de R$ 1.000,00 (um mil reais) para o(a) proponente da ideia, bem como será disponibilizado o valor de R$ 10.000,00 (dez mil reais) para ser aplicado exclusivamente na execução da ideia."
+    },
+    {
+      "tipo": "Termo aditivo de prorrogação contratual (Segundo Termo Aditivo ao Contrato nº 212/2019)",
+      "valor": null,
+      "contratado_cnpj": "92.792.530/0001-38",
+      "fundamento": "SONOVA DO BRASIL PRODUTOS AUDIOLÓGICOS LTDA.",
+      "evidencia_trecho": "EXTRATO DO SEGUNDO TERMO ADITIVO AO CONTRATO Nº 212/2019. [...] CONTRATADA: SONOVA DO BRASIL PRODUTOS AUDIOLÓGICOS LTDA.– CNPJ 92.792.530/0001-38; OBJETO: PRORROGAÇÃO DA VIGÊNCIA DO CONTRATO POR MAIS 12 (DOZE) MESES, CONTADOS A PARTIR DO DIA 20/11/2021, TENDO COMO TERMO FINAL O DIA 20/11/2022."
+    },
+    {
+      "tipo": "Designação/alteração de composição de comissão (Resolução nº 095/2021 – CMS-THE)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "José Roberto Leite da Silva (membro suplente, segmento usuário) – Comissão de Controle e Qualidade da Água",
+      "evidencia_trecho": "Art. 2º Registrar a entrada do membro suplente José Roberto Leite da Silva (usuário), em face da Resolução 093/2021 CMS-THE"
+    },
+    {
+      "tipo": "Termo aditivo de prorrogação de prazo (Termo Aditivo nº 11 ao Contrato nº 24/2019 – Concorrência nº 12/2019)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "CWC CONSTRUTORA LTDA-EPP (CWC CONSTRUTORA)",
+      "evidencia_trecho": "TERMO ADITIVO Nº 11 AO CONTRATO Nº 24/2019. CONCORRÊNCIA Nº 12/2019/SEMA/CPL/OBRAS III/ PMT. [...] Contratada: CWC CONSTRUTORA LTDA-EPP (CWC CONSTRUTORA). Objeto: Prorrogar por mais 90 (noventa) dias para a vigência, tendo por termo final respectivamente, a data 09/01/2022"
+    },
+    {
+      "tipo": "Apostilamento – reajuste de preço (Apostila nº 01 ao Contrato nº 49/2020)",
+      "valor": "Reajuste de 9,367% sobre o valor inicialmente contratado",
+      "contratado_cnpj": null,
+      "fundamento": "CONSTRUFORT LTDA-ME (CONSTRUFORT)",
+      "evidencia_trecho": "APOSTILA Nº 01 AO CONTRATO Nº 49/2020. [...] Contratada: CONSTRUFORT LTDA-ME (CONSTRUFORT). Objeto: Reajuste de Preço (CLÁUSULA DÉCIMA SEGUNDA), do Contrato Nº 49/2020 [...] Reajuste equivalente ao percentual de 9,367% (nove vírgula trezentos e sessenta e sete por cento) do valor inicialmente contratado."
+    },
+    {
+      "tipo": "Termo aditivo de prorrogação de prazos (Termo Aditivo nº 001 ao Contrato nº 045/2020 – Concorrência nº 42/2019)",
+      "valor": null,
+      "contratado_cnpj": "00.625.176/0001-39",
+      "fundamento": "CRUZEIRO DO SUL CONSTRUTORA LTDA EPP",
+      "evidencia_trecho": "EXTRATO DO TERMO ADITIVO Nº 001 AO CONTRATO Nº 045/2020. REFERENTE A CONCORRÊNCIA Nº 42/2019. EMPRESA: CRUZEIRO DO SUL CONSTRUTORA LTDA EPP. CNPJ: 00.625.176/0001-39. CLÁUSULA II: Os prazos de vigência e execução constantes à CLÁUSULA DÉCIMA QUARTA (DOS PRAZOS) serão acrescidos em 300 (trezentos) dias para a vigência"
+    },
+    {
+      "tipo": "Errata a termo aditivo (retificação de prazos – Errata nº 01 ao Termo Aditivo nº 01 do Contrato nº 004/2021)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "CRUZEIRO DO SUL CONSTRUTORA LTDA EPP",
+      "evidencia_trecho": "EXTRATO DA ERRATA Nº 01 AO TERMO ADITIVO Nº 01 DO CONTRATO Nº 004/2021 – SAAD/LESTE. [...] a empresa CRUZEIRO DO SUL CONSTRUTORA LTDA EPP, na qualidade de CONTRATADA [...] LEIA-SE: [...] tendo como termo final a data 09/05/2022 para sua vigência e a data de 16/12/2021 para sua execução"
+    },
+    {
+      "tipo": "Apostilamento – reajuste contratual (Termo de Apostilamento nº 002 ao Contrato nº 04/2020)",
+      "valor": "Reajuste de 22,00%, gerando acréscimo de R$ 896.610,05",
+      "contratado_cnpj": null,
+      "fundamento": "J. R. Teixeira Construções e Comércio LTDA. EPP",
+      "evidencia_trecho": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 002 AO CONTATO Nº 04/2020 – A. T. SAAD-SUDESTE. [...] Contratada: Empresa J. R. Teixeira Construções e Comércio LTDA. EPP. [...] visando aplicar o reajuste equivalente a 22,00% (vinte e dois por cento) para as medições realizadas entre julho de 2021 e julho de 2022, o qual irá gerar um acréscimo de R$ 896.610,05 (oitocentos e noventa e seis mil, seiscentos e dez reais e cinco centavos) sobre o valor do contrato ora reajustado"
+    },
+    {
+      "tipo": "Resultado final de licitação (Tomada de Preço nº 001/2020 – 2º Relançamento)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "ANNU CONSÓRCIO",
+      "evidencia_trecho": "AVISO DE RESULTADO FINAL. TOMADA DE PREÇO Nº 001/2020. [...] que após findar prazo recursal e não havendo recursos interpostos, que a empresa vencedora do certame é a ANNU CONSÓRCIO."
+    },
+    {
+      "tipo": "Aviso de licitação (Pregão Eletrônico SRP nº 062/2021 – FMS/SEMA)",
+      "valor": "Valor estimado: R$ 178.494,68",
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Objeto: Registro de preços para aquisição de material odontológico para abastecimento dos estabelecimentos de saúde vinculados à DAB da FMS. [...] Valor Estimado: R$ 178.494,68 (cento e setenta e oito mil, quatrocentos e noventa e quatro reais e sessenta e oito centavos)."
+    },
+    {
+      "tipo": "Resultado de julgamento de propostas (Concorrência Pública nº 01/2021 – Relançamento) com abertura de prazo recursal",
+      "valor": "1º lugar: R$ 1.098.035,50; 2º lugar: R$ 1.105.875,65",
+      "contratado_cnpj": null,
+      "fundamento": "CONSTRUFORT EIRELI (1º lugar); THECON ENGENHARIA LTDA (2º lugar)",
+      "evidencia_trecho": "foram classificadas as seguintes empresas, nesta ordem: 1º lugar - CONSTRUFORT EIRELI – R$ 1.098.035,50 (Um milhão, noventa e oito mil, trinta e cinco reais e cinquenta centavos); 2º lugar - THECON ENGENHARIA LTDA - R$ 1.105.875,65 [...] e foram desclassificadas as empresas: 1) M.A.G & SERVIÇOS GERAIS LTDA e 2) YPÊ CONSTRUTORA E EMPREENDIMENTOS IMOBILIARIOS LTDA."
+    },
+    {
+      "tipo": "Resultado final de licitação (Concorrência Pública nº 02/2021)",
+      "valor": "R$ 597.741,32",
+      "contratado_cnpj": null,
+      "fundamento": "R. MELO CONSTRUTORA LTDA.",
+      "evidencia_trecho": "esta Comissão declara que foi considerada como vencedora do certame, por ter ofertado o menor preço global para os serviços objeto desta licitação, a empresa R. MELO CONSTRUTORA LTDA. com o valor de R$ 597.741,32 (quinhentos e noventa e sete mil, setecentos e quarenta e um reais e trinta e dois centavos)."
+    },
+    {
+      "tipo": "Decreto Legislativo nº 1.351/2021 – ponto facultativo",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO LEGISLATIVO Nº 1.351, DE 11 DE OUTUBRO DE 2021. Decreta ponto facultativo no dia 12 de outubro de 2021 no âmbito da Câmara Municipal de Teresina [...] Art. 1º Fica facultado, aos servidores da Câmara Municipal de Teresina, o expediente no dia 12 de outubro de 2021."
+    }
+  ]
+}

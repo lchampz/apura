@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 
-import { getBaselineDir, getCasesDir, getGabaritoDir } from "../paths.js";
+import { getBaselineDir, getCasesDir, getGabaritoDir, getRepoRoot } from "../paths.js";
 import { EditionSchema, GabaritoSchema, type Act } from "../types/index.js";
 import {
   TRAIN_CASES,
@@ -90,9 +90,17 @@ async function listGabaritoFiles(gabaritoDir = getGabaritoDir()): Promise<string
     .map((name) => join(gabaritoDir, name));
 }
 
-async function loadBaseline(caseId: string, baselineDir = getBaselineDir()) {
+function resolveBaselineDir(baselineDir?: string): string {
+  if (!baselineDir) {
+    return getBaselineDir();
+  }
+  return baselineDir.startsWith("/") ? baselineDir : join(getRepoRoot(), baselineDir);
+}
+
+async function loadBaseline(caseId: string, baselineDir?: string) {
+  const dir = resolveBaselineDir(baselineDir);
   try {
-    const raw = await readFile(join(baselineDir, `${caseId}.json`), "utf-8");
+    const raw = await readFile(join(dir, `${caseId}.json`), "utf-8");
     return EditionSchema.parse(JSON.parse(raw));
   } catch {
     return null;
@@ -110,7 +118,10 @@ function escalationFromBaseline(acts: Act[]): { total: number; escalated: number
   return { total, escalated };
 }
 
-async function evaluatePartition(gabaritoPaths: string[]): Promise<PartitionEvalResult> {
+async function evaluatePartition(
+  gabaritoPaths: string[],
+  baselineDir?: string,
+): Promise<PartitionEvalResult> {
   const f1PerCase: number[] = [];
   const fieldAccuracyPerCase: number[] = [];
   let casesCovered = 0;
@@ -123,7 +134,7 @@ async function evaluatePartition(gabaritoPaths: string[]): Promise<PartitionEval
     const caseId = basename(gabaritoPath, ".json");
     const gabaritoRaw = JSON.parse(await readFile(gabaritoPath, "utf-8"));
     const gabarito = GabaritoSchema.parse(gabaritoRaw);
-    const baseline = await loadBaseline(caseId);
+    const baseline = await loadBaseline(caseId, baselineDir);
     const expectedList = relevantActs(gabarito.atos);
     const obtainedList = baseline?.atos ?? [];
 
@@ -166,13 +177,16 @@ async function evaluatePartition(gabaritoPaths: string[]): Promise<PartitionEval
   };
 }
 
-async function computeGlobalEscalation(gabaritoPaths: string[]): Promise<EscalationMetrics> {
+async function computeGlobalEscalation(
+  gabaritoPaths: string[],
+  baselineDir?: string,
+): Promise<EscalationMetrics> {
   let totalClassifiedActs = 0;
   let actsUnderReview = 0;
 
   for (const gabaritoPath of gabaritoPaths) {
     const caseId = basename(gabaritoPath, ".json");
-    const baseline = await loadBaseline(caseId);
+    const baseline = await loadBaseline(caseId, baselineDir);
     const metrics = escalationFromBaseline(baseline?.atos ?? []);
     totalClassifiedActs += metrics.total;
     actsUnderReview += metrics.escalated;
@@ -190,7 +204,10 @@ async function computeGlobalEscalation(gabaritoPaths: string[]): Promise<Escalat
   };
 }
 
-export async function runEval(options: { holdout?: boolean } = {}): Promise<EvalResult> {
+export async function runEval(
+  options: { holdout?: boolean; baselineDir?: string } = {},
+): Promise<EvalResult> {
+  const baselineDir = options.baselineDir;
   const gabaritoPaths = await listGabaritoFiles();
   const casesDownloaded = await countCases();
 
@@ -210,8 +227,8 @@ export async function runEval(options: { holdout?: boolean } = {}): Promise<Eval
     };
   }
 
-  const globalEval = await evaluatePartition(gabaritoPaths);
-  const escalation = await computeGlobalEscalation(gabaritoPaths);
+  const globalEval = await evaluatePartition(gabaritoPaths, baselineDir);
+  const escalation = await computeGlobalEscalation(gabaritoPaths, baselineDir);
 
   let status = "ok";
   let message: string | null = null;
@@ -249,8 +266,8 @@ export async function runEval(options: { holdout?: boolean } = {}): Promise<Eval
   if (options.holdout) {
     const trainPaths = gabaritoPaths.filter((path) => TRAIN_CASES.has(basename(path, ".json")));
     const holdoutPaths = gabaritoPaths.filter((path) => !TRAIN_CASES.has(basename(path, ".json")));
-    const trainEval = await evaluatePartition(trainPaths);
-    const holdoutEval = await evaluatePartition(holdoutPaths);
+    const trainEval = await evaluatePartition(trainPaths, baselineDir);
+    const holdoutEval = await evaluatePartition(holdoutPaths, baselineDir);
 
     result.holdout = {
       train: {

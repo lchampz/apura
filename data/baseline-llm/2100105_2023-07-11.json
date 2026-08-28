@@ -1,0 +1,15 @@
+{
+  "case_id": "2100105_2023-07-11",
+  "territory_id": "2100105",
+  "date": "2023-07-11",
+  "modo": "baseline_llm_v1",
+  "atos": [
+    {
+      "tipo": "Nomeação (Portaria nº 020/2023 – GAB. PREF, de 11 de julho de 2023)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "Claudio Junior Malha Delmiro — cargo de Superintendente de Transporte e Abastecimento da Prefeitura Municipal de Afonso Cunha-MA (RG nº 274799620041 SESP-MA, CPF nº 019.298.093-95)",
+      "evidencia_trecho": "Art. 1º – Nomear o Sr. CLAUDIO JUNIOR MALHA DELMIRO, para o cargo de Superintendente de Transporte e Abastecimento da Prefeitura Municipal de Afonso Cunha-MA, portador do RG de nº. 274799620041 SESP-MA e CPF nº 019.298.093-95;"
+    }
+  ]
+}

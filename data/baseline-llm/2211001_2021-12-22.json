@@ -1,0 +1,253 @@
+{
+  "case_id": "2211001_2021-12-22",
+  "territory_id": "2211001",
+  "date": "2021-12-22",
+  "modo": "baseline_llm_v1",
+  "atos": [
+    {
+      "tipo": "Decreto de abertura de crédito suplementar",
+      "valor": "R$ 300.000,00",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão beneficiado: FWF (Fundação Wall Ferraz) – Projeto Profissionalizar Teresina; anulação de dotações da SEMDEC",
+      "evidencia_trecho": "DECRETO Nº 21.938 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Programa vigente, no valor de R$ 300.000,00 (TREZENTOS MIL REAIS)."
+    },
+    {
+      "tipo": "Decreto de abertura de crédito suplementar",
+      "valor": "R$ 218.200,00",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão beneficiado: PGM – Administração da Procuradoria",
+      "evidencia_trecho": "DECRETO Nº 21.939 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Programa vigente, no valor de R$ 218.200,00 (DUZENTOS E DEZOITO MIL E DUZENTOS E REAIS)."
+    },
+    {
+      "tipo": "Decreto de abertura de crédito suplementar",
+      "valor": "R$ 250.000,00",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão beneficiado: FMS – Aquisição de Medicamentos e Materiais Hospitalares - US Dirceu Arcoverde",
+      "evidencia_trecho": "DECRETO Nº 21.940 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Programa vigente, no valor de R$ 250.000,00 (DUZENTOS E CINQUENTA MIL REAIS)."
+    },
+    {
+      "tipo": "Decreto de abertura de crédito suplementar",
+      "valor": "R$ 9.102.000,00",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão beneficiado: FMS (Fundação Municipal de Saúde)",
+      "evidencia_trecho": "DECRETO Nº 21.941 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Programa vigente, no valor de R$ 9.102.000,00 (NOVE MILHÕES CENTO E DOIS MIL REAIS)."
+    },
+    {
+      "tipo": "Decreto de abertura de crédito suplementar (excesso de arrecadação)",
+      "valor": "R$ 6.376.747,38",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão beneficiado: FMS – Manutenção e Gestão da Assistência à Saúde",
+      "evidencia_trecho": "Art. 2º As despesas relacionadas no artigo anterior serão cobertas com recursos provenientes do Excesso de Arrecadação na Fonte de Recurso: 001 – Recursos Ordinários – Geral no Valor de R$ 6.376.747,38"
+    },
+    {
+      "tipo": "Nomeação em cargo comissionado",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "FRANCISCO ALEX MOREIRA MARTINS (CPF nº 831.402.983-15) – Chefe de Unidade de Atendimento – Categoria B, Símbolo DAM-2, da SEMCASPI",
+      "evidencia_trecho": "resolve  NOMEAR  FRANCISCO ALEX MOREIRA MARTINS, CPF nº 831.402.983-15, para exercer o cargo de Chefe de Unidade de Atendimento – Categoria B, Símbolo DAM-2, da Secretaria Municipal de Cidadania, Assistência Social e Políticas Integradas – SEMCASPI, com efeitos a partir de 01.10.2021."
+    },
+    {
+      "tipo": "Cessão/colocação de servidor à disposição (com ônus para o órgão de origem)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "PAULO MARCONDES CALDAS LOPES, matrícula nº 27858 – à disposição do IPMT",
+      "evidencia_trecho": "RESOLVE: COLOCAR à disposição do Instituto de Previdência dos Servidores do Município de Teresina - IPMT, com ônus para o órgão de origem, até 31.12.2022, o(a) servidor(a) PAULO MARCONDES CALDAS LOPES, matrícula nº 27858"
+    },
+    {
+      "tipo": "Cessão/colocação de servidor à disposição (com ônus para o órgão de origem)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "SARA REIS NEIVA EULALIO, matrícula nº 89063 – à disposição da SEMPLAN",
+      "evidencia_trecho": "RESOLVE: COLOCAR à disposição da Secretaria Municipal de Planejamento e Coordenação - SEMPLAN, com ônus para o órgão de origem, até 31.12.2021, o(a) servidor(a) SARA REIS NEIVA EULALIO, matrícula nº 89063"
+    },
+    {
+      "tipo": "Alteração de Quadro de Detalhamento da Despesa (remanejamento orçamentário)",
+      "valor": "R$ 629.477,00 (suplementado e anulado)",
+      "contratado_cnpj": null,
+      "fundamento": "Órgãos: 03 - Vice-Pref., 04 - PGM, 08 - SEMF, 17 - SAAD Leste, 19 - STRANS",
+      "evidencia_trecho": "Art. 1º Fica alterado o Quadro de Detalhamento da Despesa - QDD do exercício 2021, das Unidades Orçamentárias relacionadas abaixo, conforme Anexo Único desta Portaria. [...] Total 629.477,00         629.477,00"
+    },
+    {
+      "tipo": "Retificação de portaria orçamentária (QDD)",
+      "valor": "R$ 14.600.000,00",
+      "contratado_cnpj": null,
+      "fundamento": "Órgão: 22 - FMS",
+      "evidencia_trecho": "LEIA-SE: [...] Orgão Suple me ntado Anulado 22 - Fms 14.600.000,00       14.600.000,00    Total 14.600.000,00    14.600.000,00"
+    },
+    {
+      "tipo": "Designação de gestor e fiscal de contratos (contratos de fornecimento de cestas básicas)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "Contratadas: LP TOTAL SERVIÇO MECÂNICO EIRELI – ME e MARTIN DISTRIBUIDORA DE ALIMENTOS EIRELI – EPP. Fiscal: EDIVAN MACEDO DE SOUSA (CPF: 744.667.633-72); Gestora: ANA CAROLINA ALVES DE CARVALHO (CPF: 011.929.313-78)",
+      "evidencia_trecho": "DESIGNA SERVIDORES PÚBLICOS PARA RESPONDER PELA GESTÃO, ACOMPANHAMENTO, FISCALIZAÇÃO, AVALIAÇÃO E EXECUÇÃO DOS CONTRATOS Nº 039/2021 E 040/2021, CELEBRADOS ENTRE A SECRETARIA MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS - SEMCASPI E AS EMPRESAS LP TOTAL SERVIÇO MECÂNICO EIRELI – ME E MARTIN DISTRIBUIDORA DE ALIMENTOS EIRELI – EPP"
+    },
+    {
+      "tipo": "Termo aditivo de prorrogação (Termo de Execução Descentralizada)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "FUNDAÇÃO WALL FERRAZ - FWF",
+      "evidencia_trecho": "Objeto: Prorrogação por mais 180 (cento e oitenta) dias da vigência do Termo de Execução Descentralizada nº 001/2020 - SEMDUH/PMT."
+    },
+    {
+      "tipo": "Revogação de penalidade administrativa a fornecedor",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "Empresa não identificada no extrato (processo nº 00045.019266/2021-59)",
+      "evidencia_trecho": "Art. 1º. REVOGAR a PORTARIA/PRES/Nº 0218/2011, de 11 de Junho de 2021, decorrente de retratação da Decisão Administrativa nº 1101, de 04 de Junho de 2021, decidindo pela NÃO APLICAÇÃO DE PENALIDADE à empresa"
+    },
+    {
+      "tipo": "Termo aditivo a contrato de locação (prorrogação de 12 meses)",
+      "valor": null,
+      "contratado_cnpj": "05.522.917/0001-70 (Fundação Municipal de Saúde – locatária)",
+      "fundamento": "MARIA DAS GRAÇAS BIZERRA DA COSTA (Locadora) – CPF: 340.716.953-15",
+      "evidencia_trecho": "OBJETO: PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO DE LOCAÇÃO Nº 15/2021, POR MAIS 12 (DOZE) MESES, CONTADOS A PARTIR DO DIA 16/02/2022, TENDO COMO TERMO FINAL O DIA 16/02/2023"
+    },
+    {
+      "tipo": "Termo aditivo a convênio (prorrogação de 12 meses)",
+      "valor": null,
+      "contratado_cnpj": "06.870.026/0001-77",
+      "fundamento": "ASSOCIAÇÃO PIAUIENSE DE COMBATE AO CÂNCER (HOSPITAL SÃO MARCOS)",
+      "evidencia_trecho": "ALTERA-SE A VIGÊNCIA DO CONVÊNIO, PRORROGANDO-O POR MAIS 12 (DOZE) MESES, PASSANDO A VIGORAR ATÉ 20 DE JANEIRO DE 2023."
+    },
+    {
+      "tipo": "Ata de Registro de Preços (aquisição de medicamentos) – Pregão Eletrônico nº 055/2021",
+      "valor": "R$ 5.009.070,00",
+      "contratado_cnpj": "05.522.917/0001-70 (FMS – órgão gerenciador)",
+      "fundamento": "Diversas empresas registradas (ver atos específicos por fornecedor)",
+      "evidencia_trecho": "5.1. O valor da presente Ata de Registro de Preços é de R$ 5.009.070,00 (CINCO MILHÕES NOVE MIL E SETENTA REAIS)"
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 642.600,00",
+      "contratado_cnpj": "05.106.015/0001-52",
+      "fundamento": "CALL MED COMÉRCIO DE MEDICAMENTOS E REPRESENTAÇÃO LTDA",
+      "evidencia_trecho": "CALL MED COMÉRCIO DE MEDICAMENTOS E REPRESENTAÇÃO LTDA C.N.P.J. 05.106.015/0001-52 [...] ESPECIFICAÇÃO: Cefalotina sódica 1g, injetável. MARCA: ABL. QUANTIDADE: 153.000 (Frasco/ampola). VALOR UNITÁRIO: R$ 4,20. VALOR TOTAL: R$ 642.600,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 325.260,00",
+      "contratado_cnpj": "07.752.236/0001-23",
+      "fundamento": "MEDILAR IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTOS MÉDICOS HOSPITALARES S/A",
+      "evidencia_trecho": "MEDILAR IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTOS MÉDICOS HOSPITALARES S/A C.N.P.J. 07.752.236/0001-23 [...] ESPECIFICAÇÃO: Cefazolina Sódica 1g, injetável. MARCA: BLAU FARMACÊUTICA. QUANTIDADE: 58.500 (Frasco/ampola). VALOR UNITÁRIO: R$ 5,56. VALOR TOTAL: R$ 325.260,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 898.470,00 (R$ 816.750,00 + R$ 81.720,00)",
+      "contratado_cnpj": "12.927.876/0001-67",
+      "fundamento": "SOMA/MG PRODUTOS HOSPITALARES LTDA",
+      "evidencia_trecho": "SOMA/MG PRODUTOS HOSPITALARES LTDA C.N.P.J. 12.927.876/0001-67 [...] ESPECIFICAÇÃO: Ceftazidima 1g, pó p/injetável. MARCA: BLAU. QUANTIDADE: 49.500 (Frasco). VALOR UNITÁRIO: R$ 16,50. VALOR TOTAL: R$ 816.750,00"
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 179.206,00",
+      "contratado_cnpj": "05.675.713/0001-79",
+      "fundamento": "SUPERFIO COMÉRCIO DE PRODUTOS MÉDICOS E HOSPITALARES LTDA",
+      "evidencia_trecho": "SUPERFIO COMÉRCIO DE PRODUTOS MÉDICOS E HOSPITALARES LTDA C.N.P.J. 05.675.713/0001-79 [...] VALOR TOTALDOS LOTES: R$ 179.206,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 263.103,00",
+      "contratado_cnpj": "24.175.423/0001-00",
+      "fundamento": "EXCLUSIVA DISTRIBUIDORA DE MEDICAMENTOS LTDA - ME",
+      "evidencia_trecho": "EXCLUSIVA DISTRIBUIDORA DE MEDICAMENTOS LTDA - ME C.N.P.J. 24.175.423/0001-00 [...] VALOR TOTAL DOS LOTES: R$ 263.103,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 156.000,00",
+      "contratado_cnpj": "08.778.201/0001-26",
+      "fundamento": "DROGAFONTE LTDA",
+      "evidencia_trecho": "DROGAFONTE LTDA C.N.P.J. 08.778.201/0001-26 [...] VALOR TOTAL DOS LOTES: R$ 156.000,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 1.793.796,00",
+      "contratado_cnpj": "19.079.667/0001-50",
+      "fundamento": "W2 COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO DE MEDICAMENTOS LTDA",
+      "evidencia_trecho": "W2 COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO DE MEDICAMENTOS LTDA C.N.P.J. 19.079.667/0001-50 [...] VALOR TOTAL DOS LOTES: R$ 1.793.796,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 318.240,00",
+      "contratado_cnpj": "16.970.999/0001-31",
+      "fundamento": "DMC DISTRIBUIDORA COMÉRCIO MEDICAMENTO EIRELI",
+      "evidencia_trecho": "DMC DISTRIBUIDORA COMÉRCIO MEDICAMENTO EIRELI C.N.P.J. 16.970.999/0001-31 [...] ESPECIFICAÇÃO: Morfina, sulfato, 10mg/ml, injetável; com 1 ml. MARCA: HIPOLABOR. QUANTIDADE: 144.000 (Ampola). VALOR UNITÁRIO: R$ 2,21. VALOR TOTAL: R$ 318.240,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 268.040,00",
+      "contratado_cnpj": "40.274.237/0001-85",
+      "fundamento": "CLM FARMA COMÉRCIO E DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+      "evidencia_trecho": "CLM FARMA COMÉRCIO E DISTRIBUIDORA DE MEDICAMENTOS LTDA C.N.P.J. 40.274.237/0001-85 [...] VALOR TOTAL DOS LOTES: R$ 268.040,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 66.871,00",
+      "contratado_cnpj": "97.528.178/0001-41",
+      "fundamento": "MUNDIAL DISTRIBUIDORA DE MEDICAMENTOS EIRELI",
+      "evidencia_trecho": "MUNDIAL DISTRIBUIDORA DE MEDICAMENTOS EIRELI C.N.P.J. 97.528.178/0001-41 [...] VALOR TOTAL DOS LOTES: R$ 66.871,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 1.434,00",
+      "contratado_cnpj": "28.868.821/0001-63",
+      "fundamento": "DINÂMICA DISTRIBUIDORA DE MEDICAMENTOS EIRELI - EPP",
+      "evidencia_trecho": "DINÂMICA DISTRIBUIDORA DE MEDICAMENTOS EIRELI - EPP C.N.P.J. 28.868.821/0001-63 [...] ESPECIFICAÇÃO: Nimesulida 50mg/ml, solução oral – gotas ; frasco com 15 ml. MARCA: GEOLAB. QUANTIDADE: 600 (Frasco). VALOR UNITÁRIO: R$ 2,39. VALOR TOTAL: R$ 1.434,00."
+    },
+    {
+      "tipo": "Registro de preços – fornecedor registrado (ARP nº 86/2021)",
+      "valor": "R$ 43.400,00",
+      "contratado_cnpj": "11.215.901/0001-17",
+      "fundamento": "CIRÚRGICA BIOMÉDICA - EIRELI",
+      "evidencia_trecho": "CIRÚRGICA BIOMÉDICA - EIRELI C.N.P.J. 11.215.901/0001-17 [...] ESPECIFICAÇÃO: Norestisterona, enantato + valerato de estradiol (50 + 5 mg)/ml. MARCA: BIOLAB. QUANTIDADE: 3.100 (Frasco). VALOR UNITÁRIO: R$ 14,00. VALOR TOTAL: R$ 43.400,00"
+    },
+    {
+      "tipo": "Termo de Fomento com dispensa de chamamento público",
+      "valor": null,
+      "contratado_cnpj": "23.079.880/0001-39",
+      "fundamento": "ASSOCIAÇÃO AMIGOS DA DONA GAL",
+      "evidencia_trecho": "EXTRATO DO TERMO DE FOMENTO/DISPENSA DE CHAMAMENTO PÚBLICO Nº 011/2021. CONTRATANTE: FUNDAÇÃO WALL FERRAZ - FWF; CONTRATADO: ASSOCIAÇÃO AMIGOS DA DONA GAL Nº DO CNPJ DO CONTRATADO: 23.079.880/0001-39; OBJETO CONTRATADO: DEMOCRATIZAR O ACESSO AO CONHECIMENTO, AS FERRAMENTAS DE PRODUÇÃO E EMPREENDEDORISMO POR VIA DE AÇÕES FROMATIVAS COMUNITÁRIAS."
+    },
+    {
+      "tipo": "Apostilamento de reajuste contratual (limpeza urbana)",
+      "valor": "Acréscimo mensal de R$ 454.636,49 (32,64%), passando o valor mensal de R$ 1.392.700,08 para R$ 1.847.336,57",
+      "contratado_cnpj": null,
+      "fundamento": "CONSÓRCIO TERESINA AMBIENTAL - CTA",
+      "evidencia_trecho": "deve ser acrescida a quantia de R$ 454.636,49 (quatrocentos e cinquenta e quatro mil, seiscentos e trinta e seis reais e quarenta e nove centavos), que corresponde a aproximadamente 32,64% (trinta e dois inteiros e sessenta e quatro centésimos por cento) do valor total incialmente contratado, totalizando o valor corresponde aR$1.847.336,57"
+    },
+    {
+      "tipo": "Termo aditivo de reequilíbrio econômico-financeiro",
+      "valor": "R$ 158.450,95 (3,27% do valor original)",
+      "contratado_cnpj": "07.686.322/0001-85",
+      "fundamento": "AGRIMAZA INDUSTRIAL E MINERAÇÃO LTDA - EPP",
+      "evidencia_trecho": "O valor constante na CLÁUSULA SÉTIMA (DO VALOR DO CONTRATO) será reequilibrado em R$ 158.450,95 (cento cinqüenta oito mil, quatrocentos cinqüenta reais e noventa cinco centavos), que corresponde a 3,27% (três vírgula vinte sete centésimos por cento) do valor original do aludido contrato"
+    },
+    {
+      "tipo": "Contrato de obra pública (Concorrência Pública nº 029/2020)",
+      "valor": "R$ 578.382,18",
+      "contratado_cnpj": "12.187.423/0001-41",
+      "fundamento": "MORAIS MARQUES & CIA LTDA EPP",
+      "evidencia_trecho": "EMPRESA: MORAIS MARQUES & CIA LTDA EPP. CNPJ: 12.187.423/0001-41. OBJETO: Contratação de empresa CONSTRUTORA PARA EXECUÇÃO DOS SERVIÇOS DE PARALELEPÍPEDO NAS RUAS [...] VALOR: R$ 578.382,18 (quinhentos setenta oito mil e trezentos oitenta dois reais e dezoito centavos)."
+    },
+    {
+      "tipo": "Homologação de licitação (Concorrência Pública nº 29/2021 – SAAD/LESTE)",
+      "valor": "R$ 578.382,18",
+      "contratado_cnpj": "12.187.423/0001-41",
+      "fundamento": "MORAIS MARQUES & CIA LTDA",
+      "evidencia_trecho": "a empresa MORAIS MARQUES & CIA LTDA, inscrita no CPNJ (MF) sob o nº 12.187.423/0001-41 e Inscrição Estadual nº 19.301.664-8, relacionada no Mapa Comparativo de Preços e Resultado Classificatório com valor licitado de R$ 578.382,18"
+    },
+    {
+      "tipo": "Resultado/classificação final de licitação (Concorrência Pública nº 001/2021 – CPL Compras, técnica e preço)",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "CONSÓRCIO CODEX REMOTE – CIÊNCIAS ESPACIAIS DE IMAGENS DIGITAIS LTDA-ICARE ESTRATEGIA AMBIENTAL LTDA",
+      "evidencia_trecho": "chegou na classificação final do certame estabelecendo a empresa habilitada CONSÓRCIO CODEX REMOTE – CIÊNCIAS ESPACIAIS DE IMAGENS DIGITAIS LTDA-ICARE ESTRATEGIA AMBIENTAL LTDA como VENCEDORA do certame, obtendo a NOTA FINAL 82.9/100."
+    },
+    {
+      "tipo": "Aviso de licitação (Concorrência Pública nº 04/2021 – Relançamento, CPL Obras III)",
+      "valor": "R$ 4.922.523,06",
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Objeto: CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DOS SERVIÇOS DE COMPLEMENTAÇÃO DE IMPLANTAÇÃO DE VIADUTO ENTRE AS AVENIDAS BARÃO DE GURGUÉIA E HENRY WALL DE CARVALHO, BAIRRO TABULETA, ZONA SUL DE TRESINA-PI. [...] Valor do objeto licitado: R$ 4.922.523,06 (quatro milhões, novecentos e vinte e dois mil, quinhentos e vinte e três reais e seis centavos)."
+    }
+  ]
+}

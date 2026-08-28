@@ -15,6 +15,7 @@
     "test:watch": "vitest",
     "pipeline": "tsx scripts/pipeline.ts",
     "eval": "tsx scripts/eval.ts",
+    "baseline:llm": "tsx scripts/baseline-llm.ts",
     "baseline": "tsx scripts/pipeline.ts --offline",
     "collect": "tsx scripts/cli.ts collect",
     "eval:holdout": "tsx scripts/eval.ts --holdout"

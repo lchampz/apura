@@ -33,11 +33,17 @@ function defaultModel(provider: string): string {
   return provider === "anthropic" ? "claude-opus-5" : "gpt-4o-mini";
 }
 
+export interface CompleteResult {
+  content: string;
+  inputTokens: number;
+  outputTokens: number;
+}
+
 async function completeOpenAI(
   prompt: string,
   model: string,
   apiKey: string,
-): Promise<string> {
+): Promise<CompleteResult> {
   const base = process.env.LLM_BASE_URL ?? "https://api.openai.com/v1";
   const response = await fetch(`${base}/chat/completions`, {
     method: "POST",
@@ -59,15 +65,20 @@ async function completeOpenAI(
 
   const data = (await response.json()) as {
     choices: Array<{ message: { content: string } }>;
+    usage?: { prompt_tokens?: number; completion_tokens?: number };
   };
-  return data.choices[0]?.message.content ?? "";
+  return {
+    content: data.choices[0]?.message.content ?? "",
+    inputTokens: data.usage?.prompt_tokens ?? 0,
+    outputTokens: data.usage?.completion_tokens ?? 0,
+  };
 }
 
 async function completeAnthropic(
   prompt: string,
   model: string,
   apiKey: string,
-): Promise<string> {
+): Promise<CompleteResult> {
   const client = new Anthropic({ apiKey });
   const msg = await client.messages.create({
     model,
@@ -75,16 +86,20 @@ async function completeAnthropic(
     thinking: { type: "adaptive" },
     messages: [{ role: "user", content: prompt }],
   });
-  return msg.content
-    .filter((b) => b.type === "text")
-    .map((b) => b.text)
-    .join("");
+  return {
+    content: msg.content
+      .filter((b) => b.type === "text")
+      .map((b) => b.text)
+      .join(""),
+    inputTokens: msg.usage.input_tokens,
+    outputTokens: msg.usage.output_tokens,
+  };
 }
 
-export async function complete(
+export async function completeWithUsage(
   prompt: string,
   options: { model?: string } = {},
-): Promise<string> {
+): Promise<CompleteResult> {
   const provider = resolveProvider();
   const model = options.model ?? process.env.LLM_MODEL ?? defaultModel(provider);
   const useFixtures = process.env.APURA_USE_FIXTURES === "1";
@@ -94,8 +109,16 @@ export async function complete(
   if (useFixtures) {
     try {
       const raw = await readFile(path, "utf-8");
-      const payload = JSON.parse(raw) as { response: string };
-      return payload.response;
+      const payload = JSON.parse(raw) as {
+        response: string;
+        inputTokens?: number;
+        outputTokens?: number;
+      };
+      return {
+        content: payload.response,
+        inputTokens: payload.inputTokens ?? 0,
+        outputTokens: payload.outputTokens ?? 0,
+      };
     } catch {
       // fall through to API or stub
     }
@@ -103,10 +126,14 @@ export async function complete(
 
   const apiKey = process.env.LLM_API_KEY;
   if (!apiKey) {
-    return "[stub] configure LLM_API_KEY ou APURA_USE_FIXTURES=1";
+    return {
+      content: "[stub] configure LLM_API_KEY ou APURA_USE_FIXTURES=1",
+      inputTokens: 0,
+      outputTokens: 0,
+    };
   }
 
-  const content =
+  const result =
     provider === "anthropic"
       ? await completeAnthropic(prompt, model, apiKey)
       : await completeOpenAI(prompt, model, apiKey);
@@ -114,9 +141,27 @@ export async function complete(
   await mkdir(dirname(path), { recursive: true });
   await writeFile(
     path,
-    JSON.stringify({ prompt, model, response: content }, null, 2),
+    JSON.stringify(
+      {
+        prompt,
+        model,
+        response: result.content,
+        inputTokens: result.inputTokens,
+        outputTokens: result.outputTokens,
+      },
+      null,
+      2,
+    ),
     "utf-8",
   );
 
-  return content;
+  return result;
+}
+
+export async function complete(
+  prompt: string,
+  options: { model?: string } = {},
+): Promise<string> {
+  const result = await completeWithUsage(prompt, options);
+  return result.content;
 }

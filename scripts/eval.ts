@@ -6,9 +6,18 @@ function formatMetric(value: number | null | undefined, digits = 3): string {
   return value.toFixed(digits);
 }
 
+function parseBaselineDir(): string | undefined {
+  const index = process.argv.indexOf("--baseline-dir");
+  if (index === -1) {
+    return undefined;
+  }
+  return process.argv[index + 1];
+}
+
 async function main(): Promise<number> {
   const holdout = process.argv.includes("--holdout");
-  const result = await runEval({ holdout });
+  const baselineDir = parseBaselineDir();
+  const result = await runEval({ holdout, baselineDir });
 
   console.log("Apura — Eval Harness");
   console.log("─".repeat(48));

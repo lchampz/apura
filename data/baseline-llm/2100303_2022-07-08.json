@@ -1,0 +1,15 @@
+{
+  "case_id": "2100303_2022-07-08",
+  "territory_id": "2100303",
+  "date": "2022-07-08",
+  "modo": "baseline_llm_v1",
+  "atos": [
+    {
+      "tipo": "Decreto de concessão de aposentadoria por idade (com proventos proporcionais)",
+      "valor": "R$ 1.212,00 (mil duzentos e doze reais) mensais de proventos proporcionais",
+      "contratado_cnpj": null,
+      "fundamento": "JOSE CORRÊA LIMA (servidor, cargo de Professor Nível I) — RG nº 114693 SSP/PI, CPF nº 102.419.811-15",
+      "evidencia_trecho": "DECRETO N.º 174 DE 08 DE JULHO DE 2022. “CONCEDE APOSENTADORIA POR IDADE PARA JOSE CORRÊA LIMA, COM PROVENTOS PROPORCIONAIS E DÁ OUTRAS PROVIDÊNCIAS.” [...] Art. 1º. Conceder o benefício da aposentadoria por idade, com proventos proporcionais, ao servidor JOSE CORRÊA LIMA, portador do RG nº 114693 SSP/PI e CPF nº 102.419.811-15, ingressou no serviço público mediante concurso público em 05/ 05/2011, para o cargo de professor Nivel I. Art. 2º. Os proventos proporcionais serão no valor de R$ 1212,00 (mil duzentos e doze reais), calculados na forma do art. 57 e art. 58 ambos da Lei Municipal nº228/2008"
+    }
+  ]
+}
