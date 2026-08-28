@@ -53,6 +53,22 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 
 **Distribution (R2b):** WhatsApp share (OG preview + `wa.me` pre-fill, no auto-send), email digest HTML, embeddable widget for observatory sites. See README § Distribution and `docs/13 - Distribuição e Canais.md`.
 
+```bash
+make boletim      # generate site/edicao.json from pipeline baseline
+make distribute   # export WhatsApp cards, email digest, widget feed
+make site         # preview edition + embed demo at http://localhost:8080
+```
+
+| Output | Path |
+|---|---|
+| Email digest (HTML) | `dist/email/digest.html` |
+| Widget feed (approved only) | `site/widget/feed.json` |
+| WhatsApp card text | `dist/whatsapp/{story_id}.txt` |
+| Draft queue (under review) | `dist/draft/` |
+| Embed sample page | `site/embed.html` |
+
+Share buttons stay disabled until items leave the **Under review** queue (`em_apuracao` / `human_approved: false`).
+
 ---
 
 ## Measured Improvement (15 pts)

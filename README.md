@@ -61,6 +61,7 @@ make eval       # F1 vs ground truth (20 cases; ~0.775 global expected)
 make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split in data/gabarito/HOLDOUT.md
 make baseline   # run pipeline on data/cases/ → data/baseline/
 make boletim    # generate site/edicao.json from baseline
+make distribute # export WhatsApp cards, email digest, widget feed (see SUBMISSION.md)
 make trajetorias # export sample agent trajectories to data/trajetorias/
 make site       # static edition at http://localhost:8080
 ```
