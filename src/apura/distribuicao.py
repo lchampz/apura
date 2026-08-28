@@ -167,6 +167,24 @@ def gerar_widget_json(edicao: dict) -> dict:
     }
 
 
+def _montar_digest_edicao(edicao: dict, noticias: list[dict], *, base_url: str) -> str:
+    """Texto de digest da edição para wa.me (apenas aprovadas)."""
+    edicao_data = edicao.get("edicao", "")
+    headlines = []
+    for n in noticias[:5]:
+        titulo = n.get("titulo_en") or n.get("titulo", "")
+        mun = n.get("municipio", "")
+        uf = n.get("uf", "")
+        headlines.append(f"{titulo} ({mun}, {uf})")
+    edition_url = f"{base_url.rstrip('/')}/"
+    linhas = [
+        f"APURA — All municipalities, {edicao_data}",
+        *headlines,
+        f"Read verified excerpts: {edition_url}",
+    ]
+    return _truncar("\n".join(linhas), WHATSAPP_MAX_CHARS)
+
+
 def _escrever_whatsapp_cards(
     noticias: list[dict],
     dest_dir: Path,
@@ -242,8 +260,14 @@ def distribuir(
     site_widget.mkdir(parents=True, exist_ok=True)
     (site_widget / "feed.json").write_text(feed_path.read_text(encoding="utf-8"), encoding="utf-8")
 
+    # Edition digest wa.me (approved headlines only)
+    digest_texto = _montar_digest_edicao(edicao, aprovadas, base_url=base_url)
+    digest_wa_path = root / "whatsapp" / "edition-digest.txt"
+    digest_wa_path.write_text(digest_texto + "\n", encoding="utf-8")
+
     return {
         "digest": digest_path,
         "preview": preview_path,
         "widget": feed_path,
+        "whatsapp_digest": digest_wa_path,
     }

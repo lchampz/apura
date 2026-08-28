@@ -57,7 +57,8 @@ def verificar(ato: dict, texto_fonte: str) -> dict:
             em_apuracao = True
 
     cnpj = ato.get("contratado_cnpj")
-    if cnpj and _apenas_digitos(cnpj) not in _apenas_digitos(texto_fonte):
+    exige_cnpj = ato.get("tipo") == "dispensa_licitacao"
+    if exige_cnpj and cnpj and _apenas_digitos(cnpj) not in _apenas_digitos(texto_fonte):
         confianca = max(0.1, confianca - 0.2)
         verificado = False
         em_apuracao = True

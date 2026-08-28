@@ -98,6 +98,10 @@ def test_distribuir_separa_aprovados_e_draft(tmp_path):
     assert result["digest"].exists()
     assert result["preview"].exists()
     assert result["widget"].exists()
+    assert result["whatsapp_digest"].exists()
+    digest_txt = result["whatsapp_digest"].read_text(encoding="utf-8")
+    assert NOTICIA_APROVADA["titulo_en"] in digest_txt
+    assert NOTICIA_RASCUNHO["evidencia"] not in digest_txt
 
     feed = json.loads(result["widget"].read_text(encoding="utf-8"))
     assert len(feed["items"]) == 1
