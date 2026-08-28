@@ -89,6 +89,9 @@ def rodar_baseline(*, force_offline: bool | None = None) -> list[Path]:
 
 
 def main() -> int:
+    import logging
+
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
     offline_flag = "--offline" in sys.argv
     paths = rodar_baseline(force_offline=True if offline_flag else None)
     modo = json.loads(paths[0].read_text(encoding="utf-8"))["modo"] if paths else "?"

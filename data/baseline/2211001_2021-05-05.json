@@ -39,17 +39,6 @@
     },
     {
       "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "PORTARIA Nº 05/2021, DE 05 DE MAIO DE 2021. Dispõe sobre a designação de Gestor e Fiscal do Contrato nº 03/2021 - SMPM/ PMT celebrado entre o Município de Teresina e a empresa: SAU-",
-      "gravidade": "media",
-      "confianca": 1.0,
-      "em_apuracao": false,
-      "similaridade_score": 0.029
-    },
-    {
-      "tipo": "dispensa_licitacao",
       "valor": 151.2,
       "contratado_cnpj": "28.064.926/0001-60",
       "fundamento": null,

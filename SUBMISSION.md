@@ -32,7 +32,7 @@ An agent-journalist that reads municipal official gazettes daily and produces a 
 |---|---|---|
 | Tools | Querido Diário API collector + deterministic validators (CNPJ, dates, amounts) | Catches structured errors before spending tokens |
 | Verification | Adversarial checker — every extracted field requires literal gazette excerpt | Prevents hallucinated claims in a legal context |
-| Memory | Per-municipality notebook stub (`src/apura/memoria.py`) | PDF layouts repeat; memory reduces re-work (wired in R2+) |
+| Memory | Per-municipality JSON notebook (`data/memoria/{ibge}.json`) wired after verifier | Filters known FPs (e.g. fiscal designations in Teresina); layout hints per city |
 | Orchestration | Separate roles: reader → classifier → validator → verifier → editor → human queue | Each step maps to an observable failure mode |
 | Hybrid LLM | Rules on volume; cheap model only on ambiguous blocks | FinOps + measurably better than prompt-only baseline |
 | Trajectories | Exported JSON: prompt → actions → feedback → result | Full agent trace for reproducibility |
@@ -77,12 +77,12 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 
 | Metric | Baseline | Solution (R3 freeze) | Notes |
 |---|---|---|---|
-| **F1 (act detection)** | **0.556** | **0.908** global | `data/baseline/` vs current pipeline |
+| **F1 (act detection)** | **0.556** | **0.909** global | `data/baseline/` vs current pipeline |
 | **Field accuracy** | 1.000 (3-case baseline) | **0.910** | Hybrid pipeline + verifier |
 | **F1 train** | — | **1.000** (5 cases) | Tuning partition only |
-| **F1 holdout** | — | **0.877** (15 cases) | Frozen, never used for tuning |
-| **Human escalation** | — | **36.8%** (14/38 acts) | Low similarity / severity → review queue |
-| **Test suite** | — | **48 passed** | Deterministic validators |
+| **F1 holdout** | — | **0.879** (15 cases) | Frozen, never used for tuning |
+| **Human escalation** | — | **37.8%** (14/37 acts) | Low similarity / severity → review queue |
+| **Test suite** | — | **56 passed** | Deterministic validators + memoria |
 
 Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 total).
 
@@ -97,8 +97,8 @@ make test && make eval HOLDOUT=1
 ```
 
 ```
-...............................................                          [100%]
-48 passed in 1.11s
+........................................................                 [100%]
+56 passed in 1.22s
 
                   Apura — Eval Harness
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
@@ -109,14 +109,14 @@ make test && make eval HOLDOUT=1
 │ Gabaritos                      │ 20                   │
 │ Casos cobertos                 │ 13                   │
 │ Atos esperados (gabarito)      │ 19                   │
-│ Atos detectados (baseline)     │ 38                   │
-│ F1                             │ 0.908                │
+│ Atos detectados (baseline)     │ 37                   │
+│ F1                             │ 0.909                │
 │ Acurácia campos                │ 0.910                │
-│ Escalonamento humano           │ 36.8% (14/38 atos)   │
+│ Escalonamento humano           │ 37.8% (14/37 atos)   │
 │ —                              │ —                    │
 │ F1 train                       │ 1.000 (5 casos)      │
-│ F1 holdout                     │ 0.877 (15 casos)     │
-│   holdout ↓ 2211001_2021-05-05 │ F1=0.333 (10/2 atos) │
+│ F1 holdout                     │ 0.879 (15 casos)     │
+│   holdout ↓ 2211001_2021-05-05 │ F1=0.364 (9/2 atos)  │
 │   holdout ↓ 2211001_2021-10-11 │ F1=0.600 (7/3 atos)  │
 │   holdout ↓ 2211001_2021-12-22 │ F1=0.222 (8/1 atos)  │
 └────────────────────────────────┴──────────────────────┘

@@ -1,16 +1,20 @@
-"""Pipeline v0: leitor → classificador híbrido → validadores → verificador → JSON."""
+"""Pipeline v0: leitor → classificador híbrido → validadores → verificador → memória → JSON."""
 
 from __future__ import annotations
 
 import json
+import logging
 from pathlib import Path
 
 from apura.leitor import ler_arquivo, segmentar
 from apura.llm_classifier import classificar_bloco
 from apura.fila import LIMIAR_CONFIANCA, deve_escalar
+from apura.memoria import filtrar_atos
 from apura.trajetoria import Trajetoria
 from apura.validadores import formatar_cnpj, validar_data
 from apura.verificador import verificar
+
+logger = logging.getLogger(__name__)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CASES_DIR = REPO_ROOT / "data" / "cases"
@@ -35,17 +39,20 @@ def _aplicar_validadores(ato: dict) -> dict:
     return ato
 
 
-def _atos_internos(texto: str, *, data_diario: str) -> list[dict]:
-    """Atos relevantes após classificador/validadores/verificador (pré-filtro publicação)."""
+def _atos_internos(texto: str, *, data_diario: str, territory_id: str) -> list[dict]:
+    """Atos relevantes após classificador/validadores/verificador/memória."""
     blocos = segmentar(texto)
-    internos: list[dict] = []
+    verificados: list[dict] = []
     for b in blocos:
         ato = classificar_bloco(b, data_diario=data_diario)
         if not ato.get("relevante"):
             continue
         ato = _aplicar_validadores(ato)
-        internos.append(verificar(ato, texto))
-    return internos
+        verificados.append(verificar(ato, texto))
+
+    candidatos = [a for a in verificados if a.get("verificado") or a.get("em_apuracao")]
+    mantidos, _ = filtrar_atos(candidatos, territory_id, data_diario=data_diario)
+    return mantidos
 
 
 def calcular_escalonamento(atos_internos: list[dict]) -> dict:
@@ -71,9 +78,9 @@ def metricas_escalonamento_caso(case_id: str) -> dict:
     txt_path = CASES_DIR / f"{case_id}.txt"
     if not txt_path.exists():
         return calcular_escalonamento([])
-    _, data = case_id.rsplit("_", 1)
+    territory_id, data = case_id.rsplit("_", 1)
     texto = txt_path.read_text(encoding="utf-8")
-    return calcular_escalonamento(_atos_internos(texto, data_diario=data))
+    return calcular_escalonamento(_atos_internos(texto, data_diario=data, territory_id=territory_id))
 
 
 def processar_texto(
@@ -129,12 +136,23 @@ def processar_texto(
                 },
             )
 
-    # Mantém verificados e em apuração (similaridade baixa mas evidência parcial)
-    atos_finais = [
-        a
-        for a in atos_verificados
-        if a.get("verificado") or a.get("em_apuracao")
-    ]
+    candidatos = [a for a in atos_verificados if a.get("verificado") or a.get("em_apuracao")]
+    atos_finais, suprimidos = filtrar_atos(candidatos, territory_id, data_diario=data)
+    if trajetoria:
+        for s in suprimidos:
+            trajetoria.registrar(
+                "memoria",
+                {"tipo": s.get("tipo"), "motivo": s.get("motivo_memoria")},
+                tool="filtrar_atos",
+                output={"suprimido": True},
+            )
+    if suprimidos:
+        logger.info(
+            "memoria[%s] suprimiu %d ato(s) em %s",
+            territory_id,
+            len(suprimidos),
+            case_id,
+        )
 
     atos_saida: list[dict] = []
     for a in atos_finais:

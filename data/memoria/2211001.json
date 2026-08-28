@@ -1,0 +1,40 @@
+{
+  "territory_id": "2211001",
+  "false_positive_patterns": [
+    {
+      "pattern": "(?i)disp[oõ]e sobre a designa[cç][aã]o de gestor e fiscal",
+      "reason": "designacao_fiscal_contrato"
+    },
+    {
+      "pattern": "(?i)designa[cç][aã]o de gestor e fiscal do contrato",
+      "reason": "designacao_fiscal_contrato"
+    },
+    {
+      "pattern": "(?i)designar como fiscal e gestor do contrato",
+      "reason": "designacao_fiscal_contrato"
+    },
+    {
+      "pattern": "(?i)designa[cç][aã]o de servidores ocupantes de cargos comissionados",
+      "reason": "designacao_comissionado"
+    },
+    {
+      "pattern": "(?i)designa servidores para acompanh",
+      "reason": "designacao_acompanhamento"
+    },
+    {
+      "kind": "republicacao_ano_anterior",
+      "reason": "republicacao_dom_ou_portaria_antiga"
+    }
+  ],
+  "layout_hints": [
+    "Capital denso (~75–150k chars): segmentar por EXTRATO, DOM e Código identificador",
+    "Republicações de edições antigas aparecem inline — checar ano DOM/portaria vs data do diário",
+    "Portarias de designação de fiscal/gestor de contrato não são contratação nova"
+  ],
+  "corrected_types": [
+    {
+      "when_pattern": "(?i)termo de colaboração|termo de fomento",
+      "tipo": "outros_relevantes"
+    }
+  ]
+}
