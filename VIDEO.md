@@ -14,16 +14,17 @@ Show: **specific problem → fair baseline failure → live measured improvement
 
 | # | Time | Shot | On screen | Action |
 |---|---|---|---|---|
-| 1 | 0:00–0:30 | Wide | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
-| 2 | 0:30–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
-| 3 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
-| 4 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
-| 5 | 2:45–3:15 | Browser | `http://localhost:8080` — hero + first card | Zoom evidence, confidence badge, "Under review" if present |
-| 6 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
-| 7 | 3:30–3:50 | Browser | Municipality `<select id="filtro-municipio">` | Switch municipalities; feed filters without reload |
-| 8 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
-| 9 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.556 → 0.909; mention removed republication experiment |
-| 10 | 4:45–5:00 | Terminal or doc | Holdout Teresina lines in eval output | Hot take: capital gazettes still hard; CTA + repo URL |
+| 1 | 0:00–0:20 | Wide | Browser — `site/landing.html` hero + stats (2,504 / 20.7M) | Open demo; hold on headline and stat block; click **Read today's edition** |
+| 2 | 0:20–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
+| 3 | 0:45–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
+| 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
+| 5 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
+| 6 | 2:45–3:15 | Browser | `http://localhost:8080/index.html` — masthead + first card | Zoom evidence, confidence badge, "Under review" if present |
+| 7 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
+| 8 | 3:30–3:50 | Browser | Municipality `<select id="filtro-municipio">` or `?city=2700904` deep link | Switch municipalities; feed filters without reload |
+| 9 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
+| 10 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.556 → 0.909; mention removed republication experiment |
+| 11 | 4:45–5:00 | Terminal or doc | Holdout Teresina lines in eval output | Hot take: capital gazettes still hard; CTA + repo URL |
 
 ---
 
@@ -41,7 +42,8 @@ make test && make eval HOLDOUT=1
 
 # ON CAMERA — site (separate terminal: make site, then browser)
 make site
-# → http://localhost:8080
+# → http://localhost:8080/landing.html   (hero stats — open here)
+# → http://localhost:8080/index.html?city=2700904   (filtered edition)
 
 # ON CAMERA — distribution artifacts (if time)
 ls dist/whatsapp/
@@ -79,6 +81,11 @@ Expected eval highlights (pinned at submission freeze):
 - Multi-agent pipeline: reader → classifier → validators → verifier → memory → editor.
 - Same 20 versioned cases, frozen holdout (`data/gabarito/HOLDOUT.md`).
 - Narrate train F1 1.000 vs holdout 0.879 as honest generalization.
+
+### Landing + edition (0:00–0:45, 2:45–3:50)
+
+- `site/landing.html` — hero headline, **2,504** news deserts / **20.7M** people stats, live ticker from `edicao.json`.
+- Click-through to `index.html`; deep link `?city=<ibge>` pre-selects municipality filter.
 
 ### Site + municipality filter (2:45–3:50)
 
@@ -128,4 +135,5 @@ Expected eval highlights (pinned at submission freeze):
 | Reproduction | `REPRODUCTION.md` |
 | Agent trajectories | `data/trajetorias/README.md` |
 | Hot takes | `docs/07 - Hot Takes e Falhas.md` |
+| Landing page | `site/landing.html` |
 | Live demo site | `site/index.html` |

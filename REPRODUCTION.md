@@ -113,9 +113,22 @@ Share buttons on the site stay disabled for items in the **Under review** queue 
 make site
 ```
 
-Open **http://localhost:8080** — main edition at `/`, embed demo at `/embed.html`.
+In the browser:
+
+| URL | What to check |
+|---|---|
+| **http://localhost:8080/landing.html** | Hero headline, **2,504** / **20.7M** stats, live ticker from `edicao.json` |
+| **http://localhost:8080/index.html?city=2700904** | Edition filtered to Belo Monte AL (deep link pre-selects municipality) |
+| **http://localhost:8080/embed.html** | Embeddable widget demo |
 
 Press `Ctrl+C` to stop the server.
+
+Optional — generate social story cards (requires `make boletim` first):
+
+```bash
+uv run python scripts/generate_story_cards.py
+# → site/story-cards/*.png (or SVG if Pillow unavailable)
+```
 
 ---
 

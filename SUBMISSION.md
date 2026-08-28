@@ -45,11 +45,13 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 
 | Deliverable | Evidence |
 |---|---|
+| Landing page | `site/landing.html` — hero stats (2,504 deserts / 20.7M people), live ticker, CTA to edition; served at `/landing.html` on Pages |
 | Human-grade bulletin | `make boletim` → `site/edicao.json`; editorial tone, not raw LLM dump |
 | Evidence-linked claims | Each card: literal PT excerpt + PDF URL + confidence badge |
 | Calibrated confidence | High / medium / low badges; low + severe → human queue |
 | Polished site | Static edition at `site/` — masthead, typography per design spec |
-| Municipality filter | Client-side `<select>` filters feed without reload |
+| Municipality filter | Client-side `<select>` filters feed without reload; `?city=<ibge>` deep link (e.g. `index.html?city=2700904`) |
+| Story cards (social) | `uv run python scripts/generate_story_cards.py` → `site/story-cards/` (1080×1920 PNG/SVG from approved items) |
 
 **Distribution (R2b):** WhatsApp share (OG preview + `wa.me` pre-fill, no auto-send), email digest HTML, embeddable widget for observatory sites. See README § Distribution and `docs/13 - Distribuição e Canais.md`.
 
