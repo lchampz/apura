@@ -1,0 +1,24 @@
+{
+  "case_id": "2700706_2024-02-29",
+  "territory_id": "2700706",
+  "date": "2024-02-29",
+  "modo": "offline",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "14.813.501/0001-00",
+      "fundamento": "Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº 14.813.501/0001- 00)",
+      "evidencia_trecho": "2º Termo Aditivo ao Contrato nº 001/2022 – Processo nº 0001.2022/02 – Procedimento de Contratação: Dispensa nº 001/2022 Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº",
+      "gravidade": "media"
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "BC01779C\nINSTITUTO DE PREVIDENCIA E ASSISTENCIA DOS\nSERVIDORES DO MUNICIPIO DE BATALHA\nPORTARIA N. 010/2015 BATALHA PREV\nPORTARIA N. 010/2015 DE, 01 DE SETEMBRO DE 2015.\nCONCEDE APOSENTADORIA VOLUNTÁR",
+      "gravidade": "baixa"
+    }
+  ]
+}

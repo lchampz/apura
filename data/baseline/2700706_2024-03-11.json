@@ -1,0 +1,32 @@
+{
+  "case_id": "2700706_2024-03-11",
+  "territory_id": "2700706",
+  "date": "2024-03-11",
+  "modo": "offline",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Alagoas , 11 de Março de 2024   •   Diário Oficial dos Municípios do Estado de Alagoas   •    ANO XI | Nº 2254\nESTADO DE ALAGOAS\nPREFEITURA MUNICIPAL DE BATALHA\nINSTITUTO DE PREVIDENCIA E ASSISTENCIA ",
+      "gravidade": "baixa"
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "20A8944A\nINSTITUTO DE PREVIDENCIA E ASSISTENCIA DOS\nSERVIDORES DO MUNICIPIO DE BATALHA\nPORTARIA N. 009/2017 DE, 03 DE JULHO DE 2017.\nPORTARIA N. 009/2017 DE, 03 DE JULHO DE 2017.\nCONCEDE APOSENTADORIA",
+      "gravidade": "baixa"
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "E7659D1B\nINSTITUTO DE PREVIDENCIA E ASSISTENCIA DOS\nSERVIDORES DO MUNICIPIO DE BATALHA\nPORTARIA N.009/2016 DE, 01 DE ABRIL DE 2016.\nPORTARIA N.009/2016 DE, 01 DE ABRIL DE 2016.\nCONCEDE APOSENTADORIA V",
+      "gravidade": "baixa"
+    }
+  ]
+}

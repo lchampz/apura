@@ -1,5 +1,17 @@
 {
   "territory_id": "2700706",
   "date": "2024-02-29",
-  "atos": []
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "14.813.501/0001-00",
+      "fundamento": "Lei Federal nº 8.666/93 (Art. 57, § 1º, II)",
+      "evidencia_trecho": "2º Termo Aditivo ao Contrato nº 001/2022 – Processo nº 0001.2022/02 – Procedimento de Contratação: Dispensa nº 001/2022 – Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº 14.813.501/0001- 00) – Objeto contratual: Serviços de Consultoria e Investimento Realizados para o Instituto de Previdência de Batalha",
+      "gravidade": "media",
+      "notas_rotulador": "armadilha: dispensa diluída em extrato de aditivo — fácil perder entre cabeçalhos"
+    }
+  ]
 }

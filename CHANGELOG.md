@@ -29,10 +29,25 @@
 
 ## Histórico
 
-### baseline — (pendente D1 tarde)
+### baseline — 2026-08-28
 
 **Hipótese:** prompt único no mesmo modelo estabelece piso mensurável.
 
-**Mudança:** `baseline/prompt.md` — ainda não executado.
+**Mudança:** `baseline/prompt.md` + `apura.baseline_runner` (LLM ou offline determinístico).
 
-**Evidência:** pendente gabarito + execução.
+**Evidência (eval):**
+
+| Métrica | Baseline | Esta versão | Δ |
+|---|---|---|---|
+| F1 atos relevantes | 0.556 | 0.556 | — |
+| Acurácia campos | 1.000 | 1.000 | — |
+| Casos cobertos | 3/3 | 3/3 | — |
+| Atos esperados | 2 | 2 | — |
+| Atos detectados | 6 | 6 | — |
+| F1 por caso | 0.667 / 1.000 / 0.000 | — | — |
+
+**Modo de falha observado:** 4 falsos positivos em portarias de aposentadoria republicadas (`2024-03-11`); 1 FP extra em `2024-02-29`.
+
+**Removido?** não
+
+**Nota:** execução em modo `offline` (sem `LLM_API_KEY`) — regex/keywords como baseline justo temporário.

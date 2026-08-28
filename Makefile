@@ -8,7 +8,7 @@ setup:
 	@echo "Ambiente pronto. Copie .env.example para .env se for usar LLM."
 
 baseline:
-	$(PYTHON) -m apura.llm --mode baseline 2>/dev/null || echo "Baseline: configure LLM em .env (pendente D1 tarde)"
+	$(PYTHON) -m apura.baseline_runner
 
 eval:
 	$(PYTHON) eval/run.py

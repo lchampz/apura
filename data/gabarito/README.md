@@ -1,47 +1,37 @@
 # Gabarito manual — Apura
 
-Rotulagem **manual** dos diários em `data/cases/`. Schema completo em
+Rotulagem **manual** dos diários em `data/cases/`. Schema em
 `docs/09 - Gabarito e Rotulagem.md`.
 
-## Formato (`{territory_id}_{date}.json`)
+## Decisões de rotulagem (2026-08-28)
 
-```json
-{
-  "territory_id": "2700706",
-  "date": "2024-03-05",
-  "atos": []
-}
-```
-
-Cada ato relevante em `atos`:
-
-| Campo | Tipo | Obrigatório |
+| Caso | Atos relevantes | Decisão |
 |---|---|---|
-| `tipo` | string (taxonomia docs/09) | sim |
-| `valor` | number \| null | quando existir |
-| `contratado_cnpj` | string | quando existir |
-| `fundamento` | string | quando citado |
-| `evidencia_trecho` | string (≥ 20 chars, literal do .txt) | sim |
-| `gravidade` | `alta` \| `media` \| `baixa` | sim |
+| `2700706_2024-02-29` | 1 | Aditivo contratual (Dispensa 001/2022) — **armadilha dispensa diluída** em extrato |
+| `2700706_2024-03-05` | 1 | Aditivo contratual (Inexigibilidade 003/2023, RSS/incineração) |
+| `2700706_2024-03-11` | 0 | Quatro portarias de aposentadoria (2015–2017) — **republicações**, sem efeito novo |
 
-**Os templates atuais têm `atos: []` de propósito** — rotulagem manual pendente
-(~2–3 h). Após rotular, congelar gabarito antes do baseline oficial.
+### Armadilhas no corpus
 
-## Helper de rotulagem
+1. **Dispensa diluída** (`2024-02-29`): contratação relevante aparece como “Extrato de Aditivo”, sem valor explícito.
+2. **Falso positivo** (`2024-03-11`): portarias de aposentadoria antigas republicadas — parecem atos de pessoal novos, mas repetem publicação anterior (critério `relevante = false` em docs/09).
+3. **Valor divergente**: não há caso nestes 3 diários (nenhum extrato traz valor numérico).
+
+### Campos
+
+Cada ato relevante: `tipo`, `valor` (null se ausente), `contratado_cnpj`, `fundamento`, `evidencia_trecho` (literal do `.txt`), `gravidade`.
+
+## Helper
 
 ```bash
-python scripts/rotular_gabarito.py 2700706_2024-03-05
 python scripts/rotular_gabarito.py --all
 ```
-
-Lista trechos candidatos do `.txt` (delimitados por `Código Identificador`) para
-copiar em `evidencia_trecho`.
 
 ## Eval
 
 ```bash
-make eval
+make baseline   # gera data/baseline/*.json
+make eval       # compara baseline vs gabarito
 ```
 
-Com gabaritos presentes mas `atos` vazios → F1 = 0.000 (baseline antes da rotulagem).
-Após rotular, rerodar baseline e congelar.
+Gabarito **congelado** após baseline — mudança exige rerodar todas as versões.

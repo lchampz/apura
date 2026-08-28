@@ -1,0 +1,16 @@
+{
+  "case_id": "2700706_2024-03-05",
+  "territory_id": "2700706",
+  "date": "2024-03-05",
+  "modo": "offline",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "06.121.325/0001-09",
+      "fundamento": "Fundamentação Legal: Lei Federal nº 14.133/2021 (art. 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda (CNPJ nº 06.121.325/0001-09)",
+      "evidencia_trecho": "1º Termo Aditivo ao Contrato nº 007/2023 – Processo nº 018.2023/002 – Procedimento de Contratação: Inexigibilidade nº 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda",
+      "gravidade": "media"
+    }
+  ]
+}
