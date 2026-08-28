@@ -1,0 +1,82 @@
+{
+  "case_id": "4117453_2024-05-10",
+  "territory_id": "4117453",
+  "date": "2024-05-10",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T21:47:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-05-10",
+      "evidencia_trecho": "O PREFEITO DO MUNICÍPIO DE OURO VERDE DO OESTE, Estado do Paraná, no uso \nde suas atribuições legais, CONVOCA o(s) seguinte(s) aprovado(s) no Concurso Público nº \n002/2023",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação de mais de 30 aprovados em concurso público — ampliação do quadro de pessoal com efeito fiscal direto.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 128800,
+      "contratado_ou_nomeado": "CONSTRUTORA FERREIRA LTDA",
+      "cnpj_cpf": "51482170000190",
+      "data_ato": "2024-05-09",
+      "evidencia_trecho": "ADJUDICANDO em favor das \nempresas: CONSTRUTORA FERREIRA LTDA (51482170000190) com os lotes: 2 e 4 no valor total de R$ \n128.800,00 (cento e vinte e oito mil e oitocentos reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de pregão para pintura de prédios públicos com adjudicação de R$ 128.800,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 28000,
+      "contratado_ou_nomeado": "CONSTRUTORA DI BERTI LTDA",
+      "cnpj_cpf": "30956970000126",
+      "data_ato": "2024-05-09",
+      "evidencia_trecho": "CONSTRUTORA DI BERTI LTDA (30956970000126) com \no lote: 1 no valor total de R$ 28.000,00 (vinte e oito mil reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Adjudicação de lote do Pregão Eletrônico 016/2024 no valor de R$ 28.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 295174.8,
+      "contratado_ou_nomeado": "INFINITE COMERCIO, CONSTRUTORA, CONSERVADORA, ASSESSORIA E SEGURANCA LTDA",
+      "cnpj_cpf": "49198011000117",
+      "data_ato": "2024-05-09",
+      "evidencia_trecho": "INFINITE COMERCIO, CONSTRUTORA, \nCONSERVADORA, ASSESSORIA E SEGURANCA LTDA (49198011000117) com os lotes: 3, 5, 6, 7, 8 e 9 no valor \ntotal de R$ 295.174,80 (duzentos e noventa e cinco mil e cento e setenta e quatro reais e oitenta centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Maior adjudicação do dia — R$ 295.174,80 para serviços de pintura, concentrando 6 dos 9 lotes.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 7500,
+      "contratado_ou_nomeado": "MASTER PLANEJAMENTO E SERVIÇOS LTDA",
+      "cnpj_cpf": "19895238000150",
+      "data_ato": "2024-05-09",
+      "evidencia_trecho": "ADJUDICANDO \nem favor da empresa: MASTER PLANEJAMENTO E SERVIÇOS LTDA (19895238000150) com o lote: 1 no valor \ntotal de R$ 7.500,00 (sete mil e quinhentos reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de pregão de dedetização e desratização no valor de R$ 7.500,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "V & V NUTRIÇÃO HOSPITALAR LTDA",
+      "cnpj_cpf": "38.007.920/0001-04",
+      "data_ato": "2024-05-09",
+      "evidencia_trecho": "CLAÚSULA PRIMEIRA – DO REEQUILÍBRIO ECONÔMICO \nFINANCEIRO - Após o reequilíbrio econômico financeiro, fica concedido o reajuste na ordem de 7.81% sobre o \nvalor do Lote 011, passando de R$31,00 (trinta e um reais) para R$ 33,42 (trinta e três reais e quarenta e dois \ncentavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo com reequilíbrio de 7,81% em ata de registro de preços de nutrição hospitalar — aumento de preço contratado.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": null
+}

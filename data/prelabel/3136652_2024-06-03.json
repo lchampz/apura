@@ -1,0 +1,109 @@
+{
+  "case_id": "3136652_2024-06-03",
+  "territory_id": "3136652",
+  "date": "2024-06-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:25:33.159Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "PROCESSO SELETIVO 001/2024 PARA PROVIMENTO DOS CARGOS DE AGENTE COMUNITÁRIO DE SAÚDE E AGENTE DE COMBATE A ENDEMIAS RESULTADO FINAL E CLASSIFICAÇÃO",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Resultado final de processo seletivo para provimento de cargos públicos — impacto direto em pessoal e folha.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "ITA MARTINS DE OLIVEIRA",
+      "cnpj_cpf": null,
+      "data_ato": "2024-05-17",
+      "evidencia_trecho": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE\nTRABALHO POR PRAZO DETERMINADO Nº. 248/2024 firmado entre\no Município de Juatuba e ITA MARTINS DE OLIVEIRA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Prorrogação de contrato de trabalho por prazo determinado — contratação temporária de pessoal com efeito na folha.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "HIGO PINHEIRO VILAS BOAS",
+      "cnpj_cpf": null,
+      "data_ato": "2024-05-17",
+      "evidencia_trecho": "SEXTO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO\nPOR PRAZO DETERMINADO Nº. 279/2020 firmado entre o Município\nde Juatuba e HIGO PINHEIRO VILAS BOAS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Sexto aditamento sucessivo de contrato temporário desde 2020 — possível irregularidade em contratação temporária.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 2965460.85,
+      "contratado_ou_nomeado": "ELITE CONSTRUCOES LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "HOMOLOGO o procedimento licitatório para a contratação da empresa ELITE CONSTRUCOES LTDA, com o valor total de R$ 2.965.460,85",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de concorrência eletrônica de alto valor para obra de UBS com recursos de acordo judicial de reparação.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 614450,
+      "contratado_ou_nomeado": "BOM SABOR CESTA BÁSICA DE ALIMENTOS LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "HOMOLOGO o\nprocedimento licitatório para a contratação da empresa: BOM SABOR\nCESTA BÁSICA DE ALIMENTOS LTDA, com o valor total da\ncontratação estimado em R$614.450,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de pregão eletrônico com valor expressivo para aquisição de cestas básicas.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 1636825,
+      "contratado_ou_nomeado": "ITABRITA – BRITADORA ITATIAIUÇU LTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA & DAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E COMÉRCIO LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "HOMOLOGO o procedimento licitatório para a\ncontratação das empresas: ITABRITA – BRITADORA ITATIAIUÇU\nLTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA &\nDAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E\nCOMÉRCIO LTDA, com o valor total da contratação estimado em\nR$1.636.825,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Registro de preços de material de construção com valor superior a R$1,6 milhão e múltiplos fornecedores.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MARIA APARECIDA PACHECO",
+      "cnpj_cpf": "531.875.206-34",
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "MARIA APARECIDA PACHECO, matrícula nº 001767, inscrita no\nCPF sob o nº 531.875.206-34, PIS/PASEP sob o nº 121.06867.38.9,\ndetentora do cargo efetivo de AUXILIAR DE SERVIÇOS GERAIS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Concessão de aposentadoria com proventos integrais — ato de pessoal com impacto previdenciário.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MARISTELA MOREIRA DA SILVA",
+      "cnpj_cpf": "000.495.346-02",
+      "data_ato": "2024-06-03",
+      "evidencia_trecho": "MARISTELA MOREIRA DA SILVA, matrícula nº 000361, inscrita no\nCPF sob o nº 000.495.346-02, PIS/PASEP sob o nº 124.64168.18.3,\ndetentora do cargo efetivo de PROFESSOR II",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Concessão de aposentadoria com integralidade e paridade — ato de pessoal com impacto previdenciário.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 9293,
+    "output_tokens": 2840
+  }
+}

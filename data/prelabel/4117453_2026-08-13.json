@@ -1,0 +1,142 @@
+{
+  "case_id": "4117453_2026-08-13",
+  "territory_id": "4117453",
+  "date": "2026-08-13",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T22:08:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "Declara  de  utilidade  pública,  para  fins  de  servidão  administrativa,  vias  urbanas  nesta  cidade  de  Ouro  Verde  do  \nOeste, destinadas à recapeamento de pavimentação.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto declara 31 vias de utilidade pública para recapeamento em convênio com a SECID — obra de grande porte, com previsão de despesa e de medidas judiciais.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "FERNANDA SOUZA PEREIRA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "que deferiu parcialmente a tutela de urgência para determinar ao Município de Ouro Verde do \nOeste/PR a nomeação da candidata FERNANDA SOUZA PEREIRA, aprovada em 1º lugar para \no cargo de Auxiliar de Farmácia no Concurso Público nº 001/2023, cujo prazo de validade se \nencerrou em 09 de agosto de 2025",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação por determinação judicial após o fim da validade do concurso — nomeação em caráter excepcional, de claro interesse jornalístico.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "JAQUELINE DE OLIVEIRA DAL POZZO",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "PARA O CARGO DE AGENTE DE APOIO :",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação de aprovada em concurso para cargo efetivo de Agente de Apoio — efeito em folha de pagamento.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 11351.24,
+      "contratado_ou_nomeado": "CHSF DISTRIBUIDORA TÊXTIL LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "Ata de Registro de Preços nº 165/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e CHSF DISTRIBUIDORA TÊXTIL LTDA.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 11.351,24 para itens de cama, mesa e banho.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 12417,
+      "contratado_ou_nomeado": "BEATRIZ SULZBACH CORNELIUS EIRELI",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "Ata de Registro de Preços nº 166/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e BEATRIZ SULZBACH CORNELIUS EIRELI.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 12.417,00 para itens de cama.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 3800,
+      "contratado_ou_nomeado": "COMERCIAL GETRIX EIRELI EPP",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "Ata de Registro de Preços nº 167/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e COMERCIAL GETRIX EIRELI EPP.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 3.800,00 para itens de cama.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 2315,
+      "contratado_ou_nomeado": "SCAN LIFE COMERCIAL LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "Ata de Registro de Preços nº 168/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SCAN LIFE COMERCIAL LTDA.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 2.315,00 para itens de cama.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 493.8,
+      "contratado_ou_nomeado": "ELLIAS NUNES MOTION LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "Ata de Registro de Preços nº 169/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e ELLIAS NUNES MOTION LTDA.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 493,80 para itens de cama.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": 272.88,
+      "contratado_ou_nomeado": "SIMONE KACIANO DE ARAUJO ME",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "Ata de Registro de Preços nº 170/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SIMONE KACIANO DE ARAUJO ME.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de R$ 272,88 para itens de cama.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "José Carlos Negrini",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "CONVERTER 1/3 (um terço) das férias em Abono Pecuniário ao \n\nServidor, José Carlos Negrini, ocupante do Cargo de Contador desta Casa de \nLeis",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Conversão de férias em abono pecuniário de servidor da Câmara — despesa de pessoal rotineira.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "valor": 3592,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "AVISO DE CONTRATAÇÃO DIRETA\n\nCÂMARA MUNICIPAL DE OURO VERDE DO OESTE – PARANÁ\n\nDISPENSA DE LICITAÇÃO – ART. 75, INCISO II, DA LEI FEDERAL Nº 14.133/2021",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispensa de licitação da Câmara para compra de 12 bandeiras, valor estimado de R$ 3.592,00.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": null
+}

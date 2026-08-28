@@ -4,11 +4,16 @@ import { getRepoRoot } from "@apura/engine";
 import { mkdir, readdir, readFile, writeFile, access } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { buildPrelabelPrompt } from "./prelabel-prompt.js";
+import {
+  estimateCost,
+  INPUT_COST_PER_M,
+  OUTPUT_COST_PER_M,
+  SpendCap,
+  tokensToUsd,
+} from "./spend-cap.js";
 
 const MODEL = "claude-opus-5";
 const CONCURRENCY = 6;
-const INPUT_COST_PER_M = 5;
-const OUTPUT_COST_PER_M = 25;
 
 type Confianca = "alta" | "media" | "baixa";
 
@@ -277,7 +282,22 @@ async function main(): Promise<number> {
   await mkdir(prelabelDir, { recursive: true });
   await mkdir(fixturesDir, { recursive: true });
 
-  console.log(`Casos novos: ${newCases.length} | selecionados: ${selected.length} | concorrência: ${CONCURRENCY}`);
+  let seedUsd = 0;
+  for (const f of await readdir(prelabelDir).catch(() => [] as string[])) {
+    if (!f.endsWith(".json")) continue;
+    try {
+      const r = JSON.parse(await readFile(join(prelabelDir, f), "utf-8")) as PrelabelResult;
+      seedUsd += tokensToUsd(r.usage.input_tokens, r.usage.output_tokens);
+    } catch {
+      // ignora
+    }
+  }
+  const spendCap = new SpendCap(undefined, seedUsd);
+  const pending: string[] = [];
+
+  console.log(
+    `Casos novos: ${newCases.length} | selecionados: ${selected.length} | concorrência: ${CONCURRENCY} | teto: $${spendCap.maxUsd} | seed: $${seedUsd.toFixed(4)}`,
+  );
 
   async function processCase(caseFile: string): Promise<void> {
     const { caseId, territoryId, date } = parseCaseId(caseFile);
@@ -290,9 +310,17 @@ async function main(): Promise<number> {
 
     const conteudo = await readFile(join(casesDir, caseFile), "utf-8");
     const prompt = buildPrelabelPrompt(territoryId, date, conteudo);
+    const est = estimateCost(prompt.length);
+    if (!(await spendCap.checkBeforeCall(est))) {
+      pending.push(caseId);
+      console.log(`⊘ ${caseId} (teto de gasto)`);
+      return;
+    }
+
     console.log(`→ ${caseId} (${conteudo.length} chars)`);
 
     const { content, inputTokens, outputTokens } = await completeWithRetry(client, prompt);
+    spendCap.recordUsage(inputTokens, outputTokens);
     let totalIn = inputTokens;
     let totalOut = outputTokens;
     let finalContent = content;
@@ -306,7 +334,13 @@ async function main(): Promise<number> {
     } catch {
       console.warn(`  ⚠ JSON inválido em ${caseId}, retry…`);
       const fixPrompt = `${prompt}\n\nSua resposta anterior não era JSON válido. Responda SOMENTE JSON válido, sem markdown: {"atos_propostos": [...]}.`;
+      if (!(await spendCap.checkBeforeCall(estimateCost(fixPrompt.length)))) {
+        pending.push(caseId);
+        console.log(`⊘ ${caseId} (teto de gasto no retry)`);
+        return;
+      }
       const retry = await completeWithRetry(client, fixPrompt);
+      spendCap.recordUsage(retry.inputTokens, retry.outputTokens);
       totalIn += retry.inputTokens;
       totalOut += retry.outputTokens;
       finalContent = retry.content;
@@ -336,12 +370,27 @@ async function main(): Promise<number> {
   }
 
   await runPool(selected, CONCURRENCY, async (caseFile) => {
+    if (spendCap.capReached && !(await fileExists(join(prelabelDir, `${basename(caseFile, ".txt")}.json`)))) {
+      pending.push(basename(caseFile, ".txt"));
+      return;
+    }
     try {
       await processCase(caseFile);
     } catch (err) {
       console.error(`✗ ${basename(caseFile, ".txt")}: ${err instanceof Error ? err.message : String(err)}`);
     }
   });
+
+  const uniquePending = [...new Set(pending)].sort();
+  if (uniquePending.length > 0) {
+    const pendentesPath = join(prelabelDir, "PENDENTES.json");
+    await writeFile(
+      pendentesPath,
+      JSON.stringify({ generated_at: new Date().toISOString(), pending: uniquePending }, null, 2),
+      "utf-8",
+    );
+    console.warn(`Pendentes (${uniquePending.length}): ${pendentesPath}`);
+  }
 
   const results: PrelabelResult[] = [];
   let totalInput = 0;
@@ -386,11 +435,15 @@ async function main(): Promise<number> {
   console.log(`Confiança indefinida  ${confDist.indefinida}`);
   console.log(`Tokens input          ${totalInput}`);
   console.log(`Tokens output         ${totalOutput}`);
-  console.log(`Custo estimado        $${(inputCost + outputCost).toFixed(4)}`);
+  console.log(`Custo real (todos)    $${(inputCost + outputCost).toFixed(4)}`);
+  console.log(`Custo sessão          $${spendCap.accumulatedUsd.toFixed(4)} (seed $${seedUsd.toFixed(4)})`);
   console.log(`Tempo                 ${elapsed}s`);
   console.log(`REVISAO.md            ${revisaoPath}`);
+  if (uniquePending.length > 0) {
+    console.log(`Pendentes (teto)      ${uniquePending.length}`);
+  }
 
-  return 0;
+  return uniquePending.length > 0 ? 2 : 0;
 }
 
 main().catch((error: unknown) => {

@@ -1,0 +1,157 @@
+{
+  "case_id": "2920908_2026-08-03",
+  "territory_id": "2920908",
+  "date": "2026-08-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:57.377Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 6861,
+      "contratado_ou_nomeado": "NAIARA SANTOS ALMEIDA",
+      "cnpj_cpf": "044.085.745-70",
+      "data_ato": "2026-07-30",
+      "evidencia_trecho": "2º ADITIVO DE PRORROGAÇÃO DE VALOR 25 % E PRAZO AO CONTRATO 040/2025 FME",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo de acréscimo de 25% em valor e prorrogação de prazo contratual, com impacto fiscal direto.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 6861,
+      "contratado_ou_nomeado": "NAIARA SANTOS ALMEIDA",
+      "cnpj_cpf": "044.085.745-70",
+      "data_ato": "2026-07-30",
+      "evidencia_trecho": "Valor do contrato é de R$ 6.861,00 (Seis mil oitocentos e sessenta e um reais)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de credenciamento (chamamento público 003/2025) para aquisição de gêneros alimentícios da agricultura familiar - PNAE.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "valor": 48000,
+      "contratado_ou_nomeado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "cnpj_cpf": "34.028.316/0001-03",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "DESPACHO DE HOMOLOGAÇÃO\nINEXIGIBILIDADE DE LICITAÇÃO Nº 018/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de contratação direta por inexigibilidade no valor global de R$ 48.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "valor": 48000,
+      "contratado_ou_nomeado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "cnpj_cpf": "34.028.316/0001-03",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 040/2026\nINEXIGIBILIDADE DE LICITAÇÃO N. 018/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato do contrato 035/2026, contratação direta por inexigibilidade, vigência 60 meses, R$ 48.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "valor": 48000,
+      "contratado_ou_nomeado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "cnpj_cpf": "34.028.316/0001-03",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "torna público o resultado do Processo n. 040/2026, \nInexigibilidade de Licitação n. 018/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Despacho de resultado da inexigibilidade com valores unitários e totais da contratação.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "valor": 48000,
+      "contratado_ou_nomeado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "cnpj_cpf": "34.028.316/0001-03",
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº040/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 018/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Autorização do Prefeito para contratação direta com base no art. 72 da Lei 14.133/2021.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "subsidio",
+      "valor": 3000,
+      "contratado_ou_nomeado": "ARNOLDO FEITOSA GUIMARÃES",
+      "cnpj_cpf": "043.416.435-68",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "LOCAÇÃO DE IMÓVEL, PARA ALUGUEL SOCIAL COM APOIO A FAMILIA EM SITUAÇÃO DE VULNERABILIDADE E RISCO SOCIAL JUNTO AO MUNICIPIO DE MASCOTE/BA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de inexigibilidade para aluguel social (benefício socioassistencial) no valor de R$ 3.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "valor": 3000,
+      "contratado_ou_nomeado": "SIDALVA RODRIGUES BOMFIM",
+      "cnpj_cpf": "354.928.645-72",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "CONTRATADO: SIDALVA RODRIGUES BOMFIM – CPF: 354.928.645-72 \nCONTRATO Nº  008/2026 - FMAS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de aluguel social; há divergência de contratado em relação à homologação (Arnoldo Feitosa Guimarães) — merece verificação.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "valor": 3000,
+      "contratado_ou_nomeado": "ARNOLDO FEITOSA GUIMARAES",
+      "cnpj_cpf": "043.416.435-68",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Contratado: ARNOLDO FEITOSA GUIMARAES, inscrito no CPF sob o nº \n043.416.435-68 \nBeneficiária: Luciana Oliveira de Jesus",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Resultado do processo de inexigibilidade 026/2026 com identificação do locador e da beneficiária do aluguel social.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "subsidio",
+      "valor": 3000,
+      "contratado_ou_nomeado": "ARNOLDO FEITOSA GUIMARÃES",
+      "cnpj_cpf": "043.416.435-68",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "DESPACHO/AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº050/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 026/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Autorização do Prefeito para contratação direta de locação com finalidade de aluguel social.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Mauro Leal Almeida",
+      "cnpj_cpf": "095.472.015-65",
+      "data_ato": null,
+      "evidencia_trecho": "fiscalização sobre a execução do presente contrato através do servidores Mauro\nLeal Almeida, portaria nº 010/2026 cadastrado no CPF sob o nº 095.472.015-65",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Designação de fiscal de contrato por portaria — rotina administrativa, mas envolve servidor designado.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Alvacy Oliveira dos Santos",
+      "cnpj_cpf": "273.768.505-20",
+      "data_ato": null,
+      "evidencia_trecho": "Alvacy Oliveira dos Santos,\nportaria nº 010/2026 cadastrado no CPF sob o nº. 273.768.505-20",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Designação de fiscal de contrato por portaria — rotina administrativa.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 21255,
+    "output_tokens": 3563
+  }
+}

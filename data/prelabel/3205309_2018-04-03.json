@@ -1,0 +1,133 @@
+{
+  "case_id": "3205309_2018-04-03",
+  "territory_id": "3205309",
+  "date": "2018-04-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:26:09.298Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 4000,
+      "contratado_ou_nomeado": "SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO SANTO – SINDIUPES",
+      "cnpj_cpf": null,
+      "data_ato": "2018-04-03",
+      "evidencia_trecho": "fixou multa diária de R$ 4.000,00 para o caso de não cumprimento da decisão liminar",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decisão judicial em dissídio coletivo de greve com multa diária de R$ 4.000,00 e impacto sobre pessoal da educação municipal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "KATIANE ZANELATO NOVAIS",
+      "cnpj_cpf": null,
+      "data_ato": "2018-02-27",
+      "evidencia_trecho": "KATIANE ZANELATO NOVAIS do cargo de Assistente de Educação Infantil, matrícula n° 571574, lotado na SEME, a contar de 27.02.2018.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração a pedido de servidora do quadro estatutário — ato de pessoal com efeito na folha.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "SILENE CRISTINA CRAVO",
+      "cnpj_cpf": null,
+      "data_ato": "2018-02-19",
+      "evidencia_trecho": "SILENE CRISTINA CRAVO do cargo de Assistente de Educação Infantil, matrícula n° 597399, lotado na SEME, a contar de 19.02.2018.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração a pedido de servidora — ato de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "RAQUEL CECILIA GUERRA DE AZEVEDO",
+      "cnpj_cpf": null,
+      "data_ato": "2018-03-01",
+      "evidencia_trecho": "RAQUEL CECILIA GUERRA DE AZEVEDO do cargo de Médico-Clínico Geral, matrícula n° 603248, lotado na SEMUS, a contar de 01.03.2018.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de médica da SEMUS — ato de pessoal com impacto assistencial e de folha.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "CLAUDIA ISADORA SANTOS NASCIMENTO",
+      "cnpj_cpf": null,
+      "data_ato": "2018-02-27",
+      "evidencia_trecho": "ao Assistente Administrativo CLAUDIA ISADORA SANTOS NASCIMENTO, matrícula n° 579184, lotado na SEME, pelo período de 02 (dois) anos, a contar de 27.02.2018",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença sem vencimentos — ato de pessoal rotineiro, mas afeta folha de pagamento.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "LUANA CAMPOS PENIDO",
+      "cnpj_cpf": null,
+      "data_ato": "2018-01-31",
+      "evidencia_trecho": "ao Agente de Vigilância Sanitária LUANA CAMPOS PENIDO, matrícula n° 614185, lotado na SEMUS, a contar de 31.01.2018, pelo período de 06 (seis) meses",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença sem vencimentos — rotina de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "WAGNER SILVA NETO",
+      "cnpj_cpf": null,
+      "data_ato": "2018-04-04",
+      "evidencia_trecho": "do Agente Comunitário de Segurança WAGNER SILVA NETO, matrícula n° 580990, lotado na SEMSU, para participar do Campeonato Sul-Americano de Remo, no Chile",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Autorização de afastamento de servidor para evento esportivo — rotina, mas ato de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MARINETE CARVALHO DE SOUZA",
+      "cnpj_cpf": null,
+      "data_ato": "2018-02-01",
+      "evidencia_trecho": "o Professor PEB II MARINETE CARVALHO DE SOUZA, matrícula n° 528174, lotado na SEME, a contar de 01.02.2018",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cessão/colocação à disposição de servidor a outro município — ato de pessoal com possível reflexo de custeio.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Fronzio Calheira Mota",
+      "cnpj_cpf": null,
+      "data_ato": "2018-02-26",
+      "evidencia_trecho": "Fica delegada ao Secretário Municipal de Segurança Urbana a prerrogativa pela assinatura e acompanhamento referente ao Acordo de Cooperação Técnica firmado entre a Secretaria Nacional de Segurança Pública – SENASP e o Município de Vitória",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto que delega competência para assinar acordo de cooperação técnica com órgão federal (SENASP/INFOSEG).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Luciano Santos Rezende",
+      "cnpj_cpf": null,
+      "data_ato": "2018-04-03",
+      "evidencia_trecho": "EXPEDIENTE\n\nPrefeito Municipal\nVice-Prefeito\n\nSecretário de Governo\nGerente de Documentação Oficial\n\nLuciano Santos Rezende",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Expediente do diário oficial, sem conteúdo fiscal.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 2771,
+    "output_tokens": 2630
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "case_id": "4117453_2026-08-03",
+  "territory_id": "4117453",
+  "date": "2026-08-03",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T22:30:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Institui o Comitê Estratégico Municipal do Compromisso Nacional Criança Alfabetizada e da Política Municipal de \nAlfabetização do Município de Ouro Verde do Oeste – Paraná e dá outras providências.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Instituição de comitê consultivo com participação expressamente não remunerada — sem impacto fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "ELIZIARA CORREA DA ROCHA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nELIZIARA CORREA DA ROCHA, ocupante do cargo efetivo de Professor Licenciatura \nPlena, matrícula nº 2910000-01, por motivo de ordem particular.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de professora efetiva — vacância de cargo na rede municipal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 466.7,
+      "contratado_ou_nomeado": "RAFAEL DOS SANTOS FERREIRA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "A diária ora concedida tem como finalidade o transporte \n\nde paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia \n30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diária e 30% de 1(uma) diária, no \nvalor total de R$ 466,70",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Concessão de diária de R$ 466,70 a motorista da Saúde — despesa pública nominal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "LEILA MARIA JUCOSKI",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nLEILA MARIA JUCOSKI, ocupante do cargo efetivo de Agente de Apoio, matrícula nº \n18961-04, por motivo de ordem particular.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de servidora efetiva — vacância de cargo.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "JOICE FERNANDA FAVARÃO",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nJOICE FERNANDA FAVARÃO, ocupante do cargo efetivo de Professor, matrícula nº \n2910350-01, por motivo de ordem particular.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceira exoneração de servidora efetiva no mesmo dia, sendo duas professoras — sinal de evasão do quadro.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 1000,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "1º lugar Placa de homenagem e prêmio no valor de R$ \n\n1.000,00 (mil reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Edital de premiação a professores com pagamento em dinheiro (R$ 1.000,00, R$ 700,00 e R$ 500,00 por categoria) por transferência bancária.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "DISTRIBUIDORA DE MEDICAMENTOS BACKES EIRELI ME",
+      "cnpj_cpf": "25.279.552/0001-01",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "CLAÚSULA PRIMEIRA – DA SUBSTITUIÇÃO: Fica substituída a marca do \nproduto, conforme especificado no Primeiro Termo Aditivo.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo de ata de registro de preços de medicamentos com substituição de marca — alteração de objeto contratado.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": null
+}

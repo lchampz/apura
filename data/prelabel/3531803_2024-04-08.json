@@ -1,0 +1,193 @@
+{
+  "case_id": "3531803_2024-04-08",
+  "territory_id": "3531803",
+  "date": "2024-04-08",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:30:04.719Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 883200,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "DECRETO Nº 6245 de 08 de abril de 2024  \n\n“Dispõe  sobre  Créditos  Adicionais  Suplementares  no  valor  de  R$\n883.200,00 (oitocentos e oitenta e três mil e duzentos reais).”",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Abertura de crédito adicional suplementar com impacto orçamentário-fiscal de R$ 883.200,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 883200,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "Os  Créditos  Adicionais  abertos  serão  cobertos  com  os  recursos  proveniente  da  Anulação  de\nDotação, no valor de R$ 883.200,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Anulação de dotações orçamentárias para cobertura do crédito, remanejamento fiscal relevante.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Maria da Conceição Freitas Feitosa",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "Fica  exonerada  a  pedido,  do  cargo  efetivo  de  Diretor  de  Escola,  a  Sra. Maria  da \nConceição Freitas Feitosa, matrícula n° 7825, admitida em 01/02/2024.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: exoneração de cargo efetivo com efeitos retroativos.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Karine Sanches Ribeiro Correa",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "Fica exonerada a pedido, do cargo efetivo de Professor de Desenvolvimento Infantil, a \nSra. Karine Sanches Ribeiro Correa, matrícula n° 9379, admitida em 25/01/2011.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: exoneração de cargo efetivo.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Mayara Aparecida de Pinha Steffen",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "Fica exonerada a pedido, do cargo efetivo de Recepcionista, a Sra. Mayara Aparecida \nde Pinha Steffen, matrícula n° 2968, admitida em 12/05/2014.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: exoneração de cargo efetivo.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "DIEGO BARBOSA DO NASCIMENTO",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "Ficam nomeados em caráter efetivo para os cargos abaixo relacionados, os seguintes \naprovados no Concurso Público nº 01/2023:\n\nCARGO: PEDREIRO\n\nNOME:                                                                               CLASSIFICAÇÃO:\nDIEGO BARBOSA DO NASCIMENTO 04º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação em caráter efetivo de aprovado em concurso público (impacto em pessoal).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "RHUAN BREDOFW CARDOSO",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "CARGO: PINTOR\n\nNOME:                                                                               CLASSIFICAÇÃO:\nRHUAN BREDOFW CARDOSO 01º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação efetiva de aprovado no Concurso Público nº 01/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "IVALDENIR BUNHAK",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "CARGO: EDUCADOR SOCIAL\n\nNOME:                                                                               CLASSIFICAÇÃO:\nIVALDENIR BUNHAK 01º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação efetiva de aprovado no Concurso Público nº 01/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "ANDREIA PEREIRA DE OLIVEIRA PASSOS",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "aprovados no Concurso Público nº 02/2023:\n\nCARGO: DIRETOR DE ESCOLA\n\nNOME:                                                                               CLASSIFICAÇÃO:\nANDREIA PEREIRA DE OLIVEIRA PASSOS 09º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação efetiva de aprovada em concurso público.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "BRUNO SOARES VITORINO",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "CARGO: PROFESSOR DE EDUCAÇÃO ESPECIAL / DEFICIÊNCIA INTELECTUAL\n\nNOME:                                                                               CLASSIFICAÇÃO:\nBRUNO SOARES VITORINO 02º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação efetiva de aprovado no Concurso Público nº 02/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "TAIANE MAINARA DIAS RODRIGUES",
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "CARGO: AUXILIAR DE SERVIÇOS\n\nNOME:                                                                               CLASSIFICAÇÃO:\nTAIANE MAINARA DIAS RODRIGUES 20º",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação efetiva de aprovada no Concurso Público nº 02/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "AUTORIZA  a Dispensa de Licitação nº  14/2024, que tem como\nobjeto  a:  “Contratação  de  empresa  para cobertura  de  policarbonato  na  unidade  da  USF  -\nUnidade Saúde da Família do Jardim Panorama.”",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispensa de licitação para contratação de obra/serviço em unidade de saúde — relevância fiscal alta.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "RATIFICA a  Dispensa  de  Licitação  nº  14/2024,  que  tem  como  objeto  a  “Contratação  de\nempresa para cobertura de policarbonato na unidade da USF",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ratificação da dispensa nº 14/2024 com base no art. 75, II da Lei 14.133/2021.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "A Comissão Organizadora das Eleições, instituída pela Portaria nº 02 de 12 de março de\n2024",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Convocação de eleições de conselho municipal; sem impacto fiscal direto, mas envolve designação de conselheiros.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-04-08",
+      "evidencia_trecho": "O Diário Oficial Eletrônico do Município de Monte Mor \n(Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Expediente institucional do diário, sem conteúdo de ato administrativo.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 10549,
+    "output_tokens": 3793
+  }
+}

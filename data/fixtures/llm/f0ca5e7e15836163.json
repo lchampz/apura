@@ -1,5 +1,7 @@
 {
   "prompt": "Responda apenas com a palavra: pronto",
   "model": "claude-opus-5",
-  "response": "pronto"
+  "response": "pronto",
+  "inputTokens": 21,
+  "outputTokens": 5
 }

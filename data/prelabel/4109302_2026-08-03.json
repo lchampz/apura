@@ -1,0 +1,157 @@
+{
+  "case_id": "4109302_2026-08-03",
+  "territory_id": "4109302",
+  "date": "2026-08-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:30:48.321Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "AVISO DE DISPENSA LICITAÇÃO .......................................................................................................... 2",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aviso de dispensa de licitação publicado (conteúdo em imagem, sem texto extraível) — potencial contratação direta.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 89782,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Art. 1º Transferir no orçamento programado no Município para o exercício de 2026, realocações de recursos entre categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho, que não oneram o limite autorizado pelo Artigo 6º da Lei Municipal nº 1662/2025-LOA, no valor de R$ 89.782,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de remanejamento/suplementação orçamentária com valor definido — relevância fiscal direta.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "TACIANE FERREIRA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Contratado (a) TACIANE FERREIRA\n\nObjeto Extrato Termo  Contratual\n\nData da Prorrogação 03/08/2026\n\nData de Demissão 18/12/2026\n\nCargo Professor P.S",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de termo contratual de pessoal (professor PSS) com prorrogação — impacto em despesa de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Art. 1º A rede pública de saúde do Município de Guaraniaçu deverá fornecer medicamentos prescritos por profissionais médicos legalmente habilitados, mesmo quando não vinculados ao Sistema Único de Saúde – SUS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Lei municipal que amplia obrigação de fornecimento de medicamentos e exames, com potencial impacto fiscal na saúde.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "DEBORA CARNEIRO",
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Art. 1º Designar para assumir período extraordinário, em regime suplementar para substituição temporária - 20 horas semanais, o professor abaixo relacionado:",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Designação rotineira de professora para substituição temporária, mas gera despesa suplementar de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "LUIZA RIBEIRO DIAS",
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "35674/2\n LUIZA \nRIBEIRO \nDIAS\n\nProfessora A\n\n03/08/2026\n\nA\n\n31/08/2026\n\nEscola Municipal Jean Piaget",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Designação rotineira de professora para substituição temporária em regime suplementar.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Luiz Carlos Fogaça",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Fica revogada a partir de 03 de agosto de 2026, a Portaria n.º 5638/2025, que nomeia Luiz Carlos Fogaça, portador da Cédula de Identidade Civil RG n.º 1.***.375-* SSP/PR e CPF n.º ***.153.***-87, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes Interino",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Revogação de nomeação de Secretário Municipal interino — ato de pessoal em cargo de direção.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Paulo Cezar dos Santos",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Nomear Paulo Cezar dos Santos, portador da Cédula de Identidade Civil RG n.º 6.***.185-* SSP/PR e CPF n.º ***.137.***-15, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes  do Município de Guaraniaçu, a partir de 03 de agosto de 2026.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação de Secretário Municipal — ato de pessoal de alta relevância.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "valor": 34850,
+      "contratado_ou_nomeado": "HOTEL CANTARELLI LTDA",
+      "cnpj_cpf": "81.038.267/0001-70",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "torna público a INEXIGIBILIDADE de licitação para o Contratação de serviços de hotelaria em Guaraniaçu-PR, pela inviabilidade de competição visto que o referido é o único estabelecimento do ramo no município",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contratação direta por inexigibilidade com valor de R$ 34.850,00 — relevância fiscal e risco de competição inexistente.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": 4180,
+      "contratado_ou_nomeado": "J.J.A. ENXOVAIS LTDA",
+      "cnpj_cpf": "53.537.364/0001-71",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "resolvem aditar a cláusula do vencimento, passando de 01.08.2026 para 01.08.2027. Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 185,00 (cento e oitenta e cinco reais) a título de equilíbrio econômico financeiro",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo de prorrogação e reajuste de ata de registro de preços — alteração contratual com efeito financeiro.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "valor": 12122,
+      "contratado_ou_nomeado": "COMERCIAL HIGI TEX LTDA",
+      "cnpj_cpf": "23.379.637/0001-36",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 540,00 (quinhentos e quarenta reais) a título de equilíbrio econômico financeiro, com base no IPCA, passando o total do contrato de R$ 11.582,00 (onze mil e quinhentos e oitenta e dois reais), para R$ 12.122,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo de prorrogação e reajuste de ata de registro de preços com aumento de valor.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "valor": 55019.42,
+      "contratado_ou_nomeado": "D. LEVISKI SERVIÇOS DESPACHANTE",
+      "cnpj_cpf": "41.976.130/0001-41",
+      "data_ato": "2026-07-24",
+      "evidencia_trecho": "resolvem aditar o prazo de execução do referido contrato, passando a vigência de 25.07.2026 para 25.07.2027. Aplica-se ao valor total do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento) ou R$ 2.439,46 (dois mil quatrocentos e trinta e nove reais quarenta e seis centavos) a título de equilíbrio econômico financeiro",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "2º termo aditivo de prorrogação contratual com reajuste, valor total de R$ 55.019,42 — relevância fiscal.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 21005,
+    "output_tokens": 4238
+  }
+}

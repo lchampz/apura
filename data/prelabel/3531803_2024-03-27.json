@@ -1,0 +1,157 @@
+{
+  "case_id": "3531803_2024-03-27",
+  "territory_id": "3531803",
+  "date": "2024-03-27",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:29:30.574Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "A CÂMARA MUNICIPAL DE MONTE MOR, Estado de São Paulo, por seu Presidente, fazendo uso de suas atribuições legais, TORNA PÚBLICO a abertura do CONCURSO PÚBLICO visando à seleção de pessoal para preenchimento de vagas no quadro de cargos efetivos da Câmara Municipal",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Abertura de concurso público para provimento de cargos efetivos: impacto direto em despesa de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "EXTRATO DO EDITAL N. 001/2024 – ABERTURA E REGULAMENTO GERAL",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato/republicação do edital de concurso público, ato de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "O Concurso Público será realizado pela empresa EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA, encarregado do planejamento, organização, elaboração, aplicação e correção das provas",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Indica contratação de empresa organizadora do certame, com potencial relevância fiscal (contrato/despesa e receita de taxas).",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 4729.33,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "Assistente Administrativo 02 40 h/s R$ 4.729,33 Ensino médio completo; Conhecimento de Informática; Redação Própria;",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fixação de vencimentos e número de vagas de cargos efetivos — impacto em despesa de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 9959.58,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "Controlador Interno 01 40 h/s R$ 9.959,58 Ensino superior completo: em Direito, Ciências Contábeis, Economia ou Administração.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Vaga de cargo efetivo com vencimento elevado, relevante para despesa de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 9428.42,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "Contador CR 40 h/s R$ 9.428,42 Superior Completo em Ciências Contábeis com registro no CRC",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cadastro de reserva; rotina de edital, mas com valor remuneratório informado.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 850,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-16",
+      "evidencia_trecho": "Os servidores públicos municipais ativos do Poder Legislativo receberão a título de auxílio-refeição o valor de R$ 850,00 (oitocentos e cinquenta reais) mensais. (Resolução 3, de 16 de fevereiro de 2024.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Benefício pecuniário a servidores fixado por Resolução — impacto fiscal em despesa de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 850,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": null,
+      "evidencia_trecho": "O Servidor receberá ainda o valor de R$ 850,00 (oitocentos e cinquenta reais) a título de vale alimentação.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Benefício pecuniário a servidores — impacto fiscal em despesa de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-07",
+      "evidencia_trecho": "Em atendimento a Lei Municipal nº 3156, de 07 de dezembro de 2023, ficam isentos do pagamento do valor da inscrição o candidato que:",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Isenção de taxa (renúncia de receita) prevista em lei municipal aplicada ao certame.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": 47,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-26",
+      "evidencia_trecho": "TAXA DE INSCRIÇÃO ... R$ 47,00",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Fixação de taxa de inscrição (receita); rotina de edital.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": null,
+      "evidencia_trecho": "com fiscalização da Comissão Avaliadora de Concurso Público da Câmara Municipal de Monte Mor nomeada pelo Chefe do Poder Legislativo Municipal.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Menção a nomeação de comissão avaliadora; ato de pessoal acessório, sem identificação de nomeados.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-08-14",
+      "evidencia_trecho": "O Diário Oficial Eletrônico do Município de Monte Mor (Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Expediente padrão do diário, sem relevância fiscal.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 38930,
+    "output_tokens": 2988
+  }
+}

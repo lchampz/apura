@@ -1,0 +1,109 @@
+{
+  "case_id": "2804102_2026-08-14",
+  "territory_id": "2804102",
+  "date": "2026-08-14",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:09.563Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Liliane dos Santos Costa; Daniela Gois da Silva; Wilma Barreto Costa; Carmen Virgínia Dias Barbosa Andrade; Deidiane de Jesus Andrade; Maria do Carmo da Mota; Rosângela Maria da Silva Farias; Amisa Dayane Lima de Gois; Joyce Izabel de Gois Costa; Igor Caio Moreira de Paula; Rafaela Gois de Jesus; Tauany Barreto Santos; Mirna Cristina Santos de Andrade Mota; Roniela de Carvalho Gois Mendonça; Geovane Alves Lima; Jussimara Teles dos Santos; Jocivaldo Almeida Barreto Júnior; Flávia Gabrielle Lima Andrade",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "§14 Ficam nomeados membros do CMRPC:\n\nt- Representantes da Secretaria Municipal de Assistência Social\n\na) Tltular- Liliane dos Santos Costa - Secretária Municipal de\n\nAssistência Social - CPF /MF - ns 004.XXX.XXX'08",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto nomeia membros de comitê municipal, ato de pessoal com designação nominal de servidores e representantes.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "DECRETO N93212026 DE 12 DEAGOSTODE2026 Dispõe sobre a criação do Comitê Municipal de GestÍio Colegiada da Rede de Cuidado e de Proteção Social das Crianças e dos Adolescentes Vítimas ou Testemunhas de Violência (CMRPC)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de criação de comitê municipal com nomeação de membros e revogação de decreto anterior; impacto administrativo e de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Fundo de Arrendamento Residencial (FAR) / Caixa Econômica Federal",
+      "cnpj_cpf": "03.790.167/0001-50",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "ArL 1a Fica o Poder Execuüvo Municipal autorizado a doar ao Fundo de Arrendamento Residencial (FARJ, CNPJ ns 03.790.167 /0001-50, representádo pela Caixa Econômica Federal",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Doação de imóvel público (9.120,21 m²) — alienação de patrimônio municipal com relevância fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "valor": null,
+      "contratado_ou_nomeado": "Beneficiários do Programa Minha Casa, Minha Vida - MCMV/FAR",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "ArL 1s Fica concedida a isenção do Imposto sobre a Transmissão de Bens Imóveis \"inter vivos\", a qualquer título, por ato oneroso (ITBI), incidente sobre a primeira transmissão de propriedade das 50 (cinquental unidades habitacionais",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Renúncia de receita tributária municipal (isenção de ITBI) — impacto fiscal direto.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "A Prefeitura Municipal de Moita Bonita/SE torna pública a SUSPENSÃO da Dispensa Eletrônica nº 11/2026, cujo objeto é o FORNECIMENTO DE UNIFORMES DESTINADOS À FANFARRA MUNICIPAL DA SECRETARIA DE EDUCAÇÃO.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aviso de suspensão de dispensa eletrônica — procedimento de contratação direta com relevância fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "BASE ARQUITETURA E CONSTRUÇÕES LTDA",
+      "cnpj_cpf": "39.795.713/0001-24",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "EXTRATO DO 2º TERMO ADITIVO AO CONTRATO Nº 19/2025 CONTRATANTE: MUNICÍPIO DE MOITA BONITA/SE. CONTRATADA: BASE ARQUITETURA E CONSTRUÇÕES LTDA, CNPJ nº 39.795.713/0001-24.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo contratual de obra pública (CREAS) com prorrogação de vigência — relevância fiscal contratual.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "● DECISÃO ADMINISTRATIVA.  - DECISÃO ADMINISTRATIVA.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Item de sumário 'Decisão Administrativa' sem conteúdo textual legível (páginas de imagem); pode conter ato relevante — incluído por precaução.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "Ano I Edição Nº 896 de sexta-feira, 14 de agosto de 2026  Nº de páginas: 17 PREFEITURA MUNICIPAL DE MOITA BONITA",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cabeçalho/expediente do diário oficial, sem conteúdo de ato administrativo.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 31792,
+    "output_tokens": 4680
+  }
+}

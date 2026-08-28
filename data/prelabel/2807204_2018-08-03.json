@@ -1,0 +1,97 @@
+{
+  "case_id": "2807204_2018-08-03",
+  "territory_id": "2807204",
+  "date": "2018-08-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:23:43.223Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 158940,
+      "contratado_ou_nomeado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "cnpj_cpf": "02.403.172/0001-31",
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "EXTRATO DO PREGÃO PRESENCIAL \nN° 04/2018\n \nOBJETO: Registro de Preços visando futura e eventual contratação de \nempresa especializada para a aquisição e o fornecimento parcelado de \nCestas Básicas de Alimentos, para o Fundo Municipal de Assistência Social \nde Siriri",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Licitação com valor global de R$ 158.940,00 e empresa vencedora identificada, com impacto fiscal direto no Fundo Municipal de Assistência Social.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 242550,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "VALOR MÁXIMO ESTIMADO PARA O REGISTRO DE PREÇOS: \nR$ 242.550,00 (duzentos e quarenta e dois mil quinhentos e cinqüenta \nreais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Valor máximo estimado do registro de preços representa compromisso orçamentário relevante.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 158940,
+      "contratado_ou_nomeado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "cnpj_cpf": "02.403.172/0001-31",
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "ATA DE REGISTRO DE PREÇOS N° 01/2018 \n \nPROCEDIMENTO LICITATÓRIO:  \nPregão Presencial n° 04/2018.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços com valor global de R$ 158.940,00, vigência de 12 meses e fornecedor identificado.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 158940,
+      "contratado_ou_nomeado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "cnpj_cpf": "02.403.172/0001-31",
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "VALOR TOTAL DA ATA DE REGISTRO DE PREÇOS:  \nO valor global é de R$ 158.940,00 (cento e cinqüenta e oito mil novecentos e quarenta reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Confirma o valor total comprometido na ata de registro de preços.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "cnpj_cpf": "02.403.172/0001-31",
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "VIGÊNCIA DA ATA: \nO prazo de validade da Ata de Registro de Preços será de 12 (doze) meses a contar a partir da data de \nsua assinatura, qual seja: de 01/08/2018 a 31/07/2019.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cláusula de vigência — informação acessória da ata, sem valor próprio.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "GILDA CARDOSO LIMA OLIVEIRA",
+      "cnpj_cpf": null,
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "GILDA CARDOSO LIMA OLIVEIRA \nSecretária do Fundo Municipal de Assistência Social",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Assinatura de autoridade responsável pela homologação; não constitui ato de pessoal autônomo.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-08-01",
+      "evidencia_trecho": "HOMOLOGADO EM: 01/08/2018.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação do certame licitatório, ato que valida a despesa pública.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 6205,
+    "output_tokens": 1733
+  }
+}

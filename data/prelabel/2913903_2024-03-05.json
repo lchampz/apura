@@ -1,0 +1,133 @@
+{
+  "case_id": "2913903_2024-03-05",
+  "territory_id": "2913903",
+  "date": "2024-03-05",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:22.717Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 67790.14,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "CONTRATO nº 086/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia.   CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia. CONTRATADA: LOCADORA DE VEICULOS GONTIJO LTDA - (CNPJ: 32.680.878/0001-01).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo de prorrogação com acréscimo de valor (R$ 67.790,14), valor global R$ 266.326,25 — impacto fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 151434.14,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 151.434,14 (cento e cinquenta e um mil e quatrocentos e trinta e quatro reais e quatorze centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Segundo termo aditivo ao contrato 074/2021 (Saúde) com acréscimo de valor relevante.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 117377.04,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 117.377,04 (cento e dezessete mil, trezentos e setenta e sete reais e quatro centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceiro termo aditivo ao contrato 075/2021 (Educação) com acréscimo de despesa.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 61094.11,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 61.094,11 (sessenta e um mil, noventa e quatro reais e onze centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceiro termo aditivo ao contrato 076/2021 (Assistência Social) com acréscimo de despesa.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 198347.6,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 198.347,60 (cento e noventa e oito mil, trezentos e quarenta e sete reais e sessenta centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceiro termo aditivo ao contrato 079/2021 (Infraestrutura), valor global R$ 779.247,92.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 49586.9,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 49.586,90 (quarenta e nove mil e quinhentos e oitenta e seis reais e noventa centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceiro termo aditivo ao contrato 082/2021 (Desenvolvimento Urbano) com acréscimo de despesa.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 75048.71,
+      "contratado_ou_nomeado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "cnpj_cpf": "32.680.878/0001-01",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "VALOR DO ADITIVO: R$ 75.048,71 (setenta e cinco mil e quarenta e oito reais e setenta e um centavos).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Terceiro termo aditivo ao contrato 085/2021 (Agricultura e Meio Ambiente) com acréscimo de despesa.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Priscilla Rodrigues Sousa",
+      "cnpj_cpf": "015.244.875-62",
+      "data_ato": "2024-03-01",
+      "evidencia_trecho": "CONTRATADA: Priscilla Rodrigues Sousa, portadora do CPF nº 015.244.875-62. OBJETO DO ADITIVO: Prorrogar o prazo inicialmente pactuado por mais 12 (doze) meses, passando o contrato a viger do dia 02/03/2024 até o dia 01/03/2025",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Prorrogação de contratação temporária de pessoal (Enfermeira UBS) — relevância de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Jamille dos Santos Nascimento",
+      "cnpj_cpf": "064.769.565-07",
+      "data_ato": "2024-03-06",
+      "evidencia_trecho": "OBJETO: Rescisão do contrato a pedido do contratado, a partir de 06/03/2024. CONTRATADO: Jamille dos Santos Nascimento – CPF: 064.769.565-07.  FUNÇÃO: Técnica em Saúde Bucal.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Rescisão de contrato temporário — ato de pessoal com impacto na folha.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "contratacao_emergencial",
+      "valor": null,
+      "contratado_ou_nomeado": "EPAN CONSTRUTORA LTDA",
+      "cnpj_cpf": "03.833.213/0001-92",
+      "data_ato": "2024-03-05",
+      "evidencia_trecho": "CONTRATO Nº 032/2023 – Contratação de empresa para a execução de serviços de engenharia para Serviços Emergenciais Para Recuperação De Pavimentação E Passeios Públicos Em Diversas Ruas Da Cidade",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo de prazo em contrato de serviços emergenciais de engenharia — relevância fiscal e de execução emergencial.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 9669,
+    "output_tokens": 2894
+  }
+}

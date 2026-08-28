@@ -1,0 +1,73 @@
+{
+  "case_id": "2804102_2024-02-23",
+  "territory_id": "2804102",
+  "date": "2024-02-23",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:22:54.134Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-23",
+      "evidencia_trecho": "LEI 578/2024  - TOMBA COMO PATRIMÔNIO HISTÓRICO E ARTÍSTICO A QUEIMA DO JUDAS NO POVADO SAQUINHO, NO MUNICÍPIO DE MOITA BONITA/SE.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Lei de tombamento cultural, sem impacto fiscal direto ou de pessoal; incluída por ser ato normativo do Executivo/Legislativo.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-23",
+      "evidencia_trecho": "AVISO DE LICITAÇÃO\nPREGÃO ELETRÔNICO Nº 01/2024 - FMAS ... OBJETO: AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (PEIXE IN NATURA, ARROZ E COCO) PARA DISTRIBUIÇÃO GRATUITA ÀS FAMILIAS ATENDIDAS PELOS PROGRAMAS ASSISTENCIAIS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Procedimento licitatório com dotação orçamentária para aquisição de gêneros alimentícios para distribuição gratuita — relevância fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "subsidio",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-23",
+      "evidencia_trecho": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (PEIXE IN NATURA, ARROZ E COCO) PARA DISTRIBUIÇÃO GRATUITA ÀS FAMÍLIAS ATENDIDAS PELOS PROGRAMAS ASSISTENCIAIS DO MUNICÍPIO DE MOITA BONITA, EM DECORRÊNCIA DA SEMANA SANTA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Distribuição gratuita de bens a famílias (benefício eventual) custeada com recursos não vinculados de impostos — possível subsídio/benefício social.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "MARIA DOS PASSOS SANTOS DIAS",
+      "cnpj_cpf": null,
+      "data_ato": null,
+      "evidencia_trecho": "A PREGOEIRA JUNTAMENTE COM A EQUIPE DE APOIO DA PREFEITURA MUNICIPAL DE MOITA BONITA, ESTADO DE SERGIPE, designado pela Portaria n° 19/2024",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Menção a designação de pregoeira/equipe de apoio por portaria (ato de pessoal referenciado, não publicado nesta edição).",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-23",
+      "evidencia_trecho": "Decreto Municipal nº 11/2024 ... “Regulamenta o Horário do Circuito da Folia e o Uso de Paredões durante os dias 9 e 10 de março de 2024",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Decreto regulamentar de horário e credenciamento de paredões em festividade; sem valor ou nomeação, mas é ato normativo relevante para fiscalização de eventos.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 5581,
+    "output_tokens": 1530
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "case_id": "2913903_2026-08-11",
+  "territory_id": "2913903",
+  "date": "2026-08-11",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:43.281Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "valor": 224337.7,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-10",
+      "evidencia_trecho": "EDITAL DE CHAMAMENTO PÚBLICO 01/2026 \nVIRADA CULTURAL DE IPIAÚ 2026 – ECOS E VOZES \nAPOIO A PROJETOS CULTURAIS EM LINGUAGENS ARTÍSTICAS, ARTESANATO, CULTURAS POPULARES E DE MATRIZ AFRICANA, ATRAVÉS DA POLÍTICA NACIONAL ALDIR BLANC - PNAB",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Edital de fomento cultural com repasse de recursos públicos federais (PNAB) a agentes culturais, valor total R$ 224.337,70.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "subsidio",
+      "valor": 224337.7,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "O valor total deste Edital é de R$ 224.337,70 (duzentos e vinte e quatro mil, trezentos e trinta e sete reais, setenta centavos), distribuídos em 34 (trinta e quatro) propostas",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Definição do montante financeiro e número de premiações do Edital 01/2026 — relevância fiscal direta.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "Fonte: 17190000 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura\nElemento: 3.3.90.31.00 - Premiações Culturais, Artísticas, Científicas, Desportivas e Outras.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Dotação orçamentária vinculada ao edital; rotina, mas com efeito fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "valor": 32654.69,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "EDITAL DE CHAMAMENTO PÚBLICO 02/2026 \nPROFESSORA MIRALVA RIOS REZENDE \nSELEÇÃO DE INICIATIVAS CULTURAIS PARA RECEBER SUBSÍDIO PARA EXECUÇÃO DE PROJETOS OU AÇÕES CONTINUADAS, COM RECURSOS DA POLÍTICA NACIONAL ALDIR BLANC – PNAB",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Edital de concessão de subsídio financeiro a entidades culturais com recursos públicos.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "subsidio",
+      "valor": 32654.69,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "O valor total deste Edital é de R$ 32.654,69 (trinta e dois mil, seiscentos e cinquenta e quatro reais, sessenta e nove centavos), distribuídos em 4 (quatro) propostas",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Montante de subvenções sociais a serem repassadas a 4 entidades culturais.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "Elemento: 3.3.50.43.00 - Subvenções Sociais.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Dotação orçamentária de subvenções sociais do Edital 02/2026.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-11",
+      "evidencia_trecho": "integrantes da equipe técnica da empresa especializada contratada pelo Município para prestação de serviços de consultoria, operacionalização e análise de projetos da Política Nacional Aldir Blanc – PNAB",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Menciona contratação de empresa especializada pelo Município (contrato de consultoria não identificado no texto).",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 16000,
+      "contratado_ou_nomeado": "NILSON FERNANDES DOS SANTOS",
+      "cnpj_cpf": "086.378.49X-XX",
+      "data_ato": "2026-07-08",
+      "evidencia_trecho": "RETIFICAÇÃO\n2º TERMO DE ADITIVO\nCONTRATO nº 185/2024\nINEX/078/2024",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Retificação de termo aditivo de contrato de locação de imóvel com acréscimo de valor e prorrogação de prazo.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": 208000,
+      "contratado_ou_nomeado": "NILSON FERNANDES DOS SANTOS",
+      "cnpj_cpf": "086.378.49X-XX",
+      "data_ato": "2026-07-08",
+      "evidencia_trecho": "O valor global do contrato, ora aditado, passa para R$208.000,00 (duzentos e oito mil reais), correspondentes à soma do valor inicial do contrato no valor de R$192.000,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Valor global atualizado de contrato de locação firmado por inexigibilidade — relevância fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "valor": 16000,
+      "contratado_ou_nomeado": "NILSON FERNANDES DOS SANTOS",
+      "cnpj_cpf": "086.378.49X-XX",
+      "data_ato": "2026-07-08",
+      "evidencia_trecho": "CONTRATO nº 185/2024 - Contrato de locação de imóvel para depósito cenográfico.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de locação de imóvel oriundo de inexigibilidade de licitação (INEX/078/2024), com prorrogação por 2 meses.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 62296,
+    "output_tokens": 2651
+  }
+}

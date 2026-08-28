@@ -1,0 +1,61 @@
+{
+  "case_id": "2804102_2023-05-24",
+  "territory_id": "2804102",
+  "date": "2023-05-24",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:22:35.942Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 4699000,
+      "contratado_ou_nomeado": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+      "cnpj_cpf": "05.325.897/0001-47",
+      "data_ato": "2023-05-24",
+      "evidencia_trecho": "ATA DE REGISTRO DE PREÇO Nº 37/2023 PMMB REGISTRO DE PREÇOS PARA PAVIMENTAÇÃO ASFÁLTICA EM DIVERSAS RUAS DO MUNICIPIO DE MOITA BONITA/SE",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços de alto valor (R$ 4,699 milhões) para pavimentação asfáltica, com impacto fiscal relevante.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 4699000,
+      "contratado_ou_nomeado": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+      "cnpj_cpf": "05.325.897/0001-47",
+      "data_ato": "2023-05-24",
+      "evidencia_trecho": "EXTRATO DE ATA REGISIRO DE PREçO N\" 3712023 PREGÃO ELETRÔMCO NO í5/2023 ... TOTAL REGISTRADO: R$ 4.699.000,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato da ata registra valor total contratado de R$ 4.699.000,00 decorrente do Pregão Eletrônico nº 15/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "VAGNER COSTA DA CUNHA",
+      "cnpj_cpf": "612.669.865-49",
+      "data_ato": "2023-05-24",
+      "evidencia_trecho": "representado pelo sêu Gestor, o Sr. VAGNER COSTA OA CUNHA, casado, ínaior, poÍtador do CPF Àlo 6Ít2.669.865-49",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do gestor/representante do órgão gerenciador que assina a ata; não constitui nomeação, mas envolve agente público responsável.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-05-24",
+      "evidencia_trecho": "fica a sêr designado via poÍtaÍia o Ges{or da Ata de Regisfo de Preços um seMdor para acompanhar e fiscalizar a emissão das OÍdens de Fomecimênto",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Previsão contratual de designação de servidor fiscal/gestor via portaria; ato de pessoal apenas potencial, sem nomeação efetiva no texto.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 13933,
+    "output_tokens": 1543
+  }
+}

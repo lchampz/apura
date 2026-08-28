@@ -1,0 +1,145 @@
+{
+  "case_id": "4109302_2026-08-04",
+  "territory_id": "4109302",
+  "date": "2026-08-04",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:30:37.468Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 44/2026 “REGISTRO DE PREÇOS - SRP”",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Abertura de certame para aquisição de material farmacológico — relevância fiscal futura.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 8405,
+      "contratado_ou_nomeado": "TOLEQUIP VENDAS LTDA",
+      "cnpj_cpf": "59.764.011/0001-90",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Contratado: TOLEQUIP VENDAS LTDA (59764011000190) com os lotes: 2, 3, 5, 6, 7 e 8 no valor total de R$ 8.405,00 (oito mil e quatrocentos e cinco reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação/adjudicação com valor contratado definido.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 6130,
+      "contratado_ou_nomeado": "AVANTI OFFICE LTDA",
+      "cnpj_cpf": "46.186.229/0001-63",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Contratado: AVANTI OFFICE LTDA (46186229000163) com os lotes: 1 e 4 no valor total de R$ 6.130,00 (seis mil e cento e trinta reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação/adjudicação com valor contratado definido.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 8405,
+      "contratado_ou_nomeado": "TOLEQUIP VENDAS LTDA",
+      "cnpj_cpf": "59.764.011/0001-90",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1402, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços com fornecedor e vigência de 12 meses — impacto fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 6130,
+      "contratado_ou_nomeado": "AVANTI OFFICE LTDA",
+      "cnpj_cpf": "46.186.229/0001-63",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1403, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços com fornecedor e vigência de 12 meses — impacto fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 2926.12,
+      "contratado_ou_nomeado": "NEUZA DE OLIVEIRA DA SILVA",
+      "cnpj_cpf": "064.***.969-**",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Fica concedida a partir de 01 de julho de 2026, pensão a que faz jus, somente a companheira NEUZA DE OLIVEIRA DA SILVA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Concessão de pensão previdenciária com valor mensal — despesa de pessoal continuada.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Luiz Carlos Fogaça; Volnei Antonio Dall’Agnolo; Paulo Cezar dos Santos; Luiz Moraes de Jesus; Rosangela Maria Anghinoni Ramos; David Silveira; Soelany Corso Pozzan; Valcir Antonio Guarda; Marcia Malanchem",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Alterar os Gestores de Contratos, por área de atuação, como representantes da Administração",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Designação de gestores e fiscais de contratos — ato de pessoal com efeito em controle contratual.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "João Pedro Daniel Belaver; Gabriela Marinello; Eronildes Josefi de Oliveira; Andrey Felipe Busatta; Thais Barbiero Denega; entre outros",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 3º Designar os seguintes Fiscais de Contratos, por área de atuação, com atribuições administrativas",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Designação de fiscais de contratos — ato de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-04",
+      "evidencia_trecho": "RELATÓRIO DE DIÁRIAS JULHO/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Relatório de diárias pagas a servidores — despesa de pessoal/fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-04",
+      "evidencia_trecho": "RELATÓRIO DE DIÁRIAS JULHO/2026 - CMG",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Relatório de diárias da Câmara Municipal — despesa pública.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Fabiane T. de Barba Moreto",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Rotina administrativa de eliminação de documentos (empenhos 2016-2019), sem valor financeiro direto.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 17485,
+    "output_tokens": 2621
+  }
+}

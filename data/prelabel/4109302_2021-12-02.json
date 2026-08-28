@@ -1,0 +1,145 @@
+{
+  "case_id": "4109302_2021-12-02",
+  "territory_id": "4109302",
+  "date": "2021-12-02",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:30:06.501Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Antonia de Fátima do Nascimento da França",
+      "cnpj_cpf": "453.060.879-49",
+      "data_ato": "2021-12-01",
+      "evidencia_trecho": "Art. 1º Reintegrar ao cargo a servidora Antonia de Fátima do Nascimento da França, Matricula 1164/9, portadora do RG 1.808.358 SSP/PR e CPF 453.060.879-49, cargo Professora F",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Reintegração de servidora ao cargo por decisão do TCE-PR, com impacto em pessoal e folha",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 2000,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-01",
+      "evidencia_trecho": "Abrir no orçamento programado do Município, para o exercício de 2021, Crédito Adicional Suplementar, no valor de R$ 2.000,00 (dois mil reais)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Abertura de crédito adicional suplementar com impacto orçamentário/fiscal",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Polyana Michels Marinello",
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-01",
+      "evidencia_trecho": "Art. 1º Conceder Licença Maternidade em conformidade com Atestado Médico à servidora abaixo relacionada",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Ato de pessoal de rotina (licença maternidade remunerada), impacto fiscal limitado",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-02",
+      "evidencia_trecho": "CONCURSO PÚBLICO 001/2021 – GERAL - COMUNICADO 01",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Comunicado de concurso público sem conteúdo detalhado no texto; pode preceder nomeações",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-02",
+      "evidencia_trecho": "EDITAL Nº 163/2021",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Edital publicado sem conteúdo textual extraível; possível relevância de pessoal ou licitação",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Cícera Correia da Conceição",
+      "cnpj_cpf": "502.677.799-68",
+      "data_ato": "2021-12-01",
+      "evidencia_trecho": "Art. 1º Revogar benefício de pensão por morte de Cícera Correia da Conceição, Matrícula n° 25/6, portador(a) da Cédula de Identidade Civil RG. n.º 5.157.617-9 SSP/PR, inscrita no CPF n° 502.677.799-68",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Cessação de benefício previdenciário, com efeito na folha de pagamento do RPPS",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 2500,
+      "contratado_ou_nomeado": "Associação Comunitária Bairro Cazella",
+      "cnpj_cpf": null,
+      "data_ato": "2021-11-30",
+      "evidencia_trecho": "Associação Comunitária Bairro Cazella 01 2.500,00 Apto",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Credenciamento em chamamento público (Lei Aldir Blanc) com valor de repasse/subsídio cultural",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "valor": 4300,
+      "contratado_ou_nomeado": "Yasmin Bernardi Braz",
+      "cnpj_cpf": null,
+      "data_ato": "2021-11-30",
+      "evidencia_trecho": "Yasmin Bernardi Braz 04 4.300,00 Apto",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Habilitação com valor de recursos da Lei Aldir Blanc a pessoa física",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "valor": 2500,
+      "contratado_ou_nomeado": "Matheus Welington Picolli MEI",
+      "cnpj_cpf": null,
+      "data_ato": "2021-11-30",
+      "evidencia_trecho": "Matheus Welington Picolli MEI 01 2.500,00 Apto",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Habilitação com valor de recursos da Lei Aldir Blanc a MEI",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-11-30",
+      "evidencia_trecho": "EDITAL DE CHAMAMENTO PÚBLICO Nº 009/2021\nRESULTADO DE HABILITAÇÃO, JULGAMENTO.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Resultado de chamamento público que credencia proponentes para recebimento de recursos públicos",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "valor": 18000,
+      "contratado_ou_nomeado": "EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA – DATAPREV S.A.",
+      "cnpj_cpf": "42.422.253/0001-01",
+      "data_ato": "2021-12-01",
+      "evidencia_trecho": "INEXIGIBILIDADE de licitação para Contratação do sistema COMPREV da Previdência para Fundo de Previdência do município, com base no artigo 25 inciso I da Lei Federal nº 8.666/93",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contratação direta por inexigibilidade com valor total de R$ 18.000,00 e vigência de 60 meses",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 7217,
+    "output_tokens": 2287
+  }
+}

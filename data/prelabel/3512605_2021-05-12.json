@@ -1,0 +1,157 @@
+{
+  "case_id": "3512605_2021-05-12",
+  "territory_id": "3512605",
+  "date": "2021-05-12",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:29:00.544Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 18788.25,
+      "contratado_ou_nomeado": "COTITECH COMERCIAL EIRELI; MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA; CAROLINE DISQUE DA SILVA 43529436810",
+      "cnpj_cpf": "32.303.908/0001-60; 33.149.163/0001-90; 40.260.072/0001-92",
+      "data_ato": "2021-05-03",
+      "evidencia_trecho": "ADJUDICAÇÃO PROCESSO 75/2021 PREGÃO PRESENCIAL 07/2021 ... fiz a adjudicação do objeto do presente PREGÃO ... Valor total da Licitação: R$ 18.788,25.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Adjudicação de licitação com valor e fornecedores identificados (aquisição de equipamentos de informática).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 3843,
+      "contratado_ou_nomeado": "COTITECH COMERCIAL EIRELI",
+      "cnpj_cpf": "32.303.908/0001-60",
+      "data_ato": "2021-05-03",
+      "evidencia_trecho": "1- COTITECH COMERCIAL EIRELI, CNPJ: 32.303.908/0001-60 com o valor de R$ 3.843,00 – Item 01",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Item adjudicado a fornecedor específico com valor definido.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 10265.25,
+      "contratado_ou_nomeado": "MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA",
+      "cnpj_cpf": "33.149.163/0001-90",
+      "data_ato": "2021-05-03",
+      "evidencia_trecho": "2- MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA CNPJ: 33.149.163/0001-90, com o valor de R$ 10.265,25 – Item 03- 04- 05- 06.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Item adjudicado a fornecedor específico com valor definido.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 4680,
+      "contratado_ou_nomeado": "CAROLINE DISQUE DA SILVA 43529436810",
+      "cnpj_cpf": "40.260.072/0001-92",
+      "data_ato": "2021-05-03",
+      "evidencia_trecho": "3- CAROLINE DISQUE DA SILVA 43529436810 CNPJ: 40.260.072/0001-92, com o valor de R$ 4.680,00 – Item 02.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Item adjudicado a fornecedor específico com valor definido.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 18788.25,
+      "contratado_ou_nomeado": "COTITECH COMERCIAL EIRELI; MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA; CAROLINE DISQUE DA SILVA 43529436810",
+      "cnpj_cpf": "32.303.908/0001-60; 33.149.163/0001-90; 40.260.072/0001-92",
+      "data_ato": "2021-05-10",
+      "evidencia_trecho": "TERMO DE HOMOLOGAÇÃO DE LICITAÇÃO ... HOMOLOGO o processo licitatório Pregão 07/2021 ao proponente ... Valor total da Licitação: R$ 18.788,25.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de despesa licitada com valor e beneficiários identificados.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 3100,
+      "contratado_ou_nomeado": "Cirúrgica Olímpio Eireli EPP",
+      "cnpj_cpf": null,
+      "data_ato": "2021-05-04",
+      "evidencia_trecho": "ADITAMENTO N° 01/2021 CONTRATADO: Cirúrgica Olímpio Eireli EPP ... ASSUNTO DO ADITAMENTO: Reequilíbrio econômico já que a seringa teve grande aumento nos últimos meses ... VALOR DO ADITAMENTO: R$ 3.100,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo contratual com acréscimo de valor (reequilíbrio econômico-financeiro).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-05-11",
+      "evidencia_trecho": "AVISO DE LICITAÇÃO EDITAL N° 25/2021 TOMADA DE PREÇO Nº 07/2021 PROC. LICITATÓRIO Nº 97/2021 OBJETO: “CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE COBERTURA NO ESTACIONAMENTO DA PREFEITURA MUNICIPAL E DEPOSITO DE MATERIAIS”",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Abertura de certame para obra, com potencial impacto fiscal futuro.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "GONÇALVEZ & DONATO – ENGENHARIA DE SEGURANÇA CONTRA INCÊNDIO LTDA",
+      "cnpj_cpf": null,
+      "data_ato": "2021-05-06",
+      "evidencia_trecho": "RESULTADO FASE HABILITAÇÃO - TOMADA DE PREÇOS Nº 05/2021 ... LICITANTE HABILITADO: GONÇALVEZ & DONATO – ENGENHARIA DE SEGURANÇA CONTRA INCÊNDIO LTDA LICITANTES INABILITADOS: DIAS BUENO ENGENHARIA E SERVIÇOS LTDA.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fase de habilitação de licitação para regularização de prédios públicos; define futuro contratado.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-05-12",
+      "evidencia_trecho": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 05/2021 PROC. LICITATÓRIO Nº 95/2021 OBJETO: Contratação de empresa para Aquisição de um Trator 0 km.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aviso de licitação para aquisição de bem de capital (trator).",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-05-13",
+      "evidencia_trecho": "AVISO DE REPUBLICAÇÃO DE CHAMADA PÚBLICA PROCESSO Nº: 86/2021 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº: 02/2021 MODALIDADE: INEXIGIBILIDADE ... Credenciamento de leiloeiro oficial, para promover leilão de bens inservíveis",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Republicação de chamada pública por inexigibilidade, com alienação de bens públicos.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "valor": 192000,
+      "contratado_ou_nomeado": "João Aparecido Bueno",
+      "cnpj_cpf": "835.246.498-15",
+      "data_ato": "2021-05-12",
+      "evidencia_trecho": "foi HOMOLOGADA a DISPENSA DE LICITAÇÃO Nº 57/2021, em favor do proprietário Senhor João Aparecido Bueno, portador do RG nº 12.805.639-3 e CPF n° 835246498/15, para a “Locação de imóvel para abrigar um Barracão de Geração de Renda",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispensa de licitação para locação de imóvel por 60 meses, valor total R$ 192.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "dispensa_licitacao",
+      "valor": 192000,
+      "contratado_ou_nomeado": "JOÃO APARECIDO BUENO",
+      "cnpj_cpf": "835.246.498-15",
+      "data_ato": "2021-05-12",
+      "evidencia_trecho": "EXTRATO DE CONTRATO CONTRATO ADMINISTRATIVO Nº 46/2021 ... CONTRATADA: JOÃO APARECIDO BUENO ... VALOR TOTAL: R$192.000,00 (Cento e Noventa e Dois mil reais). MOD/LICITAÇÃO: Dispensa nº 57/2021",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato decorrente de dispensa de licitação, com valor relevante.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 7236,
+    "output_tokens": 3805
+  }
+}

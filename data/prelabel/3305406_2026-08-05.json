@@ -1,0 +1,85 @@
+{
+  "case_id": "3305406_2026-08-05",
+  "territory_id": "3305406",
+  "date": "2026-08-05",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:28:41.617Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "FAMA LOCACAO DE VEICULOS E PRESTACAO DE SERVICOS LTDA",
+      "cnpj_cpf": "10.594.755/0001-15",
+      "data_ato": "2026-08-04",
+      "evidencia_trecho": "Nos termos do Edital de Licitação, modalidade Pregão Presencial nº 17/2026, Processo nº 5457/2026, que tem como objeto a Formação de Registro de Preços  para futura e eventual locação de sanitários químicos",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação de empresa vencedora para assinatura de Ata de Registro de Preços, com impacto fiscal futuro.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "torna público o adiamento do  Pregão Eletrônico nº 25/2026, cujo objeto é Formação de registro de preços para futura e eventual aquisição de suprimentos de informática em atendimento às Secretarias Municipais",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Alteração de edital e adiamento de certame licitatório com potencial impacto fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "ROSANE ABREU SOFFE / PRISCILA LOUZADA RAPOZO MIRANDA CARVALHO",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Fica autorizada, reconhecida e regulamentada a oferta da Educação Integral em Tempo Integral na Escola Municipal Dr.ª Maria de Lourdes Salomão",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Normatização com efeitos retroativos ao ano letivo, com implicações de jornada, pessoal e custeio escolar.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "ROSANE PAIXÃO ABREU SOFFE",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Fica regulamentada a carga horária semanal dos profissionais do magistério da rede municipal de ensino de Sapucaia, observadas as disposições deste Decreto.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Regulamenta jornada de trabalho de servidores do magistério — matéria de pessoal com reflexo remuneratório.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Conceder férias regulamentares no mês de JULHO/2026, aos servidores públicos municipais abaixo relacionados",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Ato de pessoal de rotina (concessão de férias), republicado por incorreção; baixo impacto fiscal individual.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "José Luis da Costa",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º - Remanejar o servidor José Luis da Costa, Agente Comunitário de Saúde, matrícula nº 10/3336-01, atualmente lotado no Gabinete do Prefeito, para o desempenho das funções do seu cargo junto à Secretaria Municipal de Defesa Civil",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal que altera lotação de servidor por portaria do Prefeito.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 11566,
+    "output_tokens": 1744
+  }
+}

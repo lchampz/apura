@@ -1,0 +1,133 @@
+{
+  "case_id": "3305406_2024-12-11",
+  "territory_id": "3305406",
+  "date": "2024-12-11",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:28:23.017Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Pedro Paulo Rodrigues de Mello",
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "RESOLVE, declarar a vacância do cargo de MOTORISTA DE VEÍCULOS LEVES, ocupado pelo servidor Pedro Paulo Rodrigues de Mello, matrícula nº 20/0435-08, em virtude de aposentadoria, com eficácia a contar de 10/12/2024",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: vacância de cargo por aposentadoria, com impacto em folha e quadro funcional.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "decreto_emergencia",
+      "valor": 1179098.82,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.038 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$1.179.098,82",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de crédito adicional suplementar com valor expressivo e uso de superávit financeiro.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "decreto_emergencia",
+      "valor": 46025,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.039 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$46.025,00 (Quarenta e seis mil e vinte e cinco reais)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Alteração orçamentária por decreto, com anulação e suplementação de dotações de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "decreto_emergencia",
+      "valor": 597402.28,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.040 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$597.402,28",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Crédito adicional suplementar por superávit financeiro em fonte de transferências.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "decreto_emergencia",
+      "valor": 41917.66,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.041 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$41.917,66",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Crédito adicional suplementar compensado por excesso de arrecadação.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "decreto_emergencia",
+      "valor": 165000,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.042 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$165.000,00 (Cento e sessenta e cinco mil reais)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Crédito suplementar no IAPSS com anulação de dotações; impacto previdenciário/pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "decreto_emergencia",
+      "valor": 103212.94,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "DECRETO Nº 5.043 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$103.212,94",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Crédito adicional suplementar com superávit de fonte de convênio estadual.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 23800,
+      "contratado_ou_nomeado": "JOÃO PEDRO ERTHAL CARIELLO TORRES",
+      "cnpj_cpf": "46.523.438/0001-55",
+      "data_ato": "2024-12-11",
+      "evidencia_trecho": "EXTRATO DE CONTRATO N.15/2024 ... JOÃO PEDRO ERTHAL CARIELLO TORRES CNPJ sob o nº 46.523.438/0001-55 ... serviços de equipamentos recreativos (brinquedos infláveis) com monitores",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato com valor definido e contratado identificado; contratação de serviços para evento.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "valor": 13116159.29,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-31",
+      "evidencia_trecho": "CÁLCULO DE SUPERÁVIT FINANCEIRO BALANCETE CONTÁBIL DE VERIFICAÇÃO EM 31/12/2023 FONTE DE RECURSO : 1.500.0000 - Impostos e Transferência de Impostos",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Anexo contábil de apuração de superávit; documento de suporte, rotina.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "valor": 1008923.38,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-02-29",
+      "evidencia_trecho": "Relação de Restos a Pagar ... Total Geral: 253.361,35 253.361,35 0,00 1.008.923,38",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Demonstrativo contábil de restos a pagar anexo aos decretos; rotina, mas com potencial fiscal.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 110913,
+    "output_tokens": 2271
+  }
+}

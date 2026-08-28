@@ -1,0 +1,49 @@
+{
+  "case_id": "4109302_2021-12-09",
+  "territory_id": "4109302",
+  "date": "2021-12-09",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:30:14.637Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 20831.04,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-07",
+      "evidencia_trecho": "DECRETO N.º 5075/2021\n \nSÚMULA: Dispõe sobre Abertura de Crédito Adicional Suplementar e estabelece outras providências.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de abertura de crédito adicional suplementar de R$ 20.831,04 com impacto orçamentário em despesa de pessoal (FUNDEB).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 3750,
+      "contratado_ou_nomeado": "ANDREIA SORNBERGER DE MORAES ME",
+      "cnpj_cpf": "42.018.950/0001-93",
+      "data_ato": "2021-12-08",
+      "evidencia_trecho": "resolvem aditar o quantitativo do contrato, bem como a cláusula do valor em 10,34% (dez virgula trinta e quatro por cento) ou R$ 3.750,00 (três mil setecentos e cinquenta reais), passando o valor total de R$ 36.250,00 (trinta e seis mil duzentos e cinquenta reais) para R$ 40.000,00 (quarenta mil reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo de acréscimo de valor contratual (10,34%), com impacto fiscal direto.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-12-08",
+      "evidencia_trecho": "Comunicamos a alteração do aviso de homologação e extrato do contrato da licitação acima, datado de 07.12.2021, publicado no Diário Oficial Eletrônico do Município, Edição nº 148 de 08.12.2021 fls. 04",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Retificação de número de contrato em aviso de homologação de Pregão Eletrônico nº 73/2021; rotina, mas relacionado a contratação.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 5282,
+    "output_tokens": 841
+  }
+}

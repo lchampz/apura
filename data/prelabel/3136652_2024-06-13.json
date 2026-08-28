@@ -1,0 +1,49 @@
+{
+  "case_id": "3136652_2024-06-13",
+  "territory_id": "3136652",
+  "date": "2024-06-13",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:25:43.829Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "JOSE LUIZ RODRIGUES",
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-11",
+      "evidencia_trecho": "Art.1º Determinar o retorno do (a) Servidor (a) JOSE\nLUIZ RODRIGUES da  Licença Para Desempenho de Mandato\nClassista, conforme Artigo 99 da LC 227/2024, a partir de 06/06/2024.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: retorno de servidor de licença para mandato classista, com efeito retroativo e impacto na folha.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "MARIA APARECIDA PACHECO",
+      "cnpj_cpf": null,
+      "data_ato": "2024-06-06",
+      "evidencia_trecho": "Art.1º - Exonerar por Motivo de Aposentadoria, conforme Artigo 32º\nda LC 227/2024, o (a) Servidor (a) MARIA APARECIDA PACHECO\ncargo de AUXILIAR DE SERVIÇOS GERAIS, matrícula 001767",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal: exoneração por aposentadoria, altera quadro de servidores e folha de pagamento.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 150000,
+      "contratado_ou_nomeado": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+      "cnpj_cpf": "05.340.639/0001-",
+      "data_ato": "2024-06-12",
+      "evidencia_trecho": "Ratifico a Adesão á ata de\nregistro de preços para a contratação da empresa PRIME\nCONSULTORIA E ASSESSORIA EMPRESARIAL LTDA- CNPJ:\n05.340.639/0001- para prestação de serviços por empresa\nespecializada em gerenciamento e controle de manutenção preventiva\ne corretiva",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Adesão a ata de registro de preços (carona) de outro município, contratação de R$ 150.000,00 sem licitação própria — alta relevância fiscal.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 2206,
+    "output_tokens": 1025
+  }
+}

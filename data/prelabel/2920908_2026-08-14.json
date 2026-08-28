@@ -1,0 +1,157 @@
+{
+  "case_id": "2920908_2026-08-14",
+  "territory_id": "2920908",
+  "date": "2026-08-14",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:25:05.603Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 9810.15,
+      "contratado_ou_nomeado": "VITOR DIOGO WENDLING",
+      "cnpj_cpf": "23.588.621/0001-33",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: VITOR  DIOGO  WENDLING,  PESSOA  JURÍDICA  DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº 23.588.621/0001-33 CONTRATO : 014/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato com despesa pública de R$ 9.810,15 em material permanente para UBS, recursos SUS federais.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 40311.77,
+      "contratado_ou_nomeado": "OKEY MED DIST. MED. HOSP. ODONT. LTDA",
+      "cnpj_cpf": "11.311.773/0001-05",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: OKEY MED DIST. MED.  HOSP. ODONT. LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº 11.311.773/0001-05",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 015/2026 no valor de R$ 40.311,77 com recursos federais do SUS.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 25231.42,
+      "contratado_ou_nomeado": "DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA",
+      "cnpj_cpf": "40.876.269/0001-50",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA,  PESSOA  JURÍDICA  DE  DIREITO  PRIVADO, INSCRITA NO CNPJ Nº 40.876.269/0001-50",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 016/2026 de R$ 25.231,42 para aquisição de material permanente para UBS.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 9440,
+      "contratado_ou_nomeado": "MEDEIROS COSTA LTDA",
+      "cnpj_cpf": "52.112.686/0001-06",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: MEDEIROS COSTA LTDA, PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 52.112.686/0001-06",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 017/2026 de R$ 9.440,00 (cadeira de rodas para obeso) com recursos SUS.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 14000,
+      "contratado_ou_nomeado": "BHDENTAL COMERCIAL EIRELI",
+      "cnpj_cpf": "29.312.896/0001-26",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: BHDENTAL COMERCIAL EIRELI,  PESSOA JURÍDICA DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.312.896/0001-26",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 018/2026 de R$ 14.000,00 para compressor de ar odontológico.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 16900,
+      "contratado_ou_nomeado": "EVORA COMERCIO E SERVICOS DE EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA",
+      "cnpj_cpf": "29.736.277/0001-69",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: EVORA COMERCIO  E  SERVICOS  DE  EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA, PESSOA JURÍDICA DE  DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.736.277/0001-69",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 019/2026 de R$ 16.900,00 (unidade odontológica portátil).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 2800,
+      "contratado_ou_nomeado": "ZOE MED COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA",
+      "cnpj_cpf": "53.188.966/0001-60",
+      "data_ato": "2026-08-13",
+      "evidencia_trecho": "CONTRATADO: ZOE  MED  COMERCIO  DE  PRODUTOS  MEDICOS HOSPITALARES LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 53.188.966/0001-60",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato 020/2026 de R$ 2.800,00 para reanimadores pulmonares manuais.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "valor": 614964.43,
+      "contratado_ou_nomeado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "cnpj_cpf": "62.686.463/0001-27",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO Nº051/2026 INEXEGIBILIDADE DE LICITAÇÃO N° 027/2026 ... AUTORIZA a contratação",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Autorização de contratação direta por inexigibilidade de serviços advocatícios com honorários de êxito de 20% sobre valor recuperado (estimado R$ 614.964,43).",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "valor": 614964.43,
+      "contratado_ou_nomeado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "cnpj_cpf": "62.686.463/0001-27",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "DESPACHO RESULTADO DO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... Empresa Contratada: PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Divulgação do resultado da contratação direta por inexigibilidade de serviços advocatícios.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "valor": 614964.43,
+      "contratado_ou_nomeado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "cnpj_cpf": "62.686.463/0001-27",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... CONTRATO:  043/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato do contrato 043/2026 de serviços advocatícios com pagamento de 20% sobre royalties recuperados.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "valor": 614964.43,
+      "contratado_ou_nomeado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "cnpj_cpf": "62.686.463/0001-27",
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "DESPACHO DE HOMOLOGAÇÃO INEXIGIBILIDADE DE LICITAÇÃO Nº 027/2026 ... homologo o procedimento constante no Processo Administrativo nº. 051/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de contratação direta com honorários limitados a 20% do valor recebido pelo município.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-14",
+      "evidencia_trecho": "ÍNDICE EXTRATO EXTRATO DO CONTRATO Nº 014/2026 - AQUISIÇÃO DE AR-CONDICIONADO PARA UNIDADES BÁSICAS DE SAÚDE",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Índice/sumário da edição, sem conteúdo próprio de ato administrativo.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 15368,
+    "output_tokens": 4512
+  }
+}

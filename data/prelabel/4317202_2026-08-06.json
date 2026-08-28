@@ -1,0 +1,106 @@
+{
+  "case_id": "4317202_2026-08-06",
+  "territory_id": "4317202",
+  "date": "2026-08-06",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T21:52:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "Dispensa de Licitação n° 288/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aquisição de equipamentos por dispensa de licitação (art. 75, II, Lei 14.133/2021) autorizada pelo ordenador de despesas.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "EXTRATO DE DIVULGAÇÃO DE SORTEADOS/SELECIONADOS – SELEÇÃO DE LIVREIROS PARA A 21ª \nFEIRA DO LIVRO DE SANTA ROSA – EDITAL DE CHAMAMENTO PÚBLICO Nº 02/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Seleção de livreiros habilitados a receber o vale-livro municipal — define quem recebe recurso público.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 85229.24,
+      "contratado_ou_nomeado": "Enphase Pavimentações Ltda",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "Contratada: Enphase Pavimentações Ltda, representada pelo Sr. Rafael Dilly Chitolina.\nObjeto: Contratação de empresa para execução de drenagem na Estrada Municipal Vilibaldo Karling, Bairro \nGuia  Lopes",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de obra de drenagem de R$ 85.229,24 com recurso da Cessão Onerosa Pré-sal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "valor": 34325.52,
+      "contratado_ou_nomeado": "Associação de Familiares e Amigos de Pessoas com Necessidades Especiais",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "Extrato do Termo de Fomento nº 108/2026 – Inexigibilidade nº 67/2026",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Repasse de R$ 34.325,52 a entidade privada por inexigibilidade — transferência de valor público a terceiro.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Izaias da Veiga Souza",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 25109/2026 \nRequerente: 824658 – Izaias da Veiga Souza Assunto: Adoção de área pública, denominada área verde",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Adoção de área verde por particular sem contrapartida financeira do município.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Mara Elisabete da Siva",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 52727/2026 \nRequerente: 1734733 – Mara Elisabete da Siva Assunto: Adoção de área pública, denominada canteiro \ncentral",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Adoção de canteiro central por particular sem contrapartida financeira do município.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "contratacao_emergencial",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "torna  pública  a  HOMOLOGAÇÃO  do  resultado  final  e  demais  \natos  do  Processo  Seletivo  Simplificado  n.º  07/2026,  em  caráter  emergencial,  por  tempo  determinado,  de  \nprofissionais  para  desempenhar  a  função  pública  equivalente  a  exercida  no  cargo  de  PROFESSOR(A)  DE \nSÉRIES  E/OU  ANOS  FINAIS  –  ÁREA  DE  PORTUGUÊS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de processo seletivo emergencial para contratação temporária de professores — efeito fiscal em folha.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 5622.7,
+      "contratado_ou_nomeado": "PORTO SEGURO CIA DE SERVIÇOS GERAIS",
+      "cnpj_cpf": "61.198.164/0001-60",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "TERMO ADITIVO N°116/2026\nCONTRATANTE:  Fundação  Municipal  de  Saúde  de  Santa  Rosa  –  FUMSSAR.  OBJETO:  Seguro  veicular;  \nPROCESSO  ADMINISTRATIVO:  88003/2025  –  CONTRATADO:  PORTO  SEGURO  CIA  DE  SERVIÇOS  \nGERAIS; CNPJ: 61.198.164/0001-60; Acréscimo de R$ 5.622,70",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo com acréscimo de R$ 5.622,70 em contrato de seguro veicular da fundação de saúde.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": null
+}

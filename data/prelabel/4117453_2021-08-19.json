@@ -1,0 +1,94 @@
+{
+  "case_id": "4117453_2021-08-19",
+  "territory_id": "4117453",
+  "date": "2021-08-19",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-29T01:05:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "Dispõe sobre o Plano Plurianual do Município de Ouro Verde do Oeste para o período de 2022 a 2025.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Plano Plurianual 2022-2025 define programas e investimentos do município para quatro anos, com anexos ocupando 57 páginas do diário.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "Estabelece as metas e prioridades da Administração Municipal para o exercício de 2022, além de orientações \nà elaboração do Orçamento-Programa do Município de Ouro Verde do Oeste, para o exercício de 2022.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Lei de Diretrizes Orçamentárias de 2022 fixa as regras de elaboração e execução do orçamento do município.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 30994100,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "Receita Total 25.468.215,70 26.748.465,70 30.994.100,00 33.465.558,50 35.134.214,37 36.403.075,625,03 15,87 7,97 4,99 3,61",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Anexo de Metas Fiscais projeta receita de R$ 30,99 milhões para 2022, salto de 15,87% sobre o ano anterior.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "e atividades municipais, não poderão ultrapassar, no ano de 2022, o limite de 2% (dois por cento) das receitas correntes \ndo mesmo período.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "LDO autoriza gasto de até 2% da receita corrente com publicidade e divulgação em 2022.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "Parágrafo único. Fica o Poder Executivo e Legislativo autorizado, se necessário, a realizar concurso e contratar \npessoal, observado os limites previstos no caput deste artigo.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "LDO autoriza concurso e contratação de pessoal em 2022, com efeito sobre o quadro e a despesa de pessoal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 80000,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-18",
+      "evidencia_trecho": "Frustração da Receita R$ 80.000,00 Intensificar a cobrança da Dívida \nAtiva e Combate a sonegação R$ 80.000,00",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Anexo de Riscos Fiscais prevê único risco de R$ 80 mil — peça formal da LDO sem despesa autorizada.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Claudia Regina Stiipp",
+      "cnpj_cpf": null,
+      "data_ato": "2021-08-19",
+      "evidencia_trecho": "CARGO: MÉDICO CLÍNICO GERAL – T20 - PSS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação de médica clínica geral aprovada em processo seletivo simplificado, quinta chamada do certame.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": null
+}

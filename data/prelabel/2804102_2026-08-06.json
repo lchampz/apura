@@ -1,0 +1,73 @@
+{
+  "case_id": "2804102_2026-08-06",
+  "territory_id": "2804102",
+  "date": "2026-08-06",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:23:31.462Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 599360,
+      "contratado_ou_nomeado": "MANUEL DE JESUS SANTOS",
+      "cnpj_cpf": "40.563.604/0001-60",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "Após constatada a regularidade dos atos procedimentais, o(a) PREFEITO, HOMOLOGA nos termos do Inciso IV do Art. 71 da Lei nº 14.133/2021, o resultado do procedimento licitatório em epígrafe",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de pregão eletrônico com valor adjudicado de R$ 599.360,00 para serviços de borracharia, relevância fiscal alta.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 1426000,
+      "contratado_ou_nomeado": "CONSTRUTORA NORDESTE LTDA",
+      "cnpj_cpf": "02.139.189/0001-23",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "ATA DE REGISTRO DE PREÇO n° 35/2026 ... RESOLVE registrar os preços da empresa CONSTRUTORA NORDESTE LTDA, inscrita no CNPJ N'02.139.189i0001-23",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ata de registro de preços para locação de maquinário no valor total de R$ 1.426.000,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 1426000,
+      "contratado_ou_nomeado": "CONSTRUTORA NORDESTE LTDA",
+      "cnpj_cpf": "02.139.189/0001-23",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "EXTRATO DE ATA REGISTRO DE PREçO N'3í2026 PREGÃO ELETRÔNICO NO 14'2026 ... VALOR TOTAL REGISTRADO: R$ 1.426.000,00 (um milhão quatrocêntos e vinte e seis mil reais).",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de ata de registro de preços publicando contratação de locação de maquinário de alto valor.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 571420,
+      "contratado_ou_nomeado": "CONSTRUTORA NORDESTE LTDA",
+      "cnpj_cpf": "02.139.189/0001-23",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "Lote: í Ou.ntidadê:2.oo0,oo lJnidade: CHP li'la.ca: SERVIÇO Modêlo: SERVIÇO PrêCp Unltátlo: Rs 2ô5,71 velor Tot l: R$571.420,00",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Item específico (caminhão basculante) da ata de registro de preços; detalhe do ato principal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "VAGNER COSTA DA CUNHA",
+      "cnpj_cpf": "652.669.865-49",
+      "data_ato": "2026-08-06",
+      "evidencia_trecho": "representado pelo seu Gestor, o Sr VAGNER COSTA DA CUNHA, casado, maior, portador do CPF No 652.669.86549, RG No 760960 SSP/SE",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do representante legal do município, sem ato de pessoal próprio.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 35611,
+    "output_tokens": 3171
+  }
+}

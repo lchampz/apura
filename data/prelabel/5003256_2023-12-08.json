@@ -1,0 +1,130 @@
+{
+  "case_id": "5003256_2023-12-08",
+  "territory_id": "5003256",
+  "date": "2023-12-08",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T22:48:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-08",
+      "evidencia_trecho": "Art. 1° DESIGNAR, os servidores abaixo relacionados para atuarem no \n\nacompanhamento do Processo Licitatório n° 2030/2023 e Pregão Presencial nº 75/2023, \n\nexercendo a fiscalização da execução contratual",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Designação de nove fiscais de contrato — ato administrativo de rotina, sem valor.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 36134,
+      "contratado_ou_nomeado": "ERALDO SOARES DOS SANTOS 63797798172",
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-06",
+      "evidencia_trecho": "Extrato de Contrato nº 5326/2023",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de R$ 36.134,00 com pessoa física/MEI para manutenção elétrica em prédios públicos.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 151042,
+      "contratado_ou_nomeado": "DANIEL RODRIGO STUQUE LTDA EPP",
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-06",
+      "evidencia_trecho": "Extrato de Contrato nº 5327/2023",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de R$ 151.042,00 para manutenção elétrica, mesmo objeto e mesmo dia do contrato anterior.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-05",
+      "evidencia_trecho": "OBJETO: CREDENCIAMENTO DE LEILOEIROS PARA ADMINISTRAR, ORGANIZAR, AVALIAR E CONDUZIR O LEILÃO DOS BENS MÓVEIS INSERVÍVEIS PERTENCENTES AO PATRIMONIO DO\nMUNICÍPIO DE COSTA RICA",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Credenciamento por inexigibilidade de leiloeiros para alienar patrimônio municipal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-08",
+      "evidencia_trecho": "determinar a formalização do 2° Termo Aditivo ao Contrato n°\n4889/2022, visando a prorrogação de vigência contratual por mais 12 (doze) meses, passando de 09/12/2023 para 31/12/2024",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Segundo aditivo prorrogando por 12 meses contrato originado de dispensa de licitação, sem valor publicado.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "valor": 5950,
+      "contratado_ou_nomeado": "RTM consultores Associados LTDA - ME",
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-06",
+      "evidencia_trecho": "Objeto: Prestação de Serviços de Reavaliação atuarial para o exercício de 2024",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispensa de licitação de R$ 5.950,00 para reavaliação atuarial do regime próprio de previdência.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-08",
+      "evidencia_trecho": "documentação para REABERTURA do Credenciamento objetivando o Credenciamento de instituições \nfinanceiras para prestação de serviços bancários de recebimento dos documentos de arrecadação de \nágua, esgoto e serviços afins",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Credenciamento de bancos arrecadadores do SAAE por inexigibilidade.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "valor": 11900,
+      "contratado_ou_nomeado": "Porto Seguro Companhia de Seguros Gerais",
+      "cnpj_cpf": null,
+      "data_ato": "2023-11-30",
+      "evidencia_trecho": "Objeto: Contratação de empresa especializada para fornecimento de cobertura e seguro total \n\npara 05 (cinco) veículos que compõem a frota do SAAE.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contrato de seguro de R$ 11.900,00 firmado por dispensa de licitação nº 16/2023.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "valor": 28594285.4,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-07",
+      "evidencia_trecho": "BOLETIM   DIARIO TESOURARIA 07/12/2023",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Boletim diário de tesouraria — publicação de transparência recorrente, sem ato decisório.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": 1960010,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-12-07",
+      "evidencia_trecho": "CEF - ATENÇÃO PRIMÁRIA -  4920/006/624000-5 - EMENDA UNIÃO 1.960.010,00R$",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Saldo de R$ 1,96 milhão de emenda federal para atenção primária parado em conta — indício de recurso não executado, mas é linha de boletim.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": null
+}

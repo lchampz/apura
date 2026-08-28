@@ -1,0 +1,61 @@
+{
+  "case_id": "2920908_2012-06-26",
+  "territory_id": "2920908",
+  "date": "2012-06-26",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:33.302Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 689273.37,
+      "contratado_ou_nomeado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "cnpj_cpf": "12.050.619/0001-90",
+      "data_ato": "2012-04-30",
+      "evidencia_trecho": "adjudicamos a contratação em favor da Empresa FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME, pessoa jurídica de direito privado, inscrita no CNPJ sob o n° 12.050.619/0001-90",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Adjudicação de licitação de obra pública de grande valor (R$ 689.273,37) com recursos federais de repasse do Ministério do Esporte/Caixa.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 689273.37,
+      "contratado_ou_nomeado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "cnpj_cpf": "12.050.619/0001-90",
+      "data_ato": "2012-04-30",
+      "evidencia_trecho": "HOMOLOGO a presente Licitação para que surta os seus efeitos jurídicos e legais e determino a contratação Empresa FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de Tomada de Preços nº 002/2012 pelo Prefeito, com impacto fiscal de R$ 689.273,37.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 689273.37,
+      "contratado_ou_nomeado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "cnpj_cpf": "12.050.619/0001-90",
+      "data_ato": "2012-06-11",
+      "evidencia_trecho": "EXTRATO DO CONTRATO N° 135/2012, REFERENTE PROCESSO ADMINISTRATIVO N° 214/2012, TOMADA DE PREÇO N° 002/2012",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de obra pública (construção de estádio) no valor de R$ 689.273,37, vigência até 31/12/2012.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2012-06-26",
+      "evidencia_trecho": "Índice do diário\n\nLicitações\nLicitação - ADJ. T.P N°002/2012\nLicitação - HOM. T.P N°002/2012",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Índice/expediente do diário oficial, sem conteúdo decisório próprio.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 3603,
+    "output_tokens": 1071
+  }
+}

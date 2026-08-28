@@ -1,0 +1,73 @@
+{
+  "case_id": "2913903_2026-08-03",
+  "territory_id": "2913903",
+  "date": "2026-08-03",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:25.764Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 294232.91,
+      "contratado_ou_nomeado": "ENERGIZALIFE REFRIGERAÇÃO LTDA",
+      "cnpj_cpf": "23.425.927/0001-79",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "PRIMEIRO TERMO ADITIVO À ATA DE REGISTRO DE PREÇO PARA A EVENTUAL CONTRATAÇÃO DE SERVIÇO DE MANUTENÇÃO EM APARELHOS DE AR CONDICIONADO, NA FORMA QUE INDICA.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo de ARP com prorrogação de 12 meses e reajuste de 4,61%, valor total atualizado de R$294.232,91 — impacto fiscal relevante.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 12959.46,
+      "contratado_ou_nomeado": "ENERGIZALIFE REFRIGERAÇÃO LTDA",
+      "cnpj_cpf": "23.425.927/0001-79",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "acrescido do valor de R$12.959,46 (doze mil, novecentos e cinquenta e nove reais e quarenta e seis centavos), por força do presente aditivo.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Acréscimo de valor por reajuste INPC em ata de registro de preços — despesa adicional.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "PATRÍCIA SOUZA DOS SANTOS",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1.º - Nomear a Conselheira Tutelar, PATRÍCIA SOUZA DOS SANTOS, eleita a 1.ª suplente em 01 de outubro de 2023, para compor o Conselho Tutelar da Criança e do Adolescente deste município",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação de conselheira tutelar suplente com efeitos retroativos — ato de pessoal com impacto remuneratório.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "ANTONIO COSTA DE SANTANA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-20",
+      "evidencia_trecho": "CONSIDERANDO a Portaria de nº 160 de 20 de julho de 2026, a qual concedeu férias por 30 dias ao Conselheiro Tutelar Titular, ANTONIO COSTA DE SANTANA, no período de 01 de agosto de 2026 a 30 de agosto de 2026.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Concessão de férias mencionada como considerando — ato de pessoal de rotina.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Art. 1º Prorrogar o prazo do PAA Nº 001/2026 por 15 (quinze) dias, para a conclusão dos trabalhos e elaboração do relatório final.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto que prorroga processo administrativo apuratório de acúmulo ilegal de cargos — relevante para pessoal/controle.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 14080,
+    "output_tokens": 1451
+  }
+}

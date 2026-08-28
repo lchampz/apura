@@ -1,0 +1,193 @@
+{
+  "case_id": "3136652_2026-08-04",
+  "territory_id": "3136652",
+  "date": "2026-08-04",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:26:29.467Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Marcus Vinicius Andrade de Jesus e Luciana Donizete Souza Lima Andrade",
+      "cnpj_cpf": "955.064.626-20",
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "Ao Sr. Marcus Vinicius Andrade de Jesus, inscrito no CPF n°:955.064.626-20, CI: MG-5.698.549, brasileiro, motorista de caminhão e sua esposa, a Sra. Luciana Donizete Souza Lima Andrade, inscrita no CPF n°: 000.765.636-00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística em processo de REURB instaurado por decreto municipal, com efeitos sobre direitos de propriedade.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "Notificação do Processo de Regularização Fundiária do Bairro Nossa Senhora de Fátima, instaurado pelo Decreto Municipal nº 3.332/2026 nos termos da Lei Federal 13.465/2017.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto Municipal nº 3.332/2026 instaura processo de regularização fundiária de interesse social sobre área de 132.833,40 m².",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Leandro Lucas Moreira de Sá Franzin",
+      "cnpj_cpf": "076.416.696-46",
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "Ao Sr. Leandro Lucas Moreira de Sá Franzin, brasileiro, solteiro, bancário, RG 1.911.260 SSP/ES, CPF 076.416.696-46, residente e domiciliado na Rua Moacir Jardim, n° 146",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística (REURB) a proprietário de matrícula afetada.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Terezinha Baeta de Melo",
+      "cnpj_cpf": "140.713.396-91",
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "À Sra. Terezinha Baeta de Melo, inscrita no CPF n° 140.713.396-91, brasileira, solteira, maior, contabilista, residente na Rua Costa Senna, n° 1075, Padre Eustaquio, Belo Horizonte – MG",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística (REURB) a proprietária das matrículas 4.009 e 4.010.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Thiago José da Silva Santos e Camila Fernandes da Silva Santos",
+      "cnpj_cpf": "071.470.546-28",
+      "data_ato": "2026-05-21",
+      "evidencia_trecho": "Ao Thiago José da Silva Santos, inscrito no CPF sob o nº071.470.546-28, casado sob o regime de comunhão parcial de bens em 11/10/2013, com Camila Fernandes da Silva Santos, inscrita no CPF sob o nº084.894.966-84",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística do Bairro Vila Maria Regina (Decreto 3.333/2026); publicada em duplicidade no diário.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-05-21",
+      "evidencia_trecho": "Notificação do Processo de Regularização Fundiária do Bairro Vila Maria Regina, instaurado pelo Decreto Municipal nº 3.333/2026 nos termos da Lei Federal 13.465/2017.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto Municipal nº 3.333/2026 instaura REURB sobre área de 149.149,47 m² no bairro Vila Maria Regina.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Fidelice Maria Clara Moreira",
+      "cnpj_cpf": "780.222.666-04",
+      "data_ato": "2026-05-21",
+      "evidencia_trecho": "À Fidelice Maria Clara Moreira, inscrita no CPF sob o nº780.222.666-04, residente e domiciliada na Rua Rio Sacramento, n°841, Novo Riacho, Contagem/MG",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística (REURB) a proprietária das matrículas 771, 772 e 773.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Guilherme Alves Moreira",
+      "cnpj_cpf": "094.473.226-70",
+      "data_ato": "2026-05-14",
+      "evidencia_trecho": "Ao Guilherme Alves Moreira, inscrito no CPF sob o nº094.473.226-70, residente e domiciliado na Rua Professora Acidália Lott, n°93, Casa Branca, Belo Horizonte/MG",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística (REURB) a devedor fiduciante da matrícula nº58.420.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Maria Rita da Costa Brito e Jader Gonçalves Brito",
+      "cnpj_cpf": "001.610.696-22",
+      "data_ato": "2026-05-21",
+      "evidencia_trecho": "À Maria Rita da Costa Brito, inscrita no CPF sob o nº001.610.696-22, casada sob o regime de comunhão parcial de bens em 24/07/2015, com Jader Gonçalves Brito, inscrito no CPF sob o nº030.589.957-09",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de demarcação urbanística (REURB) a proprietários da matrícula nº4.653.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Imobiliária Ferreira Maia LTDA",
+      "cnpj_cpf": "02.651.205/0001-62",
+      "data_ato": "2026-07-16",
+      "evidencia_trecho": "À Imobiliária Ferreira Maia LTDA, inscrita no CNPJ sob o nº02.651.205/0001-62, na qualidade de proprietária da Matrícula nº 36.393, SRI do Município de Mateus Leme",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Notificação de REURB a pessoa jurídica confrontante do núcleo Nossa Senhora de Fátima; envolve direitos patrimoniais.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "DECRETO Nº 3.396, DE 03 DE AGOSTO DE 2026. Regulamenta a Lei Complementar nº 227, de 2024, para instituir o regime de Banco de Horas no âmbito da Administração Pública Direta, Autárquica e Fundacional do Município de Juatuba-MG",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de pessoal que institui banco de horas, com previsão de conversão de saldo em indenização pecuniária, gerando impacto fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Ocorrendo exoneração, demissão, aposentadoria ou falecimento do servidor sem que tenha havido a compensação integral do saldo positivo de horas, o crédito remanescente será convertido em indenização pecuniária.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispositivo do Decreto 3.396/2026 que cria despesa indenizatória com pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "decreto_emergencia",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-04",
+      "evidencia_trecho": "DECRETO Nº 3.398, DE 04 DE AGOSTO DE 2026. Dispõe sobre o expediente excepcional e a jornada de trabalho temporária na repartição pública situada na sede da Prefeitura Municipal de Juatuba no dia 07 de agosto de 2026, em razão de procedimento de dedetização e sanitização predial",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Ato de rotina administrativa sobre expediente, sem impacto fiscal direto, mas afeta jornada de servidores.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-21",
+      "evidencia_trecho": "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 90045/2026, PA 154/2026 – nº comprasnet 16 - Registro de Preços - Prestação de serviços de locação, montagem, operação e desmontagem de equipamento de iluminação profissional.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aviso de licitação para registro de preços de serviços, com impacto fiscal potencial.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 59/2026, PA 151/2026 – Aquisição de aparelhos eletrônicos (NOTEBOOK, TABLET e SMARTHWACH) para premiação de estudantes destaques da rede de ensino pública municipal.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aviso de licitação para aquisição de bens com finalidade de premiação, com impacto fiscal.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 184163,
+    "output_tokens": 5196
+  }
+}

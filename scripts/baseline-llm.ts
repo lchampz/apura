@@ -8,10 +8,14 @@ import {
 } from "@apura/engine";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
+import {
+  estimateCost,
+  INPUT_COST_PER_M,
+  OUTPUT_COST_PER_M,
+  SpendCap,
+} from "./spend-cap.js";
 
 const BASELINE_MODO = "baseline_llm_v1";
-const INPUT_COST_PER_M = 5;
-const OUTPUT_COST_PER_M = 25;
 
 async function loadEnv(repoRoot: string): Promise<void> {
   try {
@@ -151,16 +155,28 @@ async function main(): Promise<number> {
   await mkdir(fixturesDir, { recursive: true });
 
   const model = process.env.LLM_MODEL ?? "claude-opus-5";
+  const spendCap = new SpendCap();
+  const pending: string[] = [];
   let totalInputTokens = 0;
   let totalOutputTokens = 0;
+
+  console.log(`Teto de gasto: $${spendCap.maxUsd}`);
 
   for (const caseFile of selected) {
     const { caseId, territoryId, date } = parseCaseId(caseFile);
     const conteudo = await readFile(join(casesDir, caseFile), "utf-8");
     const prompt = promptTemplate.replace("{conteudo_diario}", conteudo);
 
+    const est = estimateCost(prompt.length);
+    if (!(await spendCap.checkBeforeCall(est))) {
+      pending.push(caseId);
+      console.log(`⊘ ${caseId} (teto de gasto)`);
+      continue;
+    }
+
     console.log(`→ ${caseId}`);
     const { content, inputTokens, outputTokens } = await completeWithUsage(prompt);
+    spendCap.recordUsage(inputTokens, outputTokens);
     totalInputTokens += inputTokens;
     totalOutputTokens += outputTokens;
 
@@ -203,14 +219,17 @@ async function main(): Promise<number> {
   const inputCost = (totalInputTokens / 1_000_000) * INPUT_COST_PER_M;
   const outputCost = (totalOutputTokens / 1_000_000) * OUTPUT_COST_PER_M;
   console.log("─".repeat(48));
-  console.log(`Casos                ${selected.length}`);
+  console.log(`Casos                ${selected.length - pending.length}/${selected.length}`);
+  if (pending.length > 0) {
+    console.log(`Pendentes (teto)     ${pending.length}: ${pending.join(", ")}`);
+  }
   console.log(`Tokens input         ${totalInputTokens}`);
   console.log(`Tokens output        ${totalOutputTokens}`);
   console.log(
-    `Custo estimado       $${(inputCost + outputCost).toFixed(4)} (in $${inputCost.toFixed(4)} + out $${outputCost.toFixed(4)})`,
+    `Custo real           $${spendCap.accumulatedUsd.toFixed(4)} (in $${inputCost.toFixed(4)} + out $${outputCost.toFixed(4)})`,
   );
 
-  return 0;
+  return pending.length > 0 ? 2 : 0;
 }
 
 main().catch((error: unknown) => {

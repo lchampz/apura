@@ -1,0 +1,130 @@
+{
+  "case_id": "5201405_2026-08-03",
+  "territory_id": "5201405",
+  "date": "2026-08-03",
+  "model": "claude-opus-5 (via cursor-agent)",
+  "generated_at": "2026-08-28T21:45:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "AMANDA OLIVEIRA MARTINS",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "AMANDA OLIVEIRA MARTINS, CPF nº ***.337.411-**, do cargo em comis-\nsão de ASSESSORA JURIDICA, nível CC-1, lotada na PROCURADORIA GE-\nRAL DO MUNICÍPIO, com efeitos a partir de 22 de abril de 2026.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de cargo em comissão na Procuradoria Geral — altera quadro de pessoal com efeito fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "THIAGO FERREIRA DE ALMEIDA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "THIAGO FERREIRA DE ALMEIDA, CPF nº ***.992.591-**, do cargo em co-\nmissão de ASSESSOR JURIDICO, nível CC-1, lotado na PROCURADORIA GE-\nRAL DO MUNICÍPIO, com efeitos a partir de 31 de julho de 2026.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de cargo em comissão na Procuradoria Geral — altera quadro de pessoal com efeito fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "ZÉLIA SOARES DA SILVA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "ZÉLIA SOARES DA SILVA, CPF nº ***.757.661-**, do cargo em comissão de \nASSESSORA ESPECIAL IV, nível AEC-1, lotada na SECRETARIA MUNICI-\nPAL DE GOVERNO, a partir da data de publicação deste Decreto.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Exoneração de ofício de assessora especial na Secretaria de Governo — relevância política e de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 22000,
+      "contratado_ou_nomeado": "Alzeni Cardoso de Cirqueira",
+      "cnpj_cpf": "785.xxx.261-00",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "Fica autorizada a entrega de um adiantamento no valor de 22.000,00 (vinte dois \nmil reais) à servidora Alzeni Cardoso de Cirqueira, ocupante do cargo Técnico \nAdministrativo",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Adiantamento de R$ 22.000,00 a servidora para despesa de pronto pagamento — dinheiro público em regime de exceção à licitação.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 7176.35,
+      "contratado_ou_nomeado": "Joana D´Arc de Almeida",
+      "cnpj_cpf": "434.XXX.XXX-87",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "procede-se à REVISÃO da Portaria Nº 277 \nde 08 de Setembro de 2021 que concedeu Aposentadoria Especial do Professor, \ncom proventos integrais",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Revisão de aposentadoria decorrente de decisão judicial elevando proventos para R$ 7.176,35 — impacto previdenciário.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "torna públi-\nca a REVOGAÇÃO do Pregão Eletrônico nº 065/2026, Processo nº 2025.385.408, \ndestinado à aquisição de mobiliário para as unidades do CRAS Garavelo e do \nCRAS Vera cruz",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Revogação de pregão custeado por emendas parlamentares para equipar CRAS — jornalista local publicaria.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "publicacao_rubrica",
+      "valor": null,
+      "contratado_ou_nomeado": "AR MARMORARIA LTDA",
+      "cnpj_cpf": "20.176.050/0001-31",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "DENOMINADA AR MARMORARIA LTDA INSCRITA NO CNPJ: \n20.176.050/0001-31 torna  público que requer a secretária municipal de meio am-\nbiente (semma), de aparecida de goiânia – go a licença ambiental simplificada (las)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "publicacao_rubrica",
+      "valor": null,
+      "contratado_ou_nomeado": "IMPERKING IMPERMEABILIZANTES LTDA",
+      "cnpj_cpf": "45.725.555/0001-39",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "IMPERKING IMPERMEABILIZANTES LTDA, INSCRITA NO CNPJ SOB O \nNº 45.725.555/0001-39, torna público que requereu à secretaria municipal de meio \nambiente e sustentabilidade (semma) de aparecida de goiânia - go, a licença am-\nbiental simplificada (las)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "publicacao_rubrica",
+      "valor": null,
+      "contratado_ou_nomeado": "AXIALOG TRANSPORTES LTDA",
+      "cnpj_cpf": "62.391.067/0001-51",
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "AXIALOG TRANSPORTES LTDA, CNPJ: 62.391.067/0001-51, torna público \nque requereu à secretaria municipal de meio ambiente de aparecida de goiânia \n– semma, a licença ambiental simplificada (las)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Publicação paga de requerimento de licença ambiental por particular — sem despesa pública.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-03",
+      "evidencia_trecho": "EXPEDIENTE\n\nAparecida de Goiânia,\n03 de Agosto de 2026, Segunda - Feira\n\nLeandro Vilela Velloso\nPrefeito Municipal",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cabeçalho de expediente com relação de secretários — conteúdo fixo do diário.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": null
+}

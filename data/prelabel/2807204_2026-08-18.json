@@ -1,0 +1,157 @@
+{
+  "case_id": "2807204_2026-08-18",
+  "territory_id": "2807204",
+  "date": "2026-08-18",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:24:10.149Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "coNvocAÇÃo lururn MEDtcA coNcuRSo PUBLtco o1t2o23",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Convocação de candidatos aprovados em concurso público para junta médica, etapa prévia à nomeação/posse — impacto em pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-25",
+      "evidencia_trecho": "ToRNA rUBLICA n ReraçÀo DE CANDIDATOS APRovADos A REALIZAREM A Jr-rNTA NlÉuc.q No DIA 2y08t2026, AS 07 HoRAS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Relação de candidatos aprovados convocados para exame de junta médica — ato de pessoal do concurso 01/2023.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "VAGNER DOS REIS NUNES",
+      "cnpj_cpf": "017.XXX.XXX-01",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "VAGNER DOS REIS NUNES 017.XXX.XXX-o1",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica (cargo COVEIRO); item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "TASSIO ALMEIDA OLIVEIRA",
+      "cnpj_cpf": "035.XXX.XXX-67",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "TASSIO ALMEIOA OLIVEIRA 035.XXX.XXX-67 VARREDOR DE RUA (GARI)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "GEOVANE FERNANDES SANTANA SILVA",
+      "cnpj_cpf": "066.XXX.XXX-02",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "GEOVANE FERNANDES\n\nSANTANA SILVA\n\nVARREDOR DE RUA (GARI)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "MARIANY DOS SANTOS",
+      "cnpj_cpf": "068.XXX.XXX-70",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "MARIANY DOS SANTOS 068.XXX.XXX-70 VARREDOR DE RUA (GARI)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "LAYSA KAROLINE SILVA GOES",
+      "cnpj_cpf": "028.XXX.XXX-64",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "LAYSA KAROLINE SILVA GOES 028 XXX.XXX-64 VARREDOR DE RUA (GARI)",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "SUELY SANTOS SANTANA",
+      "cnpj_cpf": "296.XXX.XXX-30",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "SUELY SANTOS SANTANA 296.XXX.XXX-30 AUX. DE SERVIÇOS GERAIS",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "GISLAINE LOURENÇO DA SILVA",
+      "cnpj_cpf": "080.XXX.XXX-37",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "GISLAINE LOURENÇO DA SILVA 080.xxx.xxx-37 CUIDADOR DE CRECHE",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidato individual convocado para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "KARLA LETICIA LIMA MOURA",
+      "cnpj_cpf": "025.XXX.XXX-27",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "KARLA LETICIA LIMA MOURA 025.XXX.XXX-27 PSrC LOGO",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidata individual convocada para junta médica (cargo psicólogo); item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "AURELIA DA SILVA BARRETO",
+      "cnpj_cpf": "963.XXX.XXX-68",
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "AURELIA DA SILVA BARRETO 963 XXX XXX-68 PSIC LOGO",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Candidata individual convocada para junta médica; item de listagem do ato principal.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-18",
+      "evidencia_trecho": "Ano I Edição Nº 1590 de terça-feira, 18 de agosto de 2026  Nº de páginas: 2",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Cabeçalho/expediente do diário oficial, sem conteúdo decisório.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 2009,
+    "output_tokens": 2886
+  }
+}

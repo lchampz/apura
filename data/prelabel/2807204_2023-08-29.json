@@ -1,0 +1,49 @@
+{
+  "case_id": "2807204_2023-08-29",
+  "territory_id": "2807204",
+  "date": "2023-08-29",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:23:43.465Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-08-29",
+      "evidencia_trecho": "EDITAL Nº 001/2023 DE 29 DE AGOSTO DE 2023 ABERTURA DE INSCRIÇÕES PARA O PROCESSO SELETIVO DE ESTUDANTES DE INSTITUIÇÕES DE ENSINO SUPERIOR",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Processo seletivo para contratação de estagiários (pessoal), com formação de cadastro de reserva e pagamento de bolsa — impacto de pessoal e fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-08-29",
+      "evidencia_trecho": "0 candidato selecionado e convocado receberá bolsa de estágio no valor de 40% do salário-mínimo vigente no país, de acordo com a Lei no 375/2022.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Define despesa com bolsa de estágio (40% do salário mínimo) por até dois anos — repercussão fiscal e de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-08-29",
+      "evidencia_trecho": "As inscrições serão gratuitas e estarão abertas no período de 30/08/2023 à 05/09/2023 e deverão ser realizadas através do e-mail administracao@siriri.se.gov.br.",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Informação procedimental do edital (prazo e forma de inscrição), sem efeito fiscal direto.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": {
+    "input_tokens": 4653,
+    "output_tokens": 929
+  }
+}

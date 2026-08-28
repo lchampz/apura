@@ -1,0 +1,109 @@
+{
+  "case_id": "3305406_2024-12-10",
+  "territory_id": "3305406",
+  "date": "2024-12-10",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:28:00.218Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "valor": 3500,
+      "contratado_ou_nomeado": "PCG CONSTRUÇÕES E CONSULTORIA LTDA",
+      "cnpj_cpf": "27.936.781/0001-87",
+      "data_ato": "2024-12-05",
+      "evidencia_trecho": "HOMOLOGO a presente Dispensa de Licitação nº 20/2024, Processo 11629/2024, Autuado em 05/11/2024, tendo como fundamento legal o Artigo 75, § 3º da Lei Federal nº 14.133/2021",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Dispensa de licitação homologada com contratação direta e valor definido em favor de empresa privada.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 111047.54,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "PREGÃO ELETRÔNICO Nº 15/2024 PROCESSO LICITATÓRIO 10665/2024 TERMO DE HOMOLOGAÇÃO",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Homologação de pregão eletrônico com valor total adjudicado de R$ 111.047,54 para aquisição de medicamentos do SUS.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 17898.86,
+      "contratado_ou_nomeado": "M.R. HOSPITALAR LTDA",
+      "cnpj_cpf": "24.009.233/0001-13",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : M.R. HOSPITALAR LTDA - 24.009.233/0001-13",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário em registro de preços de medicamentos, com subtotal adjudicado relevante.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 42830.02,
+      "contratado_ou_nomeado": "SLIM MED PRODUTOS HOSPITALARES LTDA",
+      "cnpj_cpf": "45.763.951/0001-50",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : SLIM MED PRODUTOS HOSPITALARES LTDA - 45.763.951/0001-50",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário com maior subtotal do certame (R$ 42.830,02).",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 31438.16,
+      "contratado_ou_nomeado": "CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAUDE LTDA",
+      "cnpj_cpf": "10.377.864/0001-80",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA\nSAUDE LTDA - 10.377.864/0001-80",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário com subtotal de R$ 31.438,16 em medicamentos.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 3288.92,
+      "contratado_ou_nomeado": "KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+      "cnpj_cpf": "51.685.649/0001-24",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA - 51.685.649/0001-24",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário no pregão de medicamentos, valor menor porém com impacto fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 5632.2,
+      "contratado_ou_nomeado": "GHC MED DISTRIBUIDORA LTDA",
+      "cnpj_cpf": "49.539.365/0001-88",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : GHC MED DISTRIBUIDORA LTDA - 49.539.365/0001-88",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário no pregão eletrônico nº 15/2024.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 9959.38,
+      "contratado_ou_nomeado": "MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA",
+      "cnpj_cpf": "12.212.583/0001-01",
+      "data_ato": "2024-11-29",
+      "evidencia_trecho": "Fornecedor : MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA - 12.212.583/0001-\n01",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fornecedor adjudicatário com subtotal de R$ 9.959,38 no registro de preços.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": {
+    "input_tokens": 13809,
+    "output_tokens": 2422
+  }
+}
