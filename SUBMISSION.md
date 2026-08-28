@@ -79,52 +79,98 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 
 ### Before / after (20 versioned cases, same ground truth)
 
-| Metric | Baseline | Solution (Caminho B) | Notes |
+**Denominators:** 20 gazette editions versioned in `data/cases/`; solution eval covers **13** cases with **19** expected acts (20 detected). Baseline eval covers **18** cases with the same **19** expected acts (**131** detected — low precision, not lack of model capacity).
+
+Both sides: **claude-opus-5**, same 20 cases, same `data/gabarito/`, same eval harness (`npm run eval`).
+
+| Metric | Baseline (single prompt) | Solution (Caminho B) | Notes |
 |---|---|---|---|
-| **F1 (act detection)** | **0.556** | **0.990** global | `data/baseline-llm/` vs `data/solution/` |
-| **Field accuracy** | 1.000 (3-case baseline) | **0.910** | Hybrid pipeline + verifier |
+| **F1 (act detection)** | **0.447** | **0.990** | Δ **+0.543** · `data/baseline-llm/` vs `data/solution/` |
+| **Field accuracy** | **0.306** | **0.910** | Hybrid pipeline + verifier |
+| **Acts detected / expected** | **131 / 19** | **20 / 19** | Baseline over-detects; pipeline caps + ranks |
 | **F1 train** | — | **1.000** (5 cases) | Tuning partition only |
-| **F1 holdout** | — | **0.987** (15 cases) | Frozen, never used for tuning |
-| **Human escalation** | — | **35.0%** (7/20 acts) | Low similarity / severity → review queue |
-| **Test suite** | — | **72 passed** | Deterministic validators + ranking + memoria |
+| **F1 holdout (defended)** | — | **0.879** (15 cases) | Pre-tuning, clean — number we defend |
+| **F1 holdout (informative)** | — | **0.987** (15 cases) | Post-tuning — holdout became tuning set; see below |
+| **Human escalation** | **0.0%** (0/131 acts) | **5.0%** (1/20 acts) | Low similarity / severity → review queue |
+| **Test suite** | — | **65 passed** | Vitest — validators, ranking, memoria, eval harness |
+| **Baseline run cost** | **$2.75** (257k in / 58k out) | — | 0 parse failures |
 
-Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 total).
+Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 versioned cases).
 
-**Baseline:** single prompt + LLM — stored in `data/baseline-llm/` and `baseline/prompt.md`. Solution output: `data/solution/`.
+**Holdout methodology:** Tuning heuristics while looking at holdout cases turns that partition into a tuning set. The defended holdout F1 is **0.879** (pre-tuning). Post-tuning holdout **0.987** is reported for transparency only. See `data/gabarito/HOLDOUT.md` § **Contaminação declarada (R3)**.
+
+**Baseline:** single prompt on claude-opus-5 — stored in `data/baseline-llm/` and `baseline/prompt.md`. Solution output: `data/solution/`.
 
 **Removed iteration:** republication filter experiment documented in `docs/07 - Hot Takes e Falhas.md` (4 FPs on re-published retirements → temporal filter added).
 
-### Verified eval output (2026-08-28, Caminho B)
+### Verified eval output (2026-08-28)
 
 ```bash
-make test && make eval HOLDOUT=1
+npm test
+npm run eval -- --holdout
+npm run eval -- --baseline-dir data/baseline-llm
 ```
 
 ```
-........................................................................ [100%]
-72 passed in 1.22s
+> apura@0.1.0 test
+> vitest run
 
-                  Apura — Eval Harness
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┓
-┃ Métrica                        ┃ Valor               ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━┩
-│ Status                         │ ok                  │
-│ Casos baixados                 │ 20                  │
-│ Gabaritos                      │ 20                  │
-│ Casos cobertos                 │ 13                  │
-│ Atos esperados (gabarito)      │ 19                  │
-│ Atos detectados (baseline)     │ 20                  │
-│ F1                             │ 0.990               │
-│ Acurácia campos                │ 0.910               │
-│ Escalonamento humano           │ 35.0% (7/20 atos)   │
-│ —                              │ —                   │
-│ F1 train                       │ 1.000 (5 casos)     │
-│ F1 holdout                     │ 0.987 (15 casos)    │
-│   holdout ↓ 2211001_2021-05-05 │ F1=0.800 (3/2 atos) │
-└────────────────────────────────┴─────────────────────┘
+ RUN  v3.2.7 /Users/victor/Documents/dev/hackaton
+
+ ✓ packages/engine/src/validators/validators.test.ts (6 tests) 4ms
+ ✓ packages/engine/src/memory/memory.test.ts (8 tests) 24ms
+ ✓ packages/engine/src/llm/llm.test.ts (5 tests) 11ms
+ ✓ packages/engine/src/classifier/classifier.test.ts (14 tests) 11ms
+ ✓ packages/engine/src/classifier/llm-classifier.test.ts (5 tests) 17ms
+ ✓ packages/engine/src/eval/run.test.ts (6 tests) 159ms
+ ✓ packages/engine/src/collector/collector.test.ts (1 test) 4ms
+ ✓ packages/engine/src/verifier/verifier.test.ts (3 tests) 2ms
+ ✓ packages/engine/src/similarity/similarity.test.ts (6 tests) 3ms
+ ✓ packages/engine/src/ranking/ranking.test.ts (3 tests) 2ms
+ ✓ packages/engine/src/reader/reader.test.ts (8 tests) 707ms
+   ✓ segment > golden PDF 2700706_2024-02-29 extracts and segments  696ms
+
+ Test Files  11 passed (11)
+      Tests  65 passed (65)
+   Start at  17:05:08
+   Duration  1.07s (transform 316ms, setup 0ms, collect 784ms, tests 944ms, environment 4ms, prepare 797ms)
+
+> apura@0.1.0 eval
+> tsx scripts/eval.ts --holdout
+
+Apura — Eval Harness
+────────────────────────────────────────────────
+Status              ok
+Cases downloaded    20
+Gabaritos           20
+Cases covered       13
+Expected acts       19
+Detected acts       20
+F1                  0.990
+Field accuracy      0.910
+Human escalation    5.0% (1/20 acts)
+────────────────────────────────────────────────
+F1 train            1.000 (5 cases)
+F1 holdout          0.987 (15 cases)
+  holdout ↓ 2211001_2021-05-05F1=0.800 (3/2 acts)
+
+> apura@0.1.0 eval
+> tsx scripts/eval.ts --baseline-dir data/baseline-llm
+
+Apura — Eval Harness
+────────────────────────────────────────────────
+Status              ok
+Cases downloaded    20
+Gabaritos           20
+Cases covered       18
+Expected acts       19
+Detected acts       131
+F1                  0.447
+Field accuracy      0.306
+Human escalation    0.0% (0/131 acts)
 ```
 
-**Caminho B** (ranking + Teresina filters): holdout **0.879 → 0.987** (+0.108); global F1 **0.909 → 0.990**. Residual plateau: `2211001_2021-05-05` F1=0.800 — editorial subset vs top-3 cap; documented in `docs/07 - Hot Takes e Falhas.md`.
+**Caminho B** (ranking + Teresina filters): defended holdout **0.879**; post-tuning holdout **0.987** (contaminated, informative). Global F1 **0.909 → 0.990**. Residual plateau: `2211001_2021-05-05` F1=0.800 — editorial subset vs top-3 cap; documented in `docs/07 - Hot Takes e Falhas.md`.
 
 ---
 
@@ -155,7 +201,7 @@ make site
 
 ## Hot Take / Insights (5 pts)
 
-**Failure observed:** Dense capital gazettes (Teresina PI) still hit an editorial plateau when ground truth labels a subset of legitimate extratos — ranking + filters fixed recall collapse (holdout 0.879→0.987) but `2211001_2021-05-05` remains F1=0.800.
+**Failure observed:** Dense capital gazettes (Teresina PI) still hit an editorial plateau when ground truth labels a subset of legitimate extratos — ranking + filters fixed recall collapse (defended holdout **0.879**; post-tuning **0.987** is contaminated) but `2211001_2021-05-05` remains F1=0.800.
 
 **Lesson:** Deterministic validators + mandatory literal evidence beat bigger models for legal PDFs. Fiscal ranking + generic Teresina filters recover holdout without holdout tuning; semantic similarity escalates to humans, not replaces grounding. Residual gap is editorial curation, not regex failure.
 
@@ -169,7 +215,7 @@ Hackathon rubric requires **four** items (`docs/01 - Briefing e Rubric.md`). Bon
 
 | # | Deliverable (rubric) | Status | Path / evidence |
 |---|---|---|---|
-| 1 | **Full code + Improvement Changelog** | ✅ Ready | Repo root `src/apura/`, `eval/`, `tests/` · **`CHANGELOG.md`** (EN, F1 0.556→0.990) · live draft `docs/04 - Changelog de Melhoria.md` |
+| 1 | **Full code + Improvement Changelog** | ✅ Ready | Repo root `packages/engine/`, `scripts/` · **`CHANGELOG.md`** (EN, F1 0.447→0.990) · live draft `docs/04 - Changelog de Melhoria.md` |
 | 2 | **Reproduction guide** | ✅ Ready | **`REPRODUCTION.md`** · README § Reproduction · `make setup && make test && make eval HOLDOUT=1` |
 | 3 | **Video ≤ 5 min** | 🟡 Script ready; upload pending | Shot list **`VIDEO.md`** · narration + timestamps `docs/10 - Roteiro do Vídeo.md` · _add hosted URL to README after upload_ |
 | 4 | **Agent trajectories** (all agents) | ✅ Ready | **`data/trajetorias/README.md`** · 5 canonical JSON (`*_canonical.json`) · regenerate `make trajetorias` |

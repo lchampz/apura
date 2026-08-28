@@ -39,3 +39,40 @@ make eval HOLDOUT=1    # F1 train vs holdout separados
 ```
 
 Arquivo consumido por `eval/run.py` → `HOLDOUT_SPLITS`.
+
+---
+
+## Contaminação declarada (R3)
+
+> Esta seção existe porque a regra no topo deste arquivo foi violada durante o
+> próprio hackathon. Ela está aqui em vez de ter sido apagada.
+
+**A regra:** "ajuste de heurísticas (`classificador`, `leitor`, `verificador`) só
+olhando casos **train**. Holdout e expansão R1 são intocáveis para tuning."
+
+**O que aconteceu:** o commit `45a9bf6` ("Melhora holdout Teresina com ranking
+fiscal e filtros genéricos") ajustou ranking e filtros para os casos de Teresina
+(`2211001_*`) — que estão no **holdout**, não no train. A melhoria resultante foi
+medida no holdout e reportada como conquista.
+
+| Métrica | Antes do ajuste | Depois do ajuste |
+|---|---|---|
+| F1 holdout | **0.879** | 0.987 |
+| F1 global | 0.909 | 0.990 |
+
+**Por que isso invalida o número maior:** um holdout existe para estimar
+desempenho em dados nunca vistos durante o desenvolvimento. No instante em que uma
+heurística é ajustada olhando o resultado do holdout, aquele conjunto passa a
+funcionar como conjunto de tuning — e o número que ele produz deixa de ser uma
+estimativa de generalização e vira uma medida de quão bem o ajuste se encaixou
+naqueles casos específicos. O `+0.108` não mede o agente ficando melhor; mede o
+agente ficando mais parecido com o holdout.
+
+**Número que esta submissão defende: F1 holdout = 0.879.**
+
+O 0.987 continua reportado ao lado, rotulado como contaminado, porque apagá-lo
+esconderia o que aconteceu. Mas ele não é a evidência de generalização do projeto.
+
+**Regra de processo derivada:** `AGENTS.md` § "Regra de ouro da medição" — se um
+ajuste melhorar o holdout, isso não é vitória, é sinal de contaminação, e precisa
+ser declarado antes de ser comemorado.

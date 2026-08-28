@@ -15,7 +15,7 @@ npm install
 npm run build
 npm test
 npm run eval
-npm run eval:holdout
+npm run eval -- --holdout
 ```
 
 **Requirements:** Node 22 LTS (see `engines` in `package.json`).
@@ -65,39 +65,66 @@ This runs `uv sync --all-extras`, creates `.venv/`, and installs pinned dependen
 
 ## 3. Run quality gate
 
-### Tests (deterministic validators)
+### Tests (Vitest)
 
 ```bash
-make test
+npm test
 ```
 
-Expected: **72 passed** in ~1 s.
+Expected: **65 passed** in ~1 s.
 
-### Evaluation (F1 vs ground truth, 20 cases)
+### Evaluation (F1 vs ground truth)
 
 ```bash
-make eval HOLDOUT=1
+npm run eval -- --holdout
 ```
 
-Expected (2026-08-28, Caminho B):
+Expected (2026-08-28):
 
 | Metric | Expected |
 |---|---|
 | Status | `ok` |
-| Cases | 20 downloaded, 20 ground-truth labels |
+| Cases versioned | 20 downloaded, 20 ground-truth labels |
+| Cases covered (solution) | **13** |
+| Expected acts | **19** |
+| Detected acts (solution) | **20** |
 | F1 (global) | **0.990** |
 | Field accuracy | **0.910** |
-| Human escalation | **35.0%** (7/20 acts) |
+| Human escalation | **5.0%** (1/20 acts) |
 | F1 train | **1.000** (5 cases) |
-| F1 holdout | **0.987** (15 cases) |
+| F1 holdout (informative) | **0.987** (15 cases) |
+| F1 holdout (defended) | **0.879** (15 cases, pre-tuning) |
+
+Baseline on same harness:
+
+```bash
+npm run eval -- --baseline-dir data/baseline-llm
+```
+
+| Metric | Expected |
+|---|---|
+| Cases covered | **18** |
+| Expected acts | **19** |
+| Detected acts | **131** |
+| F1 | **0.447** |
+| Field accuracy | **0.306** |
+| Human escalation | **0.0%** (0/131 acts) |
 
 Holdout split is frozen in `data/gabarito/HOLDOUT.md` — tuning must never use holdout cases.
 
 Global eval without split:
 
 ```bash
-make eval
+npm run eval
 ```
+
+### Legacy Python tests
+
+```bash
+make test
+```
+
+Expected: pytest suite under `legacy/python/tests/`.
 
 ---
 
@@ -189,7 +216,7 @@ Offline mode uses no LLM tokens. With `LLM_API_KEY` set, ambiguous blocks may ca
 
 - **Querido Diário API** (OKBR, CC-BY) — public gazette source; no custom crawler.
 - **Squad agent harness** (`.squad/`) — internal workflow tooling; not required to run Apura.
-- **Baseline prompt** — `baseline/prompt.md`; fair single-prompt floor at F1=0.556.
+- **Baseline prompt** — `baseline/prompt.md`; fair single-prompt floor at F1=**0.447** on 20 cases (claude-opus-5, same gabarito/harness). Earlier F1=0.556 on 3 cases is **RETIRADA** (not comparable).
 
 ---
 

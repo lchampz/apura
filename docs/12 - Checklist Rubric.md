@@ -56,9 +56,9 @@
 |---|---|---|
 | 4 | [x] Baseline justo — prompt único, mesmo modelo, mesmos casos | `baseline/prompt.md`, `data/baseline-llm/`; [[04 - Changelog de Melhoria]] linha 1 |
 | 3 | [x] Mesmos casos na comparação antes/depois | 20 casos em `data/gabarito/`; `make eval` |
-| 4 | [x] Tabela antes/depois com métrica primária (F1 + acurácia campos) | `SUBMISSION.md`: F1 0.556 → **0.990**; acurácia 0.910 |
-| 3 | [x] Holdout reportado separado (5 train + 15 holdout, sem tuning) | `make eval HOLDOUT=1`; holdout **0.987** (was 0.879); `data/gabarito/HOLDOUT.md` |
-| 2 | [x] Métrica secundária — escalonamento humano medido | **35.0%** (7/20) no eval report |
+| 4 | [x] Tabela antes/depois com métrica primária (F1 + acurácia campos) | `SUBMISSION.md`: F1 **0.447 → 0.990**; acurácia **0.306 → 0.910** |
+| 3 | [x] Holdout reportado separado (5 train + 15 holdout, sem tuning) | `npm run eval -- --holdout`; defendido **0.879**; informativo **0.987**; `data/gabarito/HOLDOUT.md` |
+| 2 | [x] Métrica secundária — escalonamento humano medido | **5.0%** (1/20) no eval report |
 | 1 | [x] **1 iteração removida** documentada (experimento que falhou) | Republicação FP → filtro temporal; [[07 - Hot Takes e Falhas]] § Republicação |
 
 **Subtotal: 15/15**

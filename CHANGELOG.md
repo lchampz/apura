@@ -1,5 +1,7 @@
 # Improvement Changelog — Apura
 
+*Iteration tables in **History** (and per-stage rows below) are snapshots from when each change was measured; **current** numbers are in **Headline metrics (before → after)** at the top.*
+
 > Required by micro1 Agentic Workflows Hackathon rubric.
 > Entries added **when eval runs** — never reconstructed from memory.
 > Live draft (PT): `docs/04 - Changelog de Melhoria.md` (Obsidian vault submodule).
@@ -12,33 +14,36 @@
 
 | Stage | What we tried & why | Evidence (eval) | Decision / lesson |
 |---|---|---|---|
-| **Baseline** | Single prompt + offline regex/keywords — fair floor without API key | F1 **0.556** · field acc. 1.000 · 3 cases → expanded to 20 · 6 detected / 2 expected (4 FPs on re-published retirements) | Measurable floor; keyword-only fails on legal PDFs |
+| **Baseline** | Single prompt (claude-opus-5), same 20 cases/gabarito/harness | F1 **0.447** · field acc. **0.306** · 18 cases covered · **131 detected / 19 expected** · $2.75 (257k in / 58k out) · 0 parse failures | Low precision, not lack of model capacity |
+| **Baseline (RETIRADA)** | Offline regex/keywords on 3 cases only | F1 **0.556** · field acc. 1.000 · 3 cases · 6 detected / 2 expected | **RETIRADA** — measured on 3 cases / 2 expected acts; not a valid before/after comparison |
 | **Agent v0** | Deterministic reader (Código Identificador) + republication year filter | F1 1.000 on 3 cases · 0 FP on `2024-03-11` | Temporal filter beats LLM spend on routine FPs |
 | **Validators** | CNPJ, dates, amounts before verification | F1 unchanged on small set | Structured checks are free; run before tokens |
 | **Verifier** | Adversarial literal excerpt required per field | F1 maintained · CNPJ spacing edge case fixed | Grounding beats model size in legal context |
 | **Holdout R1** | +7 hard cases (Teresina PI, Caxias MA); train/holdout split | F1 global 0.775 · holdout **0.700** | F1=1.0 on 13 easy cases was overfit |
 | **Hybrid + distribution** | LLM on ambiguity only; TF-IDF escalation; WhatsApp/email/widget | F1 0.775 · escalation 11.8% → 36.8% after classifier fixes | Similarity escalates to humans; doesn't replace excerpts |
 | **R2c classifier** | Denylist COVID/header noise; budget decree priority | F1 holdout **0.877** · global 0.908 · field acc. 0.910 | Generic rules help; capital editions still hard |
-| **Memory + R3 freeze** | Per-municipality JSON notebook post-verifier (Teresina FP patterns) | F1 global **0.909** · holdout **0.879** · escalation **37.8%** (14/37) · **56 tests** | Known FPs suppressed without holdout tuning |
-| **Caminho B: ranking + Teresina filters** | Fiscal ranking (`apura/ranking.py`) + cap 3 acts/dense edition; generic filters (appointment decree, addendum w/o value, OCR waiver, DOM credit page); expanded Teresina memory | F1 global **0.990** · holdout **0.987** (was **0.879**) · train **1.000** · escalation **35.0%** (7/20) · **72 tests** | Holdout +0.108 without touching ground truth; residual `2211001_2021-05-05` F1=0.800 |
+| **Memory + R3 freeze** | Per-municipality JSON notebook post-verifier (Teresina FP patterns) | F1 global **0.909** · holdout **0.879** · escalation **37.8%** (14/37) · **56 tests** *(R3 freeze snapshot, 2026-08-28)* | Known FPs suppressed without holdout tuning |
+| **Caminho B: ranking + Teresina filters** | Fiscal ranking + cap 3 acts/dense edition; generic filters (appointment decree, addendum w/o value, OCR waiver, DOM credit page); expanded Teresina memory | F1 global **0.990** · holdout **0.987** (defended pre-tuning **0.879**) · train **1.000** · escalation **5.0%** (1/20) · **65 tests** | Residual `2211001_2021-05-05` F1=0.800 |
 
 ### Headline metrics (before → after)
 
 | Metric | Baseline | Solution (Caminho B) | Δ |
 |---|---|---|---|
-| **F1 (act detection)** | **0.556** | **0.990** | **+0.434** |
-| Field accuracy | 1.000 (3-case baseline) | **0.910** | −0.090* |
+| **F1 (act detection)** | **0.447** | **0.990** | **+0.543** |
+| Field accuracy | **0.306** | **0.910** | **+0.604** |
+| Acts detected / expected | **131 / 19** | **20 / 19** | — |
 | F1 train (5 cases) | — | **1.000** | — |
-| F1 holdout (15 cases) | — | **0.987** (was 0.879) | **+0.108** |
-| Human escalation | — | **35.0%** (7/20 acts) | by design |
-| Test suite | — | **72 passed** | — |
+| F1 holdout (defended) | — | **0.879** | — |
+| F1 holdout (informative) | — | **0.987** | +0.108* |
+| Human escalation | **0.0%** (0/131) | **5.0%** (1/20 acts) | by design |
+| Test suite | — | **65 passed** | — |
 
-\*Field accuracy on 3-case baseline was artificially high (few fields); 0.910 reflects 20-case hybrid pipeline.
+\*Post-tuning holdout — holdout partition used for tuning after R3; see `data/gabarito/HOLDOUT.md` § Contaminação declarada (R3). Defended number: **0.879**.
 
 **Verify:**
 
 ```bash
-make test && make eval HOLDOUT=1
+npm test && npm run eval -- --holdout
 ```
 
 **Removed experiment (documented, not hidden):** republication-only filter without temporal year check → 4 false positives on `2024-03-11` Batalha. See `docs/07 - Hot Takes e Falhas.md`.
@@ -73,9 +78,33 @@ make test && make eval HOLDOUT=1
 
 ### baseline — 2026-08-28
 
-**Hypothesis:** single prompt on the same model establishes a measurable floor.
+**Hypothesis:** single prompt on claude-opus-5 on the same 20 cases establishes a fair floor.
 
-**Change:** `baseline/prompt.md` + `apura.baseline_runner` (LLM or offline deterministic).
+**Change:** `baseline/prompt.md` + baseline runner; output in `data/baseline-llm/`.
+
+**Evidence (eval):**
+
+| Metric | Baseline | This version | Δ |
+|---|---|---|---|
+| F1 relevant acts | — | **0.447** | — |
+| Field accuracy | — | **0.306** | — |
+| Cases covered | — | 18/20 | — |
+| Acts expected | — | 19 | — |
+| Acts detected | — | 131 | — |
+| Run cost | — | $2.75 (257k in / 58k out) | — |
+| Parse failures | — | 0 | — |
+
+**Failure mode observed:** 131 acts detected where 19 mattered — precision collapse, not model incapacity.
+
+**Removed?** no
+
+### baseline (RETIRADA) — 2026-08-28
+
+**Hypothesis:** offline regex/keywords on a tiny set establishes a measurable floor.
+
+**Change:** offline deterministic mode (no `LLM_API_KEY`).
+
+*Historical measurement: 3 cases / 2 expected acts only — never comparable to the 20-case solution eval (19 expected acts). Superseded by the fair single-prompt LLM baseline on the same 20 cases (F1 0.447); see **Headline metrics (before → after)** above.*
 
 **Evidence (eval):**
 
@@ -90,9 +119,7 @@ make test && make eval HOLDOUT=1
 
 **Failure mode observed:** 4 false positives on re-published retirement notices (`2024-03-11`); 1 extra FP on `2024-02-29`.
 
-**Removed?** no
-
-**Note:** offline mode (no `LLM_API_KEY`) — regex/keywords as fair temporary baseline.
+**Removed?** **RETIRADA** — measured on 3 cases / 2 expected acts; not comparable to the 20-case solution eval.
 
 ### Caminho B — 2026-08-28
 
@@ -107,8 +134,8 @@ make test && make eval HOLDOUT=1
 | F1 global | 0.909 | **0.990** | **+0.081** |
 | F1 holdout | 0.879 | **0.987** | **+0.108** |
 | F1 train | 1.000 | 1.000 | — |
-| Human escalation | 37.8% | 35.0% | −2.8pp |
-| Tests | 56 passed | 72 passed | +16 |
+| Human escalation | 37.8% | **5.0%** (1/20) | −32.8pp |
+| Tests *(R3 snapshot → Caminho B)* | 56 passed | **65 passed** | +9 |
 
 **Failure mode observed:** `2211001_2021-05-05` F1=0.800 — editorial plateau (see `docs/07`).
 
@@ -124,11 +151,11 @@ make test && make eval HOLDOUT=1
 
 | Metric | Baseline | This version | Δ |
 |---|---|---|---|
-| F1 relevant acts | 0.556 | **0.909** | **+0.353** |
+| F1 relevant acts | **0.447** | **0.909** | **+0.462** |
 | Field accuracy | 1.000 | 0.910 | −0.090 |
 | F1 holdout | — | **0.879** | — |
 | Human escalation | — | 37.8% | — |
-| Tests | — | 56 passed | — |
+| Tests *(R3 freeze snapshot, 2026-08-28)* | — | **56 passed** | — |
 
 **Failure mode observed:** Teresina holdout residual (see `docs/07`).
 

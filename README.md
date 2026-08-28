@@ -67,7 +67,7 @@ Python lives in `legacy/python/` as read-only reference during the migration.
 ```bash
 npm install
 npm run build    # compile @apura/engine
-npm test         # Vitest — pipeline modules, eval harness (21+ tests)
+npm test         # Vitest — 65 tests (pipeline modules, eval harness)
 npm run eval     # F1 table vs data/gabarito/ + data/solution/
 npm run eval -- --holdout   # train (5) vs holdout (15) split
 npm run baseline # offline pipeline: data/cases/ → data/solution/
@@ -127,8 +127,7 @@ APURA_USE_FIXTURES=1 make baseline
 
 Cached responses live in `data/fixtures/llm/` (3 Teresina ambiguous blocks).
 
-**Data:** 20 gazette editions versioned in `data/cases/` (5 D1 municipalities +
-Teresina PI + Caxias MA in R1 holdout).
+**Data:** **20** gazette editions versioned in `data/cases/` (eval covers **13** cases, **19** expected acts in ground truth; 5 D1 municipalities + Teresina PI + Caxias MA in R1 holdout).
 
 ## Structure
 

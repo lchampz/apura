@@ -18,14 +18,14 @@ Show: **specific problem → fair baseline failure → live measured improvement
 | 1b | 0:20–0:30 | Mobile close-up | Browser — `site/index.html` sticky WhatsApp bar (`#share-sticky`) | Scroll edition on phone width; show sticky bar appears on approved card; contrast with disabled per-card button on **Under review** item |
 | 2 | 0:30–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
 | 3 | 0:45–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
-| 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline-llm/2700706_2024-03-11.json` FP count |
-| 5 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
+| 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.447** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline-llm/` — 131 detected vs 19 expected |
+| 5 | 2:00–2:45 | Terminal full-screen | Run `npm test && npm run eval -- --holdout` | Let Vitest + eval table render; hold on F1 **0.990** and defended holdout **0.879** |
 | 6 | 2:45–3:15 | Browser | `http://localhost:8080/index.html` — masthead + first card | Zoom evidence, confidence badge, "Under review" if present |
 | 7 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
 | 8 | 3:30–3:50 | Browser | Municipality `<select id="filtro-municipio">` or `?city=2700904` deep link | Switch municipalities; feed filters without reload |
 | 9 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button + sticky mobile footer | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
 | 9b | 3:55–4:05 | Slide or browser | `site/story-cards/*.png` (1080×1920) | Flash 1–2 pre-rendered story cards for social proof (approved items from `generate_story_cards.py`) |
-| 10 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.556 → 0.909; mention removed republication experiment |
+| 10 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.447 → 0.990; mention removed republication experiment |
 | 11 | 4:45–5:00 | Terminal or doc | Holdout Teresina lines in eval output | Hot take: capital gazettes still hard; CTA + repo URL |
 
 ---
@@ -40,7 +40,7 @@ make setup
 make baseline && make boletim && make distribute
 
 # ON CAMERA — measured improvement
-make test && make eval HOLDOUT=1
+npm test && npm run eval -- --holdout
 
 # ON CAMERA — site (separate terminal: make landing && make site, then browser)
 make landing && make site
@@ -56,11 +56,12 @@ Expected eval highlights (pinned at submission freeze):
 
 | Metric | Value |
 |---|---|
-| Tests | 56 passed |
-| F1 (global) | **0.909** |
-| F1 holdout | **0.879** (15 cases) |
+| Tests | **65 passed** |
+| F1 (global) | **0.990** |
+| F1 holdout (defended) | **0.879** (15 cases) |
+| F1 holdout (informative) | **0.987** (15 cases) |
 | Field accuracy | **0.910** |
-| Human escalation | **37.8%** (14/37 acts) |
+| Human escalation | **5.0%** (1/20 acts) |
 
 ---
 
@@ -75,14 +76,14 @@ Expected eval highlights (pinned at submission freeze):
 ### Baseline fail (1:15–2:00)
 
 - Single prompt + LLM (`baseline/prompt.md`, `data/baseline-llm/`).
-- **F1 0.556** — false positives on re-published retirement notices (`2024-03-11` Batalha).
+- **F1 0.447** — 131 acts detected where 19 mattered (single prompt, claude-opus-5).
 - Do **not** live-run baseline on camera unless rehearsed; table evidence is enough.
 
 ### Solution — `make eval` (2:00–2:45)
 
 - Multi-agent pipeline: reader → classifier → validators → verifier → memory → editor.
 - Same 20 versioned cases, frozen holdout (`data/gabarito/HOLDOUT.md`).
-- Narrate train F1 1.000 vs holdout 0.879 as honest generalization.
+- Narrate train F1 1.000 vs defended holdout 0.879 as honest generalization (post-tuning 0.987 is contaminated).
 
 ### Landing + edition (0:00–0:45, 2:45–3:50)
 
@@ -107,7 +108,7 @@ Expected eval highlights (pinned at submission freeze):
 
 ### Changelog (4:15–4:45)
 
-- `CHANGELOG.md` — eval-backed entries, baseline **0.556** → freeze **0.909**.
+- `CHANGELOG.md` — eval-backed entries, baseline **0.447** → solution **0.990**.
 - Removed experiment: republication filter → 4 FPs (`docs/07 - Hot Takes e Falhas.md`).
 
 ### Hot take + close (4:45–5:00)
