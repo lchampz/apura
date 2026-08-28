@@ -14,15 +14,17 @@ Show: **specific problem → fair baseline failure → live measured improvement
 
 | # | Time | Shot | On screen | Action |
 |---|---|---|---|---|
-| 1 | 0:00–0:20 | Wide | Browser — `http://localhost:8080/landing/` hero + stats (2,504 / 20.7M) | Open demo; hold on headline and stat block; click **Read today's edition** |
-| 2 | 0:20–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
+| 1 | 0:00–0:20 | Wide → mobile | Browser — `http://localhost:8080/landing/` hero + stats (2,504 / 20.7M) | Open demo; hold on headline, CSS entrance animations, social proof strip; resize to **320px** or use device toolbar; click **Read today's edition** |
+| 1b | 0:20–0:30 | Mobile close-up | Browser — `site/index.html` sticky WhatsApp bar (`#share-sticky`) | Scroll edition on phone width; show sticky bar appears on approved card; contrast with disabled per-card button on **Under review** item |
+| 2 | 0:30–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
 | 3 | 0:45–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
 | 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
 | 5 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
 | 6 | 2:45–3:15 | Browser | `http://localhost:8080/index.html` — masthead + first card | Zoom evidence, confidence badge, "Under review" if present |
 | 7 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
 | 8 | 3:30–3:50 | Browser | Municipality `<select id="filtro-municipio">` or `?city=2700904` deep link | Switch municipalities; feed filters without reload |
-| 9 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
+| 9 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button + sticky mobile footer | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
+| 9b | 3:55–4:05 | Slide or browser | `site/story-cards/*.png` (1080×1920) | Flash 1–2 pre-rendered story cards for social proof (approved items from `generate_story_cards.py`) |
 | 10 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.556 → 0.909; mention removed republication experiment |
 | 11 | 4:45–5:00 | Terminal or doc | Holdout Teresina lines in eval output | Hot take: capital gazettes still hard; CTA + repo URL |
 
@@ -84,8 +86,10 @@ Expected eval highlights (pinned at submission freeze):
 
 ### Landing + edition (0:00–0:45, 2:45–3:50)
 
-- `http://localhost:8080/landing/` — React landing: hero headline, **2,504** news deserts / **20.7M** people stats, live ticker from `edicao.json`.
+- `http://localhost:8080/landing/` — React landing: hero headline, **2,504** news deserts / **20.7M** people stats, lazy-loaded live ticker (skeleton → `edicao.json`), social proof strip.
+- Mobile-first: rehearse at **320px**; landing JS bundle **~63 KB gzip** (`site/landing/assets/index-*.js`).
 - Click-through to `index.html`; deep link `?city=<ibge>` pre-selects municipality filter.
+- Sticky WhatsApp bar (`#share-sticky`) on mobile when scrolling approved cards.
 
 ### Site + municipality filter (2:45–3:50)
 
@@ -93,11 +97,12 @@ Expected eval highlights (pinned at submission freeze):
 - Each card: literal PT excerpt, PDF URL, confidence (high / medium / low).
 - `<select id="filtro-municipio">` — client-side filter, mobile-first UX.
 
-### WhatsApp share (3:50–4:15)
+### WhatsApp share + story cards (3:50–4:15)
 
-- Share bar and per-card WhatsApp buttons (`site/edicao.js`).
+- Share bar, sticky mobile footer, and per-card WhatsApp buttons (`site/edicao.js`).
 - Items with `em_apuracao: true` → buttons **disabled**, hint visible.
 - Approved items → `wa.me` pre-fill opens (no auto-send).
+- **Story cards** for social proof slide: `site/story-cards/*.png` (1080×1920, from `scripts/generate_story_cards.py`).
 - Outputs: `dist/whatsapp/{story_id}.txt`, `dist/email/digest.html`, `site/widget/feed.json`.
 
 ### Changelog (4:15–4:45)
@@ -137,3 +142,4 @@ Expected eval highlights (pinned at submission freeze):
 | Hot takes | `docs/07 - Hot Takes e Falhas.md` |
 | Landing page | `http://localhost:8080/landing/` (`landing/` → `make landing`) |
 | Live demo site | `site/index.html` |
+| Story cards (social proof) | `site/story-cards/*.png` |

@@ -45,13 +45,14 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 
 | Deliverable | Evidence |
 |---|---|
-| Landing page | React app (`landing/` → `site/landing/`) — hero stats (2,504 deserts / 20.7M people), live ticker, CTA to edition; served at `/landing/` on Pages |
+| Landing page | React app (`landing/` → `site/landing/`) — hero stats (2,504 deserts / 20.7M people), lazy-loaded live ticker with skeleton state, social proof strip, CTA to edition; served at `/landing/` on Pages |
+| Mobile-first polish | Visual pass at **320px**: CSS entrance animations, card hierarchy, filter transitions, sticky WhatsApp share bar on edition; landing JS **~63 KB gzip** (`site/landing/assets/index-*.js`) |
 | Human-grade bulletin | `make boletim` → `site/edicao.json`; editorial tone, not raw LLM dump |
 | Evidence-linked claims | Each card: literal PT excerpt + PDF URL + confidence badge |
 | Calibrated confidence | High / medium / low badges; low + severe → human queue |
-| Polished site | Static edition at `site/` — masthead, typography per design spec |
+| Polished site | Static edition at `site/` — masthead, typography per design spec; embed sample at `site/embed.html` |
 | Municipality filter | Client-side `<select>` filters feed without reload; `?city=<ibge>` deep link (e.g. `index.html?city=2700904`) |
-| Story cards (social) | `uv run python scripts/generate_story_cards.py` → `site/story-cards/` (1080×1920 PNG/SVG from approved items) |
+| Story cards (social) | Versioned PNGs in `site/story-cards/` (1080×1920; regenerate with `uv run python scripts/generate_story_cards.py`) |
 
 **Distribution (R2b):** WhatsApp share (OG preview + `wa.me` pre-fill, no auto-send), email digest HTML, embeddable widget for observatory sites. See README § Distribution and `docs/13 - Distribuição e Canais.md`.
 
