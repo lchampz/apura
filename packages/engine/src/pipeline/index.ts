@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 import { classifyBlockHybrid } from "../classifier/llm-classifier.js";
 import { filterActs } from "../memory/index.js";
-import { getBaselineDir, getCasesDir } from "../paths.js";
+import { getCasesDir, getSolutionDir } from "../paths.js";
 import { readCaseTxt, segment } from "../reader/index.js";
 import { limitDiaryActs } from "../ranking/index.js";
 import { CONFIDENCE_THRESHOLD, shouldEscalate } from "../queue/index.js";
@@ -87,7 +87,7 @@ export async function processCase(caseId: string, casesDir = getCasesDir()): Pro
 }
 
 export async function runPipeline(
-  destDir = getBaselineDir(),
+  destDir = getSolutionDir(),
   casesDir = getCasesDir(),
 ): Promise<string[]> {
   await mkdir(destDir, { recursive: true });

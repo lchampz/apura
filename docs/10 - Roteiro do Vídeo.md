@@ -8,7 +8,7 @@ Status: **pronto para gravação** · companion shot list: `VIDEO.md` (repo raiz
 |---|---|---|---|
 | **0:00–0:30** | Gancho | Masthead `site/index.html` ou card de dispensa com evidência | *(nenhum — só browser)* |
 | **0:30–1:15** | Problema + usuário | Slide ou README § Who has this problem | *(nenhum)* |
-| **1:15–2:00** | Baseline falha | Terminal: saída F1 baixo + 1 FP de republicação | `cd hackaton` → `make eval` *(mostrar F1 baseline na tabela CHANGELOG ou abrir `data/baseline/`)* |
+| **1:15–2:00** | Baseline falha | Terminal: saída F1 baixo + 1 FP de republicação | `cd hackaton` → `make eval` *(mostrar F1 baseline na tabela CHANGELOG ou abrir `data/baseline-llm/`)* |
 | **2:00–2:45** | Solução medida | Terminal: eval completo com holdout | `make test && make eval HOLDOUT=1` |
 | **2:45–3:30** | Boletim + evidência | Site: card com trecho PT + PDF + badge confiança | `make boletim && make site` → browser `http://localhost:8080` |
 | **3:30–3:50** | Filtro município | `<select id="filtro-municipio">` trocando Batalha → Teresina | *(só UI)* |

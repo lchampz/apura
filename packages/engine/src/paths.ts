@@ -13,8 +13,8 @@ export function getGabaritoDir(repoRoot = getRepoRoot()): string {
   return resolve(repoRoot, "data/gabarito");
 }
 
-export function getBaselineDir(repoRoot = getRepoRoot()): string {
-  return resolve(repoRoot, "data/baseline");
+export function getSolutionDir(repoRoot = getRepoRoot()): string {
+  return resolve(repoRoot, "data/solution");
 }
 
 export function getFixturesDir(repoRoot = getRepoRoot()): string {

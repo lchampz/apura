@@ -13,7 +13,7 @@ from apura.pipeline import processar_texto, rodar_pipeline
 from apura.validadores import formatar_cnpj
 
 CASES_DIR = REPO_ROOT / "data" / "cases"
-BASELINE_DIR = REPO_ROOT / "data" / "baseline"
+SOLUTION_DIR = REPO_ROOT / "data" / "solution"
 PROMPT_PATH = REPO_ROOT / "baseline" / "prompt.md"
 
 
@@ -69,7 +69,7 @@ def processar_caso(case_id: str, *, offline: bool) -> dict:
 
 
 def rodar_baseline(*, force_offline: bool | None = None) -> list[Path]:
-    """Processa todos os casos e grava JSON em data/baseline/."""
+    """Processa todos os casos e grava JSON em data/solution/."""
     use_fixtures = os.getenv("APURA_USE_FIXTURES", "0") == "1"
     api_key = os.getenv("LLM_API_KEY", "")
     offline = force_offline if force_offline is not None else (not api_key and not use_fixtures)
@@ -77,12 +77,12 @@ def rodar_baseline(*, force_offline: bool | None = None) -> list[Path]:
     if offline:
         return rodar_pipeline()
 
-    BASELINE_DIR.mkdir(parents=True, exist_ok=True)
+    SOLUTION_DIR.mkdir(parents=True, exist_ok=True)
     saidas: list[Path] = []
     for txt_path in sorted(CASES_DIR.glob("*.txt")):
         case_id = txt_path.stem
         resultado = processar_caso(case_id, offline=False)
-        out_path = BASELINE_DIR / f"{case_id}.json"
+        out_path = SOLUTION_DIR / f"{case_id}.json"
         out_path.write_text(json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
         saidas.append(out_path)
     return saidas
@@ -95,7 +95,7 @@ def main() -> int:
     offline_flag = "--offline" in sys.argv
     paths = rodar_baseline(force_offline=True if offline_flag else None)
     modo = json.loads(paths[0].read_text(encoding="utf-8"))["modo"] if paths else "?"
-    print(f"Baseline: {len(paths)} caso(s) → {BASELINE_DIR} (modo={modo})")
+    print(f"Pipeline: {len(paths)} caso(s) → {SOLUTION_DIR} (modo={modo})")
     return 0
 
 

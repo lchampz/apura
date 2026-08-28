@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Harness de avaliação — compara saída baseline vs gabarito."""
+"""Harness de avaliação — compara saída da solução vs gabarito."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from rich.table import Table
 
 ROOT = Path(__file__).resolve().parents[1]
 GABARITO_DIR = ROOT / "data" / "gabarito"
-BASELINE_DIR = ROOT / "data" / "baseline"
+SOLUTION_DIR = ROOT / "data" / "solution"
 CASES_DIR = ROOT / "data" / "cases"
 
 CAMPOS_ACURACIA = ("tipo", "contratado_cnpj", "fundamento")
@@ -174,7 +174,7 @@ def calcular_acuracia_campos(gabarito: dict, saida: dict) -> float | None:
 
 
 def carregar_saida(case_id: str) -> dict | None:
-    path = BASELINE_DIR / f"{case_id}.json"
+    path = SOLUTION_DIR / f"{case_id}.json"
     if not path.exists():
         return None
     return json.loads(path.read_text(encoding="utf-8"))
@@ -194,7 +194,7 @@ def _avaliar_particao(gabaritos: list[Path]) -> dict:
     casos_cobertos = 0
     total_esperados = 0
     total_obtidos = 0
-    baseline_ausente = False
+    solucao_ausente = False
     detalhes: list[dict] = []
 
     for gpath in gabaritos:
@@ -205,7 +205,7 @@ def _avaliar_particao(gabaritos: list[Path]) -> dict:
         obt_list = saida.get("atos", []) if saida else []
 
         if saida is None:
-            baseline_ausente = True
+            solucao_ausente = True
 
         if esp_list or obt_list:
             casos_cobertos += 1
@@ -228,7 +228,7 @@ def _avaliar_particao(gabaritos: list[Path]) -> dict:
         "f1": _media(f1_por_caso) or 0.0,
         "f1_por_caso": f1_por_caso,
         "acuracia_campos": _media(acuracia_por_caso),
-        "baseline_ausente": baseline_ausente,
+        "solucao_ausente": solucao_ausente,
         "detalhes": detalhes,
     }
 
@@ -278,8 +278,8 @@ def rodar_eval(*, holdout: bool = False) -> dict:
     if rotulagem_pendente:
         status = "aguardando_rotulagem"
         mensagem = "Gabaritos existem mas atos[] vazios — F1=0 baseline até rotulagem manual"
-    elif resultado_global["baseline_ausente"]:
-        status = "aguardando_baseline"
+    elif resultado_global["solucao_ausente"]:
+        status = "aguardando_solucao"
         mensagem = "Gabarito rotulado — rode make baseline antes do eval"
 
     out: dict = {

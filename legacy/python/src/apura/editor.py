@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-BASELINE_DIR = REPO_ROOT / "data" / "baseline"
+SOLUTION_DIR = REPO_ROOT / "data" / "solution"
 CASES_DIR = REPO_ROOT / "data" / "cases"
 
 MUNICIPIOS = [
@@ -133,7 +133,7 @@ def gerar_edicao(destino: Path | None = None) -> Path:
     dest = destino or REPO_ROOT / "site" / "edicao.json"
     noticias: list[dict] = []
 
-    for json_path in sorted(BASELINE_DIR.glob("*.json")):
+    for json_path in sorted(SOLUTION_DIR.glob("*.json")):
         payload = json.loads(json_path.read_text(encoding="utf-8"))
         case_id = payload.get("case_id", json_path.stem)
         for i, ato in enumerate(payload.get("atos", []), start=1):
@@ -149,7 +149,7 @@ def gerar_edicao(destino: Path | None = None) -> Path:
         "meta": {
             "gerado_em": datetime.now(timezone.utc).isoformat(),
             "versao_pipeline": "0.3.0-pipeline_hibrido_v1",
-            "fonte": "data/baseline/",
+            "fonte": "data/solution/",
         },
     }
     dest.write_text(json.dumps(edicao, ensure_ascii=False, indent=2), encoding="utf-8")

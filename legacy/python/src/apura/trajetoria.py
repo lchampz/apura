@@ -88,16 +88,16 @@ def _limpar_exports_anteriores() -> None:
 
 
 def exportar_trajetoria_editor(destino: Path | None = None) -> Path:
-    """Exporta trajetória do editor (baseline → edicao.json)."""
+    """Exporta trajetória do editor (solution → edicao.json)."""
     from apura.editor import gerar_edicao
 
     out_dir = destino or TRAJETORIAS_DIR
-    baseline_dir = REPO_ROOT / "data" / "baseline"
+    solution_dir = REPO_ROOT / "data" / "solution"
     traj = Trajetoria(case_id="editor_boletim", run_id=CANONICAL_RUN_ID)
-    n_casos = len(list(baseline_dir.glob("*.json")))
+    n_casos = len(list(solution_dir.glob("*.json")))
     traj.registrar(
         "editor",
-        {"fonte": "data/baseline/", "n_casos": n_casos},
+        {"fonte": "data/solution/", "n_casos": n_casos},
         tool="gerar_edicao",
     )
     dest = gerar_edicao(REPO_ROOT / "site" / "edicao.json")

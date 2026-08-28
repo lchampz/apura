@@ -19,7 +19,7 @@ logger = logging.getLogger(__name__)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CASES_DIR = REPO_ROOT / "data" / "cases"
-BASELINE_DIR = REPO_ROOT / "data" / "baseline"
+SOLUTION_DIR = REPO_ROOT / "data" / "solution"
 
 
 def _aplicar_validadores(ato: dict) -> dict:
@@ -201,8 +201,8 @@ def processar_caso_com_trajetoria(
 
 
 def rodar_pipeline(*, destino: Path | None = None) -> list[Path]:
-    """Processa todos os casos e grava JSON em data/baseline/."""
-    out_dir = destino or BASELINE_DIR
+    """Processa todos os casos e grava JSON em data/solution/."""
+    out_dir = destino or SOLUTION_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
     saidas: list[Path] = []
 

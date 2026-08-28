@@ -7,7 +7,7 @@ function printUsage(): void {
   console.log(`Usage: npm run <command>
 
 Commands:
-  pipeline   Run stub pipeline on data/cases → data/baseline
+  pipeline   Run stub pipeline on data/cases → data/solution
   baseline   Alias for pipeline
   eval       Compare baseline vs ground truth (F1 table)
   collect    Download test gazettes from Querido Diário API
@@ -74,7 +74,7 @@ async function main(): Promise<number> {
     case "pipeline":
     case "baseline": {
       const outputs = await runPipeline();
-      console.log(`Pipeline complete — ${outputs.length} case(s) written to data/baseline/`);
+      console.log(`Pipeline complete — ${outputs.length} case(s) written to data/solution/`);
       return 0;
     }
     case "eval":

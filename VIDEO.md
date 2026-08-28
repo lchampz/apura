@@ -18,7 +18,7 @@ Show: **specific problem → fair baseline failure → live measured improvement
 | 1b | 0:20–0:30 | Mobile close-up | Browser — `site/index.html` sticky WhatsApp bar (`#share-sticky`) | Scroll edition on phone width; show sticky bar appears on approved card; contrast with disabled per-card button on **Under review** item |
 | 2 | 0:30–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
 | 3 | 0:45–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
-| 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
+| 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline-llm/2700706_2024-03-11.json` FP count |
 | 5 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
 | 6 | 2:45–3:15 | Browser | `http://localhost:8080/index.html` — masthead + first card | Zoom evidence, confidence badge, "Under review" if present |
 | 7 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
@@ -74,7 +74,7 @@ Expected eval highlights (pinned at submission freeze):
 
 ### Baseline fail (1:15–2:00)
 
-- Single prompt + offline regex (`baseline/prompt.md`, `data/baseline/`).
+- Single prompt + LLM (`baseline/prompt.md`, `data/baseline-llm/`).
 - **F1 0.556** — false positives on re-published retirement notices (`2024-03-11` Batalha).
 - Do **not** live-run baseline on camera unless rehearsed; table evidence is enough.
 

@@ -135,7 +135,7 @@ Resolve A4 e A5.
 ```
 SUBMISSION.md afirma "Human escalation 35.0% (7/20 acts)". A saída real de
 `npm run eval` é "Human escalation 5.0% (1/20 acts)", e a contagem direta em
-data/baseline/*.json confirma 1 escalado em 20 atos. O documento está errado.
+data/solution/*.json confirma 1 escalado em 20 atos. O documento está errado.
 
 Além disso, SUBMISSION.md vende "20 versioned cases" mas o eval reporta
 "Cases covered 13".
@@ -239,7 +239,7 @@ medida em 13 casos / 19 atos. O `CHANGELOG.md` afirma "same 20 versioned gazette
 cases" cinco linhas antes de revelar "3 cases". A tabela antes/depois que sustenta
 os 15 pts de *Measured Improvement* não é uma comparação válida.
 
-Além disso o artefato do baseline não existe: `data/baseline/` guarda a **saída da
+Além disso o artefato do baseline não existia: `data/solution/` guardava a **saída da
 solução**, não o baseline — o número 0.556 não é reproduzível por ninguém.
 
 ### Custo e viabilidade (medidos)
@@ -268,7 +268,7 @@ Contexto: o baseline reportado (F1=0.556) foi medido em 3 casos / 2 atos esperad
 enquanto a solução é medida em 13 casos / 19 atos. A tabela antes/depois do
 CHANGELOG.md e do SUBMISSION.md não é uma comparação válida, e o CHANGELOG se
 contradiz internamente (linha 10 diz "same 20 versioned gazette cases", linha 15
-diz "3 cases"). Além disso data/baseline/ contém a saída da SOLUÇÃO, não do
+diz "3 cases"). Antes de P4, `data/solution/` (ex-`data/baseline/`) continha a saída da SOLUÇÃO, não do
 baseline — o artefato do baseline não existe.
 
 Objetivo: produzir um baseline real, nos mesmos 20 casos, com o mesmo gabarito e o
@@ -303,12 +303,13 @@ Crie scripts/baseline-llm.ts (npm run baseline:llm) que:
 
 Passo 3 — avaliar pelo mesmo harness.
 Estenda scripts/eval.ts com uma flag --baseline-dir para apontar o harness a
-data/baseline-llm/ em vez de data/baseline/. Rode:
+data/baseline-llm/ em vez de data/solution/. Rode:
   npm run eval -- --baseline-dir data/baseline-llm
 Nenhuma outra diferença: mesmo gabarito, mesmos 20 casos, mesmo cálculo de F1.
 
 Passo 4 — renomear para eliminar a ambiguidade.
 "baseline" hoje nomeia duas coisas opostas. Renomeie data/baseline/ para
+data/solution/; propague em todo o repo. (Concluído em P4.)
 data/solution/ (ou data/pipeline-output/) e propague em código, scripts e docs.
 data/baseline-llm/ passa a ser o único "baseline".
 

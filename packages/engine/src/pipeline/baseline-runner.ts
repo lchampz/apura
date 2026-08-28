@@ -2,7 +2,7 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 import { complete } from "../llm/index.js";
-import { getBaselineDir, getCasesDir, getRepoRoot } from "../paths.js";
+import { getCasesDir, getRepoRoot, getSolutionDir } from "../paths.js";
 import { processText, runPipeline } from "./index.js";
 import { formatCnpj } from "../validators/index.js";
 import type { Act, Edition } from "../types/index.js";
@@ -75,9 +75,9 @@ export async function runBaseline(options: { forceOffline?: boolean | null } = {
     return runPipeline();
   }
 
-  const baselineDir = getBaselineDir();
+  const solutionDir = getSolutionDir();
   const casesDir = getCasesDir();
-  await mkdir(baselineDir, { recursive: true });
+  await mkdir(solutionDir, { recursive: true });
   const entries = await readdir(casesDir);
   const txtFiles = entries.filter((name) => name.endsWith(".txt")).sort();
   const outputs: string[] = [];
@@ -85,7 +85,7 @@ export async function runBaseline(options: { forceOffline?: boolean | null } = {
   for (const fileName of txtFiles) {
     const caseId = fileName.replace(/\.txt$/, "");
     const result = await processCaseWithLlm(caseId, false);
-    const outPath = join(baselineDir, `${caseId}.json`);
+    const outPath = join(solutionDir, `${caseId}.json`);
     await writeFile(outPath, JSON.stringify(result, null, 2), "utf-8");
     outputs.push(outPath);
   }

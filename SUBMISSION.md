@@ -57,7 +57,7 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 **Distribution (R2b):** WhatsApp share (OG preview + `wa.me` pre-fill, no auto-send), email digest HTML, embeddable widget for observatory sites. See README § Distribution and `docs/13 - Distribuição e Canais.md`.
 
 ```bash
-make boletim      # generate site/edicao.json from pipeline baseline
+make boletim      # generate site/edicao.json from data/solution/
 make distribute   # export WhatsApp cards, email digest, widget feed
 make landing      # build React home → site/landing/
 make site         # preview landing + edition + embed at http://localhost:8080
@@ -81,7 +81,7 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 
 | Metric | Baseline | Solution (Caminho B) | Notes |
 |---|---|---|---|
-| **F1 (act detection)** | **0.556** | **0.990** global | `data/baseline/` vs current pipeline |
+| **F1 (act detection)** | **0.556** | **0.990** global | `data/baseline-llm/` vs `data/solution/` |
 | **Field accuracy** | 1.000 (3-case baseline) | **0.910** | Hybrid pipeline + verifier |
 | **F1 train** | — | **1.000** (5 cases) | Tuning partition only |
 | **F1 holdout** | — | **0.987** (15 cases) | Frozen, never used for tuning |
@@ -90,7 +90,7 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 
 Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 total).
 
-**Baseline:** single prompt + offline regex/keywords — stored in `data/baseline/` and `baseline/prompt.md`.
+**Baseline:** single prompt + LLM — stored in `data/baseline-llm/` and `baseline/prompt.md`. Solution output: `data/solution/`.
 
 **Removed iteration:** republication filter experiment documented in `docs/07 - Hot Takes e Falhas.md` (4 FPs on re-published retirements → temporal filter added).
 

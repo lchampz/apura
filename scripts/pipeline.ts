@@ -10,7 +10,7 @@ async function main(): Promise<number> {
     const first = JSON.parse(await readFile(paths[0]!, "utf-8")) as { modo?: string };
     modo = first.modo ?? "?";
   }
-  console.log(`Baseline: ${paths.length} caso(s) → data/baseline/ (modo=${modo})`);
+  console.log(`Pipeline: ${paths.length} caso(s) → data/solution/ (modo=${modo})`);
   return 0;
 }
 

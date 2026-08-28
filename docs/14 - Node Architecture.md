@@ -80,7 +80,8 @@ hackaton/
 ├── data/                        # UNCHANGED — do not move or rename
 │   ├── cases/                   # PDF + txt + meta (versioned)
 │   ├── gabarito/                # manual labels (frozen post-baseline)
-│   ├── baseline/
+│   ├── solution/
+│   ├── baseline-llm/
 │   ├── fixtures/llm/
 │   ├── memoria/
 │   └── trajetorias/
@@ -110,7 +111,7 @@ hackaton/
 | Artifact | Producer | Consumer |
 |---|---|---|
 | `apps/web/dist/` | `pnpm run build:web` | GitHub Pages / static host |
-| `data/baseline/*.json` | `pnpm run pipeline` | `pnpm run eval` |
+| `data/solution/*.json` | `pnpm run pipeline` | `pnpm run eval` |
 | `apps/web/public/edicao.json` | `pnpm run boletim` | Edition + Embed routes |
 | `apps/web/public/widget/feed.json` | `pnpm run distribute` | iframe embed |
 
@@ -190,7 +191,7 @@ Root `package.json` scripts:
 | Script | Replaces | Action |
 |---|---|---|
 | `pnpm install` | `make setup` | Install all workspaces |
-| `pnpm run pipeline` | `make pipeline` / `make baseline` | Run offline pipeline → `data/baseline/` |
+| `pnpm run pipeline` | `make pipeline` / `make baseline` | Run offline pipeline → `data/solution/` |
 | `pnpm run eval` | `make eval` | F1 table vs gabarito (`--holdout` flag) |
 | `pnpm run eval:holdout` | `make eval HOLDOUT=1` | Holdout split only |
 | `pnpm run boletim` | `make boletim` | Generate edition JSON |

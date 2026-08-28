@@ -100,7 +100,7 @@ Auditoria rodando os comandos reais do repo, não lendo docs. Registro completo 
   que está no holdout, e a melhoria (0.879 → 0.987) foi reportada como conquista,
   violando a regra escrita em `data/gabarito/HOLDOUT.md`. **Número honesto: 0.879.**
 - **A4:** `SUBMISSION.md` afirma escalonamento humano de 35% (7/20); o runtime
-  retorna 5% (1/20), confirmado por contagem direta em `data/baseline/*.json`.
+  retorna 5% (1/20), confirmado por contagem direta em `data/solution/*.json`.
   Doc congelado antes da regeneração do baseline e nunca reconciliado.
 - **A5:** eval cobre 13 dos 20 casos, com 19 atos esperados — um erro move o F1 em
   ~5pp. O risco de overfit já havia sido diagnosticado corretamente às 17:32 do D1;
@@ -122,7 +122,7 @@ Auditoria rodando os comandos reais do repo, não lendo docs. Registro completo 
   em 13 casos / 19 atos. Um F1 de 0.556 derivado de dois eventos está sendo
   apresentado ao lado de um F1 derivado de dezenove. **Isto invalida a linha central
   dos 15 pts de Measured Improvement.**
-- **A9, agravante:** `data/baseline/` contém a **saída da solução** (é dela que o
+- **A9 (resolvido):** `data/solution/` contém a **saída da solução** (é dela que o
   eval lê para chegar a F1=0.990), não o baseline. O artefato do baseline de 0.556
   não existe versionado — o número não é reproduzível por ninguém.
 - **A10:** o cliente em `packages/engine/src/llm/index.ts` só fala OpenAI

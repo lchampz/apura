@@ -130,7 +130,7 @@ Field accuracy      0.910
 Human escalation    5.0% (1/20 acts)
 ```
 
-**Verificação independente** (contagem direta em `data/baseline/*.json`,
+**Verificação independente** (contagem direta em `data/solution/*.json`,
 critério `em_apuracao === true || verificado === false`):
 
 ```
@@ -230,13 +230,10 @@ eventos.
 rodar o baseline nos mesmos 20 casos. Ver [[16 - Ordens para o Orquestrador]] O5,
 reescrita.
 
-**Agravante de rastreabilidade:** `SUBMISSION.md` afirma que o baseline está
-armazenado em `data/baseline/`. Não está — `data/baseline/` contém a **saída da
-solução atual** (é de lá que o eval lê para calcular F1 = 0.990, via
-`loadBaseline()` em `packages/engine/src/eval/run.ts`). A palavra "baseline"
-nomeia duas coisas opostas no projeto, e o artefato do baseline de 0.556 não existe
-como arquivo versionado — o número não é reproduzível por ninguém, inclusive por
-você.
+**Agravante de rastreabilidade (pré-P4):** `SUBMISSION.md` afirmava que o baseline estava
+armazenado em `data/baseline/`. Corrigido em P4: baseline em `data/baseline-llm/`, solução em
+`data/solution/` (ex-`data/baseline/`). O eval lê `loadEdition()` de `data/solution/` para
+F1 = 0.990; `--baseline-dir data/baseline-llm` para o baseline.
 
 ---
 

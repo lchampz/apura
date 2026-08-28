@@ -432,6 +432,6 @@
   "meta": {
     "gerado_em": "2026-08-28T18:11:05.260234+00:00",
     "versao_pipeline": "0.3.0-pipeline_hibrido_v1",
-    "fonte": "data/baseline/"
+    "fonte": "data/solution/"
   }
 }

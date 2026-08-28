@@ -68,9 +68,9 @@ Python lives in `legacy/python/` as read-only reference during the migration.
 npm install
 npm run build    # compile @apura/engine
 npm test         # Vitest — pipeline modules, eval harness (21+ tests)
-npm run eval     # F1 table vs data/gabarito/ + data/baseline/
+npm run eval     # F1 table vs data/gabarito/ + data/solution/
 npm run eval -- --holdout   # train (5) vs holdout (15) split
-npm run baseline # offline pipeline: data/cases/ → data/baseline/
+npm run baseline # offline pipeline: data/cases/ → data/solution/
 npm run collect  # download gazettes (default: Batalha 2700706)
 ```
 
@@ -96,8 +96,8 @@ make setup      # uv sync — Python 3.12 (via uv)
 make test       # pytest — legacy/python/tests/
 make eval       # legacy/python/eval/run.py
 make eval HOLDOUT=1
-make baseline   # hybrid pipeline → data/baseline/
-make boletim    # generate site/edicao.json from baseline
+make baseline   # hybrid pipeline → data/solution/
+make boletim    # generate site/edicao.json from solution
 make distribute # export WhatsApp cards, email digest, widget feed (see SUBMISSION.md)
 make trajetorias
 make landing    # build React home → site/landing/

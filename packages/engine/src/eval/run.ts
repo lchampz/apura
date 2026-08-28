@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 
-import { getBaselineDir, getCasesDir, getGabaritoDir, getRepoRoot } from "../paths.js";
+import { getCasesDir, getGabaritoDir, getRepoRoot, getSolutionDir } from "../paths.js";
 import { EditionSchema, GabaritoSchema, type Act } from "../types/index.js";
 import {
   TRAIN_CASES,
@@ -34,7 +34,7 @@ export interface PartitionEvalResult {
   f1: number;
   f1PerCase: number[];
   fieldAccuracy: number | null;
-  missingBaseline: boolean;
+  missingSolution: boolean;
   details: CaseEvalDetail[];
 }
 
@@ -90,15 +90,15 @@ async function listGabaritoFiles(gabaritoDir = getGabaritoDir()): Promise<string
     .map((name) => join(gabaritoDir, name));
 }
 
-function resolveBaselineDir(baselineDir?: string): string {
+function resolveEvalDir(baselineDir?: string): string {
   if (!baselineDir) {
-    return getBaselineDir();
+    return getSolutionDir();
   }
   return baselineDir.startsWith("/") ? baselineDir : join(getRepoRoot(), baselineDir);
 }
 
-async function loadBaseline(caseId: string, baselineDir?: string) {
-  const dir = resolveBaselineDir(baselineDir);
+async function loadEdition(caseId: string, baselineDir?: string) {
+  const dir = resolveEvalDir(baselineDir);
   try {
     const raw = await readFile(join(dir, `${caseId}.json`), "utf-8");
     return EditionSchema.parse(JSON.parse(raw));
@@ -112,7 +112,7 @@ async function countCases(casesDir = getCasesDir()): Promise<number> {
   return entries.filter((name) => name.endsWith(".txt")).length;
 }
 
-function escalationFromBaseline(acts: Act[]): { total: number; escalated: number } {
+function escalationFromActs(acts: Act[]): { total: number; escalated: number } {
   const total = acts.length;
   const escalated = acts.filter((act) => act.em_apuracao === true || act.verificado === false).length;
   return { total, escalated };
@@ -127,19 +127,19 @@ async function evaluatePartition(
   let casesCovered = 0;
   let expectedActs = 0;
   let detectedActs = 0;
-  let missingBaseline = false;
+  let missingSolution = false;
   const details: CaseEvalDetail[] = [];
 
   for (const gabaritoPath of gabaritoPaths) {
     const caseId = basename(gabaritoPath, ".json");
     const gabaritoRaw = JSON.parse(await readFile(gabaritoPath, "utf-8"));
     const gabarito = GabaritoSchema.parse(gabaritoRaw);
-    const baseline = await loadBaseline(caseId, baselineDir);
+    const edition = await loadEdition(caseId, baselineDir);
     const expectedList = relevantActs(gabarito.atos);
-    const obtainedList = baseline?.atos ?? [];
+    const obtainedList = edition?.atos ?? [];
 
-    if (!baseline) {
-      missingBaseline = true;
+    if (!edition) {
+      missingSolution = true;
     }
     if (expectedList.length > 0 || obtainedList.length > 0) {
       casesCovered += 1;
@@ -156,8 +156,8 @@ async function evaluatePartition(
       obtained: obtainedList.length,
     });
 
-    if (baseline && expectedList.length > 0) {
-      const accuracy = calculateFieldAccuracy(gabarito, baseline);
+    if (edition && expectedList.length > 0) {
+      const accuracy = calculateFieldAccuracy(gabarito, edition);
       if (accuracy !== null) {
         fieldAccuracyPerCase.push(accuracy);
       }
@@ -172,7 +172,7 @@ async function evaluatePartition(
     f1: average(f1PerCase) ?? 0,
     f1PerCase,
     fieldAccuracy: average(fieldAccuracyPerCase),
-    missingBaseline,
+    missingSolution,
     details,
   };
 }
@@ -186,8 +186,8 @@ async function computeGlobalEscalation(
 
   for (const gabaritoPath of gabaritoPaths) {
     const caseId = basename(gabaritoPath, ".json");
-    const baseline = await loadBaseline(caseId, baselineDir);
-    const metrics = escalationFromBaseline(baseline?.atos ?? []);
+    const edition = await loadEdition(caseId, baselineDir);
+    const metrics = escalationFromActs(edition?.atos ?? []);
     totalClassifiedActs += metrics.total;
     actsUnderReview += metrics.escalated;
   }
@@ -244,8 +244,8 @@ export async function runEval(
   if (labelingPending) {
     status = "awaiting_labeling";
     message = "Gabaritos exist but atos[] empty — F1=0 baseline until manual labeling";
-  } else if (globalEval.missingBaseline) {
-    status = "awaiting_baseline";
+  } else if (globalEval.missingSolution) {
+    status = "awaiting_solution";
     message = "Gabarito labeled — run npm run baseline before eval";
   }
 

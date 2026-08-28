@@ -31,7 +31,7 @@ Each file is human-readable and reproducible via `make trajetorias` (offline, no
 | `2211001_2021-05-05_canonical.json` | Teresina, PI | **memoria** (+ full pipeline) | Dense capital edition: memory notebook (`data/memoria/2211001.json`) suppresses a fiscal-designation false positive (`motivo: designacao_fiscal_contrato`) after verification. |
 | `2700904_2024-02-28_canonical.json` | Belo Monte, AL | **classificador**, **verificador** | Mixed act types; shows human-escalation path (`em_apuracao: true`) when confidence or similarity is low. |
 | `2100105_2023-07-10_canonical.json` | Afonso Cunha, MA | **leitor**, **classificador** | Shorter MA edition; convocation blocks filtered out by classifier rules. |
-| `editor_boletim_canonical.json` | Site edition | **editor** | Reads all `data/baseline/*.json`, maps acts to news cards (`site/edicao.json`), reports `n_noticias` and pipeline version. |
+| `editor_boletim_canonical.json` | Site edition | **editor** | Reads all `data/solution/*.json`, maps acts to news cards (`site/edicao.json`), reports `n_noticias` and pipeline version. |
 
 ## Agent roles in traces
 

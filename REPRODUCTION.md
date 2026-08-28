@@ -106,8 +106,8 @@ make eval
 Regenerate pipeline output from versioned cases (offline):
 
 ```bash
-make baseline    # data/cases/ → data/baseline/  (~5–15 s)
-make boletim     # data/baseline/ → site/edicao.json
+make baseline    # data/cases/ → data/solution/  (~5–15 s)
+make boletim     # data/solution/ → site/edicao.json
 make distribute  # site/edicao.json → dist/ + site/widget/feed.json
 ```
 

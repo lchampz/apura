@@ -232,15 +232,17 @@ errada do outro lado).
 
 ## P4 — Desambiguar `baseline` vs `solution`
 
-Hoje `data/baseline/` guarda a **saída da solução**. A palavra nomeia duas coisas
+Hoje `data/solution/` guarda a **saída da solução**. `data/baseline-llm/` é o
+baseline de comparação. (Renomeação concluída em P4.)
 opostas no repo.
 
 **Prompt:** execute o Passo 4 da ordem O5 de `docs/16`: renomeie `data/baseline/`
+para `data/solution/`; `--baseline-dir` aponta para `data/baseline-llm/`.
 para `data/solution/` e propague em todo código, script, teste e documento.
 `data/baseline-llm/` passa a ser o único "baseline". Use `git mv` para preservar
 histórico.
 
-**Verificação:** `npm test && npm run eval -- --holdout && git grep -n "data/baseline\b"`
+**Verificação:** `npm test && npm run eval -- --holdout && git grep -n "data/baseline\b"` (deve retornar vazio exceto `data/baseline-llm`)
 **Aceite:** invariantes verdes e nenhuma referência órfã.
 
 ---

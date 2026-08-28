@@ -6,7 +6,7 @@
     {
       "agente": "editor",
       "input": {
-        "fonte": "data/baseline/",
+        "fonte": "data/solution/",
         "n_casos": 20
       },
       "tool": "gerar_edicao",

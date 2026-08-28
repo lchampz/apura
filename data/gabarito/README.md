@@ -75,7 +75,7 @@ python scripts/rotular_gabarito.py --all
 ## Eval
 
 ```bash
-make baseline   # gera data/baseline/*.json
+make baseline   # gera data/solution/*.json
 make eval       # compara baseline vs gabarito
 make eval HOLDOUT=1   # F1 train vs holdout
 ```
