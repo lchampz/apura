@@ -1,0 +1,131 @@
+# Apura — Video Guide (≤ 5 min)
+
+English shot list and demo script for international judges. Portuguese gazette excerpts stay on screen; narration is in English. Detailed PT/EN lines: `docs/10 - Roteiro do Vídeo.md` (Obsidian vault submodule).
+
+---
+
+## Goal
+
+Show: **specific problem → fair baseline failure → live measured improvement → polished product → distribution with human gate → honest changelog**.
+
+---
+
+## Shot list
+
+| # | Time | Shot | On screen | Action |
+|---|---|---|---|---|
+| 1 | 0:00–0:30 | Wide | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
+| 2 | 0:30–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
+| 3 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
+| 4 | 2:00–2:45 | Terminal full-screen | Run `make test && make eval HOLDOUT=1` | Let pytest + rich table render; hold on F1 **0.909** and holdout **0.879** |
+| 5 | 2:45–3:15 | Browser | `http://localhost:8080` — hero + first card | Zoom evidence, confidence badge, "Under review" if present |
+| 6 | 3:15–3:30 | Browser close-up | Same card — PDF link hover (URL visible) | Click PDF opens Querido Diário source (or show URL) |
+| 7 | 3:30–3:50 | Browser | Municipality `<select id="filtro-municipio">` | Switch municipalities; feed filters without reload |
+| 8 | 3:50–4:15 | Browser + optional file | WhatsApp share bar / per-card green button | Show **disabled** state + hint; then **enabled** on approved item; optional: `dist/whatsapp/*.txt` |
+| 9 | 4:15–4:45 | Editor or browser | `CHANGELOG.md` improvement table | Scroll 0.556 → 0.909; mention removed republication experiment |
+| 10 | 4:45–5:00 | Terminal or doc | Holdout Teresina lines in eval output | Hot take: capital gazettes still hard; CTA + repo URL |
+
+---
+
+## Demo order (commands)
+
+Run from repo root. Pre-warm off-camera; on-camera keep to the bold steps.
+
+```bash
+# Off-camera (once)
+make setup
+make baseline && make boletim && make distribute
+
+# ON CAMERA — measured improvement
+make test && make eval HOLDOUT=1
+
+# ON CAMERA — site (separate terminal: make site, then browser)
+make site
+# → http://localhost:8080
+
+# ON CAMERA — distribution artifacts (if time)
+ls dist/whatsapp/
+# open dist/email/digest.html
+```
+
+Expected eval highlights (pinned at submission freeze):
+
+| Metric | Value |
+|---|---|
+| Tests | 56 passed |
+| F1 (global) | **0.909** |
+| F1 holdout | **0.879** (15 cases) |
+| Field accuracy | **0.910** |
+| Human escalation | **37.8%** (14/37 acts) |
+
+---
+
+## What to show on screen
+
+### Problem (0:30–1:15)
+
+- **2,504** news-desert municipalities; **20.66M** people (Atlas da Notícia v7).
+- Users: social observatories, regional journalists, city councillors.
+- Bottleneck: chaotic daily PDF gazettes — procurement waivers, appointments, subsidies.
+
+### Baseline fail (1:15–2:00)
+
+- Single prompt + offline regex (`baseline/prompt.md`, `data/baseline/`).
+- **F1 0.556** — false positives on re-published retirement notices (`2024-03-11` Batalha).
+- Do **not** live-run baseline on camera unless rehearsed; table evidence is enough.
+
+### Solution — `make eval` (2:00–2:45)
+
+- Multi-agent pipeline: reader → classifier → validators → verifier → memory → editor.
+- Same 20 versioned cases, frozen holdout (`data/gabarito/HOLDOUT.md`).
+- Narrate train F1 1.000 vs holdout 0.879 as honest generalization.
+
+### Site + municipality filter (2:45–3:50)
+
+- `site/edicao.json` — human-grade bulletin, not raw LLM output.
+- Each card: literal PT excerpt, PDF URL, confidence (high / medium / low).
+- `<select id="filtro-municipio">` — client-side filter, mobile-first UX.
+
+### WhatsApp share (3:50–4:15)
+
+- Share bar and per-card WhatsApp buttons (`site/edicao.js`).
+- Items with `em_apuracao: true` → buttons **disabled**, hint visible.
+- Approved items → `wa.me` pre-fill opens (no auto-send).
+- Outputs: `dist/whatsapp/{story_id}.txt`, `dist/email/digest.html`, `site/widget/feed.json`.
+
+### Changelog (4:15–4:45)
+
+- `CHANGELOG.md` — eval-backed entries, baseline **0.556** → freeze **0.909**.
+- Removed experiment: republication filter → 4 FPs (`docs/07 - Hot Takes e Falhas.md`).
+
+### Hot take + close (4:45–5:00)
+
+- Teresina PI holdout residual (F1 0.22–0.60) — dense capital editions.
+- Lesson: literal evidence + deterministic validators > bigger models for legal PDFs.
+- CTA: `REPRODUCTION.md` — clone, `make setup`, `make test`, `make eval HOLDOUT=1`.
+
+---
+
+## Recording checklist
+
+- [ ] 1080p display recording + clean mic
+- [ ] Terminal font ≥14pt; browser zoom 110% if needed
+- [ ] `make eval HOLDOUT=1` passes offline before record
+- [ ] `site/edicao.json` committed; `make site` serves current data
+- [ ] Total runtime ≤ 5:00 (rehearse with timer)
+- [ ] Upload video; add URL to `README.md` and `SUBMISSION.md`
+
+---
+
+## Files referenced in video
+
+| Topic | Path |
+|---|---|
+| Shot list (this file) | `VIDEO.md` |
+| PT script + EN narration lines | `docs/10 - Roteiro do Vídeo.md` |
+| Rubric summary | `SUBMISSION.md` |
+| Improvement changelog | `CHANGELOG.md` |
+| Reproduction | `REPRODUCTION.md` |
+| Agent trajectories | `data/trajetorias/README.md` |
+| Hot takes | `docs/07 - Hot Takes e Falhas.md` |
+| Live demo site | `site/index.html` |

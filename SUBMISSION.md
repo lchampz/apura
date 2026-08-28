@@ -162,14 +162,18 @@ Detail: `docs/07 - Hot Takes e Falhas.md`.
 
 ## Required deliverables checklist
 
-| Item | Status / location |
-|---|---|
-| Full code + Improvement Changelog | Repo root; `docs/04 - Changelog de Melhoria.md`, `CHANGELOG.md` |
-| Reproduction guide | **`REPRODUCTION.md`** + README § Reproduction |
-| Video ≤ 5 min | _Pending — link in README_ |
-| Agent trajectories | `data/trajetorias/README.md` (5 canonical samples — all agents) |
-| GitHub Pages demo | Workflow: `.github/workflows/pages.yml` — _URL pending push_ |
-| Obsidian vault (submodule) | `docs/` — planning, eval log, design, distribution spec |
+Hackathon rubric requires **four** items (`docs/01 - Briefing e Rubric.md`). Bonus infra rows included for submission completeness.
+
+| # | Deliverable (rubric) | Status | Path / evidence |
+|---|---|---|---|
+| 1 | **Full code + Improvement Changelog** | ✅ Ready | Repo root `src/apura/`, `eval/`, `tests/` · **`CHANGELOG.md`** (EN, F1 0.556→0.909) · live draft `docs/04 - Changelog de Melhoria.md` |
+| 2 | **Reproduction guide** | ✅ Ready | **`REPRODUCTION.md`** · README § Reproduction · `make setup && make test && make eval HOLDOUT=1` |
+| 3 | **Video ≤ 5 min** | 🟡 Script ready; upload pending | Shot list **`VIDEO.md`** · narration + timestamps `docs/10 - Roteiro do Vídeo.md` · _add hosted URL to README after upload_ |
+| 4 | **Agent trajectories** (all agents) | ✅ Ready | **`data/trajetorias/README.md`** · 5 canonical JSON (`*_canonical.json`) · regenerate `make trajetorias` |
+| — | GitHub Pages demo (bonus) | 🟡 Workflow ready | `.github/workflows/pages.yml` · bootstrap `./scripts/prepare-github.sh` · _URL after push + Pages enable_ |
+| — | Obsidian vault (bonus) | ✅ Ready | Submodule **`docs/`** · index `docs/00 - Índice.md` |
+
+**Deliverables 1–4 complete in-repo:** yes (video file/link is the only external gate).
 
 ---
 
