@@ -3,81 +3,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>APURA Embed — Widget demo</title>
+  <title>APURA — Verified gazette widget</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="edicao.css">
-  <style>
-    .embed-wrap { max-width: 720px; margin: 2rem auto; padding: 0 1.5rem; }
-    .embed-header { margin-bottom: 1.5rem; }
-    .embed-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 .5rem; }
-    .embed-header p { font-family: var(--font-ui); color: var(--tinta-suave); margin: 0; font-size: .9rem; }
-    .embed-code { background: var(--papel-escuro); padding: 1rem; font-family: monospace; font-size: .8rem; overflow-x: auto; border-radius: var(--radius); margin: 1rem 0 2rem; }
-    .widget-feed { display: flex; flex-direction: column; gap: 1rem; }
-    .widget-item { background: #fff; padding: 1rem 1.25rem; box-shadow: var(--sombra); border-left: 3px solid var(--lacre); }
-    .widget-item h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 .35rem; }
-    .widget-item p { margin: 0 0 .5rem; font-size: .95rem; color: var(--tinta-suave); }
-    .widget-meta { font-family: var(--font-ui); font-size: .75rem; color: var(--tinta-suave); }
-    .widget-item a { font-family: var(--font-ui); font-size: .8rem; color: var(--lacre); font-weight: 600; }
-    .embed-status { font-family: var(--font-ui); font-size: .85rem; color: var(--tinta-suave); }
-  </style>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="masthead">
-    <div class="masthead-inner">
-      <div class="masthead-brand">
-        <h1 class="logo">APURA</h1>
-        <p class="tagline">Embed widget demo</p>
-      </div>
-      <nav class="masthead-nav" aria-label="Site navigation">
-        <a href="index.html">Edition</a>
-        <a href="embed.html" aria-current="page">Embed</a>
-      </nav>
-    </div>
-    <div class="masthead-rule"></div>
-  </header>
-
-  <main class="embed-wrap">
+<body class="embed">
+  <div id="widget-root" class="embed-widget" role="region" aria-label="Apura verified gazette bulletin">
     <header class="embed-header">
-      <h1>Observatory widget</h1>
-      <p>Consumes <code>widget/feed.json</code> — human-approved items only. Run <code>make distribute</code> to refresh.</p>
+      <span class="embed-logo">APURA</span>
+      <span class="embed-powered">Verified gazette bulletin</span>
     </header>
 
-    <div class="embed-code">&lt;iframe src="https://apura.ai/site/embed.html" width="100%" height="480" frameborder="0"&gt;&lt;/iframe&gt;</div>
+    <label class="embed-filter-label" for="embed-filtro-municipio">Municipality</label>
+    <select id="embed-filtro-municipio" class="embed-select" aria-label="Filter by municipality">
+      <option value="">All municipalities</option>
+    </select>
 
-    <p id="embed-status" class="embed-status">Loading feed…</p>
-    <div id="widget-feed" class="widget-feed"></div>
-  </main>
+    <div id="embed-feed" class="embed-feed" aria-live="polite">
+      <p class="embed-empty">Loading verified items…</p>
+    </div>
 
-  <footer class="rodape">
-    <p>Apura · apura.ai · Data: Querido Diário / Open Knowledge Brasil (CC-BY)</p>
-  </footer>
+    <footer class="embed-footer">
+      <a href="index.html" target="_blank" rel="noopener">Open full edition →</a>
+    </footer>
+  </div>
+
+  <div id="demo-wrap" class="embed-demo-wrap" hidden>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="masthead-brand">
+          <h1 class="logo">APURA</h1>
+          <p class="tagline">Embed widget demo</p>
+        </div>
+        <nav class="masthead-nav" aria-label="Site navigation">
+          <a href="index.html">Edition</a>
+          <a href="embed.html" aria-current="page">Embed</a>
+        </nav>
+      </div>
+      <div class="masthead-rule"></div>
+    </header>
+
+    <main class="embed-demo-main">
+      <h1 class="embed-demo-title">Observatory widget</h1>
+      <p class="embed-demo-desc">English UI chrome · Portuguese evidence excerpts · minimum width 320px. Run <code>make distribute</code> to refresh <code>widget/feed.json</code>.</p>
+      <pre class="embed-code" aria-label="Iframe embed code">&lt;iframe
+  src="https://apura.ai/site/embed.html?lang=en"
+  title="Apura — verified gazette bulletin"
+  width="100%"
+  height="480"
+  loading="lazy"
+  style="border:0; min-width:320px; max-width:480px;"
+&gt;&lt;/iframe&gt;</pre>
+      <div class="embed-demo-frame">
+        <iframe
+          src="embed.html?lang=en"
+          title="Apura widget preview"
+          width="100%"
+          height="480"
+          loading="lazy"
+          style="border:0; min-width:320px; max-width:480px;"
+        ></iframe>
+      </div>
+    </main>
+
+    <footer class="rodape">
+      <p>Apura · apura.ai · Data: Querido Diário / Open Knowledge Brasil (CC-BY)</p>
+    </footer>
+  </div>
 
   <script>
+    const TIPO_LABEL = {
+      dispensa_licitacao: "Direct procurement",
+      contratacao_emergencial: "Emergency contract",
+      nomeacao: "Appointment",
+      subsidio: "Subsidy",
+      outros_relevantes: "Other relevant",
+    };
+
+    function formatarData(iso) {
+      const [y, m, d] = iso.split("-");
+      const meses = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      return `${d} ${meses[parseInt(m, 10) - 1]} ${y}`;
+    }
+
+    function badgeConfianca(nivel) {
+      const cls = { alta: "badge-alta", media: "badge-media", baixa: "badge-baixa" }[nivel] || "badge-baixa";
+      return `<span class="badge ${cls}">${nivel}</span>`;
+    }
+
     async function carregarWidget() {
-      const status = document.getElementById("embed-status");
-      const feed = document.getElementById("widget-feed");
+      const feed = document.getElementById("embed-feed");
+      const select = document.getElementById("embed-filtro-municipio");
       try {
         const resp = await fetch("widget/feed.json");
         if (!resp.ok) throw new Error("Feed not found — run make distribute");
         const data = await resp.json();
-        status.textContent = `Edition ${data.edicao} · ${data.items.length} approved item(s) · schema ${data.schema}`;
-        feed.innerHTML = data.items.map((item) => `
-          <article class="widget-item">
-            <h3>${item.titulo}</h3>
-            <p>${item.resumo}</p>
-            <div class="widget-meta">${item.municipio}/${item.uf} · ${item.data}</div>
-            <a href="${item.pdf_url}" target="_blank" rel="noopener">Original PDF →</a>
-          </article>
-        `).join("");
+
+        const municipios = new Map();
+        data.items.forEach((item) => {
+          const key = `${item.municipio}|${item.uf}`;
+          if (!municipios.has(key)) municipios.set(key, { nome: item.municipio, uf: item.uf });
+        });
+        municipios.forEach((m) => {
+          const opt = document.createElement("option");
+          opt.value = `${m.nome}|${m.uf}`;
+          opt.textContent = `${m.nome}, ${m.uf}`;
+          select.appendChild(opt);
+        });
+
+        function renderEmbed() {
+          const filtro = select.value;
+          const items = data.items
+            .filter((item) => !filtro || `${item.municipio}|${item.uf}` === filtro)
+            .slice(0, 3);
+
+          if (!items.length) {
+            feed.innerHTML = "<p class=\"embed-empty\">No verified items for this filter.</p>";
+            return;
+          }
+
+          feed.innerHTML = items
+            .map(
+              (item) => `
+            <article class="embed-card">
+              <h3 class="embed-card-title">${item.titulo}</h3>
+              <p class="embed-card-mun">${item.municipio}, ${item.uf} · ${formatarData(item.data)} · ${TIPO_LABEL[item.tipo] || item.tipo}</p>
+              <p class="embed-card-resumo">${item.resumo}</p>
+              <blockquote class="embed-card-evidencia" lang="pt-BR">${item.evidencia}</blockquote>
+              <a class="embed-card-link" href="${item.pdf_url}" target="_blank" rel="noopener">View source PDF →</a>
+            </article>
+          `
+            )
+            .join("");
+        }
+
+        select.addEventListener("change", renderEmbed);
+        renderEmbed();
       } catch (err) {
-        status.textContent = err.message;
+        feed.innerHTML = `<p class="embed-empty">${err.message}</p>`;
       }
     }
-    carregarWidget();
+
+    if (window.self === window.top) {
+      document.getElementById("demo-wrap").hidden = false;
+      document.body.classList.remove("embed");
+    } else {
+      carregarWidget();
+    }
   </script>
 </body>
 </html>
