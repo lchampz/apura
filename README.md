@@ -33,14 +33,23 @@ git submodule update --init docs
 
 Ver `docs/00 - Índice.md` no vault.
 
-## Reprodução rápida
+## Reprodução
+
+Reproduzir o pipeline completo offline, sem API key:
 
 ```bash
-make setup      # uv sync
-make eval       # harness de avaliação (portão de qualidade)
-make site       # jornal estático em localhost:8080
-make municipios # lista candidatos nível 3 + população IBGE
+make setup      # uv sync — Python 3.12 (via uv)
+make test       # 23 testes determinísticos
+make eval       # F1 vs gabarito (esperado: 1.000 em 13 casos)
+make baseline   # roda pipeline em data/cases/ → data/baseline/
+make boletim    # gera site/edicao.json do baseline
+make site       # jornal estático em http://localhost:8080
 ```
+
+**Requisitos:** `uv` instalado. **Tempo total:** ~2 minutos em máquina local.
+**API key:** não necessária — fixtures e pipeline determinístico offline.
+**Dados:** 13 diários versionados em `data/cases/` (5 municípios: Batalha, Belo Monte,
+Cacimbinhas, Afonso Cunha, Aldeias Altas).
 
 ## Estrutura
 
