@@ -21,6 +21,8 @@
     "distribute": "tsx scripts/distribute.ts",
     "trajetorias": "tsx scripts/trajetorias.ts",
     "collect": "tsx scripts/cli.ts collect",
+    "select-municipios": "tsx scripts/select-municipios.ts",
+    "download-cases": "tsx scripts/download-cases.ts",
     "eval:holdout": "tsx scripts/eval.ts --holdout",
     "ablation": "tsx scripts/ablation.ts"
   },

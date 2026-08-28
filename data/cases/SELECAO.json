@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-08-28",
+  "criteria": {
+    "min_ufs": 10,
+    "max_per_uf": 2,
+    "char_range": [
+      5000,
+      60000
+    ],
+    "august_since": "2026-08-01",
+    "excluded_territories": [
+      "2700706",
+      "2700904",
+      "2701209",
+      "2100105",
+      "2100303",
+      "2211001",
+      "2103000"
+    ]
+  },
+  "municipalities": [
+    {
+      "territory_id": "4109302",
+      "territory_name": "Guaraniaçu",
+      "state_code": "PR",
+      "population": null,
+      "total_editions": 1412,
+      "historical_editions": 1390,
+      "sample_char_count": 32632,
+      "justification": "UF PR não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "5003256",
+      "territory_name": "Costa Rica",
+      "state_code": "MS",
+      "population": null,
+      "total_editions": 4752,
+      "historical_editions": 4720,
+      "sample_char_count": 32266,
+      "justification": "UF MS não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3133808",
+      "territory_name": "Itaúna",
+      "state_code": "MG",
+      "population": null,
+      "total_editions": 2134,
+      "historical_editions": 2115,
+      "sample_char_count": 33575,
+      "justification": "UF MG não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3512605",
+      "territory_name": "Coronel Macedo",
+      "state_code": "SP",
+      "population": null,
+      "total_editions": 888,
+      "historical_editions": 881,
+      "sample_char_count": 33889,
+      "justification": "UF SP não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2804102",
+      "territory_name": "Moita Bonita",
+      "state_code": "SE",
+      "population": null,
+      "total_editions": 902,
+      "historical_editions": 886,
+      "sample_char_count": 29983,
+      "justification": "UF SE não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "4317202",
+      "territory_name": "Santa Rosa",
+      "state_code": "RS",
+      "population": null,
+      "total_editions": 1018,
+      "historical_editions": 1000,
+      "sample_char_count": 27812,
+      "justification": "UF RS não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3205309",
+      "territory_name": "Vitória",
+      "state_code": "ES",
+      "population": null,
+      "total_editions": 3741,
+      "historical_editions": 3705,
+      "sample_char_count": 40621,
+      "justification": "UF ES não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2920908",
+      "territory_name": "Mascote",
+      "state_code": "BA",
+      "population": null,
+      "total_editions": 2307,
+      "historical_editions": 2289,
+      "sample_char_count": 22353,
+      "justification": "UF BA não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2408003",
+      "territory_name": "Mossoró",
+      "state_code": "RN",
+      "population": null,
+      "total_editions": 2608,
+      "historical_editions": 2588,
+      "sample_char_count": 43235,
+      "justification": "UF RN não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3300456",
+      "territory_name": "Belford Roxo",
+      "state_code": "RJ",
+      "population": null,
+      "total_editions": 1643,
+      "historical_editions": 1624,
+      "sample_char_count": 21252,
+      "justification": "UF RJ não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "4117453",
+      "territory_name": "Ouro Verde do Oeste",
+      "state_code": "PR",
+      "population": null,
+      "total_editions": 1304,
+      "historical_editions": 1286,
+      "sample_char_count": 33398,
+      "justification": "UF PR não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3531803",
+      "territory_name": "Monte Mor",
+      "state_code": "SP",
+      "population": null,
+      "total_editions": 1826,
+      "historical_editions": 1803,
+      "sample_char_count": 30133,
+      "justification": "UF SP não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2807204",
+      "territory_name": "Siriri",
+      "state_code": "SE",
+      "population": null,
+      "total_editions": 1547,
+      "historical_editions": 1536,
+      "sample_char_count": 24407,
+      "justification": "UF SE não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3305406",
+      "territory_name": "Sapucaia",
+      "state_code": "RJ",
+      "population": null,
+      "total_editions": 1399,
+      "historical_editions": 1367,
+      "sample_char_count": 21096,
+      "justification": "UF RJ não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2913903",
+      "territory_name": "Ipiaú",
+      "state_code": "BA",
+      "population": null,
+      "total_editions": 4709,
+      "historical_editions": 4671,
+      "sample_char_count": 20702,
+      "justification": "UF BA não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "3136652",
+      "territory_name": "Juatuba",
+      "state_code": "MG",
+      "population": null,
+      "total_editions": 2452,
+      "historical_editions": 2433,
+      "sample_char_count": 20566,
+      "justification": "UF MG não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "4309209",
+      "territory_name": "Gravataí",
+      "state_code": "RS",
+      "population": null,
+      "total_editions": 3011,
+      "historical_editions": 2990,
+      "sample_char_count": 47568,
+      "justification": "UF RS não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "1718808",
+      "territory_name": "Sampaio",
+      "state_code": "TO",
+      "population": null,
+      "total_editions": 1007,
+      "historical_editions": 996,
+      "sample_char_count": 16686,
+      "justification": "UF TO não representada no corpus congelado (AL/MA/PI)"
+    },
+    {
+      "territory_id": "2704302",
+      "territory_name": "Maceió",
+      "state_code": "AL",
+      "population": null,
+      "total_editions": 3780,
+      "historical_editions": 3753,
+      "sample_char_count": 23797,
+      "justification": "Capital com diário na faixa 5k–60k chars (exceção controlada)"
+    },
+    {
+      "territory_id": "5201405",
+      "territory_name": "Aparecida de Goiânia",
+      "state_code": "GO",
+      "population": null,
+      "total_editions": 2999,
+      "historical_editions": 2980,
+      "sample_char_count": 11563,
+      "justification": "UF GO não representada no corpus congelado (AL/MA/PI)"
+    }
+  ]
+}

@@ -23,6 +23,10 @@ interface CitiesApiResponse {
   cities?: Array<{ id: string; name: string; state_code: string; level?: string | number }>;
 }
 
+async function sleep(ms: number): Promise<void> {
+  await new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 async function getJson<T>(path: string, params?: Record<string, string | number>): Promise<T> {
   const url = new URL(`${API_BASE}${path}`);
   if (params) {
@@ -31,18 +35,26 @@ async function getJson<T>(path: string, params?: Record<string, string | number>
     }
   }
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), DEFAULT_TIMEOUT_MS);
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), DEFAULT_TIMEOUT_MS);
 
-  try {
-    const response = await fetch(url, { signal: controller.signal });
-    if (!response.ok) {
-      throw new Error(`Querido Diário API error ${response.status}: ${response.statusText}`);
+    try {
+      const response = await fetch(url, { signal: controller.signal });
+      if (response.status === 429) {
+        await sleep(1_000 * (attempt + 1));
+        continue;
+      }
+      if (!response.ok) {
+        throw new Error(`Querido Diário API error ${response.status}: ${response.statusText}`);
+      }
+      return (await response.json()) as T;
+    } finally {
+      clearTimeout(timeout);
     }
-    return (await response.json()) as T;
-  } finally {
-    clearTimeout(timeout);
   }
+
+  throw new Error(`Querido Diário API error 429: Too Many Requests (retries exhausted)`);
 }
 
 function toGazette(item: GazetteApiItem): Gazette {
@@ -74,6 +86,42 @@ export interface SearchGazettesOptions {
   size?: number;
   startDate?: string;
   endDate?: string;
+  publishedSince?: string;
+  publishedUntil?: string;
+  offset?: number;
+}
+
+export interface SearchGazettesResult {
+  gazettes: Gazette[];
+  totalGazettes: number;
+}
+
+function buildGazetteSearchParams(
+  territoryId: string | undefined,
+  options: SearchGazettesOptions = {},
+): Record<string, string | number> {
+  const params: Record<string, string | number> = {
+    size: options.size ?? 10,
+  };
+  if (territoryId) {
+    params.territory_ids = territoryId;
+  }
+  if (options.startDate) {
+    params.start_date = options.startDate;
+  }
+  if (options.endDate) {
+    params.end_date = options.endDate;
+  }
+  if (options.publishedSince) {
+    params.published_since = options.publishedSince;
+  }
+  if (options.publishedUntil) {
+    params.published_until = options.publishedUntil;
+  }
+  if (options.offset !== undefined) {
+    params.offset = options.offset;
+  }
+  return params;
 }
 
 /** Search gazettes for a municipality (IBGE territory id). */
@@ -81,19 +129,44 @@ export async function searchGazettes(
   territoryId: string,
   options: SearchGazettesOptions = {},
 ): Promise<Gazette[]> {
-  const params: Record<string, string | number> = {
-    territory_ids: territoryId,
-    size: options.size ?? 10,
-  };
-  if (options.startDate) {
-    params.start_date = options.startDate;
-  }
-  if (options.endDate) {
-    params.end_date = options.endDate;
-  }
+  const result = await searchGazettesWithTotal(territoryId, options);
+  return result.gazettes;
+}
 
-  const payload = await getJson<GazettesApiResponse>("/gazettes", params);
-  return (payload.gazettes ?? []).map(toGazette);
+/** Search gazettes and return API total count. */
+export async function searchGazettesWithTotal(
+  territoryId: string | undefined,
+  options: SearchGazettesOptions = {},
+): Promise<SearchGazettesResult> {
+  const payload = await getJson<GazettesApiResponse & { total_gazettes?: number }>(
+    "/gazettes",
+    buildGazetteSearchParams(territoryId, options),
+  );
+  return {
+    gazettes: (payload.gazettes ?? []).map(toGazette),
+    totalGazettes: payload.total_gazettes ?? (payload.gazettes ?? []).length,
+  };
+}
+
+/** Fetch UTF-8 text length for a gazette TXT URL (0 if missing or failed). */
+export async function fetchTxtCharCount(txtUrl: string | null | undefined): Promise<number> {
+  if (!txtUrl) {
+    return 0;
+  }
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), DEFAULT_TIMEOUT_MS);
+  try {
+    const response = await fetch(txtUrl, { signal: controller.signal });
+    if (!response.ok) {
+      return 0;
+    }
+    const text = await response.text();
+    return text.length;
+  } catch {
+    return 0;
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 /** Download a remote file to a local path. */
