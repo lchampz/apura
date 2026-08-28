@@ -1,6 +1,5 @@
 #!/usr/bin/env node
-import { downloadTestGazettes, runPipeline } from "@apura/core";
-import { runEval } from "@apura/eval";
+import { downloadTestGazettes, runEval, runPipeline } from "@apura/engine";
 
 const [, , command, ...args] = process.argv;
 

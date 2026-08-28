@@ -11,7 +11,7 @@ const RE_EXTRACT_MARKER =
   /(?=EXTRATO DO CONTRATO|EXTRATO DE PUBLICAÇÃO|EXTRATO DO \w+ ADITIVO|EXTRATO DE PUBLICAÇÃO DO)/m;
 const RE_DOM_PAGE = /(?=^\d+\s*DOM\s+-\s+)/m;
 
-export const DENSE_GAZETTE_CHARS = 8000;
+const DENSE_GAZETTE_CHARS = 8000;
 const MIN_BLOCK_CHARS = 40;
 
 export function normalizeBlock(text: string): string {

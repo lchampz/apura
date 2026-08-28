@@ -1,15 +1,5 @@
+import { ACT_TYPES, type Act, type ActType, type Block } from "../types/index.js";
 import { extractCnpjs, formatCnpj } from "../validators/index.js";
-import type { Act, ActType, Block } from "../types/index.js";
-
-export const ACT_TYPES = [
-  "dispensa_licitacao",
-  "contratacao_emergencial",
-  "nomeacao",
-  "subsidio",
-  "decreto_emergencia",
-  "outros_relevantes",
-  "expediente",
-] as const satisfies readonly ActType[];
 
 const RE_DISPENSA =
   /(dispensa|inexigibilidade|extrato do contrato|extrato de aditivo|aditivo contratual|contrato n[º°])/i;

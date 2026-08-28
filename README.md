@@ -60,8 +60,7 @@ Python lives in `legacy/python/` as read-only reference during the migration.
 
 | Path | Role |
 |---|---|
-| `packages/core/` | Collector, validators, pipeline stubs, types |
-| `packages/eval/` | F1 harness, holdout split, escalation metrics |
+| `packages/engine/` | Full offline pipeline, eval harness, collector, validators |
 | `scripts/cli.ts` | `npm run pipeline \| eval \| baseline \| collect` |
 | `apps/web/` | Placeholder — React landing stays in `landing/` until Phase 2 merge |
 | `legacy/python/` | Original `src/apura`, `eval/`, `tests/` |
@@ -70,17 +69,17 @@ Python lives in `legacy/python/` as read-only reference during the migration.
 
 ```bash
 npm install
-npm run build    # compile @apura/core + @apura/eval
-npm test         # Vitest — validators, collector API, eval harness
+npm run build    # compile @apura/engine
+npm test         # Vitest — pipeline modules, eval harness (21+ tests)
 npm run eval     # F1 table vs data/gabarito/ + data/baseline/
 npm run eval -- --holdout   # train (5) vs holdout (15) split
-npm run baseline # stub pipeline: data/cases/ → data/baseline/
+npm run baseline # offline pipeline: data/cases/ → data/baseline/
 npm run collect  # download gazettes (default: Batalha 2700706)
 ```
 
-Deterministic validators (CNPJ, dates, monetary values) and the eval harness are
-ported from Python. The offline pipeline is a Phase 1 stub — use existing
-`data/baseline/` for eval until Phase 2 wires full classification.
+Deterministic validators (CNPJ, dates, monetary values), the hybrid classifier,
+and the eval harness are ported from Python. Run `APURA_USE_FIXTURES=1 npm run pipeline`
+for a fully offline baseline regeneration without LLM API keys.
 
 ## Reproduction
 
