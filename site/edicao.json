@@ -1,93 +1,97 @@
 {
   "edicao": "2024-03-05",
   "municipios": [
-    {"id": "2700706", "nome": "Batalha", "uf": "AL"},
-    {"id": "2700904", "nome": "Belo Monte", "uf": "AL"},
-    {"id": "2701209", "nome": "Cacimbinhas", "uf": "AL"},
-    {"id": "2100105", "nome": "Afonso Cunha", "uf": "MA"},
-    {"id": "2100303", "nome": "Aldeias Altas", "uf": "MA"},
-    {"id": "2211001", "nome": "Teresina", "uf": "PI"},
-    {"id": "2103000", "nome": "Caxias", "uf": "MA"}
+    {
+      "id": "2700706",
+      "nome": "Batalha",
+      "uf": "AL"
+    },
+    {
+      "id": "2700904",
+      "nome": "Belo Monte",
+      "uf": "AL"
+    },
+    {
+      "id": "2701209",
+      "nome": "Cacimbinhas",
+      "uf": "AL"
+    },
+    {
+      "id": "2100105",
+      "nome": "Afonso Cunha",
+      "uf": "MA"
+    },
+    {
+      "id": "2100303",
+      "nome": "Aldeias Altas",
+      "uf": "MA"
+    }
   ],
   "noticias": [
     {
-      "id": "n1",
+      "id": "2700706_2024-03-05-01",
       "municipio_id": "2700706",
       "municipio": "Batalha",
       "uf": "AL",
       "data": "2024-03-05",
-      "titulo": "Prefeitura autoriza contratação direta para manutenção de veículos",
-      "lead": "Ato publicado no Diário Oficial municipal registra dispensa de licitação no valor de R$ 47.800,00, com fundamento no art. 75, II, da Lei 14.133/2021.",
+      "titulo": "Contratação direta publicada no diário",
+      "lead": "CNPJ 06.121.325/0001-09 — Fundamentação Legal: Lei Federal nº 14.133/2021 (art. 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda (",
       "tipo": "dispensa_licitacao",
-      "confianca": "alta",
-      "evidencia": "Fica autorizada a DISPENSA DE LICITAÇÃO em favor da empresa AUTO PEÇAS BATALHENSE LTDA, CNPJ 12.345.678/0001-90, no valor total de R$ 47.800,00",
+      "confianca": "media",
+      "evidencia": "1º Termo Aditivo ao Contrato nº 007/2023 – Processo nº 018.2023/002 – Procedimento de Contratação: Inexigibilidade nº 003/2023 – Fundamentação Legal: Lei Federal nº 14.133/2021 (art.",
       "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-05/6658909c7ba034f86780eaa65ced1963e2f80249.pdf",
       "edicao": "2250",
       "em_apuracao": false
     },
     {
-      "id": "n2",
+      "id": "2700706_2024-02-29-01",
       "municipio_id": "2700706",
       "municipio": "Batalha",
       "uf": "AL",
-      "data": "2024-03-05",
-      "titulo": "Secretaria de Saúde nomeia coordenadora de vigilância epidemiológica",
-      "lead": "Portaria publicada no mesmo diário oficial designa servidora para função comissionada na rede municipal de saúde.",
-      "tipo": "nomeacao",
+      "data": "2024-02-29",
+      "titulo": "Contratação direta publicada no diário",
+      "lead": "CNPJ 14.813.501/0001-00 — Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Lt",
+      "tipo": "dispensa_licitacao",
       "confianca": "media",
-      "evidencia": "Nomear MARIA SILVA SANTOS para exercer o cargo em comissão de Coordenadora de Vigilância Epidemiológica",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-03-05/6658909c7ba034f86780eaa65ced1963e2f80249.pdf",
-      "edicao": "2250",
+      "evidencia": "2º Termo Aditivo ao Contrato nº 001/2022 – Processo nº 0001.2022/02 – Procedimento de Contratação: Dispensa nº 001/2022 – Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) –",
+      "pdf_url": "https://data.queridodiario.ok.org.br/2700000/2024-02-29/49019c66968dca75e9bcd19551b0ac4943c3aef5.pdf",
+      "edicao": "2247",
       "em_apuracao": false
     },
     {
-      "id": "n3",
+      "id": "2100105_2023-07-11-01",
       "municipio_id": "2100105",
       "municipio": "Afonso Cunha",
       "uf": "MA",
-      "data": "2024-02-15",
-      "titulo": "Contratação emergencial para contenção de estradas vicinais",
-      "lead": "Decreto municipal declara situação de emergência e autoriza contratação sem licitação para recuperação de vias rurais atingidas pelas chuvas.",
-      "tipo": "contratacao_emergencial",
-      "confianca": "alta",
-      "evidencia": "DECRETO nº 012/2024 — Declara situação de emergência e autoriza contratação direta para serviços de terraplanagem",
-      "pdf_url": "#",
-      "edicao": "118",
+      "data": "2023-07-11",
+      "titulo": "Portaria de pessoal publicada",
+      "lead": "Portaria nº 020/2023 – GAB. PREF, de 11 de julho de 2023 NOMEIA O SENHOR CLAUDIO JUNIOR MALHA DELMIRO AO CARGO DE SUPERINTENDENTE DE TRANSPORTE E",
+      "tipo": "nomeacao",
+      "confianca": "media",
+      "evidencia": "Portaria nº 020/2023 – GAB. PREF, de 11 de julho de 2023 NOMEIA O SENHOR CLAUDIO JUNIOR MALHA DELMIRO AO CARGO DE SUPERINTENDENTE DE TRANSPORTE E",
+      "pdf_url": "https://data.queridodiario.ok.org.br/2100105/2023-07-11/7c69e79584577e094fc869ce37e8f9f085e149db.pdf",
+      "edicao": "276",
       "em_apuracao": false
     },
     {
-      "id": "n4",
-      "municipio_id": "2701209",
-      "municipio": "Cacimbinhas",
-      "uf": "AL",
-      "data": "2024-03-01",
-      "titulo": "Valor em extrato diverge do corpo do ato de dispensa",
-      "lead": "Resumo inicial cita R$ 22.000,00, mas o texto completo da autorização menciona R$ 28.500,00 — achado escalado para revisão.",
-      "tipo": "dispensa_licitacao",
-      "confianca": "baixa",
-      "evidencia": "Extrato: R$ 22.000,00 ... Corpo: valor total de R$ 28.500,00",
-      "pdf_url": "#",
-      "edicao": "891",
-      "em_apuracao": true
-    },
-    {
-      "id": "n5",
-      "municipio_id": "2211001",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2024-03-04",
-      "titulo": "Capital publica edital de credenciamento para serviços médicos",
-      "lead": "Contraste de volume: diário denso da capital com dezenas de atos — amostra de um credenciamento de alto impacto fiscal.",
-      "tipo": "outros_relevantes",
+      "id": "2100303_2022-07-08-01",
+      "municipio_id": "2100303",
+      "municipio": "Aldeias Altas",
+      "uf": "MA",
+      "data": "2022-07-08",
+      "titulo": "Portaria de pessoal publicada",
+      "lead": "DECRETO N.º 174 DE 08 DE JULHO DE 2022. “CONCEDE APOSENTADORIA POR IDADE PARA JOSE CORRÊA LIMA, COM PROVENTOS PROPORCIONAIS",
+      "tipo": "nomeacao",
       "confianca": "media",
-      "evidencia": "Torna público o EDITAL DE CREDENCIAMENTO nº 003/2024 para contratação de serviços especializados",
-      "pdf_url": "#",
-      "edicao": "9842",
+      "evidencia": "DECRETO N.º 174 DE 08 DE JULHO DE 2022. “CONCEDE APOSENTADORIA POR IDADE PARA JOSE CORRÊA LIMA, COM PROVENTOS PROPORCIONAIS",
+      "pdf_url": "https://data.queridodiario.ok.org.br/2100303/2022-07-08/d2913f26eae601a73e304c6ce4be805f575974d3.pdf",
+      "edicao": "238/2022",
       "em_apuracao": false
     }
   ],
   "meta": {
-    "gerado_em": "2026-08-28T16:00:00Z",
-    "versao_pipeline": "0.1.0-demo"
+    "gerado_em": "2026-08-28T16:59:04.077389+00:00",
+    "versao_pipeline": "0.2.0-pipeline_v0",
+    "fonte": "data/baseline/"
   }
 }

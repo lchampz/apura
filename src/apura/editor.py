@@ -1,4 +1,4 @@
-"""Gera edicao.json para o site estático."""
+"""Gera edicao.json para o site estático a partir do pipeline."""
 
 from __future__ import annotations
 
@@ -7,23 +7,99 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+BASELINE_DIR = REPO_ROOT / "data" / "baseline"
+CASES_DIR = REPO_ROOT / "data" / "cases"
+
+MUNICIPIOS = [
+    {"id": "2700706", "nome": "Batalha", "uf": "AL"},
+    {"id": "2700904", "nome": "Belo Monte", "uf": "AL"},
+    {"id": "2701209", "nome": "Cacimbinhas", "uf": "AL"},
+    {"id": "2100105", "nome": "Afonso Cunha", "uf": "MA"},
+    {"id": "2100303", "nome": "Aldeias Altas", "uf": "MA"},
+]
+
+TIPO_TITULO = {
+    "dispensa_licitacao": "Contratação direta publicada no diário",
+    "contratacao_emergencial": "Contratação emergencial no diário oficial",
+    "nomeacao": "Portaria de pessoal publicada",
+    "subsidio": "Subsídio ou verba publicada",
+    "decreto_emergencia": "Decreto de emergência publicado",
+    "outros_relevantes": "Ato relevante no diário oficial",
+}
+
+
+def _confianca_label(valor: float | None) -> str:
+    if valor is None:
+        return "media"
+    if valor >= 0.85:
+        return "alta"
+    if valor >= 0.6:
+        return "media"
+    return "baixa"
+
+
+def _carregar_meta(case_id: str) -> dict:
+    meta_path = CASES_DIR / f"{case_id}.meta.json"
+    if meta_path.exists():
+        return json.loads(meta_path.read_text(encoding="utf-8"))
+    territory_id, date = case_id.rsplit("_", 1)
+    return {"territory_id": territory_id, "date": date, "pdf_url": "#", "edition": ""}
+
+
+def _ato_para_noticia(ato: dict, case_id: str, idx: int) -> dict:
+    meta = _carregar_meta(case_id)
+    territory_id = meta.get("territory_id", case_id.rsplit("_", 1)[0])
+    municipio = next((m for m in MUNICIPIOS if m["id"] == territory_id), None)
+    nome = municipio["nome"] if municipio else meta.get("territory_name", territory_id)
+    uf = municipio["uf"] if municipio else meta.get("state_code", "??")
+    data = meta.get("date", case_id.rsplit("_", 1)[1])
+    tipo = ato.get("tipo", "outros_relevantes")
+    evidencia = ato.get("evidencia_trecho") or ""
+
+    lead_parts = []
+    if ato.get("contratado_cnpj"):
+        lead_parts.append(f"CNPJ {ato['contratado_cnpj']}")
+    if ato.get("fundamento"):
+        lead_parts.append(ato["fundamento"][:120])
+
+    return {
+        "id": f"{case_id}-{idx:02d}",
+        "municipio_id": territory_id,
+        "municipio": nome,
+        "uf": uf,
+        "data": data,
+        "titulo": TIPO_TITULO.get(tipo, "Ato no diário oficial"),
+        "lead": " — ".join(lead_parts) if lead_parts else evidencia[:160],
+        "tipo": tipo,
+        "confianca": _confianca_label(ato.get("confianca")),
+        "evidencia": evidencia[:300],
+        "pdf_url": meta.get("pdf_url", "#"),
+        "edicao": str(meta.get("edition", "")),
+        "em_apuracao": ato.get("confianca", 1.0) < 0.6 if "confianca" in ato else False,
+    }
 
 
 def gerar_edicao(destino: Path | None = None) -> Path:
     dest = destino or REPO_ROOT / "site" / "edicao.json"
+    noticias: list[dict] = []
+
+    for json_path in sorted(BASELINE_DIR.glob("*.json")):
+        payload = json.loads(json_path.read_text(encoding="utf-8"))
+        case_id = payload.get("case_id", json_path.stem)
+        for i, ato in enumerate(payload.get("atos", []), start=1):
+            noticias.append(_ato_para_noticia(ato, case_id, i))
+
+    noticias.sort(key=lambda n: (n["data"], n["municipio_id"]), reverse=True)
+    edicao_data = noticias[0]["data"] if noticias else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
     edicao = {
-        "edicao": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-        "municipios": [
-            {"id": "2700706", "nome": "Batalha", "uf": "AL"},
-            {"id": "2700904", "nome": "Belo Monte", "uf": "AL"},
-            {"id": "2701209", "nome": "Cacimbinhas", "uf": "AL"},
-            {"id": "2100105", "nome": "Afonso Cunha", "uf": "MA"},
-            {"id": "2100303", "nome": "Aldeias Altas", "uf": "MA"},
-        ],
-        "noticias": [],
+        "edicao": edicao_data,
+        "municipios": MUNICIPIOS,
+        "noticias": noticias,
         "meta": {
             "gerado_em": datetime.now(timezone.utc).isoformat(),
-            "versao_pipeline": "0.1.0-stub",
+            "versao_pipeline": "0.2.0-pipeline_v0",
+            "fonte": "data/baseline/",
         },
     }
     dest.write_text(json.dumps(edicao, ensure_ascii=False, indent=2), encoding="utf-8")
