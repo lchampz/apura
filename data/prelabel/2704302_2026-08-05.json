@@ -1,0 +1,169 @@
+{
+  "case_id": "2704302_2026-08-05",
+  "territory_id": "2704302",
+  "date": "2026-08-05",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:12:00.686Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "WASHINGTON RIOS DO NASCIMENTO",
+      "cnpj_cpf": "777.151.104-00",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Exonerar, a Pedido, WASHINGTON RIOS DO NASCIMENTO, do cargo em comissão de Assessor de Apoio I, Símbolo DAS-1, CPF n°. 777.151.104-00, vinculado à SECRETARIA MUNICIPAL DE GESTÃO DE PESSOAS E PATRIMÔNIO - SEMGE",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal (exoneração de cargo comissionado) com impacto em folha",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MARIA SALETE DE ALBUQUERQUE TAVARES",
+      "cnpj_cpf": "453.748.484-53",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Exonerar, a Pedido, MARIA SALETE DE ALBUQUERQUE TAVARES, do cargo em comissão de Assessor Especial I, Símbolo DAS-5, CPF n°. 453.748.484-53",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal (exoneração DAS-5) com impacto em folha",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA",
+      "cnpj_cpf": "096.781.494-43",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Exonerar, a Pedido, EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA, do cargo em comissão de Assessor Técnico I, Símbolo DAS-3, CPF n°. 096.781.494-43",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal (exoneração de cargo comissionado)",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "ROMEU DE ANDRADE BEZERRA JÚNIOR",
+      "cnpj_cpf": "024.734.434-67",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Art. 1º Exonerar, a Pedido, ROMEU DE ANDRADE BEZERRA JÚNIOR, do cargo em comissão de Assessor Técnico II, Símbolo DAS-4, CPF n°. 024.734.434-67",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal (exoneração de cargo comissionado)",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "JOHANN ALTIVINO ANDRADE MACEDO GOMES",
+      "cnpj_cpf": "081.206.874-26",
+      "data_ato": "2026-07-31",
+      "evidencia_trecho": "Art. 1º Exonerar, a pedido, JOHANN ALTIVINO ANDRADE MACEDO GOMES, do cargo em comissão de Assessor Técnico I da Assessoria Técnica Jurídico-Legislativa, Símbolo DAS-3, CPF n°. 081.206.874-26, do(a) AUTARQUIA MUNICIPAL DE DESENVOLVIMENTO SUSTENTÁVEL E LIMPEZA URBANA - ALURB",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ato de pessoal com efeitos retroativos a 31/07/2026",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "KATHIA MARIA LIMA CRUZ",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal KATHIA MARIA LIMA CRUZ, ocupante do cargo Apoio Administrativo, sob a matrícula de nº 22893-1",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Ato de pessoal de rotina (licença-prêmio), mas com impacto funcional",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "ÉRICA MALI ROSAS SILVA",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal ÉRICA MALI ROSAS SILVA, ocupante do cargo Professora – História, sob a matrícula de nº 923373-3",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença-prêmio de servidora, ato de pessoal rotineiro",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "SANDRA MARIA PONTES",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipalSANDRA MARIA PONTES, ocupante do cargo Professora – Educação Física, sob a matrícula de nº 22917-2",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença-prêmio de servidora, ato de pessoal rotineiro",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "JOSENILDA CÍCERA DA SILVA RIOS",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal JOSENILDA CÍCERA DA SILVA RIOS, ocupante do cargo Serviços Administrativos, sob a matrícula de nº 943956-0",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença-prêmio com efeito retroativo a 03/08/2026; ato de pessoal rotineiro",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "LINDALVA BARBOSA DOS SANTOS MACHADO",
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal LINDALVA BARBOSA DOS SANTOS MACHADO, ocupante do cargo Professora – Educação Infantil, sob a matrícula de nº 22408-1",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Licença-prêmio de servidora, ato de pessoal rotineiro",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "valor": 1068852.35,
+      "contratado_ou_nomeado": "INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE",
+      "cnpj_cpf": "24.472.029/0001-34",
+      "data_ato": "2026-08-04",
+      "evidencia_trecho": "DISPENSA DE CHAMAMENTO PÚBLICO ... Termo de Fomento celebrado como INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE,organização da sociedade civil, doravante denominada OSC, inscrita no CNPJ/MF sob o nº. 24.472.029/0001-34 ... no valor de R$ 1.068.852,35",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo de fomento sem chamamento público, valor superior a R$ 1 milhão, oriundo de emenda parlamentar",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "valor": 24386136,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "ABRE CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 24.386.136,00 (VINTE E QUATRO MILHÕES, TREZENTOS E OITENTA E SEIS MIL, CENTO E TRINTA E SEIS REAIS)",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto orçamentário de grande valor com remanejamento entre órgãos, incluindo anulação em fundo previdenciário",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "EXPEDIENTE DIÁRIO OFICIAL ELETRÔNICO DO MUNICÍPIO DE MACEIÓ RODRIGO SANTOS CUNHA PREFEITO DE MACEIÓ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Expediente do diário, sem conteúdo de ato administrativo",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 15008,
+    "output_tokens": 3479
+  }
+}

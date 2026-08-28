@@ -1,0 +1,61 @@
+{
+  "case_id": "1718808_2026-08-12",
+  "territory_id": "1718808",
+  "date": "2026-08-12",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:11:00.879Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "TAYMARA COSTA LIMA DE MELO",
+      "cnpj_cpf": "XXX.XXX.XX1-64",
+      "data_ato": "2026-02-20",
+      "evidencia_trecho": "Art. 1º Nomear, a partir de 09 de fevereiro de 2026, a Sra. TAYMARA COSTA LIMA DE MELO, inscrita no CPF sob nº XXX.XXX.XX1-64, no Cargo Comissionado de Secretária Executiva dos Conselhos",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação em cargo comissionado com impacto em pessoal; republicação para correção com efeitos retroativos.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 5000,
+      "contratado_ou_nomeado": "SELCIANO MARTINS DE SOUSA",
+      "cnpj_cpf": "008.188.961-59",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "EXTRATO DE TERMO ADITIVO AO CONTRATO Nº 140/2025, assinado em 05/08/2026. Objeto: Primeiro Termo Aditivo de Prazo ao Contrato de nº 140/2025 cujo objeto é a Locação de imóvel Urbano para instalação de almoxarifado",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo de prazo com valor global de R$ 5.000,00 firmado por inexigibilidade de licitação — relevância fiscal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "valor": 5000,
+      "contratado_ou_nomeado": "SELCIANO MARTINS DE SOUSA",
+      "cnpj_cpf": "008.188.961-59",
+      "data_ato": "2026-08-05",
+      "evidencia_trecho": "Processo Administrativo nº 134/2025. Modalidade: Inexigibilidade nº 028/2025. CONTRATANTE: Secretaria de Educação, CNPJ nº 29.989.975/0001-76",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contratação por inexigibilidade (contratação direta sem licitação) — potencial relevância fiscal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2026-08-12",
+      "evidencia_trecho": "Diário Oficial do Município INSTITUÍDO PELA LEI MUNICIPAL N° 064/2014  Rua Manoel Matos nº 210, Centro, CEP: 77.980-000 – Sampaio - TO",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Expediente/rodapé do diário, sem conteúdo de ato administrativo.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 2826,
+    "output_tokens": 1057
+  }
+}

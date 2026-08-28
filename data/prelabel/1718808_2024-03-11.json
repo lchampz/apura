@@ -1,0 +1,25 @@
+{
+  "case_id": "1718808_2024-03-11",
+  "territory_id": "1718808",
+  "date": "2024-03-11",
+  "model": "claude-opus-5",
+  "generated_at": "2026-08-28T21:10:54.296Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "valor": 39302.7,
+      "contratado_ou_nomeado": "N C C DA FONSECA COMERCIO LTDA",
+      "cnpj_cpf": "04.243.087/0001-89",
+      "data_ato": "2024-03-08",
+      "evidencia_trecho": "EXTRATO  DE  CONTRATO  Nº  047/2024,  assinado  em 08/03/2024. Objeto: Contratação de empresa para fornecimento de  materiais  visando  à  realização  da  manutenção  dos  poços artesianos do Município de Sampaio – TO. Processo Administrativo nº 046/2024. Modalidade: Dispensa sem Disputa nº  016/2024.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Contratação por dispensa de licitação com valor definido (R$ 39.302,70) e fornecedor identificado, com impacto fiscal direto.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": {
+    "input_tokens": 1936,
+    "output_tokens": 349
+  }
+}

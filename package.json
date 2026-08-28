@@ -23,6 +23,8 @@
     "collect": "tsx scripts/cli.ts collect",
     "select-municipios": "tsx scripts/select-municipios.ts",
     "download-cases": "tsx scripts/download-cases.ts",
+    "prelabel": "tsx scripts/prelabel.ts",
+    "apply-review": "tsx scripts/apply-review.ts",
     "eval:holdout": "tsx scripts/eval.ts --holdout",
     "ablation": "tsx scripts/ablation.ts"
   },
