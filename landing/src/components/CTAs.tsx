@@ -1,0 +1,12 @@
+export default function CTAs() {
+  return (
+    <div className="landing-cta">
+      <a href="../index.html" className="landing-btn landing-btn--primary">
+        Read today&apos;s edition
+      </a>
+      <a href="../embed.html" className="landing-btn landing-btn--secondary">
+        Embed demo
+      </a>
+    </div>
+  );
+}

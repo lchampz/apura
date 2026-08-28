@@ -14,7 +14,7 @@ Show: **specific problem → fair baseline failure → live measured improvement
 
 | # | Time | Shot | On screen | Action |
 |---|---|---|---|---|
-| 1 | 0:00–0:20 | Wide | Browser — `site/landing.html` hero + stats (2,504 / 20.7M) | Open demo; hold on headline and stat block; click **Read today's edition** |
+| 1 | 0:00–0:20 | Wide | Browser — `http://localhost:8080/landing/` hero + stats (2,504 / 20.7M) | Open demo; hold on headline and stat block; click **Read today's edition** |
 | 2 | 0:20–0:45 | Medium | Browser — `site/index.html` masthead + one news card | Slow scroll to evidence block (PT excerpt + PDF link) |
 | 3 | 0:45–1:15 | Medium | README or slide: news deserts stats | Voice-over only; no typing |
 | 4 | 1:15–2:00 | Terminal | `CHANGELOG.md` baseline row **F1 0.556** or `SUBMISSION.md` before/after table | Optional: flash `data/baseline/2700706_2024-03-11.json` FP count |
@@ -40,9 +40,9 @@ make baseline && make boletim && make distribute
 # ON CAMERA — measured improvement
 make test && make eval HOLDOUT=1
 
-# ON CAMERA — site (separate terminal: make site, then browser)
-make site
-# → http://localhost:8080/landing.html   (hero stats — open here)
+# ON CAMERA — site (separate terminal: make landing && make site, then browser)
+make landing && make site
+# → http://localhost:8080/landing/   (hero stats — open here)
 # → http://localhost:8080/index.html?city=2700904   (filtered edition)
 
 # ON CAMERA — distribution artifacts (if time)
@@ -84,7 +84,7 @@ Expected eval highlights (pinned at submission freeze):
 
 ### Landing + edition (0:00–0:45, 2:45–3:50)
 
-- `site/landing.html` — hero headline, **2,504** news deserts / **20.7M** people stats, live ticker from `edicao.json`.
+- `http://localhost:8080/landing/` — React landing: hero headline, **2,504** news deserts / **20.7M** people stats, live ticker from `edicao.json`.
 - Click-through to `index.html`; deep link `?city=<ibge>` pre-selects municipality filter.
 
 ### Site + municipality filter (2:45–3:50)
@@ -118,7 +118,7 @@ Expected eval highlights (pinned at submission freeze):
 - [ ] 1080p display recording + clean mic
 - [ ] Terminal font ≥14pt; browser zoom 110% if needed
 - [ ] `make eval HOLDOUT=1` passes offline before record
-- [ ] `site/edicao.json` committed; `make site` serves current data
+- [ ] `site/edicao.json` committed; `make landing && make site` serves current data
 - [ ] Total runtime ≤ 5:00 (rehearse with timer)
 - [ ] Upload video; add URL to `README.md` and `SUBMISSION.md`
 
@@ -135,5 +135,5 @@ Expected eval highlights (pinned at submission freeze):
 | Reproduction | `REPRODUCTION.md` |
 | Agent trajectories | `data/trajetorias/README.md` |
 | Hot takes | `docs/07 - Hot Takes e Falhas.md` |
-| Landing page | `site/landing.html` |
+| Landing page | `http://localhost:8080/landing/` (`landing/` → `make landing`) |
 | Live demo site | `site/index.html` |

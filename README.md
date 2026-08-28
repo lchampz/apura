@@ -64,6 +64,7 @@ make baseline   # run pipeline on data/cases/ → data/baseline/
 make boletim    # generate site/edicao.json from baseline
 make distribute # export WhatsApp cards, email digest, widget feed (see SUBMISSION.md)
 make trajetorias # export sample agent trajectories to data/trajetorias/
+make landing    # build React home → site/landing/ (http://localhost:8080/landing/)
 make site       # static edition at http://localhost:8080
 ```
 

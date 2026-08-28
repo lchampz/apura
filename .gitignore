@@ -8,3 +8,5 @@ build/
 .DS_Store
 .pytest_cache/
 uv.lock
+landing/node_modules/
+*.tsbuildinfo

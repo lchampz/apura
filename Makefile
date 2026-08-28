@@ -1,4 +1,4 @@
-.PHONY: setup baseline eval boletim distribute site trajetorias test pipeline
+.PHONY: setup baseline eval boletim distribute site landing trajetorias test pipeline
 
 PYTHON := $(shell if [ -x .venv/bin/python ]; then echo .venv/bin/python; else echo python3; fi)
 UV ?= uv
@@ -21,8 +21,12 @@ boletim:
 distribute:
 	$(PYTHON) -c "from apura.distribuicao import distribuir; from pathlib import Path; distribuir(Path('site/edicao.json'))"
 
+landing:
+	cd landing && npm ci && npm run build
+
 site:
 	@echo "Abrindo site estático em http://localhost:8080"
+	@echo "Landing React: http://localhost:8080/landing/ (run make landing first)"
 	cd site && $(PYTHON) -m http.server 8080
 
 trajetorias:

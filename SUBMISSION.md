@@ -45,7 +45,7 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 
 | Deliverable | Evidence |
 |---|---|
-| Landing page | `site/landing.html` — hero stats (2,504 deserts / 20.7M people), live ticker, CTA to edition; served at `/landing.html` on Pages |
+| Landing page | React app (`landing/` → `site/landing/`) — hero stats (2,504 deserts / 20.7M people), live ticker, CTA to edition; served at `/landing/` on Pages |
 | Human-grade bulletin | `make boletim` → `site/edicao.json`; editorial tone, not raw LLM dump |
 | Evidence-linked claims | Each card: literal PT excerpt + PDF URL + confidence badge |
 | Calibrated confidence | High / medium / low badges; low + severe → human queue |
@@ -58,7 +58,8 @@ Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 ```bash
 make boletim      # generate site/edicao.json from pipeline baseline
 make distribute   # export WhatsApp cards, email digest, widget feed
-make site         # preview edition + embed demo at http://localhost:8080
+make landing      # build React home → site/landing/
+make site         # preview landing + edition + embed at http://localhost:8080
 ```
 
 | Channel | Output path |
@@ -139,6 +140,7 @@ make setup
 make test
 make eval HOLDOUT=1
 make baseline && make boletim && make distribute
+make landing
 make site
 ```
 
