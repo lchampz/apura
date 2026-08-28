@@ -51,11 +51,23 @@ function badgeConfianca(nivel) {
   return `<span class="badge ${cls}">${nivel}</span>`;
 }
 
+function seloConfianca(n) {
+  const emApuracao = n.em_apuracao || n.selo === "em_apuracao";
+  const cls = emApuracao ? "selo-em-apuracao" : "selo-verificado";
+  const label = emApuracao ? "Em apuração" : "Verificado";
+  let html = `<span class="selo ${cls}">${label}</span>`;
+  if (n.similaridade_score != null) {
+    html += ` <span class="similaridade-score" title="Similaridade claim vs evidência">sim ${(n.similaridade_score * 100).toFixed(0)}%</span>`;
+  }
+  return html;
+}
+
 function metaCard(n) {
   return `
     <span>${n.municipio} — ${n.uf}</span>
     <span>${formatarData(n.data)}</span>
     <span>${TIPO_LABEL[n.tipo] || n.tipo}</span>
+    ${seloConfianca(n)}
     ${badgeConfianca(n.confianca)}
     <span>Ed. ${n.edicao}</span>
   `;

@@ -1,12 +1,13 @@
-"""Pipeline v0: leitor → classificador → validadores → verificador → JSON."""
+"""Pipeline v0: leitor → classificador híbrido → validadores → verificador → JSON."""
 
 from __future__ import annotations
 
 import json
 from pathlib import Path
 
-from apura.classificador import classificar
 from apura.leitor import ler_arquivo, segmentar
+from apura.llm_classifier import classificar_bloco
+from apura.trajetoria import Trajetoria
 from apura.validadores import formatar_cnpj, validar_data
 from apura.verificador import verificar
 
@@ -33,22 +34,66 @@ def _aplicar_validadores(ato: dict) -> dict:
     return ato
 
 
-def processar_texto(texto: str, *, case_id: str) -> dict:
+def processar_texto(
+    texto: str,
+    *,
+    case_id: str,
+    trajetoria: Trajetoria | None = None,
+) -> dict:
     """Executa pipeline completo em texto bruto do diário."""
     _, data = case_id.rsplit("_", 1)
     territory_id = case_id[: -(len(data) + 1)]
 
+    if trajetoria:
+        trajetoria.registrar("leitor", {"case_id": case_id, "chars": len(texto)}, tool="segmentar")
+
     blocos = segmentar(texto)
-    atos_classificados = [classificar(b, data_diario=data) for b in blocos]
+    if trajetoria:
+        trajetoria.registrar("leitor", {"n_blocos": len(blocos)}, tool="segmentar", output=len(blocos))
+
+    atos_classificados: list[dict] = []
+    for b in blocos:
+        ato = classificar_bloco(b, data_diario=data)
+        if trajetoria:
+            trajetoria.registrar(
+                "classificador",
+                {"indice": b.get("indice"), "chars": len(b.get("texto", ""))},
+                tool="classificar_bloco",
+                output={
+                    "tipo": ato.get("tipo"),
+                    "relevante": ato.get("relevante"),
+                    "llm_usado": ato.get("llm_usado", False),
+                },
+            )
+        atos_classificados.append(ato)
+
     atos_relevantes = [a for a in atos_classificados if a.get("relevante")]
 
     atos_validados = [_aplicar_validadores(a) for a in atos_relevantes]
+    if trajetoria:
+        trajetoria.registrar("validadores", {"n_atos": len(atos_validados)}, tool="validadores")
+
     atos_verificados = [verificar(a, texto) for a in atos_validados]
+    if trajetoria:
+        for a in atos_verificados:
+            trajetoria.registrar(
+                "verificador",
+                {"tipo": a.get("tipo")},
+                tool="verificar",
+                output={
+                    "verificado": a.get("verificado"),
+                    "similaridade_score": a.get("similaridade_score"),
+                    "em_apuracao": a.get("em_apuracao"),
+                },
+            )
 
-    # Verificador adversarial: só mantém atos com evidência literal no texto fonte
-    atos_finais = [a for a in atos_verificados if a.get("verificado")]
+    # Mantém verificados e em apuração (similaridade baixa mas evidência parcial)
+    atos_finais = [
+        a
+        for a in atos_verificados
+        if a.get("verificado") or a.get("em_apuracao")
+    ]
 
-    # Saída limpa — só campos do schema de baseline
     atos_saida: list[dict] = []
     for a in atos_finais:
         atos_saida.append(
@@ -59,6 +104,9 @@ def processar_texto(texto: str, *, case_id: str) -> dict:
                 "fundamento": a.get("fundamento"),
                 "evidencia_trecho": a.get("evidencia_trecho"),
                 "gravidade": a.get("gravidade", "media"),
+                "confianca": a.get("confianca"),
+                "em_apuracao": a.get("em_apuracao", False),
+                "similaridade_score": a.get("similaridade_score"),
             }
         )
 
@@ -66,7 +114,7 @@ def processar_texto(texto: str, *, case_id: str) -> dict:
         "case_id": case_id,
         "territory_id": territory_id,
         "date": data,
-        "modo": "pipeline_v0",
+        "modo": "pipeline_hibrido_v1",
         "atos": atos_saida,
     }
 
@@ -75,6 +123,15 @@ def processar_caso(case_id: str) -> dict:
     txt_path = CASES_DIR / f"{case_id}.txt"
     texto = txt_path.read_text(encoding="utf-8")
     return processar_texto(texto, case_id=case_id)
+
+
+def processar_caso_com_trajetoria(case_id: str) -> tuple[Trajetoria, dict]:
+    traj = Trajetoria(case_id=case_id)
+    txt_path = CASES_DIR / f"{case_id}.txt"
+    texto = txt_path.read_text(encoding="utf-8")
+    resultado = processar_texto(texto, case_id=case_id, trajetoria=traj)
+    traj.registrar("pipeline", {"case_id": case_id}, tool="processar_texto", output={"n_atos": len(resultado["atos"])})
+    return traj, resultado
 
 
 def rodar_pipeline(*, destino: Path | None = None) -> list[Path]:

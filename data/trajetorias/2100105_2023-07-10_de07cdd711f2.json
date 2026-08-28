@@ -1,0 +1,65 @@
+{
+  "case_id": "2100105_2023-07-10",
+  "run_id": "de07cdd711f2",
+  "gerado_em": "2026-08-28T17:30:50.431167+00:00",
+  "eventos": [
+    {
+      "agente": "leitor",
+      "input": {
+        "case_id": "2100105_2023-07-10",
+        "chars": 1826
+      },
+      "tool": "segmentar",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.430667+00:00"
+    },
+    {
+      "agente": "leitor",
+      "input": {
+        "n_blocos": 1
+      },
+      "tool": "segmentar",
+      "output": 1,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.430710+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 0,
+        "chars": 1742
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "expediente",
+        "relevante": false,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.431131+00:00"
+    },
+    {
+      "agente": "validadores",
+      "input": {
+        "n_atos": 0
+      },
+      "tool": "validadores",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.431134+00:00"
+    },
+    {
+      "agente": "pipeline",
+      "input": {
+        "case_id": "2100105_2023-07-10"
+      },
+      "tool": "processar_texto",
+      "output": {
+        "n_atos": 0
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.431138+00:00"
+    }
+  ]
+}

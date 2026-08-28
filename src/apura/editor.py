@@ -62,6 +62,18 @@ def _ato_para_noticia(ato: dict, case_id: str, idx: int) -> dict:
     if ato.get("fundamento"):
         lead_parts.append(ato["fundamento"][:120])
 
+    confianca_num = ato.get("confianca")
+    if isinstance(confianca_num, str):
+        confianca_label = confianca_num
+    else:
+        confianca_label = _confianca_label(confianca_num)
+
+    em_apuracao = bool(ato.get("em_apuracao"))
+    if not em_apuracao and confianca_num is not None and isinstance(confianca_num, (int, float)):
+        em_apuracao = confianca_num < 0.6
+
+    similaridade_score = ato.get("similaridade_score")
+
     return {
         "id": f"{case_id}-{idx:02d}",
         "municipio_id": territory_id,
@@ -71,11 +83,13 @@ def _ato_para_noticia(ato: dict, case_id: str, idx: int) -> dict:
         "titulo": TIPO_TITULO.get(tipo, "Ato no diário oficial"),
         "lead": " — ".join(lead_parts) if lead_parts else evidencia[:160],
         "tipo": tipo,
-        "confianca": _confianca_label(ato.get("confianca")),
+        "confianca": confianca_label,
         "evidencia": evidencia[:300],
         "pdf_url": meta.get("pdf_url", "#"),
         "edicao": str(meta.get("edition", "")),
-        "em_apuracao": ato.get("confianca", 1.0) < 0.6 if "confianca" in ato else False,
+        "em_apuracao": em_apuracao,
+        "similaridade_score": similaridade_score,
+        "selo": "em_apuracao" if em_apuracao else "verificado",
     }
 
 
@@ -98,7 +112,7 @@ def gerar_edicao(destino: Path | None = None) -> Path:
         "noticias": noticias,
         "meta": {
             "gerado_em": datetime.now(timezone.utc).isoformat(),
-            "versao_pipeline": "0.2.0-pipeline_v0",
+            "versao_pipeline": "0.3.0-pipeline_hibrido_v1",
             "fonte": "data/baseline/",
         },
     }

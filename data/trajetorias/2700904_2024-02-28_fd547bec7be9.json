@@ -1,0 +1,137 @@
+{
+  "case_id": "2700904_2024-02-28",
+  "run_id": "fd547bec7be9",
+  "gerado_em": "2026-08-28T17:30:50.429966+00:00",
+  "eventos": [
+    {
+      "agente": "leitor",
+      "input": {
+        "case_id": "2700904_2024-02-28",
+        "chars": 11715
+      },
+      "tool": "segmentar",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.425469+00:00"
+    },
+    {
+      "agente": "leitor",
+      "input": {
+        "n_blocos": 3
+      },
+      "tool": "segmentar",
+      "output": 3,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.425726+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 0,
+        "chars": 2707
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "dispensa_licitacao",
+        "relevante": true,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.425995+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 1,
+        "chars": 1028
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "dispensa_licitacao",
+        "relevante": true,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.426095+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 2,
+        "chars": 7400
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "dispensa_licitacao",
+        "relevante": true,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.426760+00:00"
+    },
+    {
+      "agente": "validadores",
+      "input": {
+        "n_atos": 3
+      },
+      "tool": "validadores",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.426790+00:00"
+    },
+    {
+      "agente": "verificador",
+      "input": {
+        "tipo": "dispensa_licitacao"
+      },
+      "tool": "verificar",
+      "output": {
+        "verificado": true,
+        "similaridade_score": 0.202,
+        "em_apuracao": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.429826+00:00"
+    },
+    {
+      "agente": "verificador",
+      "input": {
+        "tipo": "dispensa_licitacao"
+      },
+      "tool": "verificar",
+      "output": {
+        "verificado": true,
+        "similaridade_score": 0.226,
+        "em_apuracao": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.429835+00:00"
+    },
+    {
+      "agente": "verificador",
+      "input": {
+        "tipo": "dispensa_licitacao"
+      },
+      "tool": "verificar",
+      "output": {
+        "verificado": true,
+        "similaridade_score": 0.234,
+        "em_apuracao": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.429839+00:00"
+    },
+    {
+      "agente": "pipeline",
+      "input": {
+        "case_id": "2700904_2024-02-28"
+      },
+      "tool": "processar_texto",
+      "output": {
+        "n_atos": 3
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.429849+00:00"
+    }
+  ]
+}

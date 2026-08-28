@@ -265,6 +265,48 @@ body {
   color: var(--confianca-baixa);
 }
 
+/* Selos de confiança */
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--font-ui);
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius);
+}
+
+.selo-verificado {
+  background: rgba(139, 30, 47, 0.08);
+  color: var(--lacre);
+  border: 1px solid var(--lacre);
+}
+
+.selo-verificado::before {
+  content: "✓";
+  font-weight: 700;
+}
+
+.selo-em-apuracao {
+  background: rgba(166, 124, 58, 0.12);
+  color: var(--confianca-media);
+  border: 1px dashed var(--confianca-media);
+}
+
+.selo-em-apuracao::before {
+  content: "◷";
+}
+
+.similaridade-score {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  color: var(--tinta-suave);
+  opacity: 0.85;
+}
+
 /* Fontes */
 .fontes {
   margin-top: 2.5rem;

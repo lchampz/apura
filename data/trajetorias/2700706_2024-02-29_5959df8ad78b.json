@@ -1,0 +1,94 @@
+{
+  "case_id": "2700706_2024-02-29",
+  "run_id": "5959df8ad78b",
+  "gerado_em": "2026-08-28T17:30:50.424790+00:00",
+  "eventos": [
+    {
+      "agente": "leitor",
+      "input": {
+        "case_id": "2700706_2024-02-29",
+        "chars": 2703
+      },
+      "tool": "segmentar",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.421671+00:00"
+    },
+    {
+      "agente": "leitor",
+      "input": {
+        "n_blocos": 2
+      },
+      "tool": "segmentar",
+      "output": 2,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.421927+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 0,
+        "chars": 817
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "dispensa_licitacao",
+        "relevante": true,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.422241+00:00"
+    },
+    {
+      "agente": "classificador",
+      "input": {
+        "indice": 1,
+        "chars": 1708
+      },
+      "tool": "classificar_bloco",
+      "output": {
+        "tipo": "nomeacao",
+        "relevante": false,
+        "llm_usado": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.422425+00:00"
+    },
+    {
+      "agente": "validadores",
+      "input": {
+        "n_atos": 1
+      },
+      "tool": "validadores",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.424382+00:00"
+    },
+    {
+      "agente": "verificador",
+      "input": {
+        "tipo": "dispensa_licitacao"
+      },
+      "tool": "verificar",
+      "output": {
+        "verificado": true,
+        "similaridade_score": 0.317,
+        "em_apuracao": false
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.424743+00:00"
+    },
+    {
+      "agente": "pipeline",
+      "input": {
+        "case_id": "2700706_2024-02-29"
+      },
+      "tool": "processar_texto",
+      "output": {
+        "n_atos": 1
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:30:50.424750+00:00"
+    }
+  ]
+}

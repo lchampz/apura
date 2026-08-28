@@ -23,8 +23,7 @@ site:
 	cd site && $(PYTHON) -m http.server 8080
 
 trajetorias:
-	@echo "Exportando trajetorias de data/trajetorias/ ..."
-	@ls -la data/trajetorias/ 2>/dev/null || echo "(vazio — preencher no D2/D3)"
+	$(PYTHON) -m apura.trajetoria
 
 test:
 	$(PYTHON) -m pytest tests/ -q
