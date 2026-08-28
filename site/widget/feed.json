@@ -1,7 +1,7 @@
 {
   "schema": "apura.widget.v1",
   "edicao": "2024-03-13",
-  "gerado_em": "2026-08-28T17:39:34.304573+00:00",
+  "gerado_em": "2026-08-28T17:41:10.741090+00:00",
   "items": [
     {
       "id": "2701209_2024-03-13-01",
@@ -294,18 +294,6 @@
     {
       "id": "2211001_2021-05-05-04",
       "titulo": "Direct procurement published in the gazette",
-      "resumo": "Direct procurement notice with verified excerpt from the gazette.",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "tipo": "dispensa_licitacao",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "evidencia": "PORTARIA Nº 05/2021, DE 05 DE MAIO DE 2021. Dispõe sobre a designação de Gestor e Fiscal do Contrato nº 03/2021 - SMPM/ PMT celebrado entre o Município de Teresina e a empresa: SAU-",
-      "selo": "verificado"
-    },
-    {
-      "id": "2211001_2021-05-05-05",
-      "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 28.064.926/0001-60",
       "municipio": "Teresina",
       "uf": "PI",
@@ -316,7 +304,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-06",
+      "id": "2211001_2021-05-05-05",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 07.137.727/0001-64",
       "municipio": "Teresina",
@@ -328,7 +316,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-07",
+      "id": "2211001_2021-05-05-06",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 34.963.306/0001-65",
       "municipio": "Teresina",
@@ -340,7 +328,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-08",
+      "id": "2211001_2021-05-05-07",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 23.016.575/0001-06",
       "municipio": "Teresina",
@@ -352,7 +340,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-09",
+      "id": "2211001_2021-05-05-08",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "Direct procurement notice with verified excerpt from the gazette.",
       "municipio": "Teresina",
@@ -364,7 +352,7 @@
       "selo": "verificado"
     },
     {
-      "id": "2211001_2021-05-05-10",
+      "id": "2211001_2021-05-05-09",
       "titulo": "Direct procurement published in the gazette",
       "resumo": "CNPJ 23.016.575/0001-06",
       "municipio": "Teresina",

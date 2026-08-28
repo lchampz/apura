@@ -656,26 +656,6 @@
       "data": "2021-05-05",
       "titulo": "Contratação direta publicada no diário",
       "titulo_en": "Direct procurement published in the gazette",
-      "lead": "PORTARIA Nº 05/2021, DE 05 DE MAIO DE 2021. Dispõe sobre a designação de Gestor e Fiscal do Contrato nº 03/2021 - SMPM/ PMT celebrado entre o Município de Teres",
-      "resumo_en": "Direct procurement notice with verified excerpt from the gazette.",
-      "tipo": "dispensa_licitacao",
-      "confianca": "alta",
-      "evidencia": "PORTARIA Nº 05/2021, DE 05 DE MAIO DE 2021. Dispõe sobre a designação de Gestor e Fiscal do Contrato nº 03/2021 - SMPM/ PMT celebrado entre o Município de Teresina e a empresa: SAU-",
-      "pdf_url": "https://data.queridodiario.ok.org.br/2211001/2021-05-05/498e5e773c9bcc7906a2654e4ed6dca6b73d8eea.pdf",
-      "edicao": "3013",
-      "em_apuracao": false,
-      "similaridade_score": 0.029,
-      "selo": "verificado",
-      "human_approved": true
-    },
-    {
-      "id": "2211001_2021-05-05-05",
-      "municipio_id": "2211001",
-      "municipio": "Teresina",
-      "uf": "PI",
-      "data": "2021-05-05",
-      "titulo": "Contratação direta publicada no diário",
-      "titulo_en": "Direct procurement published in the gazette",
       "lead": "CNPJ 28.064.926/0001-60",
       "resumo_en": "CNPJ 28.064.926/0001-60",
       "tipo": "dispensa_licitacao",
@@ -689,7 +669,7 @@
       "human_approved": true
     },
     {
-      "id": "2211001_2021-05-05-06",
+      "id": "2211001_2021-05-05-05",
       "municipio_id": "2211001",
       "municipio": "Teresina",
       "uf": "PI",
@@ -709,7 +689,7 @@
       "human_approved": true
     },
     {
-      "id": "2211001_2021-05-05-07",
+      "id": "2211001_2021-05-05-06",
       "municipio_id": "2211001",
       "municipio": "Teresina",
       "uf": "PI",
@@ -729,7 +709,7 @@
       "human_approved": true
     },
     {
-      "id": "2211001_2021-05-05-08",
+      "id": "2211001_2021-05-05-07",
       "municipio_id": "2211001",
       "municipio": "Teresina",
       "uf": "PI",
@@ -749,7 +729,7 @@
       "human_approved": true
     },
     {
-      "id": "2211001_2021-05-05-09",
+      "id": "2211001_2021-05-05-08",
       "municipio_id": "2211001",
       "municipio": "Teresina",
       "uf": "PI",
@@ -769,7 +749,7 @@
       "human_approved": true
     },
     {
-      "id": "2211001_2021-05-05-10",
+      "id": "2211001_2021-05-05-09",
       "municipio_id": "2211001",
       "municipio": "Teresina",
       "uf": "PI",
@@ -790,7 +770,7 @@
     }
   ],
   "meta": {
-    "gerado_em": "2026-08-28T17:39:34.304573+00:00",
+    "gerado_em": "2026-08-28T17:42:39.406646+00:00",
     "versao_pipeline": "0.3.0-pipeline_hibrido_v1",
     "fonte": "data/baseline/"
   }

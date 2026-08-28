@@ -1,0 +1,31 @@
+{
+  "case_id": "editor_boletim",
+  "run_id": "canonical",
+  "gerado_em": "2026-08-28T17:42:16.275357+00:00",
+  "eventos": [
+    {
+      "agente": "editor",
+      "input": {
+        "fonte": "data/baseline/",
+        "n_casos": 20
+      },
+      "tool": "gerar_edicao",
+      "output": null,
+      "retry": 0,
+      "ts": "2026-08-28T17:42:16.268313+00:00"
+    },
+    {
+      "agente": "editor",
+      "input": {
+        "destino": "site/edicao.json"
+      },
+      "tool": "gerar_edicao",
+      "output": {
+        "n_noticias": 37,
+        "versao_pipeline": "0.3.0-pipeline_hibrido_v1"
+      },
+      "retry": 0,
+      "ts": "2026-08-28T17:42:16.275341+00:00"
+    }
+  ]
+}

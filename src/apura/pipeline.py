@@ -185,8 +185,12 @@ def processar_caso(case_id: str) -> dict:
     return processar_texto(texto, case_id=case_id)
 
 
-def processar_caso_com_trajetoria(case_id: str) -> tuple[Trajetoria, dict]:
-    traj = Trajetoria(case_id=case_id)
+def processar_caso_com_trajetoria(
+    case_id: str,
+    *,
+    run_id: str | None = None,
+) -> tuple[Trajetoria, dict]:
+    traj = Trajetoria(case_id=case_id, run_id=run_id) if run_id else Trajetoria(case_id=case_id)
     txt_path = CASES_DIR / f"{case_id}.txt"
     texto = txt_path.read_text(encoding="utf-8")
     resultado = processar_texto(texto, case_id=case_id, trajetoria=traj)

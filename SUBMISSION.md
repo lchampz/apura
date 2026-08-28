@@ -167,7 +167,7 @@ Detail: `docs/07 - Hot Takes e Falhas.md`.
 | Full code + Improvement Changelog | Repo root; `docs/04 - Changelog de Melhoria.md`, `CHANGELOG.md` |
 | Reproduction guide | **`REPRODUCTION.md`** + README § Reproduction |
 | Video ≤ 5 min | _Pending — link in README_ |
-| Agent trajectories | `data/trajetorias/` (14 samples) |
+| Agent trajectories | `data/trajetorias/README.md` (5 canonical samples — all agents) |
 | GitHub Pages demo | Workflow: `.github/workflows/pages.yml` — _URL pending push_ |
 | Obsidian vault (submodule) | `docs/` — planning, eval log, design, distribution spec |
 

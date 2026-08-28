@@ -17,9 +17,12 @@ def test_trajetoria_registra_eventos(tmp_path):
     assert payload["eventos"][0]["agente"] == "leitor"
 
 
-def test_exportar_trajetorias_casos_exemplo():
-    paths = exportar_trajetorias(["2700706_2024-02-29"])
-    assert len(paths) == 1
+def test_exportar_trajetorias_casos_exemplo(tmp_path, monkeypatch):
+    monkeypatch.setattr("apura.trajetoria.TRAJETORIAS_DIR", tmp_path)
+    paths = exportar_trajetorias(["2700706_2024-02-29"], limpar=False)
+    assert len(paths) == 2  # pipeline + editor
     payload = json.loads(paths[0].read_text(encoding="utf-8"))
     assert "eventos" in payload
     assert any(e["agente"] == "pipeline" for e in payload["eventos"])
+    editor_payload = json.loads(paths[1].read_text(encoding="utf-8"))
+    assert any(e["agente"] == "editor" for e in editor_payload["eventos"])

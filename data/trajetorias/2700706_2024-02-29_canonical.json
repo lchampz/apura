@@ -1,7 +1,7 @@
 {
   "case_id": "2700706_2024-02-29",
-  "run_id": "a84804979dc0",
-  "gerado_em": "2026-08-28T17:32:01.130165+00:00",
+  "run_id": "canonical",
+  "gerado_em": "2026-08-28T17:42:16.147634+00:00",
   "eventos": [
     {
       "agente": "leitor",
@@ -12,7 +12,7 @@
       "tool": "segmentar",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.125566+00:00"
+      "ts": "2026-08-28T17:42:16.141689+00:00"
     },
     {
       "agente": "leitor",
@@ -22,7 +22,7 @@
       "tool": "segmentar",
       "output": 2,
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.125823+00:00"
+      "ts": "2026-08-28T17:42:16.142145+00:00"
     },
     {
       "agente": "classificador",
@@ -37,7 +37,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.126156+00:00"
+      "ts": "2026-08-28T17:42:16.142795+00:00"
     },
     {
       "agente": "classificador",
@@ -52,7 +52,7 @@
         "llm_usado": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.126344+00:00"
+      "ts": "2026-08-28T17:42:16.143456+00:00"
     },
     {
       "agente": "validadores",
@@ -62,7 +62,7 @@
       "tool": "validadores",
       "output": null,
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.129713+00:00"
+      "ts": "2026-08-28T17:42:16.147074+00:00"
     },
     {
       "agente": "verificador",
@@ -72,11 +72,11 @@
       "tool": "verificar",
       "output": {
         "verificado": true,
-        "similaridade_score": 0.317,
+        "similaridade_score": 0.63,
         "em_apuracao": false
       },
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.130108+00:00"
+      "ts": "2026-08-28T17:42:16.147516+00:00"
     },
     {
       "agente": "pipeline",
@@ -88,7 +88,7 @@
         "n_atos": 1
       },
       "retry": 0,
-      "ts": "2026-08-28T17:32:01.130116+00:00"
+      "ts": "2026-08-28T17:42:16.147620+00:00"
     }
   ]
 }
