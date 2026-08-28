@@ -255,10 +255,11 @@ def distribuir(
             encoding="utf-8",
         )
 
-    # Cópia para embed local (site/widget/)
-    site_widget = REPO_ROOT / "site" / "widget"
-    site_widget.mkdir(parents=True, exist_ok=True)
-    (site_widget / "feed.json").write_text(feed_path.read_text(encoding="utf-8"), encoding="utf-8")
+    # Cópia para embed local — só no fluxo padrão (make distribute), não em testes com dest customizado
+    if dest_root is None:
+        site_widget = REPO_ROOT / "site" / "widget"
+        site_widget.mkdir(parents=True, exist_ok=True)
+        (site_widget / "feed.json").write_text(feed_path.read_text(encoding="utf-8"), encoding="utf-8")
 
     # Edition digest wa.me (approved headlines only)
     digest_texto = _montar_digest_edicao(edicao, aprovadas, base_url=base_url)

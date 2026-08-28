@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from apura.distribuicao import (
+    REPO_ROOT,
     WHATSAPP_MAX_CHARS,
     distribuir,
     gerar_email_digest,
@@ -110,3 +111,22 @@ def test_distribuir_separa_aprovados_e_draft(tmp_path):
 def test_whatsapp_card_inclui_link_artigo():
     texto = gerar_whatsapp_card(NOTICIA_APROVADA)
     assert f"#noticia-{NOTICIA_APROVADA['id']}" in texto
+
+
+def test_distribuir_dest_customizado_nao_sobrescreve_site_widget(tmp_path):
+    site_feed = REPO_ROOT / "site" / "widget" / "feed.json"
+    site_feed.parent.mkdir(parents=True, exist_ok=True)
+    original = site_feed.read_text(encoding="utf-8") if site_feed.exists() else None
+    marcador = '{"schema":"apura.widget.v1","items":[{"id":"marker"}]}'
+    site_feed.write_text(marcador, encoding="utf-8")
+
+    try:
+        edicao_path = tmp_path / "edicao.json"
+        edicao_path.write_text(json.dumps(EDICAO), encoding="utf-8")
+        distribuir(edicao_path, tmp_path / "dist")
+        assert site_feed.read_text(encoding="utf-8") == marcador
+    finally:
+        if original is None:
+            site_feed.unlink(missing_ok=True)
+        else:
+            site_feed.write_text(original, encoding="utf-8")

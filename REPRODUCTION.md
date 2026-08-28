@@ -53,7 +53,7 @@ This runs `uv sync --all-extras`, creates `.venv/`, and installs pinned dependen
 make test
 ```
 
-Expected: **47 passed** in ~1 s.
+Expected: **48 passed** in ~1 s.
 
 ### Evaluation (F1 vs ground truth, 20 cases)
 

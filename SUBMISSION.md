@@ -82,7 +82,7 @@ Share buttons stay disabled until items leave the **Under review** queue (`em_ap
 | **F1 train** | — | **1.000** (5 cases) | Tuning partition only |
 | **F1 holdout** | — | **0.877** (15 cases) | Frozen, never used for tuning |
 | **Human escalation** | — | **36.8%** (14/38 acts) | Low similarity / severity → review queue |
-| **Test suite** | — | **47 passed** | Deterministic validators |
+| **Test suite** | — | **48 passed** | Deterministic validators |
 
 Holdout split: `data/gabarito/HOLDOUT.md` (5 train + 15 holdout = 20 total).
 
@@ -98,7 +98,7 @@ make test && make eval HOLDOUT=1
 
 ```
 ...............................................                          [100%]
-47 passed in 0.65s
+48 passed in 1.11s
 
                   Apura — Eval Harness
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
