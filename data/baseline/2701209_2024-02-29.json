@@ -2,7 +2,7 @@
   "case_id": "2701209_2024-02-29",
   "territory_id": "2701209",
   "date": "2024-02-29",
-  "modo": "pipeline_v0",
+  "modo": "pipeline_hibrido_v1",
   "atos": [
     {
       "tipo": "dispensa_licitacao",
@@ -10,7 +10,10 @@
       "contratado_cnpj": "11.693.245/0001-68",
       "fundamento": "Fundamentação Legal: Lei Federal nº 14.133/2021 (Art. 75, inciso II) – Contratado: M F ASSISTENCIA TECNICA EM EQUIPAMENTOS ELETROELETRONICOS LTDA, pessoa jurídica de direito privado, inscrita no CNPJ/MF nº 11.693.245/0001-68, com sede na Rua Moacy de Alencar Barreto Filho, nº 19, Santos Dumont, Maceió (AL), CEP 57.075-495,",
       "evidencia_trecho": "Contrato Nº 003/2024 – Processo de Dispensa nº 001/2024– Contratação: Dispensa 002/2024 – Fundamentação Legal: Lei Federal",
-      "gravidade": "media"
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.2
     }
   ]
 }

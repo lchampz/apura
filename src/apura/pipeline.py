@@ -7,6 +7,7 @@ from pathlib import Path
 
 from apura.leitor import ler_arquivo, segmentar
 from apura.llm_classifier import classificar_bloco
+from apura.fila import LIMIAR_CONFIANCA, deve_escalar
 from apura.trajetoria import Trajetoria
 from apura.validadores import formatar_cnpj, validar_data
 from apura.verificador import verificar
@@ -32,6 +33,47 @@ def _aplicar_validadores(ato: dict) -> dict:
         pass  # fundamento não é data — ok
 
     return ato
+
+
+def _atos_internos(texto: str, *, data_diario: str) -> list[dict]:
+    """Atos relevantes após classificador/validadores/verificador (pré-filtro publicação)."""
+    blocos = segmentar(texto)
+    internos: list[dict] = []
+    for b in blocos:
+        ato = classificar_bloco(b, data_diario=data_diario)
+        if not ato.get("relevante"):
+            continue
+        ato = _aplicar_validadores(ato)
+        internos.append(verificar(ato, texto))
+    return internos
+
+
+def calcular_escalonamento(atos_internos: list[dict]) -> dict:
+    """% de atos que iriam para fila humana (confiança baixa ou evidência fraca)."""
+    total = len(atos_internos)
+    if total == 0:
+        return {"total_atos": 0, "escalados": 0, "pct_escalonamento": 0.0}
+
+    escalados = sum(
+        1
+        for ato in atos_internos
+        if deve_escalar(ato) or not ato.get("verificado") or ato.get("em_apuracao")
+    )
+    return {
+        "total_atos": total,
+        "escalados": escalados,
+        "pct_escalonamento": round(100.0 * escalados / total, 1),
+        "limiar_confianca": LIMIAR_CONFIANCA,
+    }
+
+
+def metricas_escalonamento_caso(case_id: str) -> dict:
+    txt_path = CASES_DIR / f"{case_id}.txt"
+    if not txt_path.exists():
+        return calcular_escalonamento([])
+    _, data = case_id.rsplit("_", 1)
+    texto = txt_path.read_text(encoding="utf-8")
+    return calcular_escalonamento(_atos_internos(texto, data_diario=data))
 
 
 def processar_texto(

@@ -1,0 +1,19 @@
+{
+  "case_id": "2211001_2021-05-05",
+  "territory_id": "2211001",
+  "date": "2021-05-05",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "11.595.485/0001-20",
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO N° 20.928 DE 30 DE ABRIL DE 2021. O PREFEITO MUNICIPAL DE TERESINA, Estado do Piauí, no uso das atribuições legais que lhe confere o art. 71, inciso XXV, da Lei",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.023
+    }
+  ]
+}

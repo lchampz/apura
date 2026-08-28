@@ -1,6 +1,21 @@
 """Testes do harness de avaliação."""
 
-from eval.run import calcular_acuracia_campos, calcular_f1, calcular_f1_atos, parear_atos
+from eval.run import (
+    TRAIN_CASES,
+    calcular_acuracia_campos,
+    calcular_f1,
+    calcular_f1_atos,
+    parear_atos,
+    rodar_eval,
+)
+
+
+def test_holdout_split_tamanho():
+    resultado = rodar_eval(holdout=True)
+    ho = resultado["holdout"]
+    assert ho["train"]["casos"] == 5
+    assert ho["holdout"]["casos"] == 15
+    assert len(TRAIN_CASES) == 5
 
 
 def test_f1_perfeito():

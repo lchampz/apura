@@ -13,7 +13,7 @@ pipeline:
 	$(PYTHON) -m apura.baseline_runner --offline
 
 eval:
-	$(PYTHON) eval/run.py
+	$(PYTHON) eval/run.py $(if $(HOLDOUT),--holdout,)
 
 boletim:
 	$(PYTHON) -c "from apura.editor import gerar_edicao; from pathlib import Path; gerar_edicao(Path('site/edicao.json'))"

@@ -39,17 +39,26 @@ Reproduzir o pipeline completo offline, sem API key:
 
 ```bash
 make setup      # uv sync — Python 3.12 (via uv)
-make test       # 23 testes determinísticos
-make eval       # F1 vs gabarito (esperado: 1.000 em 13 casos)
+make test       # 35 testes determinísticos
+make eval       # F1 vs gabarito (20 casos; esperado ~0.775 global)
+make eval HOLDOUT=1  # F1 train (5) vs holdout (15) — split em data/gabarito/HOLDOUT.md
 make baseline   # roda pipeline em data/cases/ → data/baseline/
 make boletim    # gera site/edicao.json do baseline
+make trajetorias # exporta 3 trajetórias exemplo em data/trajetorias/
 make site       # jornal estático em http://localhost:8080
 ```
 
 **Requisitos:** `uv` instalado. **Tempo total:** ~2 minutos em máquina local.
-**API key:** não necessária — fixtures e pipeline determinístico offline.
-**Dados:** 13 diários versionados em `data/cases/` (5 municípios: Batalha, Belo Monte,
-Cacimbinhas, Afonso Cunha, Aldeias Altas).
+
+**Modo offline (padrão):** `make baseline` usa `--offline` → pipeline híbrido
+determinístico (regras + TF-IDF similaridade). **API key não necessária.**
+
+**LLM híbrido:** blocos ambíguos podem consultar LLM via `apura.llm`. Sem
+`LLM_API_KEY`, o stub cai nas regras. Com `APURA_USE_FIXTURES=1`, respostas
+cacheadas em `data/fixtures/` permitem reproduzir chamadas LLM offline.
+
+**Dados:** 20 diários versionados em `data/cases/` (5 municípios D1 + Teresina PI
++ Caxias MA no holdout R1).
 
 ## Estrutura
 

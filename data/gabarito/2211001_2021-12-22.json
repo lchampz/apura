@@ -1,0 +1,17 @@
+{
+  "territory_id": "2211001",
+  "date": "2021-12-22",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 578382.18,
+      "contratado_cnpj": "12.187.423/0001-41",
+      "fundamento": "CONCORRÊNCIA PÚBLICA Nº 029/2020 – CPL/OBRAS III",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 008/2021 – SAAD/LESTE-PMT. CONCORRÊNCIA PÚBLICA Nº 029/2020 – CPL/OBRAS III. Processo Licitatório SEI Nº 042.1427/2020 – SDULESTE/PMT. EMPRESA: MORAIS MARQUES & CIA LTDA EPP. CNPJ: 12.187.423/0001-41. OBJETO: Contratação de empresa CONSTRUTORA PARA EXECUÇÃO DOS SERVIÇOS DE PARALELEPÍPEDO NAS RUAS: 01. RUA VERAS DE HOLANDA, ENTRE AS RUAS DEP. VENCESLAU SAMPAIO E RUA BASÍLIO SOARES RIBEIRO, BAIRRO PORTO DO CENTRO",
+      "gravidade": "alta",
+      "notas_rotulador": "Homologação adjacente não é contrato firmado — só extrato conta"
+    }
+  ]
+}

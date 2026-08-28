@@ -2,7 +2,7 @@
   "case_id": "2100105_2023-07-11",
   "territory_id": "2100105",
   "date": "2023-07-11",
-  "modo": "pipeline_v0",
+  "modo": "pipeline_hibrido_v1",
   "atos": [
     {
       "tipo": "nomeacao",
@@ -10,7 +10,10 @@
       "contratado_cnpj": null,
       "fundamento": null,
       "evidencia_trecho": "Portaria nº 020/2023 – GAB. PREF, de 11 de julho de 2023 NOMEIA O SENHOR CLAUDIO JUNIOR MALHA DELMIRO AO CARGO DE SUPERINTENDENTE DE TRANSPORTE E",
-      "gravidade": "baixa"
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.039
     }
   ]
 }

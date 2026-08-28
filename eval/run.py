@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -18,9 +19,20 @@ CASES_DIR = ROOT / "data" / "cases"
 
 CAMPOS_ACURACIA = ("tipo", "contratado_cnpj", "fundamento")
 
+# Split congelado — ver data/gabarito/HOLDOUT.md
+TRAIN_CASES = frozenset(
+    {
+        "2700706_2024-02-29",
+        "2700706_2024-03-05",
+        "2700706_2024-03-11",
+        "2100105_2023-07-11",
+        "2100303_2022-07-08",
+    }
+)
+
 
 def listar_gabaritos() -> list[Path]:
-    return sorted(GABARITO_DIR.glob("*.json"))
+    return sorted(p for p in GABARITO_DIR.glob("*.json") if p.name != "HOLDOUT.json")
 
 
 def normalizar_texto(s: str | None) -> str:
@@ -172,7 +184,74 @@ def contar_casos() -> int:
     return len(list(CASES_DIR.glob("*.txt")))
 
 
-def rodar_eval() -> dict:
+def _media(vals: list[float]) -> float | None:
+    return sum(vals) / len(vals) if vals else None
+
+
+def _avaliar_particao(gabaritos: list[Path]) -> dict:
+    f1_por_caso: list[float] = []
+    acuracia_por_caso: list[float] = []
+    casos_cobertos = 0
+    total_esperados = 0
+    total_obtidos = 0
+    baseline_ausente = False
+    detalhes: list[dict] = []
+
+    for gpath in gabaritos:
+        gabarito = json.loads(gpath.read_text(encoding="utf-8"))
+        case_id = gpath.stem
+        saida = carregar_saida(case_id)
+        esp_list = atos_relevantes(gabarito.get("atos", []))
+        obt_list = saida.get("atos", []) if saida else []
+
+        if saida is None:
+            baseline_ausente = True
+
+        if esp_list or obt_list:
+            casos_cobertos += 1
+        total_esperados += len(esp_list)
+        total_obtidos += len(obt_list)
+        f1 = calcular_f1_atos(esp_list, obt_list)
+        f1_por_caso.append(f1)
+        detalhes.append({"case_id": case_id, "f1": f1, "esperados": len(esp_list), "obtidos": len(obt_list)})
+
+        if saida and esp_list:
+            acc = calcular_acuracia_campos(gabarito, saida)
+            if acc is not None:
+                acuracia_por_caso.append(acc)
+
+    return {
+        "gabaritos": len(gabaritos),
+        "casos_cobertos": casos_cobertos,
+        "atos_esperados": total_esperados,
+        "atos_detectados": total_obtidos,
+        "f1": _media(f1_por_caso) or 0.0,
+        "f1_por_caso": f1_por_caso,
+        "acuracia_campos": _media(acuracia_por_caso),
+        "baseline_ausente": baseline_ausente,
+        "detalhes": detalhes,
+    }
+
+
+def _calcular_escalonamento_global(gabaritos: list[Path]) -> dict:
+    from apura.pipeline import metricas_escalonamento_caso
+
+    total_atos = 0
+    total_escalados = 0
+    for gpath in gabaritos:
+        m = metricas_escalonamento_caso(gpath.stem)
+        total_atos += m["total_atos"]
+        total_escalados += m["escalados"]
+
+    pct = round(100.0 * total_escalados / total_atos, 1) if total_atos else 0.0
+    return {
+        "total_atos_classificados": total_atos,
+        "atos_em_apuracao": total_escalados,
+        "pct_escalonamento": pct,
+    }
+
+
+def rodar_eval(*, holdout: bool = False) -> dict:
     gabaritos = listar_gabaritos()
     casos = contar_casos()
 
@@ -187,70 +266,76 @@ def rodar_eval() -> dict:
             "mensagem": "Gabarito manual pendente — ver docs/09 - Gabarito e Rotulagem.md",
         }
 
-    f1_por_caso: list[float] = []
-    acuracia_por_caso: list[float] = []
-    casos_cobertos = 0
-    total_esperados = 0
-    total_obtidos = 0
-    baseline_ausente = False
-    total_atos_gabarito = 0
-
-    for gpath in gabaritos:
-        gabarito = json.loads(gpath.read_text(encoding="utf-8"))
-        atos = gabarito.get("atos", [])
-        total_atos_gabarito += len(atos)
-
-        case_id = gpath.stem
-        saida = carregar_saida(case_id)
-        esp_list = atos_relevantes(gabarito.get("atos", []))
-        obt_list = saida.get("atos", []) if saida else []
-
-        if saida is None:
-            baseline_ausente = True
-
-        if esp_list or obt_list:
-            casos_cobertos += 1
-        total_esperados += len(esp_list)
-        total_obtidos += len(obt_list)
-        f1_por_caso.append(calcular_f1_atos(esp_list, obt_list))
-
-        if saida and esp_list:
-            acc = calcular_acuracia_campos(gabarito, saida)
-            if acc is not None:
-                acuracia_por_caso.append(acc)
-
-    f1_medio = sum(f1_por_caso) / len(f1_por_caso) if f1_por_caso else 0.0
-    acuracia_media = (
-        sum(acuracia_por_caso) / len(acuracia_por_caso) if acuracia_por_caso else None
-    )
+    resultado_global = _avaliar_particao(gabaritos)
+    escalonamento = _calcular_escalonamento_global(gabaritos)
 
     status = "ok"
     mensagem = None
-    rotulagem_pendente = total_atos_gabarito == 0
+    total_atos_gabarito = sum(
+        len(json.loads(p.read_text(encoding="utf-8")).get("atos", [])) for p in gabaritos
+    )
+    rotulagem_pendente = total_atos_gabarito == 0 and resultado_global["atos_esperados"] == 0
     if rotulagem_pendente:
         status = "aguardando_rotulagem"
         mensagem = "Gabaritos existem mas atos[] vazios — F1=0 baseline até rotulagem manual"
-    elif baseline_ausente:
+    elif resultado_global["baseline_ausente"]:
         status = "aguardando_baseline"
         mensagem = "Gabarito rotulado — rode make baseline antes do eval"
 
-    return {
+    out: dict = {
         "status": status,
         "casos_baixados": casos,
-        "gabaritos": len(gabaritos),
-        "f1": f1_medio,
-        "f1_por_caso": f1_por_caso,
-        "acuracia_campos": acuracia_media,
-        "casos_cobertos": casos_cobertos,
-        "atos_esperados": total_esperados,
-        "atos_detectados": total_obtidos,
+        "gabaritos": resultado_global["gabaritos"],
+        "casos_cobertos": resultado_global["casos_cobertos"],
+        "atos_esperados": resultado_global["atos_esperados"],
+        "atos_detectados": resultado_global["atos_detectados"],
+        "f1": resultado_global["f1"],
+        "f1_por_caso": resultado_global["f1_por_caso"],
+        "acuracia_campos": resultado_global["acuracia_campos"],
+        "escalonamento": escalonamento,
         "mensagem": mensagem,
     }
 
+    if holdout:
+        train_paths = [p for p in gabaritos if p.stem in TRAIN_CASES]
+        holdout_paths = [p for p in gabaritos if p.stem not in TRAIN_CASES]
+        train_eval = _avaliar_particao(train_paths)
+        holdout_eval = _avaliar_particao(holdout_paths)
+        out["holdout"] = {
+            "train": {
+                "casos": len(train_paths),
+                "f1": train_eval["f1"],
+                "acuracia_campos": train_eval["acuracia_campos"],
+                "atos_esperados": train_eval["atos_esperados"],
+                "atos_detectados": train_eval["atos_detectados"],
+            },
+            "holdout": {
+                "casos": len(holdout_paths),
+                "f1": holdout_eval["f1"],
+                "acuracia_campos": holdout_eval["acuracia_campos"],
+                "atos_esperados": holdout_eval["atos_esperados"],
+                "atos_detectados": holdout_eval["atos_detectados"],
+            },
+            "train_case_ids": sorted(TRAIN_CASES),
+            "holdout_falhas": [
+                d for d in holdout_eval["detalhes"] if d["f1"] < 1.0
+            ],
+        }
+
+    return out
+
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Apura eval harness")
+    parser.add_argument(
+        "--holdout",
+        action="store_true",
+        help="Reporta F1 train vs holdout separadamente (split em data/gabarito/HOLDOUT.md)",
+    )
+    args = parser.parse_args()
+
     console = Console()
-    resultado = rodar_eval()
+    resultado = rodar_eval(holdout=args.holdout)
 
     table = Table(title="Apura — Eval Harness")
     table.add_column("Métrica")
@@ -264,9 +349,26 @@ def main() -> int:
     table.add_row("F1", "—" if resultado["f1"] is None else f"{resultado['f1']:.3f}")
     acc = resultado.get("acuracia_campos")
     table.add_row("Acurácia campos", "—" if acc is None else f"{acc:.3f}")
-    if resultado.get("f1_por_caso"):
-        for i, f1 in enumerate(resultado["f1_por_caso"]):
-            table.add_row(f"  F1 caso {i + 1}", f"{f1:.3f}")
+
+    esc = resultado.get("escalonamento", {})
+    if esc:
+        table.add_row(
+            "Escalonamento humano",
+            f"{esc.get('pct_escalonamento', 0):.1f}% "
+            f"({esc.get('atos_em_apuracao', 0)}/{esc.get('total_atos_classificados', 0)} atos)",
+        )
+
+    if args.holdout and resultado.get("holdout"):
+        ho = resultado["holdout"]
+        table.add_row("—", "—")
+        table.add_row("F1 train", f"{ho['train']['f1']:.3f} ({ho['train']['casos']} casos)")
+        table.add_row("F1 holdout", f"{ho['holdout']['f1']:.3f} ({ho['holdout']['casos']} casos)")
+        for falha in ho.get("holdout_falhas", [])[:8]:
+            table.add_row(
+                f"  holdout ↓ {falha['case_id']}",
+                f"F1={falha['f1']:.3f} ({falha['obtidos']}/{falha['esperados']} atos)",
+            )
+
     if resultado.get("mensagem"):
         table.add_row("Nota", resultado["mensagem"])
 

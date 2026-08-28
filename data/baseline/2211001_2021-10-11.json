@@ -1,0 +1,19 @@
+{
+  "case_id": "2211001_2021-10-11",
+  "territory_id": "2211001",
+  "date": "2021-10-11",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "06.554.869/0007-50",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSI- NAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: Edivaldo Leite de Araújo. EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65",
+      "evidencia_trecho": "nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO OBJETO: Fornecimento de material de consumo (Água Mine-",
+      "gravidade": "media",
+      "confianca": 1.0,
+      "em_apuracao": false,
+      "similaridade_score": 0.229
+    }
+  ]
+}
