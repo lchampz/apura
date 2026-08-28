@@ -11,5 +11,8 @@ export default defineConfig({
   test: {
     include: ["packages/engine/**/*.test.ts"],
     environment: "node",
+    env: {
+      APURA_SIMILARITY: "1",
+    },
   },
 });

@@ -1,0 +1,21 @@
+#!/usr/bin/env node
+import { runBaseline } from "@apura/engine";
+import { readFile } from "node:fs/promises";
+
+async function main(): Promise<number> {
+  const forceOffline = process.argv.includes("--offline");
+  const paths = await runBaseline({ forceOffline: forceOffline ? true : null });
+  let modo = "?";
+  if (paths.length > 0) {
+    const first = JSON.parse(await readFile(paths[0]!, "utf-8")) as { modo?: string };
+    modo = first.modo ?? "?";
+  }
+  console.log(`Baseline: ${paths.length} caso(s) → data/baseline/ (modo=${modo})`);
+  return 0;
+}
+
+main().catch((error: unknown) => {
+  const message = error instanceof Error ? error.message : String(error);
+  console.error(`Error: ${message}`);
+  process.exit(1);
+});

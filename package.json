@@ -13,10 +13,13 @@
     "build": "npm run build --workspaces --if-present",
     "test": "vitest run",
     "test:watch": "vitest",
-    "pipeline": "tsx scripts/cli.ts pipeline",
-    "eval": "tsx scripts/cli.ts eval",
-    "baseline": "tsx scripts/cli.ts baseline",
+    "pipeline": "tsx scripts/pipeline.ts",
+    "eval": "tsx scripts/eval.ts",
+    "baseline": "tsx scripts/pipeline.ts --offline",
     "collect": "tsx scripts/cli.ts collect"
+  },
+  "dependencies": {
+    "@apura/engine": "*"
   },
   "devDependencies": {
     "@types/node": "^22.13.0",
