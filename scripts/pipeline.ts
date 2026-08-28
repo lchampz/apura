@@ -2,7 +2,19 @@
 import { runBaseline } from "@apura/engine";
 import { readFile } from "node:fs/promises";
 
+function parseAblationFlag(): void {
+  const index = process.argv.indexOf("--ablate");
+  if (index === -1) {
+    return;
+  }
+  const component = process.argv[index + 1];
+  if (component) {
+    process.env.APURA_ABLATE = component;
+  }
+}
+
 async function main(): Promise<number> {
+  parseAblationFlag();
   const forceOffline = process.argv.includes("--offline");
   const paths = await runBaseline({ forceOffline: forceOffline ? true : null });
   let modo = "?";

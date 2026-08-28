@@ -10,6 +10,17 @@ import { CONFIDENCE_THRESHOLD, shouldEscalate } from "../queue/index.js";
 import type { Act, Edition } from "../types/index.js";
 import { formatCnpj } from "../validators/index.js";
 import { verifyAct } from "../verifier/index.js";
+import { isAblationActive } from "./ablation.js";
+
+export {
+  ABLATION_BREAKS,
+  ABLATION_COMPONENTS,
+  clearAblationOverride,
+  getAblation,
+  isAblationActive,
+  setAblation,
+  type AblationComponent,
+} from "./ablation.js";
 
 function applyValidators(act: Act): Act {
   const result = { ...act };
@@ -56,11 +67,25 @@ export async function processText(text: string, caseId: string): Promise<Edition
   }
 
   const relevant = classified.filter((act) => act.relevante);
-  const validated = relevant.map((act) => applyValidators(act));
-  const verified = validated.map((act) => verifyAct(act, text));
-  const candidates = verified.filter((act) => act.verificado || act.em_apuracao);
-  const { kept } = await filterActs(candidates, territoryId, { dataDiario: date });
-  const finalActs = limitDiaryActs(kept, { charsDiario: text.length });
+  const validated = isAblationActive("validators")
+    ? relevant
+    : relevant.map((act) => applyValidators(act));
+  const verified = isAblationActive("verifier")
+    ? validated.map((act) => ({
+        ...act,
+        verificado: true,
+        em_apuracao: false,
+      }))
+    : validated.map((act) => verifyAct(act, text));
+  const candidates = isAblationActive("verifier")
+    ? verified
+    : verified.filter((act) => act.verificado || act.em_apuracao);
+  const { kept } = isAblationActive("memory")
+    ? { kept: candidates }
+    : await filterActs(candidates, territoryId, { dataDiario: date });
+  const finalActs = isAblationActive("ranking")
+    ? kept
+    : limitDiaryActs(kept, { charsDiario: text.length });
 
   return {
     case_id: caseId,

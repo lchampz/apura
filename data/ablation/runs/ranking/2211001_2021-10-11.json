@@ -1,0 +1,52 @@
+{
+  "case_id": "2211001_2021-10-11",
+  "territory_id": "2211001",
+  "date": "2021-10-11",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 20010,
+      "contratado_cnpj": "00.557.774/0001-18",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSI- NAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: Edivaldo Leite de Araújo.",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN- TE: Secretaria Municipal de Administração e Recursos Huma- nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEIT",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.148
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 4752.25,
+      "contratado_cnpj": "06.611.446/0001-39",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro mil, setecentos e cinquenta e dois reais e vinte e cinco centavos); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Te- souro Municipal – Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSINAM: PELA CONTRA- TANTE: Leonardo Silva Freitas; PELA CONTRATADA: Ana Paula Carvalho Amorim.",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN- TE: Secretaria Municipal de Administração e Recursos Huma- nos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: L.G. CARVALHO &",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.141
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 3079.3,
+      "contratado_cnpj": "02.939.111/0001-93",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE- ÇO: A contratada receberá a importância de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos); DA VIGÊNCIA: 12 (doze) meses, a contar da data de assinatura, não podendo ser prorrogado; DA FONTE DE RECURSOS: Tesouro Muni- cipal - Fonte 1001100 (Recursos Ordinários - Geral), Dotação Orçamentária: 33.90.30; ASSINAM: PELA CONTRATANTE: Leonardo Silva Freitas; PELA CONTRATADA: José Rodrigues Pessoa Filho. EXTRATO DA ERRATA AO CONTRATO Nº. 06/2021- SEMA; CONTRATANTE: Secretaria Municipal de Adminis- tração e Recursos Humanos – SEMA; CONTRATADA: J. R. PESSOA FILHO EIRELI.; MODALIDADE: PREGÃO ELE- TRÔNICO Nº 015/2021-PMT/SEMA; A SECRETARIA MU- NICIPAL DE ADMINISTRAÇÃO E RECURSOS HUMANOS",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre- gão Eletrônico nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: J R PES- SOA FILHO EIRE",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.139
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "92.792.530/0001-38",
+      "fundamento": "Fundamentação legal: lei n° 8.666/93. Data: 05/10/2021. Assina pela contratante o Sr. José Roncalli Costa Paulo Filho e pela Contratada, o Sra .Maria Ge- racy Lustoza Melo. APOSTILA Nº 01 AO CONTRATO Nº 49/2020. Proces- so Eletrônico nº 00050.001010/2021-58. Contratante: SU- PERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS CENTRO – SAAD CENTRO. Con- tratada:  CONSTRUFORT LTDA-ME (CONSTRUFORT). Ob- jeto: Reajuste de Preço (CLÁUSULA DÉCIMA SEGUNDA), do Contrato Nº 49/2020, de acordo com a solicitação do Superin- tendente de Ações Administrativas Descentralizadas, a vigorar com a seguinte alteração: Reajuste equivalente ao percentual de 9,367% (nove vírgula trezentos e sessenta e sete por cento) do valor inicialmente contratado. Mantidas as demais condições. Fundamentação legal: lei n° 8.666/93. Data 08/10/2021. Assina pela contratante o Sr. José Roncalli Costa Paulo Filho.",
+      "evidencia_trecho": "TERMO ADITIVO Nº 11 AO CONTRATO Nº 24/2019. CON- CORRÊNCIA Nº 12/2019/SEMA/CPL/OBRAS III/ PMT. Pro- cesso Eletrônico n° 00051.001859/2021-74. Contratante: SUPERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS CENTRO – SAAD CENTRO. Con- tratada: CWC CONSTRUTORA LTDA-EPP (CWC",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.102
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { isAblationActive } from "../pipeline/ablation.js";
 import type { Act } from "../types/index.js";
 import {
   SIMILARITY_THRESHOLD,
@@ -41,15 +42,17 @@ export function verifyAct(act: Act, sourceText: string): Act {
   let underReview = false;
   const overlap = tokensOverlap(claim, evidence);
 
+  const skipSimilarity = isAblationActive("similarity");
+
   if (verified) {
     confidence = Math.min(1, confidence + 0.15);
-    if (belowThreshold(similarityScore) && !overlap) {
+    if (!skipSimilarity && belowThreshold(similarityScore) && !overlap) {
       underReview = true;
       confidence = Math.max(0.1, confidence - 0.25);
     }
   } else if (act.relevante) {
     confidence = Math.max(0.1, confidence - 0.5);
-    if (similarityScore >= SIMILARITY_THRESHOLD) {
+    if (!skipSimilarity && similarityScore >= SIMILARITY_THRESHOLD) {
       underReview = true;
     }
   }

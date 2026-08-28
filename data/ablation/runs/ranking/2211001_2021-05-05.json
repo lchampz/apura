@@ -1,0 +1,74 @@
+{
+  "case_id": "2211001_2021-05-05",
+  "territory_id": "2211001",
+  "date": "2021-05-05",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO N° 20.928 DE 30 DE ABRIL DE 2021. O PREFEITO MUNICIPAL DE TERESINA, Estado do Piauí, no uso das atribuições legais que lhe confere o art. 71, inciso XXV, da Lei",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.122
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO N° 20.941 DE 5 DE MAIO DE 2021. O PREFEITO MUNICIPAL DE TERESINA, Estado do Piauí, no uso das atribuições legais que lhe confere o art. 71, inciso XXV, da Lei",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.122
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": 655063.68,
+      "contratado_cnpj": "06.554.869/0008-30",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DE PUBLICAÇÃO DO TERCEIRO ADITIVO AO TERMO DE COLABORAÇÃO Nº 03/2020. PROCESSO Nº: 00049.004674/2021-23.CONCEDENTE: SECRETÁRIA MUNICI- PAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS IN- TEGRADAS – SEMCASPI CNPJ: 06.554.869/0008-30.ORGANI- ZAÇÃO DA SOCIEDADE CIVIL: FUNDA",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.117
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 151.2,
+      "contratado_cnpj": "28.064.926/0001-60",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 03/2021 – SMPM/PMT, refe- rente ao Processo LICITATÓRIO nº 00042.000087/2020-65-SEMA/ PMT. MODALIDADE DE LICITAÇÃO: Pregão Eletrônico SRP nº 050/2020 – SEMA/PMT. CONTRATANTE: Secretaria Municipal de Políticas Públicas para Mulheres – SMPM – CNPJ: 06.554.869",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.112
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 421947.4,
+      "contratado_cnpj": "07.137.727/0001-64",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III. Processo Li- citatório Nº 042.1392/2020 – SDULESTE/PMT. EMPRESA: AR- CON CONSTRUÇÕES E CONSULTORIA LTDA EPP. CNPJ: 07.137.727/0001-64. OBJETO: PAVIMENTAÇÃO EM PARALE- LEPÍPEDO NAS RUAS: 01.",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.169
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 426450.83,
+      "contratado_cnpj": "34.963.306/0001-65",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 009/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 025/2020 – CPL/OBRAS II. Processo Lici- tatório Nº 042.1428/2020 – SDULESTE/PMT. EMPRESA: CONS- TRUTORA ITARARE LTDA. CNPJ: 34.963.306/0001-65. OB- JETO: PAVIMENTAÇÃO EM PARALELEPIPEDO NAS RUAS: 01. RUA SENADOR MEND",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.172
+    }
+  ]
+}

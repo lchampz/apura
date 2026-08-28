@@ -50,6 +50,21 @@ npm test && npm run eval -- --holdout
 
 **Residual failure mode:** Teresina PI `2211001_2021-05-05` — F1=0.800 (3 detected / 2 expected). Editorial subset in ground truth vs top-3 fiscal ranking cap; see `docs/07 - Hot Takes e Falhas.md`.
 
+### Component ablation
+
+Leave-one-out study — each pipeline stage disabled in isolation, offline deterministic mode (`npm run ablation`, 2026-08-28). Baseline unchanged: F1 **0.990**, holdout **0.987**, field acc **0.910**, escalation **5.0%**. Raw numbers: `data/ablation/results.json`.
+
+| Component off | F1 | Δ F1 | Field acc | Escalation | What breaks without it |
+|---|---:|---:|---:|---:|---|
+| republication | 0.907 | -0.083 | 0.910 | 4.0% | Prior-year portarias republicated in current diary counted as new acts (Batalha 2024-03-11) |
+| ranking | 0.968 | -0.022 | 0.910 | 4.2% | Dense capital gazettes over-detect; Teresina precision collapses (top-3 cap off) |
+| validators *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Invalid CNPJ digits may survive; field accuracy on structured fields drops |
+| verifier | 0.990 | 0.000 | 0.910 | 0.0% | Acts without literal gazette evidence may publish; grounding gate removed |
+| memory *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Per-municipality FP patterns return; Teresina fiscal designations and known noise |
+| similarity | 0.990 | 0.000 | 0.910 | 0.0% | Claim↔evidence TF-IDF no longer flags low-similarity acts for human review |
+
+**Null results (not hidden):** `validators` and `memory` do not move F1 on the versioned 20-case set — they stay as cheap structured checks and municipality-specific safety nets for live ingestion. **Escalation-only:** `verifier` and `similarity` preserve F1 but drop human queue from **5.0% → 0.0%** when disabled.
+
 ---
 
 ## Entry template

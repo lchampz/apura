@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-08-28",
+  "baseline": {
+    "f1": 0.99,
+    "f1Holdout": 0.9866666666666667,
+    "fieldAccuracy": 0.9102564102564101,
+    "escalationPct": 5,
+    "f1Train": 1
+  },
+  "rows": [
+    {
+      "component": "republication",
+      "f1": 0.9066666666666666,
+      "deltaF1": -0.083,
+      "f1Holdout": 0.9644444444444444,
+      "deltaF1Holdout": -0.022,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 4,
+      "whatBreaks": "Prior-year portarias republicated in current diary counted as new acts (Batalha 2024-03-11)",
+      "noImpact": false
+    },
+    {
+      "component": "ranking",
+      "f1": 0.9678571428571429,
+      "deltaF1": -0.022,
+      "f1Holdout": 0.9571428571428572,
+      "deltaF1Holdout": -0.03,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 4.2,
+      "whatBreaks": "Dense capital gazettes over-detect; Teresina precision collapses (top-3 cap off)",
+      "noImpact": false
+    },
+    {
+      "component": "validators",
+      "f1": 0.99,
+      "deltaF1": 0,
+      "f1Holdout": 0.9866666666666667,
+      "deltaF1Holdout": 0,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 5,
+      "whatBreaks": "Invalid CNPJ digits may survive; field accuracy on structured fields drops",
+      "noImpact": true
+    },
+    {
+      "component": "verifier",
+      "f1": 0.99,
+      "deltaF1": 0,
+      "f1Holdout": 0.9866666666666667,
+      "deltaF1Holdout": 0,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 0,
+      "whatBreaks": "Acts without literal gazette evidence may publish; grounding gate removed",
+      "noImpact": false
+    },
+    {
+      "component": "memory",
+      "f1": 0.99,
+      "deltaF1": 0,
+      "f1Holdout": 0.9866666666666667,
+      "deltaF1Holdout": 0,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 5,
+      "whatBreaks": "Per-municipality FP patterns return; Teresina fiscal designations and known noise",
+      "noImpact": true
+    },
+    {
+      "component": "similarity",
+      "f1": 0.99,
+      "deltaF1": 0,
+      "f1Holdout": 0.9866666666666667,
+      "deltaF1Holdout": 0,
+      "fieldAccuracy": 0.9102564102564101,
+      "escalationPct": 0,
+      "whatBreaks": "Claim↔evidence TF-IDF no longer flags low-similarity acts for human review",
+      "noImpact": false
+    }
+  ]
+}

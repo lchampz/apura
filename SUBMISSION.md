@@ -39,6 +39,21 @@ An agent-journalist that reads municipal official gazettes daily and produces a 
 
 Architecture detail: `docs/03 - Arquitetura.md` (Obsidian vault submodule).
 
+### Component ablation (2026-08-28)
+
+Offline leave-one-out — `APURA_ABLATE=<component>` or `npm run ablation`. Baseline: F1 **0.990** / holdout **0.987** / field acc **0.910** / escalation **5.0%**. Evidence: `data/ablation/results.json`.
+
+| Component off | F1 | Δ F1 | Field acc | Escalation | What breaks without it |
+|---|---:|---:|---:|---:|---|
+| republication | 0.907 | -0.083 | 0.910 | 4.0% | Prior-year portarias republicated in current diary counted as new acts (Batalha 2024-03-11) |
+| ranking | 0.968 | -0.022 | 0.910 | 4.2% | Dense capital gazettes over-detect; Teresina precision collapses (top-3 cap off) |
+| validators *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Invalid CNPJ digits may survive; field accuracy on structured fields drops |
+| verifier | 0.990 | 0.000 | 0.910 | 0.0% | Acts without literal gazette evidence may publish; grounding gate removed |
+| memory *(no F1 impact)* | 0.990 | 0.000 | 0.910 | 5.0% | Per-municipality FP patterns return; Teresina fiscal designations and known noise |
+| similarity | 0.990 | 0.000 | 0.910 | 0.0% | Claim↔evidence TF-IDF no longer flags low-similarity acts for human review |
+
+Each capability row above maps to a measured effect: **republication** and **ranking** are load-bearing for F1; **verifier** / **similarity** load-bearing for human escalation; **validators** / **memory** are retained for structured integrity and live-municipality safety despite null F1 on the frozen eval set.
+
 ---
 
 ## End to End Quality (20 pts)

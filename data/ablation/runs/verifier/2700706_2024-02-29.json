@@ -1,0 +1,18 @@
+{
+  "case_id": "2700706_2024-02-29",
+  "territory_id": "2700706",
+  "date": "2024-02-29",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "14.813.501/0001-00",
+      "fundamento": "Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº 14.813.501/0001- 00)",
+      "evidencia_trecho": "Termo Aditivo ao Contrato nº 001/2022 – Processo nº 0001.2022/02 – Procedimento de Contratação: Dispensa nº 001/2022 – Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº 14.813.501/0001- 00) – Objeto",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false
+    }
+  ]
+}

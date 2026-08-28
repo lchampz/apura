@@ -1,3 +1,4 @@
+import { isAblationActive } from "../pipeline/ablation.js";
 import { ACT_TYPES, type Act, type ActType, type Block } from "../types/index.js";
 import { extractCnpjs, formatCnpj } from "../validators/index.js";
 
@@ -318,7 +319,9 @@ export function classifyBlock(
   const adminOrdinance = isAdministrativeOrdinance(text);
   const errataAmendment = RE_ERRATA_ADITIVO.test(text);
   let tipo = classifyType(text);
-  const republicado = isRepublication(text, gazetteDate);
+  const republicado = isAblationActive("republication")
+    ? false
+    : isRepublication(text, gazetteDate);
   const valor = extractValue(text);
 
   let relevante: boolean;

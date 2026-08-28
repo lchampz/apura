@@ -18,7 +18,8 @@
     "baseline:llm": "tsx scripts/baseline-llm.ts",
     "baseline": "tsx scripts/pipeline.ts --offline",
     "collect": "tsx scripts/cli.ts collect",
-    "eval:holdout": "tsx scripts/eval.ts --holdout"
+    "eval:holdout": "tsx scripts/eval.ts --holdout",
+    "ablation": "tsx scripts/ablation.ts"
   },
   "dependencies": {
     "@apura/engine": "*"
