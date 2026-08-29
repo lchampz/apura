@@ -1,0 +1,41 @@
+{
+  "case_id": "2920908_2026-08-14",
+  "territory_id": "2920908",
+  "date": "2026-08-14",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 0.2,
+      "contratado_cnpj": "53.188.966/0001-60",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO ADMINISTRATIVO N. 047/2026 PREGÃO ELETRÔNICO Nº. 004/2026 CONTRATANTE: FUNDO MUNICIPAL DE SAÚDE CONTRATADO: ZOE MED COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA, PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 53.188.966/0001-6",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.141
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "23.588.621/0001-33",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO ADMINISTRATIVO N. 047/2026 PREGÃO ELETRÔNICO Nº. 004/2026 CONTRATANTE: FUNDO MUNICIPAL DE SAÚDE CONTRATADO: VITOR DIOGO WENDLING, PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº 23.588.621/0001-33 CONTRATO : 014/2026 OBJETO: CONSTI",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.209
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "13.818.018/0001-47",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO ADMINISTRATIVO N. 047/2026 Município de Mascote ESTADO DA BAHIA Serviço Público Municipal Praça Almir Silva Araújo, nº 086 - Centro – Mascote - Bahia - 45.870-000 Telefax: (0**73) 3625-2193/2194 CNPJ: 13.818.018/0001-47 – e-mail: licitacao",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.202
+    }
+  ]
+}

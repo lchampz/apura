@@ -1,0 +1,19 @@
+{
+  "case_id": "4317202_2026-08-03",
+  "territory_id": "4317202",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 410901.06,
+      "contratado_cnpj": "02.255.187/0001-08",
+      "fundamento": null,
+      "evidencia_trecho": "Extrato do Contrato nº 167/2024 – Concorrência nº 18/2024 – Aditivo 2 (Supressão) Contratante: Município de Santa Rosa, representado pelo Sr. Prefeito Anderson Mantei. Contratada: Carpenedo & Cia Ltda, representada pelo Sr. Valdir Turra Carpenedo. Objeto: Pavimentação na Rua Farr",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.089
+    }
+  ]
+}

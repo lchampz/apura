@@ -1,0 +1,19 @@
+{
+  "case_id": "2920908_2012-06-26",
+  "territory_id": "2920908",
+  "date": "2012-06-26",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "12.050.619/0001-90",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO N° 135/2012, REFERENTE PROCESSO ADMINISTRATIVO N° 214/2012, TOMADA DE PREÇO N° 002/2012 CONTRATANTE: O MUNICÍPIO DE MASCOTE - BA, pessoa jurídica de direito público interno, inscrito no CNPJ sob o nº. 13.818.018/0001-47,com sede na Pça. Lomanto Junior. N° 86,",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.143
+    }
+  ]
+}

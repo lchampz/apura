@@ -1,0 +1,19 @@
+{
+  "case_id": "3305406_2024-12-11",
+  "territory_id": "3305406",
+  "date": "2024-12-11",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Crédito Adicional Suplementar no valor de R$1.179.098,82 (Hum milhão, cento e setenta e nove mil, noventa e oito reais e oitenta e dois centavos) e altera o Quadro de Detalhamento da Despesa - QDD. O Prefeito Municipal de Sapucaia, usando de suas atribuições legais, em conformida",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

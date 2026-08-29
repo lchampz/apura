@@ -3,36 +3,304 @@
   "date": "2021-10-11",
   "atos": [
     {
-      "id": "ato-001",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
       "relevante": true,
-      "valor": 20010.0,
+      "valor": 20010,
       "contratado_cnpj": "00.557.774/0001-18",
-      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
-      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO OBJETO: Fornecimento de material de consumo (Água Mineral - copo 200 ml e galão 20l) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais)",
-      "gravidade": "media",
-      "notas_rotulador": "Teresina denso — extrato 2021 entre republicações 2017"
+      "contratado": "TEIXEIRA E LEITE LTDA",
+      "evidencia": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo \nAdministrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre-\ngão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN-\nTE: Secretaria Municipal de Administração e Recursos Huma-\nnos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: \nTEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO \nOBJETO: Fornecimento de material de consumo (Água Mine-\nral - copo 200 ml e galão 20l) visando atender as necessidades \nda SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais \n10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE-\nÇO: A contratada receberá a importância de R$ 20.010,00 (vinte \nmil e dez reais)",
+      "fonte_decisao": "R7 contrato-firmado"
     },
     {
-      "id": "ato-002",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
       "relevante": true,
       "valor": 4752.25,
       "contratado_cnpj": "06.611.446/0001-39",
-      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
-      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: L.G. CARVALHO & CIA LTDA, CNPJ: 06.611.446/0001-39; DO OBJETO: Fornecimento de material de consumo (Copo Descartável 180 ml e Café 250g) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro mil, setecentos e cinquenta e dois reais e vinte e cinco centavos)",
-      "gravidade": "media"
+      "contratado": "L.G. CARVALHO & CIA LTDA",
+      "evidencia": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo \nAdministrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre-\ngão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATAN-\nTE: Secretaria Municipal de Administração e Recursos Huma-\nnos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: \nL.G. CARVALHO & CIA LTDA, CNPJ: 06.611.446/0001-39; \nDO OBJETO: Fornecimento de material de consumo (Copo Des-\ncartável 180 ml e Café 250g) visando atender as necessidades \nda SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais \n10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE-\nÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro \nmil, setecentos e cinquenta e dois reais e vinte e cinco centavos)",
+      "fonte_decisao": "R7 contrato-firmado"
     },
     {
-      "id": "ato-003",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
       "relevante": true,
       "valor": 3079.3,
       "contratado_cnpj": "02.939.111/0001-93",
-      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
-      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: J R PESSOA FILHO EIRELI, CNPJ: 02.939.111/0001-93; DO OBJETO: Fornecimento de material de consumo (Açúcar 1kg, Copo Descartável 50 ml e Cajuína) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos)",
-      "gravidade": "media",
-      "notas_rotulador": "ERRATA ao contrato 006 não é ato novo — excluída"
+      "contratado": "J R PESSOA FILHO EIRELI",
+      "evidencia": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. Processo \nAdministrativo nº 00042-001003/2021-65 – SEMA/PMT – Pre-\ngão Eletrônico nº 015/2021-PMT/SEMA, CONTRATANTE: \nSecretaria Municipal de Administração e Recursos Humanos – \nSEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: J R PES-\nSOA FILHO EIRELI, CNPJ: 02.939.111/0001-93; DO OBJE-\nTO: Fornecimento de material de consumo (Açúcar 1kg, Copo \nDescartável 50 ml e Cajuína) visando atender as necessidades \nda SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais \n10.520/2002 e 8.666/93 e suas alterações posteriores; DO PRE-\nÇO: A contratada receberá a importância de R$ 3.079,30 (Três \nmil, setenta e nove reais e trinta centavos)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 3079.3,
+      "contratado_cnpj": null,
+      "contratado": "J. R. PESSOA FILHO EIRELI.",
+      "evidencia": "EXTRATO DA ERRATA AO CONTRATO Nº. 06/2021-\nSEMA; CONTRATANTE: Secretaria Municipal de Adminis-\ntração e Recursos Humanos – SEMA; CONTRATADA: J. R. \nPESSOA FILHO EIRELI.; MODALIDADE: PREGÃO ELE-\nTRÔNICO Nº 015/2021-PMT/SEMA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1604.7,
+      "contratado_cnpj": null,
+      "contratado": "J. R. PESSOA FILHO EIRELI.",
+      "evidencia": "Leia-se: item: 11, Unid. - Caixa com 12 unidades de \n600 ml, Especificação: Cajuína, Quantidade: 30, Valor Unitário: \nR$ 53,49, Valor Total: R$ 1.604,70",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXTRATO DE PUBLICAÇÃO DA PORTARIA Nº 62/2021, \nDE 07 DE OUTUBRO DE 2021 – REGIMENTO INTER-\nNO. INSTITUI O REGIMENTO INTERNO DA COMISSÃO \nDE MONITORAMENTO E AVALIAÇÃO DAS PARCERIAS \nENTRE A SECRETARIA MUNICIPAL DA CIDADANIA, \nASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS – \nSEMCASPI E AS ORGANIZAÇÕES DA SOCIEDADE CIVIL \n– OSCS.",
+      "fonte_decisao": "R11 risco-democratico"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANSERV SANITIZAÇÃO E SERVIÇOS LTDA",
+      "evidencia": "QUARTO TERMO ADITIVO AO CONTRATO Nº 77/2018. \nADITIVO QUE ENTRE SI CELEBRAM, MUNICÍPIO DE \nTERESINA, POR INTERMÉDIO DA SECRETARIA MUNI-\nCIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍ-\nTICAS INTEGRADAS – SEMCASPI, E A EMPRESA SAN-\nSERV SANITIZAÇÃO E SERVIÇOS LTDA, NOS TERMOS \nDA LEI Nº 8.666/93. PROCESSO ADMINISTRATIVO N° \n00049.008984/2021-53.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 100000,
+      "contratado_cnpj": "92.959.006/0051-78",
+      "contratado": "CENTRO SOCIAL PADRE ARRUPE",
+      "evidencia": "DESPACHO 913/2021 - ASS-TEC-ESP-SEMCASPI. TERE-\nSINA, 11 DE OUTUBRO DE 2021. DISPENSA DE CHAMA-\nMENTO PÚBLICO, VISANDO A CELEBRAÇÃO DE TER-\nMOS DE FOMENTO ENTRE O MUNICÍPIO DE TERESINA/\nPI, POR INTERMÉDIO DA SECRETARIA MUNICIPAL DE \nCIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTE-\nGRADAS – SEMCASPI.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 100000,
+      "contratado_cnpj": "92.959.006/0051-78",
+      "contratado": "CENTRO SOCIAL PADRE ARRUPE",
+      "evidencia": "CONFORME O QUADRO: PROCESSO N.º00049.008469/2021-87. \nENTIDADE: CENTRO SOCIAL PADRE ARRUPE, C.N.P.J: \n92.959.006/0051-78. VALOR: R$ 100.000,00 (CEM MIL \nREAIS).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": 1000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE SELEÇÃO DE IDEIAS INOVADORAS Nº \n01/2021. CONCURSO SE LIGA NA IDEIA.  A Prefeitura Mu-\nnicipal de Teresina, por meio da Secretaria Municipal de Juven-\ntude - SEMJUV, Gabinete da Secretária, torna público o presente \nEDITAL DE SELEÇÃO de Ideias Inovadoras da Juventude, o \n“CONCURSO SE LIGA NA IDEIA”",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 10000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "11.1. Serão premiadas as quinze melhores ideias com o prêmio \nde R$ 1.000,00 (um mil reais) para o(a) proponente da ideia, \nbem como será disponibilizado o valor de R$ 10.000,00 (dez mil \nreais) para ser aplicado exclusivamente na execução da ideia.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "92.792.530/0001-38",
+      "contratado": "SONOVA DO BRASIL PRODUTOS AUDIOLÓGICOS LTDA.",
+      "evidencia": "EXTRATO DO SEGUNDO TERMO ADITIVO AO CON-\nTRATO Nº 212/2019. REF. PROCESSO N° 00045.031909/2021-\n41; CONTRATANTE: FUNDAÇÃO MUNICIPAL DE SAÚ-\nDE – CNPJ 05.522.917/0001-70; CONTRATADA: SONOVA \n\nDO BRASIL PRODUTOS AUDIOLÓGICOS LTDA.– CNPJ \n92.792.530/0001-38; OBJETO: PRORROGAÇÃO DA VI-\nGÊNCIA DO CONTRATO POR MAIS 12 (DOZE) MESES, \nCONTADOS A PARTIR DO DIA 20/11/2021, TENDO COMO \nTERMO FINAL O DIA 20/11/2022.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "José Roberto Leite da Silva",
+      "evidencia": "RESOLUÇÃO Nº 095/2021. Dispõe sobre a alteração da com-\nposição de representante dos conselheiros para a composição da \nComissão de Controle e Qualidade da Água do Conselho Mu-\nnicipal de Saúde de Teresina-PI para biênio 2020/2022.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CWC CONSTRUTORA LTDA-EPP",
+      "evidencia": "TERMO ADITIVO Nº 11 AO CONTRATO Nº 24/2019. CON-\nCORRÊNCIA Nº 12/2019/SEMA/CPL/OBRAS III/ PMT. Pro-\ncesso Eletrônico n° 00051.001859/2021-74. Contratante: \nSUPERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS \nDESCENTRALIZADAS CENTRO – SAAD CENTRO. Con-\ntratada: CWC CONSTRUTORA LTDA-EPP (CWC CONS-\nTRUTORA). Objeto: Prorrogar por mais 90 (noventa) dias \npara a vigência, tendo por termo final respectivamente, a data \n09/01/2022",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONSTRUFORT LTDA-ME",
+      "evidencia": "APOSTILA Nº 01 AO CONTRATO Nº 49/2020. Proces-\nso Eletrônico nº 00050.001010/2021-58. Contratante: SU-\nPERINTENDÊNCIA DE AÇÕES ADMINISTRATIVAS \nDESCENTRALIZADAS CENTRO – SAAD CENTRO. Con-\ntratada:  CONSTRUFORT LTDA-ME (CONSTRUFORT). Ob-\njeto: Reajuste de Preço (CLÁUSULA DÉCIMA SEGUNDA), do \nContrato Nº 49/2020, de acordo com a solicitação do Superin-\ntendente de Ações Administrativas Descentralizadas, a vigorar \ncom a seguinte alteração: Reajuste equivalente ao percentual de  \n9,367% (nove vírgula trezentos e sessenta e sete por cento) do \nvalor inicialmente contratado.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "00.625.176/0001-39",
+      "contratado": "CRUZEIRO DO SUL CONSTRUTORA LTDA EPP",
+      "evidencia": "EXTRATO DO TERMO ADITIVO Nº 001 AO CONTRATO \nNº 045/2020. REFERENTE A CONCORRÊNCIA Nº 42/2019. \nEMPRESA: CRUZEIRO DO SUL CONSTRUTORA LTDA \nEPP. CNPJ: 00.625.176/0001-39. CLÁUSULA II: Os prazos de \nvigência e execução constantes à CLÁUSULA DÉCIMA QUAR-\nTA (DOS PRAZOS) serão acrescidos em 300 (trezentos) dias \npara a vigência, tendo como termo final a data 03/01/2022 (para \nvigência) e em 180 (cento e oitenta) dias para a execução, tendo \ncomo termo final a data 14/01/2022 (para execução)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CRUZEIRO DO SUL CONSTRUTORA LTDA EPP",
+      "evidencia": "EXTRATO DA ERRATA Nº 01 AO TERMO ADITIVO Nº \n01 DO CONTRATO Nº 004/2021 – SAAD/LESTE. JAMES \nGUERRA JÚNIOR, Superintendente da SAAD/LESTE, no uso \nde suas atribuições legais, RETIFICA O TERMO ADITIVO \nNº 01 DO CONTRATO Nº 004/2021, firmado entre o MUNI-\nCÍPIO DE TERESINA, por meio da SUPERINTENDÊNCIA \nDE AÇÕES ADMINISTRATIVAS DESCENTRALIZADAS \nLESTE – SAAD/LESTE, na qualidade de CONTRATANTE, e a \nempresa CRUZEIRO DO SUL CONSTRUTORA LTDA EPP, na \nqualidade de CONTRATADA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 896610.05,
+      "contratado_cnpj": null,
+      "contratado": "Empresa J. R. Teixeira Construções e Comércio LTDA. EPP.",
+      "evidencia": "EXTRATO DO TERMO DE APOSTILAMENTO Nº 002 \nAO CONTATO Nº 04/2020 – A. T. SAAD-SUDESTE. Con-\ncorrência Pública nº 025/2019 – SEMA-CPL OBRAS II – PMT. \nProcesso Administrativo nº 042-2150/2019. PROCESSO ELE-\nTRÔNICO SEI Nº 00097.002065/2021-69. Contratante: Supe-\nrintendência de Ações Administrativas Descentralizadas SAAD \nSUDESTE Contratada: Empresa J. R. Teixeira Construções e \nComércio LTDA. EPP.",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANNU CONSÓRCIO",
+      "evidencia": "AVISO DE RESULTADO FINAL. TOMADA DE PREÇO \nNº 001/2020. PROCESSO Nº 042-4535/2019-SEMCOP/SEM-\nPLAN. 2° RELANÇAMENTO. A Comissão Permanente de Li-\ncitação-Compras e Serviços, vinculada à Secretaria Municipal de \nAdministração e Recursos Humanos–SEMA COMUNICA aos \ninteressados, especialmente os que participam do procedimen-\nto licitatório, TOMADA DE PREÇO Nº 001/2020 - SEMCOP \n– SEGUNDO RELANÇAMENTO, cujo objeto trata-se da To-\n\nmada de Preços para eventual contratação de empresa ou con-\nsórcio de empresas para elaboração dos ESTUDOS de modela-\ngem técnica, econômico-financeira e jurídica com a finalidade \nde auxiliar a Administração Pública Municipal na estruturação \nde contrato ou parceria com a iniciativa privada que envolva \nprojetos de eficiência energética em edifícios públicos com base \nno desempenho, que após findar prazo recursal e não havendo \nrecursos interpostos, que a empresa vencedora do certame é a \nANNU CONSÓRCIO.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 178494.68,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO – CPL COMPRAS. PREGÃO \nELETRÔNICO SRP Nº 062/2021 – FMS/SEMA. PROCESSO \nADMINISTRATIVO SEI Nº 00045.005030/2021-20 - GEAFA- \nDAB/ FMS/SEMA. TIPO DE LICITAÇÃO: MENOR PREÇO \nPOR ITEM. LICITAÇÃO COM COTA EXCLUSIVA PARA \nMEI/ME/EPP. Objeto: Registro de preços para aquisição de \nmaterial odontológico para abastecimento dos estabelecimen-\ntos de saúde vinculados à DAB da FMS.",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1098035.5,
+      "contratado_cnpj": null,
+      "contratado": "CONSTRUFORT EIRELI",
+      "evidencia": "AVISO DE RESULTADO DE JULGAMENTO DAS PRO-\nPOSTAS E ABERTURA DE PRAZO RECURSAL. CON-\nCORRÊNCIA PÚBLICA Nº 01/2021 (RELANÇAMENTO) \n- CPL OBRAS III. PROCESSO N.º 042-1478/2020 – FMS. A \nComissão Permanente de Licitação (Obras III), vinculada à Se-\ncretaria Municipal de Administração e Recursos Humanos-SE-\nMA, COMUNICA ao público em geral, em especial aos interes-\nsados do certame em epígrafe, cujo objeto trata da contratação \nde empresa de engenharia para execução da(s) obra(s) e/ou ser-\nviço(s) de construção de Unidade Básica de Saúde Coroatá, lo-\ncalizado no Povoado Coroatá, PI-113, S/N, zona rural, município \nde Teresina PI, que, após análise, foram classificadas as seguintes \nempresas, nesta ordem: 1º lugar - CONSTRUFORT EIRELI – \nR$ 1.098.035,50 (Um milhão, noventa e oito mil, trinta e cinco \nreais e cinquenta centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1105875.65,
+      "contratado_cnpj": null,
+      "contratado": "THECON ENGENHARIA LTDA",
+      "evidencia": "2º lugar - THECON ENGENHARIA \nLTDA - R$ 1.105.875,65 (Um milhão, cento e cinco mil, oito-\ncentos e setenta e cinco reais e sessenta e cinco centavos) e foram \ndesclassificadas as empresas: 1) M.A.G & SERVIÇOS GERAIS",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 597741.32,
+      "contratado_cnpj": null,
+      "contratado": "R. MELO CONSTRUTORA LTDA.",
+      "evidencia": "AVISO DE RESULTADO DE JULGAMENTO FINAL DAS \nPROPOSTAS. CONCORRÊNCIA PÚBLICA Nº 02/2021 – \nCPL OBRAS III. PROCESSO Nº 042.0183/2020 – FMS. A Co-\nmissão Permanente de Licitação-OBRAS III, vinculada à Secre-\ntaria Municipal de Administração e Recursos Humanos-SEMA, \nCOMUNICA ao público em geral, em especial aos interessados \ndo certame em epígrafe, cujo objeto é a contratação de empre-\nsa de engenharia para execução da(s) obra(s) e/ou serviço(s) de \nReestruturação das Instalações Sanitárias e de Tratamento de Es-\ngoto da Maternidade Wall Ferraz em Teresina-PI, que findo o \nprazo de interposição de recurso, referente à fase de classificação \nde Propostas, sem que nenhum licitante tenha se manifestado, \nesta Comissão declara que foi considerada como vencedora do \ncertame, por ter ofertado o menor preço global para os serviços \nobjeto desta licitação, a empresa R. MELO CONSTRUTORA \nLTDA. com o valor de R$ 597.741,32 (quinhentos e noventa e \nsete mil, setecentos e quarenta e um reais e trinta e dois centa-\nvos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2200,
+      "contratado_cnpj": "11.595.485/0001-20",
+      "contratado": "M B HOTELARIA E TURISMO LTDA",
+      "evidencia": "TERMO DE RATIFICAÇÃO DE DISPENSA DE LICITAÇÃO Nº \n33/2017.Respaldado no art. 24, inciso II, da Lei Federal nº. 8.666/93, bem \ncomo no Decreto Municipal nº 13.183, de 17.04.2013, informações, jus-\ntificativas e demais documentos contidos no Processo nº 044.12288/2017/\nSEMEC, de 11.07.2017, RATIFICO a contratação direta, mediante DIS-\nPENSA DE LICITAÇÃO, para a AQUISIÇÃO DE SERVIÇOS DE HOS-\nPEDAGEM, com a empresa M B HOTELARIA E TURISMO LTDA, \nnome fantasia PALÁCIO DO RIO HOTEL, registrada sob o CNPJ nº \n11.595.485/0001-20",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 34402,
+      "contratado_cnpj": "10.433.267/0001-26",
+      "contratado": "IMPRESSÃO & CIA. EMPREENDIMENTOS EM INFORMÁTICA LTDA-EPP",
+      "evidencia": "TERMO DE RATIFICAÇÃO DE DISPENSA DE LICITAÇÃO Nº \n38/2017/SEMEC. Respaldado no art. 24, inciso V, da Lei nº 8.666/1993, \nbem como no Decreto Municipal nº 13.183, de 17.04.2013, informações, \njustificativas e demais documentos contidos no Processo nº 042.2488/2017/\nSEMEC, de 30.06.2017, RATIFICO a contratação direta, mediante DIS-\nPENSA DE LICITAÇÃO, para a contratação de empresa especializada \nna prestação de serviços de recargas de tonners para impressoras a fim de \nviabilizar o desenvolvimento das atividades administrativas da sede desta \nSecretaria Municipal de Educação - SEMEC, com a empresa IMPRESSÃO \n\n& CIA. EMPREENDIMENTOS EM INFORMÁTICA LTDA-EPP, pessoa \njurídica de direito privado, inscrita no CNPJ sob nº 10.433.267/0001-26",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 7000,
+      "contratado_cnpj": "23.633.953/0001-92",
+      "contratado": "J A COSTA EVENTOS - ME",
+      "evidencia": "TERMO DE RATIFICAÇÃO DE DISPENSA DE LICITAÇÃO Nº \n39/2017. Respaldado no art. 24, inciso II, da Lei Federal nº. 8.666/93, bem \ncomo no Decreto Municipal nº 13.183, de 17.04.2013, informações, justifi-\ncativas e demais documentos contidos no Processo nº 044.16290/2017/SE-\nMEC, de 27.09.2017, RATIFICO a contratação direta, mediante DISPENSA \nDE LICITAÇÃO, para a LOCAÇÃO DE SISTEMA DE ILUMINAÇÃO \nadequada para show musical dançante e apresentações artísticas em prol de \nevento em homenagem ao dia do professor, com a empresa J A COSTA \nEVENTOS - ME, pessoa jurídica de direito privado, inscrita no CNPJ, sob \nnº 23.633.953/0001-92",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO LEGISLATIVO Nº 1.351, DE 11 DE OUTUBRO \nDE 2021. Decreta ponto facultativo no dia 12 de outubro de 2021 \nno âmbito da Câmara Municipal de Teresina, na forma que es-\npecífica.",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE RESULTADO DA PROVA DISCURSIVA – \nEDITAL DE ABERTURA Nº 001/2020. A Câmara Municipal \nde Teresina, Estado do Piauí, no uso de suas atribuições legais, \nmediante as condições estipuladas neste Edital, seu anexo e \ndemais disposições atinentes à matéria, TORNA PÚBLICO \no EDITAL DE RESULTADO DA PROVA DISCURSIVA, do \nConcurso Público aberto pelo Edital nº 001/2020, nos seguintes \ntermos:",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 1100,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "SALÁRIO MÍNIMO (R$)...................................................................................................1.100,00",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EURÍPEDES ALVES DA SILVA",
+      "evidencia": "POR MAIS 12 (DOZE) MESES. CLÁUSULA SEGUNDA - \nDA PRORROGAÇÃO: FICA PRORROGADO POR MAIS 12 \n(DOZE) MESES, A CONTAR DE 09/10/2021 A 09/10/2022. \nDATA DA ASSINATURA: TERESINA (PI), 05 DE OUTU-\nBRO DE 2021. ASSINAM: MÁRCIO ALLAN CAVALCAN-\nTE MOREIRA, SECRETARIA MUNICIPAL DE CIDADA-\nNIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS \n– SEMCASPI (CONTRATANTE). SR. EURÍPEDES ALVES \nDA SILVA, SANSERV SANITIZAÇÃO E SERVIÇOS LTDA \n(CONTRATADA).",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

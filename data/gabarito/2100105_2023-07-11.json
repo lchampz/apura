@@ -3,15 +3,54 @@
   "date": "2023-07-11",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "nomeacao",
-      "relevante": true,
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "019.298.093-95",
+      "contratado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "evidencia": "Art. 1º – Nomear o Sr. CLAUDIO JUNIOR \nMALHA DELMIRO, para o cargo de \nSuperintendente de Transporte e \nAbastecimento da Prefeitura Municipal de \nAfonso Cunha-MA, portador do RG de nº. \n274799620041 SESP-MA e CPF nº 019.298.293-\n95;",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
       "valor": null,
       "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "Portaria nº 020/2023 – GAB. PREF, de 11 de julho de 2023 NOMEIA O SENHOR CLAUDIO JUNIOR MALHA DELMIRO AO CARGO DE SUPERINTENDENTE DE TRANSPORTE E ABASTECIMENTO",
-      "gravidade": "baixa",
-      "notas_rotulador": "nomeação contemporânea — layout MA sem Código Identificador"
+      "contratado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "evidencia": "NOMEIA O SENHOR CLAUDIO JUNIOR \nMALHA DELMIRO AO CARGO DE \nSUPERINTENDENTE DE TRANSPORTE E \nABASTECIMENTO, E DÁ OUTRAS \nPROVIDÊNCIAS.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "evidencia": "Art. 2º – Os efeitos desta portaria \nretroagem a 01 de julho de 2023, revogadas as \ndisposições em contrário.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Arquimedes Américo Bacelar",
+      "evidencia": "Arquimedes Américo Bacelar \n\nPrefeito Municipal",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06096655000191",
+      "contratado": "MUNICIPIO DE AFONSO CUNHA",
+      "evidencia": "MUNICIPIO DE AFONSO CUNHA:06096655000191",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

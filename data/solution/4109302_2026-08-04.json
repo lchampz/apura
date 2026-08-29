@@ -1,0 +1,19 @@
+{
+  "case_id": "4109302_2026-08-04",
+  "territory_id": "4109302",
+  "date": "2026-08-04",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO N.º 7421/2026 ............................................................................................................................. 7",
+      "gravidade": "baixa",
+      "confianca": 0.6,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

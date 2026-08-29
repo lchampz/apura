@@ -1,0 +1,19 @@
+{
+  "case_id": "4317202_2026-08-06",
+  "territory_id": "4317202",
+  "date": "2026-08-06",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 85229.24,
+      "contratado_cnpj": "61.198.164/0001-60",
+      "fundamento": null,
+      "evidencia_trecho": "Extrato do Contrato nº 110/2026 – Concorrência nº 15/2026 Contratante: Município de Santa Rosa, representado pelo Sr. Prefeito Anderson Mantei. Contratada: Enphase Pavimentações Ltda, representada pelo Sr. Rafael Dilly Chitolina. Objeto: Contratação de empresa para execução de dr",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

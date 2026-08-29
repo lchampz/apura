@@ -1,0 +1,19 @@
+{
+  "case_id": "5201405_2026-08-03",
+  "territory_id": "5201405",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 25 DE 03 DE AGOSTO DE 2026. Autoriza a entrega de adiantamento no valor de R$ 22.000,00 (vinte dois mil reais) a servidor especialmente designado e dá outras providências.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.025
+    }
+  ]
+}

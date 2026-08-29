@@ -1,0 +1,19 @@
+{
+  "case_id": "1718808_2024-03-11",
+  "territory_id": "1718808",
+  "date": "2024-03-11",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "25.086.828/0001-35",
+      "fundamento": null,
+      "evidencia_trecho": "Administrativo nº 046/2024. Modalidade: Dispensa sem Disputa nº  016/2024.  CONTRATANTE:  Secretaria  de  Meio  Ambiente,",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.03
+    }
+  ]
+}

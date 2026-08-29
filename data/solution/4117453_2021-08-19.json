@@ -1,0 +1,19 @@
+{
+  "case_id": "4117453_2021-08-19",
+  "territory_id": "4117453",
+  "date": "2021-08-19",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "crédito adicional suplementar ou como recurso para abertura de crédito adicional especial. CAPÍTULO VII DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL, ENCARGOS SOCIAIS E SERVI- ÇOS COM TERCEIROS Art. 23. No exercício financeiro de 2022, as despesas com pessoal, a",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

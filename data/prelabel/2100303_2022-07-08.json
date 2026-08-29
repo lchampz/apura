@@ -1,0 +1,106 @@
+{
+  "case_id": "2100303_2022-07-08",
+  "territory_id": "2100303",
+  "date": "2022-07-08",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T00:55:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 1212,
+      "contratado_ou_nomeado": "JOSE CORRÊA LIMA",
+      "cnpj_cpf": "102.419.811-15",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "Art. 1º. Conceder o benefício da aposentadoria por idade, com proventos proporcionais, ao servidor JOSE CORRÊA LIMA, portador do RG nº 114693 SSP/PI e CPF nº 102.419.811-15, ingressou no serviço público mediante concurso público em 05/ 05/2011, para o cargo de professor Nivel I.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Decreto de concessão de aposentadoria por idade com proventos proporcionais — impacto previdenciário e de pessoal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 1212,
+      "contratado_ou_nomeado": "JOSE CORRÊA LIMA",
+      "cnpj_cpf": "102.419.811-15",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "Art. 2º. Os proventos proporcionais serão no valor de R$ 1212,00 (mil duzentos e doze reais), calculados na forma do art. 57 e art. 58 ambos da Lei Municipal nº228/2008",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Fixação do valor dos proventos de aposentadoria — despesa previdenciária recorrente.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 3644.66,
+      "contratado_ou_nomeado": "JOSE CORRÊA LIMA",
+      "cnpj_cpf": "102.419.811-15",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "I- Salário Base de R$ 3.644,66 (três mil seiscentos e quarenta e quatro reais e sessenta e seis centavos);",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Base de cálculo dos proventos de aposentadoria com valor explícito de remuneração.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 364.47,
+      "contratado_ou_nomeado": "JOSE CORRÊA LIMA",
+      "cnpj_cpf": "102.419.811-15",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "II- 10% a título de gratificação por tempo de serviço, na quantia de R$ 364,47 (trezentos e quarenta e quatro reais e quarenta e sete centavos);",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Gratificação por tempo de serviço integrante da base de cálculo da aposentadoria.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "JOSE CORRÊA LIMA",
+      "cnpj_cpf": "102.419.811-15",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "DECRETO N.º 174 DE 08 DE JULHO DE 2022.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Cabeçalho do decreto de aposentadoria por idade com proventos proporcionais.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "publicacao_rubrica",
+      "valor": 1212,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "SALÁRIO MÍNIMO (R$)  ...............................................1.212,00",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Publicação do valor do salário mínimo vigente no serviço financeiro do município.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "KEDSON ARAÚJO LIMA",
+      "cnpj_cpf": null,
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "PREFEITO MUNICIPAL DE ALDEIAS ALTAS - MA",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Assinatura do decreto de aposentadoria pelo titular do Executivo.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": "06096853000155",
+      "data_ato": "2022-07-08",
+      "evidencia_trecho": "MUNICIPIO DE ALDEIAS ALTAS:06096853000155",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do ente municipal com CNPJ no rodapé do diário.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": null
+}

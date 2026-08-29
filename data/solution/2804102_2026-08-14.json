@@ -1,0 +1,19 @@
+{
+  "case_id": "2804102_2026-08-14",
+  "territory_id": "2804102",
+  "date": "2026-08-14",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "39.795.713/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 19/2025 - PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO Nº 19/2025, CUJO OBJETO É A CONSTRUÇÃO DE UM CENTRO DE REFERÊNCIA EM ASSISTÊNCIA SOCIAL – CREAS, NO MUNICÍPIO DE MOITA BONITA/SE. SUMÁRIO: Ano I Edição Nº 896 de sexta-feira, 14 de agosto de 2026",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.105
+    }
+  ]
+}

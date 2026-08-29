@@ -1,0 +1,27 @@
+{
+  "territory_id": "2700904",
+  "date": "2024-03-11",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 228000.0,
+      "contratado_cnpj": "00.362.695/0001-51",
+      "fundamento": null,
+      "evidencia_trecho": "3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no CNPJ/MF nº 00.362.695/0001-51; Objeto: Prestação de serviços de Contabilidade Pública ao Município de Belo Monte/Al",
+      "gravidade": "media"
+    },
+    {
+      "id": "ato-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 366500.0,
+      "contratado_cnpj": "45.805.083/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "Contrato nº 02060040/2024, firmado em 07/03/2024, com a empresa: SEJA MAIS EDUCAÇÃO E CULTURA LTDA, inscrita no CNPJ sob nº 45.805.083/0001-24; Objeto: Contratação/Aquisição de LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº 15/2024",
+      "gravidade": "media"
+    }
+  ],
+  "notas_rotulador": "aviso de contratação direta (republicação de edital) excluído — convocatória, não ato concretizado"
+}

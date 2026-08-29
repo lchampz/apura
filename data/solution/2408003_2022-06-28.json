@@ -1,0 +1,19 @@
+{
+  "case_id": "2408003_2022-06-28",
+  "territory_id": "2408003",
+  "date": "2022-06-28",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 1575,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº 6.569, DE 28 DE JUNHO DE 2022 Abre Crédito Suplementar no valor de R$ R$ 265.000,00 para os fins que especifica e dá outras providências.",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.029
+    }
+  ]
+}

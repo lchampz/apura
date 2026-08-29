@@ -1,0 +1,19 @@
+{
+  "case_id": "3300456_2023-03-20",
+  "territory_id": "3300456",
+  "date": "2023-03-20",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": 178588,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "deCReTo nº 5666, de 17 de MaRço de 2023. dispõe sobre a Convocação da Xi Conferencia Municipal de saúde de Belford Roxo.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.096
+    }
+  ]
+}

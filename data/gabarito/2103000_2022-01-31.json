@@ -3,15 +3,304 @@
   "date": "2022-01-31",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "outros_relevantes",
       "relevante": true,
-      "valor": 140000.0,
+      "valor": 140000,
       "contratado_cnpj": null,
-      "fundamento": "Art. 65, inciso VIII, da Lei Orgânica do Município",
-      "evidencia_trecho": "DECRETO MUNICIPAL Nº 420 DE 01 DE DEZEMBRO DE 2021. ABRE NO ORÇAMENTO VIGENTE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS O PREFEITO MUNICIPAL DE CAXIAS, ESTADO DO MARANHÃO, Fábio José Gentil Pereira Rosa, no uso de suas atribuições que lhe confere o artigo 65, inciso VIII, da Lei Orgânica do Município, DECRETA: Art. 1.º Fica aberto no orçamento vigente, um crédito adicional suplementar na importância de R$140.000,00",
-      "gravidade": "media",
-      "notas_rotulador": "armadilha valor: R$ 140.000 em crédito suplementar; CNPJ do cabeçalho (prefeitura) não é contratado"
+      "contratado": null,
+      "evidencia": "DECRETO MUNICIPAL Nº 420 DE 01 DE DEZEMBRO DE 2021.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 140000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1.º Fica aberto no orçamento vigente, um crédito adicional suplementar na importância de R$140.000,00",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "publicacao_rubrica",
+      "relevante": true,
+      "valor": 140000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "23 09.272.0014.2090.00 ENCARGOS COM INATIVOS E PENSIONISTAS 140.000,00  ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": " 3.1.90.03.00 Pensões Do Rpps E Do Militar F.R.:   0     2 04",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": " 006 007 CAXIAS PREV.  ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "publicacao_rubrica",
+      "relevante": true,
+      "valor": 140000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "22 09.272.0014.2090.000 ENCARGOS COM INATIVOS E PENSIONISTAS                                -140.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "publicacao_rubrica",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": " 3.1.90.01.00 Aposentadorias Do Rpps, Reserva Remunerada E Reformas Dos F.R. Grupo: 0 2",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "05.281.738/0001-98",
+      "contratado": null,
+      "evidencia": "CNPJ: 05.281.738/0001-98, Prefeito Fábio José Gentil Pereira Rosa",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06.082.820/0001-56",
+      "contratado": null,
+      "evidencia": "MUNICIPIO DE CAXIAS:06082820000156",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FÁBIO JOSÉ GENTIL PEREIRA ROSA",
+      "evidencia": "FÁBIO JOSÉ GENTIL PEREIRA ROSA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LYCIA MAYARA WAQUIM",
+      "evidencia": "LYCIA MAYARA WAQUIM",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OTHON LUIZ MACHADO MARANHÃO",
+      "evidencia": "OTHON LUIZ MACHADO MARANHÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ADENILSON DIAS DE SOUZA",
+      "evidencia": "ADENILSON DIAS DE SOUZA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ISAÍAS JOSE DA SIVA NETO",
+      "evidencia": "ISAÍAS JOSE DA SIVA NETO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AMANDA KELLY GENTIL GUIMARÃES ROSA",
+      "evidencia": "AMANDA KELLY GENTIL GUIMARÃES ROSA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÔNICA CRISTINA MELO SANTOS GOMES",
+      "evidencia": "MÔNICA CRISTINA MELO SANTOS GOMES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRENO SILVEIRA LEITÃO",
+      "evidencia": "BRENO SILVEIRA LEITÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRO LEONARDO AGUIAR BASTOS",
+      "evidencia": "SANDRO LEONARDO AGUIAR BASTOS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANA ANDREA DA COSTA SOARES",
+      "evidencia": "LUCIANA ANDREA DA COSTA SOARES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PEDRO FONSECA MARINHO",
+      "evidencia": "PEDRO FONSECA MARINHO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ MIGUEL LOPES VIANA",
+      "evidencia": "JOSÉ MIGUEL LOPES VIANA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÁRCIA REGINA SEREJO MARINHO",
+      "evidencia": "MÁRCIA REGINA SEREJO MARINHO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ AUGUSTO PEREIRA NETO",
+      "evidencia": "JOSÉ AUGUSTO PEREIRA NETO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA LÚCIA XIMENES",
+      "evidencia": "ANA LÚCIA XIMENES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FAUSE ELOUF SIMÃO JUNIOR",
+      "evidencia": "FAUSE ELOUF SIMÃO JUNIOR",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WILLIAMS MARANHÃO ASSUNÇÃO",
+      "evidencia": "WILLIAMS MARANHÃO ASSUNÇÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA CÉLIA PEREIRA DAMASCENO DE MACÊDO",
+      "evidencia": "ANA CÉLIA PEREIRA DAMASCENO DE MACÊDO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ARNALDO ARRUDA DE OLIVEIRA",
+      "evidencia": "ARNALDO ARRUDA DE OLIVEIRA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MANOEL JOSÉ MACEDO SIMÃO",
+      "evidencia": "MANOEL JOSÉ MACEDO SIMÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FRANCISCO DE ASSIS OLIVEIRA MESQUITA",
+      "evidencia": "FRANCISCO DE ASSIS OLIVEIRA MESQUITA",
+      "fonte_decisao": "R3b pessoal-serie"
     }
   ]
 }

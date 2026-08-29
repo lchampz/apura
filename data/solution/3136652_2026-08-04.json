@@ -1,0 +1,19 @@
+{
+  "case_id": "3136652_2026-08-04",
+  "territory_id": "3136652",
+  "date": "2026-08-04",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "02.651.205/0001-62",
+      "fundamento": null,
+      "evidencia_trecho": "atribuições conforme decreto nº 3.332/2026, e tendo em vista o que dispõe o Art. 20 da Lei 13.465 de 11 de julho de 2017, NOTIFICA a vossa senhoria de que o Poder Público Municipal,",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.111
+    }
+  ]
+}

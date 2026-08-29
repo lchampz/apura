@@ -1,0 +1,19 @@
+{
+  "case_id": "3512605_2021-05-14",
+  "territory_id": "3512605",
+  "date": "2021-05-14",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 4680,
+      "contratado_cnpj": "28.981.540/0001-12",
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo – renovação do Contrato. CONTRATADO: INSTAR TEC EM INFORMATICA- COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA- ME OBJETO DO CONTRATO: Contratação de Empresa para prestação de serviços, elaboração, e manutenção de site do município, dentro do domínio coronelmacedo.sp.g",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.186
+    }
+  ]
+}

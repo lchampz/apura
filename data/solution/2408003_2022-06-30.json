@@ -1,0 +1,19 @@
+{
+  "case_id": "2408003_2022-06-30",
+  "territory_id": "2408003",
+  "date": "2022-06-30",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 3000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº 6.573, DE 30 DE JUNHO DE 2022 Abre Crédito Suplementar por Excesso de Arrecadação no valor de R$ R$ 2.888.100,72 para os fins que especifica e dá outras providências.",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.026
+    }
+  ]
+}

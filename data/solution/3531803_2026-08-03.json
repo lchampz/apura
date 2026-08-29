@@ -1,0 +1,19 @@
+{
+  "case_id": "3531803_2026-08-03",
+  "territory_id": "3531803",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Crédito Adicional Suplementar no valor de R$ 3 8 . 0 0 0 , 0 0 (trinta e oito mil reais), destinados à suplementação de dotação orçamentária da Prefeitura de Monte Mor” MURILO ANTONIO DE SOUSA RINALDO, Prefeito do Município de Monte Mor, Estado de São Paulo, no uso de suas atribu",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

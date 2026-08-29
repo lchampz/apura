@@ -1,0 +1,19 @@
+{
+  "case_id": "2408003_2026-08-03",
+  "territory_id": "2408003",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 4768,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo 001 ao contrato que fazem entre si a Câmara Municipal Mossoró/RN, JWM EMPREENDIMENTOS LTDA com o objeto contratação de empresa especializada na locação de veículo automotor para atender as necessidades da Presidência da Câmara Municipal de Mossoró, por um período de",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

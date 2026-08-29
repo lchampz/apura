@@ -1,0 +1,19 @@
+{
+  "case_id": "5003256_2026-08-03",
+  "territory_id": "5003256",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 10000,
+      "contratado_cnpj": "50.663.922/0001-57",
+      "fundamento": null,
+      "evidencia_trecho": "NOMEAR SERVIDOR O PREFEITO MUNICIPAL DE COSTA RICA, ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais conferidas pela Lei Orgânica do",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.044
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "4317202_2023-08-28",
+  "territory_id": "4317202",
+  "date": "2023-08-28",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 3587.5,
+      "contratado_cnpj": "88.546.890/0001-82",
+      "fundamento": null,
+      "evidencia_trecho": "Extrato do Contrato nº 219/2023 – Pregão Eletrônico nº 28/2023. Contratante: Município de Santa Rosa, representado pelo Sr. Prefeito Anderson Mantei. Contratada: Bruna Alves de Souza, representada pela Sra. Bruna Alves de Souza. Objeto: Aquisição de materiais esportivos diversos",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.079
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "2913903_2026-08-11",
+  "territory_id": "2913903",
+  "date": "2026-08-11",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "13.701.651/0001-50",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO. CONTRATO nº 185/2024 - Contrato de locação de imóvel para depósito cenográfico. CONTRATANTE: Prefeitura Municipal de Ipiaú- (CNPJ nº13.701.651/0001-50) - Secretaria Municipal de Cultura, Esporte, lazer e Turismo. CONTRATADO: NILSON FERNANDES DOS SANTOS, (CPF: 086.3",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.214
+    }
+  ]
+}

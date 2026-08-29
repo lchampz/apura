@@ -3,25 +3,734 @@
   "date": "2021-05-05",
   "atos": [
     {
-      "id": "ato-001",
-      "tipo": "dispensa_licitacao",
-      "relevante": true,
-      "valor": 421947.4,
-      "contratado_cnpj": "07.137.727/0001-64",
-      "fundamento": "CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III",
-      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III. Processo Licitatório Nº 042.1392/2020 – SDULESTE/PMT. EMPRESA: ARCON CONSTRUÇÕES E CONSULTORIA LTDA EPP. CNPJ: 07.137.727/0001-64. OBJETO: PAVIMENTAÇÃO EM PARALELEPÍPEDO NAS RUAS: 01. RUA PONTA NOVA, TRECHO 01: ENTRE AV. BRASIL E ESTACA 03+2,16M, CIDADE LESTE, BAIRRO VERDE LAR",
-      "gravidade": "alta",
-      "notas_rotulador": "Valor R$ 421.947,40 no mesmo bloco; dispensas 2017 republicadas excluídas"
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "648.659.593-00",
+      "contratado": "JANAINNA SAMMIA DE ALMEIDA MOURA",
+      "evidencia": "JANAINNA SAMMIA DE ALMEIDA MOURA Diretora Clínica (Hospital da Primavera) 648.659.593-00 Especial",
+      "fonte_decisao": "R3b pessoal-serie"
     },
     {
-      "id": "ato-002",
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "632.117.183-20",
+      "contratado": "AYLANA SOUSA DUTRA DE MELO",
+      "evidencia": "AYLANA SOUSA DUTRA DE MELO Diretora Clínica (Hospital Mariano Castelo Branco) 632.117.183-20 Especial",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "361.809.553-87",
+      "contratado": "OZIEL CARLOS BARBOSA LIMA",
+      "evidencia": "OZIEL CARLOS BARBOSA LIMA Diretor Clínico (Hospital do Satélite) 361.809.553-87 Especial",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "849.022.641-53",
+      "contratado": "VLADIMIR LENINE ANTOINE CALASSIO CHAUD",
+      "evidencia": "VLADIMIR LENINE ANTOINE CALASSIO CHAUD Diretor Clínico da UPA (UPA do Promorar) 849.022.641-53 Especial",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "428.910.273-53",
+      "contratado": "RAIMUNDO MILTON SOUSA MARTINS",
+      "evidencia": "EXONERAR o servidor comissionado RAIMUNDO MILTON SOUSA MARTINS, CPF nº 428.910.273-53, do cargo de Diretor Clínico (Hospital do Satélite)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "024.406.253-61",
+      "contratado": "UIATAN LIMA DE PAULA",
+      "evidencia": "EXONERAR o servidor comissionado UIATAN LIMA DE PAULA, CPF nº 024.406.253-61, do cargo de Gerente Executivo (Gerência Administrativa Financeira)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "031.400.823-39",
+      "contratado": "JOÃO PEDRO CARVALHO TORRES",
+      "evidencia": "NOMEAR JOÃO PEDRO CARVALHO TORRES, CPF nº 031.400.823-39, para exercer o cargo de Gerente Executivo (Gerência Administrativa Financeira)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "033.792.243-83",
+      "contratado": "EDÉSIA DAYANE DE OLIVEIRA MOUSINHO NUNES",
+      "evidencia": "resolve   NOMEAR  EDÉSIA DAYANE DE OLIVEIRA MOUSINHO NUNES, CPF nº 033.792.243-83, para exercer o cargo de Chefe de Coordenadoria de UBS - Tipo I (UBS do Parque Brasil)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "048.138.433-25",
+      "contratado": "ANDREIA REIS COSTA",
+      "evidencia": "resolve  TORNAR SEM EFEITO  a nomeação de ANDREIA REIS COSTA, CPF nº 048.138.433-25, constante na Portaria  nº 428, de 09.04.2021",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "953.774.843-04",
+      "contratado": "HELIELSON FÁBIO DA SILVA FONSECA",
+      "evidencia": "resolve   NOMEAR  HELIELSON FÁBIO DA SILVA FONSECA, CPF nº 953.774.843-04, para exercer o cargo de Chefe de Coordenadoria da Residência Terapêutica",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "347.434.928-74",
+      "contratado": "HYLANA DE SOUSA BRANDÃO SANTOS",
+      "evidencia": "resolve  EXONERAR,  a pedido, a servidora pública municipal HYLANA DE SOUSA BRANDÃO SANTOS, CPF nº 347.434.928-74, matrícula nº 055298",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "026.916.883-48",
+      "contratado": "MAURÍCIO DE SOUSA SANTOS",
+      "evidencia": "MAURÍCIO DE SOUSA SANTOS Chefe de Coordenadoria de UBS – Tipo II  (UBS do Parque Flamboyant) 026.916.883-48 DAM-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "805.328.883-91",
+      "contratado": "ESTEFÂNIA DE SOUSA VIEIRA",
+      "evidencia": "ESTEFÂNIA DE SOUSA VIEIRA Chefe do SAME – UBS Tipo II (UBS da Vila Confiança) 805.328.883-91 DAM-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "808.806.223-34",
+      "contratado": "VALCLEIDE AQUINO CARDOSO",
+      "evidencia": "VALCLEIDE AQUINO CARDOSO Chefe do Setor Financeiro  (Hospital do Dirceu) 808.806.223-34 DAM-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "739.482.883-87",
+      "contratado": "LUCÉLIA SOUSA EVANGELISTA",
+      "evidencia": "resolve   NOMEAR  LUCÉLIA SOUSA EVANGELISTA, CPF nº 739.482.883-87, para exercer o cargo de Chefe de Serviços Gerais (Hospital do Buenos Aires)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
       "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LIVIA MARIA MACEDO SANTOS RAMOS",
+      "evidencia": "RESOLVE: COLOCAR à disposição da Superintendência Municipal de Transporte e Trânsito - STRANS, com ônus para o órgão de origem, até 31.12.2021, o(a) servidor(a) LIVIA MARIA MACEDO SANTOS RAMOS, matrícula nº 68930",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CARLOS ALBERTO PASSOS SANTANA",
+      "evidencia": "RESOLVE: RENOVAR a disposição do(a) servidor(a) CARLOS ALBERTO PASSOS SANTANA, matrícula nº 1908, ocupante do cargo de Auxiliar Operacional Administrativo/Motorista",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SUELY SOARES DE ARAUJO FERREIRA",
+      "evidencia": "RESOLVE: COLOCAR à disposição da Fundação Wall Ferraz - FWF, com ônus para o órgão de origem, até 31.12.2021, o(a) servidor(a) SUELY SOARES DE ARAUJO FERREIRA, matrícula nº 4069",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "convoca os abaixo relacionados, classificados em Concurso Público realizado pela Fundação Carlos Chagas, Edital nº 01/2016",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "016.796.643-01",
+      "contratado": "Ennio Sales Cavalcante Vieira",
+      "evidencia": "Ennio Sales Cavalcante Vieira 016.796.643-01",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "018.011.903-64",
+      "contratado": "Vinicius Sousa Andrade",
+      "evidencia": "Vinicius Sousa Andrade 018.011.903-64",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.674.613-60",
+      "contratado": "Caroline Barbosa Alves",
+      "evidencia": "Caroline Barbosa Alves 000.674.613-60",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "012.855.283-28",
+      "contratado": "Nélio Vinícius Martins de Araújo",
+      "evidencia": "Nélio Vinícius Martins de Araújo 012.855.283-28",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 50000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º Fica alterado o Quadro de Detalhamento da Despesa - QDD do exercício 2021, das Unidades Orçamentárias relacionadas abaixo",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Na Portaria N° 003/2021, que Altera o Quadro de Detalhamento da Despesa- QDD para o exercício de 2021",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "11.184.393/0001-57",
+      "contratado": "SIQUEIRA CASTRO - ADVOGADOS",
+      "evidencia": "legal do contribuinte SIQUEIRA CASTRO - ADVOGADOS, CNPJ 11.184.393/0001-57, CMC 103.176-7, NOTIFICADO do  Termo Final de Fiscalização",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2200,
+      "contratado_cnpj": "11.595.485/0001-20",
+      "contratado": "M B HOTELARIA E TURISMO LTDA",
+      "evidencia": "RATIFICO a contratação direta, mediante DISPENSA DE LICITAÇÃO, para a AQUISIÇÃO DE SERVIÇOS DE HOSPEDAGEM, com a empresa M B HOTELARIA E TURISMO LTDA, nome fantasia PALÁCIO DO RIO HOTEL, registrada sob o CNPJ nº 11.595.485/0001-20",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 34402,
+      "contratado_cnpj": "10.433.267/0001-26",
+      "contratado": "IMPRESSÃO & CIA. EMPREENDIMENTOS EM INFORMÁTICA LTDA-EPP",
+      "evidencia": "RATIFICO a contratação direta, mediante DISPENSA DE LICITAÇÃO, para a contratação de empresa especializada na prestação de serviços de recargas de tonners",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 7000,
+      "contratado_cnpj": "23.633.953/0001-92",
+      "contratado": "J A COSTA EVENTOS - ME",
+      "evidencia": "RATIFICO a contratação direta, mediante DISPENSA DE LICITAÇÃO, para a LOCAÇÃO DE SISTEMA DE ILUMINAÇÃO adequada para show musical dançante",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1313648.49,
+      "contratado_cnpj": null,
+      "contratado": "REI ARTUR TRANSPORTES DE PASSAGEIROS E LIMPEZA EIRELI",
+      "evidencia": "Valor Anual - Lote I: R$ 1.313.648,49 (um milhão, trezentos e treze mil, seiscentos e quarenta e oito reais e quarenta e nove centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1050248.43,
+      "contratado_cnpj": null,
+      "contratado": "SOUSA CAMPELO TRANSPORTES LTDA",
+      "evidencia": "Valor Anual - Lote VI: R$ 1.050.248,43 (um milhão, cinquenta mil, duzentos e quarenta e oito reais e quarenta e três centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1194829.02,
+      "contratado_cnpj": null,
+      "contratado": "SOUSA CAMPELO TRANSPORTES LTDA",
+      "evidencia": "Valor Anual - Lote IV: R$ 1.194.829,02 (um milhão, cento e noventa e quatro mil oitocentos e vinte e nove reais e dois centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1207864.35,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Valor Anual - Lote V: R$ 1.207.864,35 (um milhão, duzentos e sete mil, oitocentos e sessenta e quatro reais e trinta e cinco centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1319922.45,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Valor Anual - Lote VII: R$ 1.319.922,45 (Um milhão, trezentos e dezenove mil, novecentos e vinte e dois reais e quarenta e cinco centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXTRATO PARCIAL DA ATA DE REGISTRO DE PREÇOS Nº 005/2021/SEMEC/PMT. PROCESSO LICITATÓRIO Nº 042-0610/2020/SEMEC/PMT. PREGÃO ELETRÔNICO SRP Nº 017/2020/SEMEC/PMT.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OLAVO JOSÉ IBIAPINA ALMEIDA",
+      "evidencia": "DESIGNAR OS SERVIDOR MUNICIPAL PARA ACOMPANHAR E FISCALIZAR AS PARCERIAS ELENCADAS ABAIXO, CELEBRADAS COM AS RESPECTIVAS ENTIDADES",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TERMO DE COLABORAÇÃO Nº 01/2021 – FUNACI/ CENTROS DE CONVIVÊNCIA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "subsidio",
       "relevante": true,
       "valor": 655063.68,
       "contratado_cnpj": "69.620.425/0001-08",
-      "fundamento": "TERMO DE COLABORAÇÃO Nº 03/2020",
-      "evidencia_trecho": "EXTRATO DE PUBLICAÇÃO DO TERCEIRO ADITIVO AO TERMO DE COLABORAÇÃO Nº 03/2020. PROCESSO Nº: 00049.004674/2021-23.CONCEDENTE: SECRETÁRIA MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS – SEMCASPI CNPJ: 06.554.869/0008-30.ORGANIZAÇÃO DA SOCIEDADE CIVIL: FUNDAÇÃO CAJUÍNA CNPJ: 69.620.425/0001-08.OBJETO: A REDUÇÃO DE VALOR E PRORROGAÇÃO DE VIGÊNCIA CARACTERIZANDO O MONTANTE NO VALOR DE R$ 655.063,68 (SEISCENTOS E CINQUENTA E CINCO MIL, SESSENTA E OITO CENTAVOS)",
-      "gravidade": "alta"
+      "contratado": "FUNDAÇÃO CAJUÍNA",
+      "evidencia": "EXTRATO DE PUBLICAÇÃO DO TERCEIRO ADITIVO AO TERMO DE COLABORAÇÃO Nº 03/2020",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 56249.35,
+      "contratado_cnpj": "08.343.492/0001-20",
+      "contratado": "MRV ENGENHARIA E PARTICIPALÇÕES S.A",
+      "evidencia": "ENGENHARIA E PARTICIPALÇÕES S.A deverá pagar o valor de R$ 56.249,35 (cinquenta e seis mil, duzentos e quarenta e nove reais e trinta e cinco centavos) à Secretaria Municipal de Meio Ambiente",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONCEIÇÃO DE MARIA PINHEIRO",
+      "evidencia": "DESIGNAR como Fiscal e Gestor do Contrato nº 03/2021 - SMPM/PMT, celebrado entre o Município de Teresina, através da Secretaria Municipal de Políticas Públicas para Mulheres – SMPM e a empresa SAULO MACIEL MUNIZ SILVA EPP",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 151.2,
+      "contratado_cnpj": "28.064.926/0001-60",
+      "contratado": "SAULO MACIEL MUNIZ SILVA, EPP",
+      "evidencia": "EXTRATO DO CONTRATO Nº 03/2021 – SMPM/PMT",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "286.703.703-44",
+      "contratado": "FERNANDA MÁRCIA AGUIAR E SILVA",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 FERNANDA MÁRCIA AGUIAR E SILVA CHEFE DE CITOLOGIA DO RAUL BACELAR 286.703.703-44",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "799.586.133-87",
+      "contratado": "CRISTIANE CARLA DA COSTA E SILVA LIMA",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 CRISTIANE CARLA DA COSTA E SILVA LIMA CHEFE DE NÚCLEO DO RAUL BACELAR (NÚCLEO FINANCEIRO) 799.586.133-87",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "040.041.073-77",
+      "contratado": "GUTTIERRE RODRIGUES GOMES",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 GUTTIERRE RODRIGUES GOMES CHEFE DE NÚCLEO DO RAUL BACELAR (NÚCLEO DE INFORMÁTICA) 040.041.073-77",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "054.839.773-40",
+      "contratado": "JOESLEY DOS SANTOS BRITO",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 JOESLEY DOS SANTOS BRITO CHEFE DE NÚCLEO DO RAUL BACELAR (NÚCLEO ADMINISTRATIVO) 054.839.773-40",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "601.039.943-27",
+      "contratado": "JULIANA REIS COSTA",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 JULIANA REIS COSTA CHEFE DE SECRETARIA DO RAUL BACELAR 601.039.943-27",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "045.512.663-10",
+      "contratado": "RAIJUCE RIBEIRO DE CARVALHO",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 RAIJUCE RIBEIRO DE CARVALHO CHEFE DE SECRETARIA DO RAUL BACELAR 045.512.663-10",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "980.152.303-49",
+      "contratado": "THAYLA ESTERFFENY COSTA DE ARAUJO",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 THAYLA ESTERFFENY COSTA DE ARAUJO ASSESSOR DE EQUIPE TÉCNICA 980.152.303-49",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "712.022.503-00",
+      "contratado": "JOSELENA GOMES FERREIRA CASTRO",
+      "evidencia": "NOMEAÇÕES INTERINAS DE 01 A 31 DE MARÇO DE 2021 JOSELENA GOMES FERREIRA CASTRO ASSESSOR DE EQUIPE TÉCNICA 712.022.503-00",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "003.241.883-31",
+      "contratado": "ELIEL DOS SANTOS PEREIRA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 24 DE MARÇO ELIEL DOS SANTOS PEREIRA DIRETOR DO SAMU 003.241.883-31",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "551.933.583-49",
+      "contratado": "JAMES RICARDO SOARES DE BRITO",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 24 DE MARÇO JAMES RICARDO SOARES DE BRITO CHEFE DE GERÊNCIA MÉDICA DO SAMU 551.933.583-49",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "002.545.143-08",
+      "contratado": "ROGÉRIO DA CUNHA ALVES",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 24 DE MARÇO ROGÉRIO DA CUNHA ALVES CHEFE DE GERÊNCIA DE ENFERMAGEM DO SAMU 002.545.143-08",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "018.471.773-60",
+      "contratado": "M A R C I O N Í L I A PAULA DE BRITO E SILVA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 24 DE MARÇO M A R C I O N Í L I A PAULA DE BRITO E SILVA CHEFE DE SECRETARIA DE UNIDADE (GRUPO I E II) 018.471.773-60",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "003.241.883-31",
+      "contratado": "ELIEL DOS SANTOS PEREIRA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 A 30 DE ABRIL ELIEL DOS SANTOS PEREIRA DIRETOR DO SAMU 003.241.883-31",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "551.933.583-49",
+      "contratado": "JAMES RICARDO SOARES DE BRITO",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 A 30 DE ABRIL JAMES RICARDO SOARES DE BRITO CHEFE DE GERÊNCIA MÉDICA DO SAMU 551.933.583-49",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-056",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "002.545.143-08",
+      "contratado": "ROGÉRIO DA CUNHA ALVES",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 A 30 DE ABRIL ROGÉRIO DA CUNHA ALVES CHEFE DE GERÊNCIA DE ENFERMAGEM DO SAMU 002.545.143-08",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-057",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "018.471.773-60",
+      "contratado": "M A R C I O N Í L I A PAULA DE BRITO E SILVA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 A 30 DE ABRIL M A R C I O N Í L I A PAULA DE BRITO E SILVA CHEFE DE SECRETARIA DE UNIDADE (GRUPO I E II) 018.471.773-60",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-058",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "713.424.943-34",
+      "contratado": "JOÃO DE DEUS PEREIRA FILHO",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 DE MARÇO DE 2021 A 23 DE MARÇO DE 2021 JOÃO DE DEUS PEREIRA FILHO DIRETOR DO SAMU 713.424.943-34",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-059",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "029.716.113-02",
+      "contratado": "LILIAN GOMES DE SOUSA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 DE MARÇO DE 2021 A 23 DE MARÇO DE 2021 LILIAN GOMES DE SOUSA CHEFE DE GERÊNCIA MÉDICA DO SAMU 029.716.113-02",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-060",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "003.241.883-31",
+      "contratado": "ELIEL DOS SANTOS PEREIRA",
+      "evidencia": "SAMU - NOMEAR COM EFEITO A PARTIR DE 01 DE MARÇO DE 2021 A 23 DE MARÇO DE 2021 ELIEL DOS SANTOS PEREIRA CHEFE DE GERÊNCIA DE ENFERMAGEM DO SAMU 003.241.883-31",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-061",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESOLVE FAZER ERRATA:Art. 1º ONDE SE LÊ: : \"Designar os servidores da tabela abaixo (...) no âmbito da Centro de Diagnóstico Dr. Raul Bacelar (...)» LEIA-SE: «Designar os servidores da tabela abaixo (...) no âmbito do SAMU (...)»",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-062",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXTRATO DO TERCEIRO EDITAL DE CONVOCAÇÃO DO PROCESSO SELETIVO SIMPLIFICADO Nº 001/2021/FWF",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-063",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 421947.4,
+      "contratado_cnpj": "07.137.727/0001-64",
+      "contratado": "ARCON CONSTRUÇÕES E CONSULTORIA LTDA EPP",
+      "evidencia": "EXTRATO DO CONTRATO Nº 005/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-064",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 421947.4,
+      "contratado_cnpj": "07.137.727/0001-64",
+      "contratado": "ARCON CONSTRUÇÕES E CONSULTORIA LTDA EPP",
+      "evidencia": "adjudico o seu objeto que trata da Contratação de Empresa de Engenharia para a execução da(s) obra(s) e/ou serviço(s) de construção de PAVIMENTAÇÃO EM PARALELEPÍPEDO",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-065",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 426450.83,
+      "contratado_cnpj": "34.963.306/0001-65",
+      "contratado": "CONSTRUTORA ITARARE LTDA",
+      "evidencia": "EXTRATO DO CONTRATO Nº 009/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 025/2020 – CPL/OBRAS II.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-066",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 426450.83,
+      "contratado_cnpj": "34.963.306/0001-65",
+      "contratado": "ARCON CONSTRUÇÕES E CONSULTORIA LTDA EPP",
+      "evidencia": "sendo o VALOR TOTAL  de R$ 426.450,83 (quatrocentos vinte seis mil, quatrocentos cinquenta reais e oitenta três centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-067",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "23.016.575/0001-06",
+      "contratado": "ENGEPLANTE CONSULTORIA E PROJETOS",
+      "evidencia": "EXTRATO DO TERMO ADITIVO Nº 004 AO CONTRATO Nº 036/2019. REFERENTE AO EDITAL DE CREDENCIAMENTO Nº 001/2018. EMPRESA: ENGEPLANTE CONSULTORIA E PROJETOS. CNPJ: 23.016.575/0001-06.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-068",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "03.936.360/0001-98",
+      "contratado": "CWC CONSTRUTORA LTDA - EPP",
+      "evidencia": "EXTRATO DO TERMO ADITIVO Nº 003 AO CONTRATO Nº 085/2019. REFERENTE A CONCORRÊNCIA Nº 37/2019. EMPRESA: CWC CONSTRUTORA LTDA - EPP. CNPJ: 03.936.360/0001-98.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-069",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "23.016.575/0001-06",
+      "contratado": "ENGEPLANTE CONSULTORIA E PROJETOS",
+      "evidencia": "EXTRATO DO TERMO ADITIVO Nº 002 AO CONTRATO Nº 015/2020. REFERENTE AO CREDENCIAMENTO Nº 002/2020. EMPRESA: ENGEPLANTE CONSULTORIA E PROJETOS. CNPJ: 23.016.575/0001-06.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-070",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "41.263.013/0001-30",
+      "contratado": "EMPRESA TERESINENSE DE PROCESSAMENTO DE DADOS – PRODATER",
+      "evidencia": "EXTRATO DE CONVÊNIO DE COOPERAÇÃO TÉCNICA E FINANCEIRA N° 01/2021.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-071",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 25976.22,
+      "contratado_cnpj": "08.181.318/0001-28",
+      "contratado": "MELO FISIOTERAPIA LTDA – ME (FISIOCARE)",
+      "evidencia": "TOTAL: R$ 25.976,22. Valor mensal estimado: R$ 25.976,22 (vinte e cinco mil novecentos e setenta e seis reais e vinte e dois centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-072",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 20000000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO. CONCORRÊNCIA PÚBLICA Nº 001/2021–SEMCOM/SEMA.",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-073",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1896837.78,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO CONCORRÊNCIA PÚBLICA Nº 002/2021 -  CPL/OBRAS II.",
+      "fonte_decisao": "R5 licitacao-futura"
     }
   ]
 }

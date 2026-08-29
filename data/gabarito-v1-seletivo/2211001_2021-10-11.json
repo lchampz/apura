@@ -1,0 +1,38 @@
+{
+  "territory_id": "2211001",
+  "date": "2021-10-11",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 20010.0,
+      "contratado_cnpj": "00.557.774/0001-18",
+      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 004/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: TEIXEIRA E LEITE LTDA, CNPJ: 00.557.774/0001-18; DO OBJETO: Fornecimento de material de consumo (Água Mineral - copo 200 ml e galão 20l) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 20.010,00 (vinte mil e dez reais)",
+      "gravidade": "media",
+      "notas_rotulador": "Teresina denso — extrato 2021 entre republicações 2017"
+    },
+    {
+      "id": "ato-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 4752.25,
+      "contratado_cnpj": "06.611.446/0001-39",
+      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico SRP nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: L.G. CARVALHO & CIA LTDA, CNPJ: 06.611.446/0001-39; DO OBJETO: Fornecimento de material de consumo (Copo Descartável 180 ml e Café 250g) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 4.752,25 (Quatro mil, setecentos e cinquenta e dois reais e vinte e cinco centavos)",
+      "gravidade": "media"
+    },
+    {
+      "id": "ato-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 3079.3,
+      "contratado_cnpj": "02.939.111/0001-93",
+      "fundamento": "Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 006/2021-SEMA. Processo Administrativo nº 00042-001003/2021-65 – SEMA/PMT – Pregão Eletrônico nº 015/2021-PMT/SEMA, CONTRATANTE: Secretaria Municipal de Administração e Recursos Humanos – SEMA; CNPJ: 06.554.869/0007-50; CONTRATADA: J R PESSOA FILHO EIRELI, CNPJ: 02.939.111/0001-93; DO OBJETO: Fornecimento de material de consumo (Açúcar 1kg, Copo Descartável 50 ml e Cajuína) visando atender as necessidades da SEMA/PMT; FUNDAMENTAÇÃO LEGAL: Leis Federais 10.520/2002 e 8.666/93 e suas alterações posteriores; DO PREÇO: A contratada receberá a importância de R$ 3.079,30 (Três mil, setenta e nove reais e trinta centavos)",
+      "gravidade": "media",
+      "notas_rotulador": "ERRATA ao contrato 006 não é ato novo — excluída"
+    }
+  ]
+}

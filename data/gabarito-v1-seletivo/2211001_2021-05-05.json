@@ -1,0 +1,27 @@
+{
+  "territory_id": "2211001",
+  "date": "2021-05-05",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 421947.4,
+      "contratado_cnpj": "07.137.727/0001-64",
+      "fundamento": "CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III",
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 005/2021 – SDU/LESTE-PMT. CONCORRÊNCIA Nº 024/2020 – CPL/OBRAS III. Processo Licitatório Nº 042.1392/2020 – SDULESTE/PMT. EMPRESA: ARCON CONSTRUÇÕES E CONSULTORIA LTDA EPP. CNPJ: 07.137.727/0001-64. OBJETO: PAVIMENTAÇÃO EM PARALELEPÍPEDO NAS RUAS: 01. RUA PONTA NOVA, TRECHO 01: ENTRE AV. BRASIL E ESTACA 03+2,16M, CIDADE LESTE, BAIRRO VERDE LAR",
+      "gravidade": "alta",
+      "notas_rotulador": "Valor R$ 421.947,40 no mesmo bloco; dispensas 2017 republicadas excluídas"
+    },
+    {
+      "id": "ato-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 655063.68,
+      "contratado_cnpj": "69.620.425/0001-08",
+      "fundamento": "TERMO DE COLABORAÇÃO Nº 03/2020",
+      "evidencia_trecho": "EXTRATO DE PUBLICAÇÃO DO TERCEIRO ADITIVO AO TERMO DE COLABORAÇÃO Nº 03/2020. PROCESSO Nº: 00049.004674/2021-23.CONCEDENTE: SECRETÁRIA MUNICIPAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS INTEGRADAS – SEMCASPI CNPJ: 06.554.869/0008-30.ORGANIZAÇÃO DA SOCIEDADE CIVIL: FUNDAÇÃO CAJUÍNA CNPJ: 69.620.425/0001-08.OBJETO: A REDUÇÃO DE VALOR E PRORROGAÇÃO DE VIGÊNCIA CARACTERIZANDO O MONTANTE NO VALOR DE R$ 655.063,68 (SEISCENTOS E CINQUENTA E CINCO MIL, SESSENTA E OITO CENTAVOS)",
+      "gravidade": "alta"
+    }
+  ]
+}

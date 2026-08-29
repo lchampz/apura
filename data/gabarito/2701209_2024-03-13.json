@@ -3,15 +3,154 @@
   "date": "2024-03-13",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "dispensa_licitacao",
       "relevante": true,
       "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ATO DE AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Em cumprimento ao artigo 72, VIII da Lei Federal nº 14.333/2021,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AUTORIZO o referido processo de dispensa de licitação nº",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "005/2024, considerando os documentos que consta dos autos do",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "presente processo em epígrafe, através da empresa AUTORIZAÇÃO",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "do PREFEITO, seguem os autos para que seja formalizado o",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Contrato nº 007/2024, que celebram entre si o Município de",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "L F COMERCIO E VARIEDADES LTDA",
+      "evidencia": "Cacimbinhas/AL e a empresa L F COMERCIO E VARIEDADES",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "L F COMERCIO E VARIEDADES LTDA",
+      "evidencia": "LTDA, pessoa jurídica de direito privado, inscrita no CNPJ/MF nº",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
       "contratado_cnpj": "36.720.866/0001-14",
-      "fundamento": null,
-      "evidencia_trecho": "ATO DE AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO Em cumprimento ao artigo 72, VIII da Lei Federal nº 14.333/2021, AUTORIZO o referido processo de dispensa de licitação nº 005/2024",
-      "gravidade": "media",
-      "notas_rotulador": "autorização de dispensa — valor ausente no texto publicado"
+      "contratado": "L F COMERCIO E VARIEDADES LTDA",
+      "evidencia": "36.720.866/0001-14, com sede na Rua Pedro Soares da Mota, 212,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "36.720.866/0001-14",
+      "contratado": "L F COMERCIO E VARIEDADES LTDA",
+      "evidencia": "São Cristóvão, Palmeira dos Índios (AL), CEP 57.601-010, com",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "fulcro na inteligência do artigo 75, inciso II da Lei 14.133/2021,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "36.720.866/0001-14",
+      "contratado": "L F COMERCIO E VARIEDADES LTDA",
+      "evidencia": "ficando a mesma, regulamente convocada para assinatura do contrato",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ou instrumento equivalente, dentro do prazo e nas condições previstas",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "do artigo 90, caput, da Lei n.º 14.133/21.",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

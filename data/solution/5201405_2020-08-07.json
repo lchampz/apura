@@ -1,0 +1,19 @@
+{
+  "case_id": "5201405_2020-08-07",
+  "territory_id": "5201405",
+  "date": "2020-08-07",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 16370,
+      "contratado_cnpj": "01.005.727/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO N° 141/2020. AO CONTRATO Nº 53/2017. PROCESSO ADMINISTRATIVO Nº 2020.024.083. LOCATÁRIO: Município de Aparecida de Goiânia, pessoa jurídica de direito pú- blico interno, inscrito no CNPJ/MF sob o nº 01.005.727/0001-24, com sede na Rua Gervásio Pinheiro, Área Pública",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.157
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "3300456_2026-08-01",
+  "territory_id": "3300456",
+  "date": "2026-08-01",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Município, resolve NOMEAR para exercer o cargo em comissão de Assessor de Serviço, símbolo DAS-8, na Secretaria Municipal",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.24
+    }
+  ]
+}

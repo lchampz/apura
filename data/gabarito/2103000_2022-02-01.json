@@ -1,5 +1,296 @@
 {
   "territory_id": "2103000",
   "date": "2022-02-01",
-  "atos": []
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "05.281.738/0001-98",
+      "contratado": null,
+      "evidencia": "CNPJ: 05.281.738/0001-98, Prefeito Fábio José Gentil Pereira Rosa",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06.082.820/0001-56",
+      "contratado": null,
+      "evidencia": "MUNICIPIO DE CAXIAS:06082820000156",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ASSUNTO:  SUSPENSÃO  DAS  CIRURGIAS ELETIVAS DEVIDO AO AUMENTO EXPRESSIVO DE  CASOS  POSITIVOS  PARA  COVID-19  EM NOSSO MUNICÍPIO.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "a Secretaria Municipal de Saúde de  Caxias  determina  a  interrupção  das  cirurgias eletivas  não  essenciais  em  hospitais  rede  pública municipal.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica  determinada  também  a  redução  do  fluxo  de pessoas nos ambulatórios, a partir da reorganização das  agendas  de  consultas",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto Estadual nº 37.360,  de  03  de  janeiro  de  2022,  que  renova  a declaração  do  estado  de  calamidade  pública no Estado  do  Maranhão",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA/SES/MA Nº 38, DE 13 DE JANEIRO DE 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto 271/2021",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÔNICA CRISTINA MELO SANTOS GOMES",
+      "evidencia": "Mônica Cristina Melo Santos Gomes",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LYCIA MAYARA WAQUIM",
+      "evidencia": "LYCIA MAYARA WAQUIM",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OTHON LUIZ MACHADO MARANHÃO",
+      "evidencia": "OTHON LUIZ MACHADO MARANHÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ADENILSON DIAS DE SOUZA",
+      "evidencia": "ADENILSON DIAS DE SOUZA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ISAÍAS JOSE DA SIVA NETO",
+      "evidencia": "ISAÍAS JOSE DA SIVA NETO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AMANDA KELLY GENTIL GUIMARÃES ROSA",
+      "evidencia": "AMANDA KELLY GENTIL GUIMARÃES ROSA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÔNICA CRISTINA MELO SANTOS GOMES",
+      "evidencia": "MÔNICA CRISTINA MELO SANTOS GOMES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRENO SILVEIRA LEITÃO",
+      "evidencia": "BRENO SILVEIRA LEITÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRO LEONARDO AGUIAR BASTOS",
+      "evidencia": "SANDRO LEONARDO AGUIAR BASTOS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANA ANDREA DA COSTA SOARES",
+      "evidencia": "LUCIANA ANDREA DA COSTA SOARES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PEDRO FONSECA MARINHO",
+      "evidencia": "PEDRO FONSECA MARINHO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ MIGUEL LOPES VIANA",
+      "evidencia": "JOSÉ MIGUEL LOPES VIANA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÁRCIA REGINA SEREJO MARINHO",
+      "evidencia": "MÁRCIA REGINA SEREJO MARINHO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ AUGUSTO PEREIRA NETO",
+      "evidencia": "JOSÉ AUGUSTO PEREIRA NETO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA LÚCIA XIMENES",
+      "evidencia": "ANA LÚCIA XIMENES",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FAUSE ELOUF SIMÃO JUNIOR",
+      "evidencia": "FAUSE ELOUF SIMÃO JUNIOR",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WILLIAMS MARANHÃO ASSUNÇÃO",
+      "evidencia": "WILLIAMS MARANHÃO ASSUNÇÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA CÉLIA PEREIRA DAMASCENO DE MACÊDO",
+      "evidencia": "ANA CÉLIA PEREIRA DAMASCENO DE MACÊDO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ARNALDO ARRUDA DE OLIVEIRA",
+      "evidencia": "ARNALDO ARRUDA DE OLIVEIRA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MANOEL JOSÉ MACEDO SIMÃO",
+      "evidencia": "MANOEL JOSÉ MACEDO SIMÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FRANCISCO DE ASSIS OLIVEIRA MESQUITA",
+      "evidencia": "FRANCISCO DE ASSIS OLIVEIRA MESQUITA",
+      "fonte_decisao": "R3b pessoal-serie"
+    }
+  ]
 }

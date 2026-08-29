@@ -1,0 +1,19 @@
+{
+  "case_id": "5003256_2023-12-08",
+  "territory_id": "5003256",
+  "date": "2023-12-08",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "37.541.885/0001-46",
+      "fundamento": null,
+      "evidencia_trecho": "Extrato do Contrato 004/2023 Partes: Serviço de Previdência Municipal de Costa Rica RTM consultores Associados LTDA - ME Objeto: Prestação de Serviços de Reavaliação atuarial para o exercício de 2024 Preço: 5.950,00 Prazo: 30 dias após validação dos dados Vigência Contratual:180",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.196
+    }
+  ]
+}

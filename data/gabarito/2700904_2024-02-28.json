@@ -3,36 +3,104 @@
   "date": "2024-02-28",
   "atos": [
     {
-      "id": "ato-001",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
       "relevante": true,
-      "valor": 1050750.0,
+      "valor": 1050750,
       "contratado_cnpj": "26.824.455/0001-15",
-      "fundamento": null,
-      "evidencia_trecho": "Contrato nº 03130008-03/2023, firmado em 05/09/2023, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto: Prestação de serviços de locação de máquinas e veículos pesados por hora",
-      "gravidade": "alta",
-      "notas_rotulador": "extrato de contrato AMA — locação máquinas R$ 1.050.750,00"
+      "contratado": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "evidencia": "FONTE: 1500; Valor: R$ 1.050.750,00 (um milhão, cinquenta mil e ",
+      "fonte_decisao": "R20 materialidade"
     },
     {
-      "id": "ato-002",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
       "relevante": true,
-      "valor": 1997388.0,
+      "valor": 1997388,
       "contratado_cnpj": "26.824.455/0001-15",
-      "fundamento": null,
-      "evidencia_trecho": "Espécie: 2º Termo Aditivo ao Contrato nº 62/2021, firmado em 31/12/2021, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto: prorrogação do prazo de vigência do contrato até 30/12/2023",
-      "gravidade": "alta"
+      "contratado": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "evidencia": "Valor Global Estimado: R$ 1.997.388,00 (um milhão, novecentos e noventa ",
+      "fonte_decisao": "R19 clausula-contratual"
     },
     {
-      "id": "ato-003",
-      "tipo": "dispensa_licitacao",
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
       "relevante": true,
-      "valor": 2452750.0,
+      "valor": 2452750,
       "contratado_cnpj": "29.276.874/0001-58",
-      "fundamento": null,
-      "evidencia_trecho": "Contrato nº 12180004-01/2024, firmado em 07/02/2024, com a empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis",
-      "gravidade": "alta",
-      "notas_rotulador": "primeiro de série de 8 contratos de combustível — pipeline segmenta por Código Identificador"
+      "contratado": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia": "Contrato nº 12180004-01/2024, firmado em 07/02/2024, com a ",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1221125,
+      "contratado_cnpj": "29.276.874/0001-58",
+      "contratado": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia": "Contrato nº 12180004-02/2024, firmado em 07/02/2024, com a ",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3172500,
+      "contratado_cnpj": "29.276.874/0001-58",
+      "contratado": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia": "1500; Valor: R$ 3.172.500,00 (três milhões, cento e setenta e dois mil ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 38070,
+      "contratado_cnpj": "29.276.874/0001-58",
+      "contratado": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia": "Valor: R$ 38.070,00 (trinta e oito mil e setenta reais); Signatários: ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 753890,
+      "contratado_cnpj": "40.921.967/0001-20",
+      "contratado": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia": "753.890,00 (setecentos e cinquenta e três mil e oitocentos e noventa ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 440625,
+      "contratado_cnpj": "40.921.967/0001-20",
+      "contratado": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia": "440.625,00 (quatrocentos e quarenta mil e seiscentos e vinte e cinco ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 546375,
+      "contratado_cnpj": "40.921.967/0001-20",
+      "contratado": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia": "1500; Valor: R$ 546.375,00 (quinhentos e quarenta e seis mil e ",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 14100,
+      "contratado_cnpj": "40.921.967/0001-20",
+      "contratado": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia": "Valor: R$ 14.100,00 (quatorze mil e cem reais); Signatários: pelo ",
+      "fonte_decisao": "R20 materialidade"
     }
   ]
 }

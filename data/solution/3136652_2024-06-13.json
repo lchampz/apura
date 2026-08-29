@@ -1,0 +1,19 @@
+{
+  "case_id": "3136652_2024-06-13",
+  "territory_id": "3136652",
+  "date": "2024-06-13",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº. 200/2024 DETERMINA O RETORNO DA LICENÇA PARA DESEMPENHO DE MANDATO CLASSISTA O Prefeito Municipal de Juatuba, no uso de suas",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.198
+    }
+  ]
+}

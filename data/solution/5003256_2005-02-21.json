@@ -1,0 +1,19 @@
+{
+  "case_id": "5003256_2005-02-21",
+  "territory_id": "5003256",
+  "date": "2005-02-21",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 51000,
+      "contratado_cnpj": "15.389.596/0001-30",
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo ao Con- trato 341/2004 Processo: 5669/2004 Convite: 019/20004 Partes: Prefeitura Municipal de Costa Rica Delta Engenharia e Construções Ltda Objeto: Prorrogação de prazo de execução Aparo legal: artigo 65 inciso II da Lei 8666/93 Ratificam-se as demais cláusulas não",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.101
+    }
+  ]
+}

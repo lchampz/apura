@@ -1,0 +1,130 @@
+{
+  "case_id": "2700904_2024-02-28",
+  "territory_id": "2700904",
+  "date": "2024-02-28",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T01:01:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 1050750,
+      "contratado_ou_nomeado": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "cnpj_cpf": "26.824.455/0001-15",
+      "data_ato": "2023-09-05",
+      "evidencia_trecho": "FONTE: 1500; Valor: R$ 1.050.750,00 (um milhão, cinquenta mil e ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato com CNPJ e valor de R$ 1.050.750,00, amparado em Ata de Registro de Preços.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": 1997388,
+      "contratado_ou_nomeado": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "cnpj_cpf": "26.824.455/0001-15",
+      "data_ato": "2024-02-27",
+      "evidencia_trecho": "Valor Global Estimado: R$ 1.997.388,00 (um milhão, novecentos e noventa ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Termo aditivo contratual com valor global estimado de R$ 1.997.388,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "valor": 2452750,
+      "contratado_ou_nomeado": "MARCELA MARTINS DE LIMA EPP",
+      "cnpj_cpf": "29.276.874/0001-58",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "Contrato nº 12180004-01/2024, firmado em 07/02/2024, com a ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de aquisição de combustíveis com valor de R$ 2.452.750,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "valor": 1221125,
+      "contratado_ou_nomeado": "MARCELA MARTINS DE LIMA EPP",
+      "cnpj_cpf": "29.276.874/0001-58",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "Contrato nº 12180004-02/2024, firmado em 07/02/2024, com a ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para frota da Secretaria de Educação, valor R$ 1.221.125,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": 3172500,
+      "contratado_ou_nomeado": "MARCELA MARTINS DE LIMA EPP",
+      "cnpj_cpf": "29.276.874/0001-58",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "1500; Valor: R$ 3.172.500,00 (três milhões, cento e setenta e dois mil ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para frota da Secretaria de Saúde, valor R$ 3.172.500,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "valor": 38070,
+      "contratado_ou_nomeado": "MARCELA MARTINS DE LIMA EPP",
+      "cnpj_cpf": "29.276.874/0001-58",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "Valor: R$ 38.070,00 (trinta e oito mil e setenta reais); Signatários: ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para frota da Secretaria de Assistência Social, valor R$ 38.070,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "valor": 753890,
+      "contratado_ou_nomeado": "RODO CENTER AUTO POSTO LTDA",
+      "cnpj_cpf": "40.921.967/0001-20",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "753.890,00 (setecentos e cinquenta e três mil e oitocentos e noventa ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis com RODO CENTER AUTO POSTO LTDA, valor R$ 753.890,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "valor": 440625,
+      "contratado_ou_nomeado": "RODO CENTER AUTO POSTO LTDA",
+      "cnpj_cpf": "40.921.967/0001-20",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "440.625,00 (quatrocentos e quarenta mil e seiscentos e vinte e cinco ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para Educação com RODO CENTER, valor R$ 440.625,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "valor": 546375,
+      "contratado_ou_nomeado": "RODO CENTER AUTO POSTO LTDA",
+      "cnpj_cpf": "40.921.967/0001-20",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "1500; Valor: R$ 546.375,00 (quinhentos e quarenta e seis mil e ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para Saúde com RODO CENTER, valor R$ 546.375,00.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "valor": 14100,
+      "contratado_ou_nomeado": "RODO CENTER AUTO POSTO LTDA",
+      "cnpj_cpf": "40.921.967/0001-20",
+      "data_ato": "2024-02-07",
+      "evidencia_trecho": "Valor: R$ 14.100,00 (quatorze mil e cem reais); Signatários: pelo ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de contrato de combustíveis para Assistência Social com RODO CENTER, valor R$ 14.100,00.",
+      "confianca_rotulador": "alta"
+    }
+  ],
+  "usage": null
+}

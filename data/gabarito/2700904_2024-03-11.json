@@ -3,25 +3,44 @@
   "date": "2024-03-11",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "dispensa_licitacao",
-      "relevante": true,
-      "valor": 228000.0,
-      "contratado_cnpj": "00.362.695/0001-51",
-      "fundamento": null,
-      "evidencia_trecho": "3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no CNPJ/MF nº 00.362.695/0001-51; Objeto: Prestação de serviços de Contabilidade Pública ao Município de Belo Monte/Al",
-      "gravidade": "media"
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público que está REPUBLICANDO tal aviso e, recebendo Propostas Financeiras para o Processo Administrativo n° 02260006/2024 da Secretaria Mun. de Saúde. Prazo para envio das propostas: de 11 de março até 13 de março/2024. Objeto da Contratação: Prestação de Serviço de Ultrassonografia. Fundamento da Contratação: Art. 75, II, da Lei 14.133/21.",
+      "fonte_decisao": "residuo-nao-revisado"
     },
     {
-      "id": "ato-002",
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 228000,
+      "contratado_cnpj": "00.362.695/0001-51",
+      "contratado": "TAVARES CONTABILIDADE LTDA",
+      "evidencia": "3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no CNPJ/MF nº 00.362.695/0001-51; Objeto: Prestação de serviços de Contabilidade Pública ao Município de Belo Monte/Al; Amparo: Inexigibilidade 03/2021; Fundamentação Legal Art. nº 25, II e art. 13, III da Lei Federal 8.666/93; Vigência: 12 (doze) meses; Cobertura Orçamentária:Órgão: Gabinete do Prefeito / Funcional Programática: 02.0220.04.122.0001.2002 – Manut. das Atividades do Gabinete do Prefeito / Elemento de Despesa: 33.90.35 – Serviços de Consultoria / Fonte: 1500; Órgão: Secretaria Municipal de Administração / Funcional Programática: 03.0330.04.122.0001.2003 - Manut. das Atividades da Secretaria de Administração / Elemento de Despesa: 33.90.35 - Serviços de Consultoria / Fonte: 1500; Órgão: Secretaria Municipal de Finanças / Funcional Programática: 04.0440.04.123.0001.2004 - Manutenção da Secretaria Municipal de Finanças / Elemento de Despesa: 33.90.35 - Serviços de Consultoria / Fonte: 1500; Valor: R$ 228.000,00; Signatários: pelo Contratante, Dalmo Augusto de Almeida Júnior e, pela contratada, Mércio José Tavares Lopes. Ordem de Serviços expedida em 12/01/2024.",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-003",
       "tipo": "dispensa_licitacao",
       "relevante": true,
-      "valor": 366500.0,
+      "valor": 366500,
       "contratado_cnpj": "45.805.083/0001-24",
-      "fundamento": null,
-      "evidencia_trecho": "Contrato nº 02060040/2024, firmado em 07/03/2024, com a empresa: SEJA MAIS EDUCAÇÃO E CULTURA LTDA, inscrita no CNPJ sob nº 45.805.083/0001-24; Objeto: Contratação/Aquisição de LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº 15/2024",
-      "gravidade": "media"
+      "contratado": "SEJA MAIS EDUCAÇÃO E CULTURA LTDA",
+      "evidencia": "Contrato nº 02060040/2024, firmado em 07/03/2024, com a empresa: SEJA MAIS EDUCAÇÃO E CULTURA LTDA, inscrita no CNPJ sob nº 45.805.083/0001-24; Objeto: Contratação/Aquisição de LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº 15/2024; Processo Administrativo: 02060004/2024; Vigência: 07/03/2024 até 30/12/2024; Valor Global Registrado R$: 366.500,00; Cobertura Orçamentária: Òrgão: Secretaria Municipal de Educação – SEMED/ Funcional Programática: 07.0771.12.365.0004.2010 - Manutenção das Ações da Educação Infantil Creche - 30% / Elemento de Despesa: 44.90.52 - Equipamento e Material Permanente / Fonte: 1542; Funcional Programática: 07.0771.12.365.0004.2025 - Manutenção das ações da Educação Infantil Pré-Escola - 30%; Signatários: pelo Contratante, Dalmo Augusto de Almeida Júnior e, pela Contratada, Henrique Magalhães Fernandes Epitácio. Ordem de fornecimento expedida em 08/03/2024.",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Como não houve recebimento de PROPOSTAS em relação ao objeto da contratação em comento, com aviso publicado em momento pretérito (04/03/2024) e, dado os 3 dias úteis para recebimento destas, esta Secretaria, através do Setor de Contratações e Cotação de Preços, torna público que está REPUBLICANDO tal aviso",
+      "fonte_decisao": "R5 licitacao-futura"
     }
-  ],
-  "notas_rotulador": "aviso de contratação direta (republicação de edital) excluído — convocatória, não ato concretizado"
+  ]
 }

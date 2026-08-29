@@ -1,0 +1,19 @@
+{
+  "case_id": "3205309_2018-04-12",
+  "territory_id": "3205309",
+  "date": "2018-04-12",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 59687.56,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "crédito adicional suplementar. O Prefeito Municipal de Vitória, Capital do Estado do Espírito Santo, usando das atribuições que lhe são conferidas pela Lei nº 9.237, de 27 de dezembro de 2017, D E C R E T A: Art. 1º. Fica aberto o crédito adicional suplementar, no valor de R$ 7.1",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.018
+    }
+  ]
+}

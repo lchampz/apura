@@ -1,0 +1,41 @@
+{
+  "case_id": "2704302_2026-08-06",
+  "territory_id": "2704302",
+  "date": "2026-08-06",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "12.156.592/0001-14",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: Art. 107 da Lei nº 14.133, de 2021 e Cláusula Segunda do Contrato. Maceió/AL, 05 de Agosto de 2026. MAURICIO CALDAS DA SILVA FILHO Secretário/SEMINFRA Publicado por: Evandro José Cordeiro",
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO DE Nº. 035/2024. / PROCESSO ADMINISTRATIVO Nº. 3200.76605.2026. DAS PARTES: OMUNICÍPIO DE MACEIÓ/SEMINFRA e o CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DE ALAGOAS – CREA/AL, inscrita no CNPJ/MF sob o nº. 12.156.592/0001-14. OBJETO: O presente",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.403
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "54.475.254/0001-95",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: O presente Termo Aditivo está amparado no artigo 57, I § 2º, da Lei nº. 8.666/1993 e na Cláusula Quarta do Contrato, bem como nas justificativas constantes no Processo Administrativo nº. 3200.77394.2026. Maceió/AL, 05 de Agosto de 2026 MAURICIO CALDAS DA SILVA FILHO Secretário/SEMINFRA Publicado por: Evandro José Cordeiro",
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO DE Nº. 003/2024. / PROCESSO ADMINISTRATIVO Nº. 3200.77394.2026. DAS PARTES: O MUNICÍPIO DE MACEIÓ/SEMINFRA e CONSÓRCIO MERCADOS BENEDITO BENTES E JACINTINHO, inscrito no CNPJ/MF sob o nº. 54.475.254/0001-95. OBJETO: O presente instrumento tem por objeto",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.326
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "07.478.417/0001-03",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: O presente Termo Aditivo está amparado no art. 57, § 1º, inciso II, da Lei nº. 8.666/1993, legislação vigente quando da celebração do contrato, bem como nas justificativas constantes do Processo Administrativo nº. 3200.81471.2026. Maceió/AL, 05 de Agosto de 2026. MAURICIO CALDAS DA SILVA FILHO Secretário/SEMINFRA Publicado por: Evandro José Cordeiro",
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO DE Nº. 0304/2022. / PROCESSO ADMINISTRATIVO Nº. 3200.81471.2026. DAS PARTES: O MUNICÍPIO DE MACEIÓ/SEMINFRA e a empresa METRO ENGENHARIA E CONSULTORIA LTDA., inscrita no CNPJ/MF sob o nº. 07.478.417/0001-03. DO OBJETO: O presente instrumento tem por obje",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.321
+    }
+  ]
+}

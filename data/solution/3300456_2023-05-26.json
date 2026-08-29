@@ -1,0 +1,19 @@
+{
+  "case_id": "3300456_2023-05-26",
+  "territory_id": "3300456",
+  "date": "2023-05-26",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 7650,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO PROCESSO: 07/0125/2020 APENSO 08/0106/2021 TERMO: 02 CONTRATO N°: 09/SEMED/2021 CONTRATANTE: MUNICÍPIO DE BELFORD ROXO. CONTRATADA: TECNO VOLT SERVIÇOS DE INSTALAÇÃO E COMÉRCIO DE INFORMÁTICA E COMUNICAÇÃO EIRELI. OBJETO: LOCAÇÃO DE KITS DE MONITORAMENTO CFTV HD. DA",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.137
+    }
+  ]
+}

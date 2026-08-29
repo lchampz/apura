@@ -1,0 +1,17 @@
+{
+  "territory_id": "2103000",
+  "date": "2022-01-31",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 140000.0,
+      "contratado_cnpj": null,
+      "fundamento": "Art. 65, inciso VIII, da Lei Orgânica do Município",
+      "evidencia_trecho": "DECRETO MUNICIPAL Nº 420 DE 01 DE DEZEMBRO DE 2021. ABRE NO ORÇAMENTO VIGENTE CRÉDITO ADICIONAL SUPLEMENTAR E DA OUTRAS PROVIDÊNCIAS O PREFEITO MUNICIPAL DE CAXIAS, ESTADO DO MARANHÃO, Fábio José Gentil Pereira Rosa, no uso de suas atribuições que lhe confere o artigo 65, inciso VIII, da Lei Orgânica do Município, DECRETA: Art. 1.º Fica aberto no orçamento vigente, um crédito adicional suplementar na importância de R$140.000,00",
+      "gravidade": "media",
+      "notas_rotulador": "armadilha valor: R$ 140.000 em crédito suplementar; CNPJ do cabeçalho (prefeitura) não é contratado"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "4309209_2026-08-06",
+  "territory_id": "4309209",
+  "date": "2026-08-06",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 39300,
+      "contratado_cnpj": "03.575.238/0001-33",
+      "fundamento": null,
+      "evidencia_trecho": "Dispensa EXTRATO DE DISPENSA DISPENSA DE LICITAÇÃO: 52/2026PROCESSO: 366/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SULCNPJ: 03.575.238/0001-33OBJETO: Contratação de empresa para serviços de apoio à eventos, coorganização dos Jogos Escolares 2026.VALOR: R$ 39.300,00DOTAÇÃO ORÇAMENTÁRIA: 4216 - 25.002.2514.33390390500000000000.00000000BASE LEGAL: Lei Federal 14.133/2021; Artigo 75; Dispositivo IX; para aquisição de bens produzidos ou serviços prestados por órgão/entidade que integrem a Administração Pública e que tenham sido criados para esse fim, desde que o preço seja compatível com o mercado",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.323
+    }
+  ]
+}

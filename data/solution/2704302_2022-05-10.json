@@ -1,0 +1,41 @@
+{
+  "case_id": "2704302_2022-05-10",
+  "territory_id": "2704302",
+  "date": "2022-05-10",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 8100000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 8.100.000,00 (OITO MILHÕES E CEM MIL REAIS). O PREFEITO DO MUNICÍPIO DE MACEIÓ, usando das atribuições que lhe são outorgadas pelo inciso IV do art.29 da Constituição Estadual e autorizado pelo art. 19 d",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "12.200.135/0001-80",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO DE N°. 0156/2019. - PROCESSO ADMINISTRATIVO N°. 03200.07415/2022. DAS PARTES: O MUNICÍPIO DE MACEIÓ, inscrito no CNPJ/MF sob o nº. 12.200.135/0001-80, com a interveniência da SECRETARIA MUNICIPAL DE INFRAESTRUTURA – SEMINFRA, inscrita no CNPJ/MF sob o nº",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.269
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº. 0620 MACEIÓ/AL, 09 DE MAIO DE 2022. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.103
+    }
+  ]
+}

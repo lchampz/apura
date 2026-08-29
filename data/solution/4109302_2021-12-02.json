@@ -1,0 +1,19 @@
+{
+  "case_id": "4109302_2021-12-02",
+  "territory_id": "4109302",
+  "date": "2021-12-02",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Decreto Municipal n° 4823/2021 Diário Oficial Assinado Eletronicamente com Certificado Padrão ICP- Brasil e Protocolado com Carimbo de Tempo SCT de acordo com a Medida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil Arquivo Assinado Digitalmente por Prefeitura de Guarania",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.096
+    }
+  ]
+}

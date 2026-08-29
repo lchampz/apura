@@ -1,0 +1,19 @@
+{
+  "case_id": "4109302_2026-08-03",
+  "territory_id": "4109302",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "81.038.267/0001-70",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO ...................................................................................................................................... 13 TERMO ADITIVO ..................................................................................................................",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

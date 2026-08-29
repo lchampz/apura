@@ -1,0 +1,19 @@
+{
+  "case_id": "4309209_2022-09-30",
+  "territory_id": "4309209",
+  "date": "2022-09-30",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 8321.09,
+      "contratado_cnpj": "83.748.772/0005-67",
+      "fundamento": null,
+      "evidencia_trecho": "Modalidade de licitação: Dispensa, Art. 24, X – Lei 8.666/1993 Locatário: IPG - Instituto de Previdência dos Servidores Municipais de Gravataí",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.098
+    }
+  ]
+}

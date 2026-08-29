@@ -1,0 +1,19 @@
+{
+  "case_id": "3205309_2026-08-03",
+  "territory_id": "3205309",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "07.366.769/0001-77",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO Resumo de Termo de Aditivo, em atendimento à Lei nº 13.303/2016. Aditivo nº 01 ao Contrato de Prestação de Serviços nº: 10/2025. Processo nº: 4577192/2025. ID Cidades: 2025.077E0300001.01.0003. Contratada: AGO TERCEIRAÇÃO DE MÃO DE OBRA LTDA - EPP. Objeto: Prestação",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.12
+    }
+  ]
+}

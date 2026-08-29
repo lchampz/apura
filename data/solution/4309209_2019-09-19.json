@@ -1,0 +1,19 @@
+{
+  "case_id": "4309209_2019-09-19",
+  "territory_id": "4309209",
+  "date": "2019-09-19",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 113.58,
+      "contratado_cnpj": "62.410.352/0002-53",
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo nº 05 do Contrato de Prestação de Serviços nº 031/2015 - Contratada: Banrisul Cartões S/A - CNPJ: 92.934.215/0001-06 - Licitação: Pregão Eletrônico nº 109/2015 - Objeto: prorrogação de prazo. - Data da Assinatura: 30/08/2019. EXTRATO DE ADITIVO Nº 05 DO CPS Nº 004/2",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.146
+    }
+  ]
+}

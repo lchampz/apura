@@ -1,0 +1,19 @@
+{
+  "case_id": "5201405_2026-08-04",
+  "territory_id": "5201405",
+  "date": "2026-08-04",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 2088,
+      "contratado_cnpj": "03.561.619/0001-63",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 1.352/2024 Segundo Instrumento de Aditamento ao Contrato nº 1.352/2024, que entre si celebram o MUNICÍPIO DE APARECIDA DE GOIÂNIA, por intermédio do FUNDO MUNICIPAL DE SAÚDE e a empresa BURITI SERVIÇOS EM- PRESARIAIS S/A, nos termos e condições a segu",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.055
+    }
+  ]
+}

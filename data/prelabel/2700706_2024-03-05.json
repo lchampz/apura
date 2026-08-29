@@ -1,0 +1,34 @@
+{
+  "case_id": "2700706_2024-03-05",
+  "territory_id": "2700706",
+  "date": "2024-03-05",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T01:05:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Serquip Tratamento Resíduos AL Ltda",
+      "cnpj_cpf": "06.121.325/0001-09",
+      "data_ato": "2024-03-05",
+      "evidencia_trecho": "1º Termo Aditivo ao Contrato nº 007/2023 – Processo nº 018.2023/002 – Procedimento de Contratação: Inexigibilidade nº 003/2023 – Fundamentação Legal: Lei Federal nº 14.133/2021 (art. 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda (CNPJ nº 06.121.325/0001-09) – Objeto contratual: contratação de empresa especializada para prestação de serviços de coleta, transporte, tratamento por incineração e destinação final dos resíduos de serviços de saúde - RSS",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Extrato de aditivo contratual sob inexigibilidade de licitação com CNPJ do contratado e objeto de serviços de resíduos de saúde.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "Serquip Tratamento Resíduos AL Ltda",
+      "cnpj_cpf": "06.121.325/0001-09",
+      "data_ato": "2024-03-05",
+      "evidencia_trecho": "Cláusulas Aditivas: 1 – Do Objeto; 2 – da Prorrogação; 3 – Da Inalterabilidade.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Aditivo contratual com cláusula de prorrogação — potencial extensão de despesa pública.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": null
+}

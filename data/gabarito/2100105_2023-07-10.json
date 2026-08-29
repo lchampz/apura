@@ -1,5 +1,56 @@
 {
   "territory_id": "2100105",
   "date": "2023-07-10",
-  "atos": []
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "079.228.293-02",
+      "contratado": "Francisco Elisvando Livramento Dias",
+      "evidencia": "Tornar público a ASSUNÇÃO do suplente de presidente, Sr. Francisco Elisvando Livramento Dias, à presidência do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA – CMDCA-AC/MA:",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONSIDERANDO o pedido de desligamento do então presidente do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA;",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "079.228.293-02",
+      "contratado": "Francisco Elisvando Livramento Dias",
+      "evidencia": "CONSIDERANDO a Portaria nº 008/2022 – GAB, de 11 de março de 2022;",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "079.228.293-02",
+      "contratado": "Francisco Elisvando Livramento Dias",
+      "evidencia": "Elisvando Livramento Dias  \nPortaria nº 008/2022 CPF: 079.228.293-02 \nPresidente CMDCA – Afonso Cunha – MA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06096655000191",
+      "contratado": "MUNICIPIO DE AFONSO CUNHA",
+      "evidencia": "MUNICIPIO DE AFONSO CUNHA:06096655000191",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
 }

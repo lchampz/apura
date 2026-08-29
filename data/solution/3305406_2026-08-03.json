@@ -1,0 +1,19 @@
+{
+  "case_id": "3305406_2026-08-03",
+  "territory_id": "3305406",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 11250,
+      "contratado_cnpj": "02.911.953/0001-37",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO A ATA DE REGISTRO DE PREÇOS- PE 3/2025 O MUNICÍPIO DE SAPUCAIA/RJ, através do FUNDO MUNICIPAL DE SAÚDE DE SAPUCAIA, CNPJ nº 02.911.953/0001-37, com sede na Rua Drº Antônio Aguiar, nº 250, Centro, Sapucaia/RJ, torna público para o conhecimento de todos os interessado",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.14
+    }
+  ]
+}

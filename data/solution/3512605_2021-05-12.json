@@ -1,0 +1,19 @@
+{
+  "case_id": "3512605_2021-05-12",
+  "territory_id": "3512605",
+  "date": "2021-05-12",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "32.303.908/0001-60",
+      "fundamento": null,
+      "evidencia_trecho": "CONTRATADO: Cirúrgica Olímpio Eireli EPP OBJETO DO CONTRATO: Futura e Eventual Aquisição de Material de Consumo e Instrumentais Hospitalares para atender a Secretaria",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.08
+    }
+  ]
+}

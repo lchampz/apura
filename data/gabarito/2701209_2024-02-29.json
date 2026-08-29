@@ -3,15 +3,204 @@
   "date": "2024-02-29",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "dispensa_licitacao",
       "relevante": true,
-      "valor": 53000.0,
+      "valor": 53000,
       "contratado_cnpj": "11.693.245/0001-68",
-      "fundamento": "Fundamentação Legal: Lei Federal nº 14.133/2021 (Art. 75, inciso II)",
-      "evidencia_trecho": "Contrato Nº 003/2024 – Processo de Dispensa nº 001/2024– Contratação: Dispensa 002/2024 – Fundamentação Legal: Lei Federal nº 14.133/2021 (Art. 75, inciso II) – Contratado: M F ASSISTENCIA TECNICA EM EQUIPAMENTOS ELETROELETRONICOS LTDA",
-      "gravidade": "media",
-      "notas_rotulador": "diário AMA volumoso — único extrato de Cacimbinhas no topo; demais blocos são outros municípios da associação"
+      "contratado": "M F ASSISTENCIA TECNICA EM EQUIPAMENTOS ELETROELETRONICOS LTDA",
+      "evidencia": "município de Cacimbinhas – Valor do Contrato: R$ 53.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "de 40UH no Município de Cacimbinhas/AL, nos termos do edital e",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "UNICON CONSTRUÇÕES",
+      "evidencia": "CONSTRUÇÕES, PERFIL ENGENHARIA, CP CONSTRUÇÕES,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SCT CONSTRUÇÕES LTDA",
+      "evidencia": "a) SCT CONSTRUÇÕES LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "48.477.037/0001-31",
+      "contratado": "BRENO NUNES MONTEIRO CONSTRUTORA",
+      "evidencia": "Construtora - CNPJ/MF Nº 48.477.037/0001-31;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "04.861.235/0001-29",
+      "contratado": "CG CONSTRUÇÕES LTDA EPP",
+      "evidencia": "04.861.235/0001-29 e o Acervo em análise é o da Empresa BM –",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "31.262.709/0001-99",
+      "contratado": "CONSTRUTORA THS LTDA",
+      "evidencia": "CONSTRUTORA THS LTDA. - CNPJ/MF Nº 31.262.709/0001-99 e",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "28.660.503/0001-02",
+      "contratado": "INOVA CONSTRUÇÕES",
+      "evidencia": "CONSTRUÇÕES - CNPJ/MF Nº 28.660.503/0001-02;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "08.977.698/0001-01",
+      "contratado": "GDS CONSTRUÇÕES LTDA",
+      "evidencia": "GDS CONSTRUÇÕES LTDA. CNPJ/MF Nº 08.977.698/0001-01 e o",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "39.547.343/0001-06",
+      "contratado": "CONSTRUTORA FERNANDES LTDA",
+      "evidencia": "LTDA. CNPJ/MF Nº 39.547.343/0001-06;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "05.631.864/0001-25",
+      "contratado": "HIDROTÉCNICA ENGENHARIA LTDA",
+      "evidencia": "05.631.864/0001-25 e o Acervo em Análise é da CONSTRUTORA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "17.872.922/0001-91",
+      "contratado": "MDM DOS SANTOS ENGENHARIA EIRELI",
+      "evidencia": "CNPJ/MF Nº 17.872.922/0001-91 como executora das obras e sim a",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DVL CONSTRUÇÃO CIVIL E LOCAÇÃO LTDA",
+      "evidencia": "g) DVL CONSTRUÇÃO CIVIL E LOCAÇÃO LTDA.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "reabertura do Certame que ocorrerá às 10h00min (dez horas) na Sala",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "de Engenharia Civil, para pavimentação e drenagem da Rua Teodoro",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "atender ao Convênio 916580/2021, conforme Termo de Proposta",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PERFIL ENGENHARIA LTDA",
+      "evidencia": "ENGENHARIA, INJETEC CONSTRUÇÕES E SERVIÇOS LTDA,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "48.477.037/0001-31",
+      "contratado": "BRENO NUNES MONTEIRO CONSTRUTORA",
+      "evidencia": "CONSTRUTORA - CNPJ/MF Nº 48.477.037/0001-31;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MED CONSTRUTORA",
+      "evidencia": "b) MED CONSTRUTORA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "reabertura do Certame que ocorrerá às 14h00min (quatorze horas)",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

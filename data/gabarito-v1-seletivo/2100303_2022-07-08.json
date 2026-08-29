@@ -1,0 +1,17 @@
+{
+  "territory_id": "2100303",
+  "date": "2022-07-08",
+  "atos": [
+    {
+      "id": "ato-001",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO N.º 174 DE 08 DE JULHO DE 2022. “CONCEDE APOSENTADORIA POR IDADE PARA JOSE CORRÊA LIMA, COM PROVENTOS PROPORCIONAIS",
+      "gravidade": "baixa",
+      "notas_rotulador": "aposentadoria nova no ano do diário — relevante, não republicação"
+    }
+  ]
+}

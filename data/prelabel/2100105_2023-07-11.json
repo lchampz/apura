@@ -1,0 +1,70 @@
+{
+  "case_id": "2100105_2023-07-11",
+  "territory_id": "2100105",
+  "date": "2023-07-11",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T00:55:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "cnpj_cpf": "019.298.093-95",
+      "data_ato": "2023-07-11",
+      "evidencia_trecho": "Art. 1º – Nomear o Sr. CLAUDIO JUNIOR \nMALHA DELMIRO, para o cargo de \nSuperintendente de Transporte e \nAbastecimento da Prefeitura Municipal de \nAfonso Cunha-MA, portador do RG de nº. \n274799620041 SESP-MA e CPF nº 019.298.293-\n95;",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Nomeação para cargo de Superintendente de Transporte e Abastecimento com identificação de CPF.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "cnpj_cpf": null,
+      "data_ato": "2023-07-11",
+      "evidencia_trecho": "NOMEIA O SENHOR CLAUDIO JUNIOR \nMALHA DELMIRO AO CARGO DE \nSUPERINTENDENTE DE TRANSPORTE E \nABASTECIMENTO, E DÁ OUTRAS \nPROVIDÊNCIAS.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Ementa da portaria de nomeação para superintendência municipal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "CLAUDIO JUNIOR MALHA DELMIRO",
+      "cnpj_cpf": null,
+      "data_ato": "2023-07-01",
+      "evidencia_trecho": "Art. 2º – Os efeitos desta portaria \nretroagem a 01 de julho de 2023, revogadas as \ndisposições em contrário.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Retroação dos efeitos da nomeação para 01/07/2023 — impacto de pessoal com data retroativa.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Arquimedes Américo Bacelar",
+      "cnpj_cpf": null,
+      "data_ato": "2023-07-11",
+      "evidencia_trecho": "Arquimedes Américo Bacelar \n\nPrefeito Municipal",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Assinatura do ato pelo Prefeito Municipal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MUNICIPIO DE AFONSO CUNHA",
+      "cnpj_cpf": "06096655000191",
+      "data_ato": "2023-07-11",
+      "evidencia_trecho": "MUNICIPIO DE AFONSO CUNHA:06096655000191",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Metadado do documento com CNPJ do ente municipal publicante.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": null
+}

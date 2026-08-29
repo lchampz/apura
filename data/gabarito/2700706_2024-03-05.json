@@ -3,14 +3,24 @@
   "date": "2024-03-05",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "dispensa_licitacao",
       "relevante": true,
       "valor": null,
       "contratado_cnpj": "06.121.325/0001-09",
-      "fundamento": "Lei Federal nº 14.133/2021 (art. 74, inciso II)",
-      "evidencia_trecho": "1º Termo Aditivo ao Contrato nº 007/2023 – Processo nº 018.2023/002 – Procedimento de Contratação: Inexigibilidade nº 003/2023 – Fundamentação Legal: Lei Federal nº 14.133/2021 (art. 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda (CNPJ nº 06.121.325/0001-09) – Objeto contratual: contratação de empresa especializada para prestação de serviços de coleta, transporte, tratamento por incineração e destinação final dos resíduos de serviços de saúde - RSS",
-      "gravidade": "media"
+      "contratado": "Serquip Tratamento Resíduos AL Ltda",
+      "evidencia": "1º Termo Aditivo ao Contrato nº 007/2023 – Processo nº 018.2023/002 – Procedimento de Contratação: Inexigibilidade nº 003/2023 – Fundamentação Legal: Lei Federal nº 14.133/2021 (art. 74, inciso II) – Contratado: Serquip Tratamento Resíduos AL Ltda (CNPJ nº 06.121.325/0001-09) – Objeto contratual: contratação de empresa especializada para prestação de serviços de coleta, transporte, tratamento por incineração e destinação final dos resíduos de serviços de saúde - RSS",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06.121.325/0001-09",
+      "contratado": "Serquip Tratamento Resíduos AL Ltda",
+      "evidencia": "Cláusulas Aditivas: 1 – Do Objeto; 2 – da Prorrogação; 3 – Da Inalterabilidade.",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

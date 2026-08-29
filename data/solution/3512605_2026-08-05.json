@@ -1,0 +1,19 @@
+{
+  "case_id": "3512605_2026-08-05",
+  "territory_id": "3512605",
+  "date": "2026-08-05",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 350000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.” O PREFEITO DO MUNICÍPIO DE CORONEL MACEDO, estado de São Paulo, usando de suas atribuições legais de seu cargo. D E C R E T A: Artigo 1º - Fica autorizado à abertura de credito adicional suplement",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

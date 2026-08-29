@@ -1,0 +1,19 @@
+{
+  "case_id": "2913903_2024-03-05",
+  "territory_id": "2913903",
+  "date": "2024-03-05",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO CONTRATO Nº 086/2021 PERP0009/2021. TERCEIRO TERMO ADITIVO. CONTRATO nº 086/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia. CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia. CONTRATADA: LOCADORA DE VEICULOS GONTIJO L",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.078
+    }
+  ]
+}

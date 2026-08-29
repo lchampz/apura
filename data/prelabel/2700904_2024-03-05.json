@@ -1,0 +1,34 @@
+{
+  "case_id": "2700904_2024-03-05",
+  "territory_id": "2700904",
+  "date": "2024-03-05",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T01:10:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "valor": 2666353.34,
+      "contratado_ou_nomeado": "THOMAZ ANTONIO FERREIRA SILVA EIRELI",
+      "cnpj_cpf": "18.327.497/0001-12",
+      "data_ato": "2024-03-04",
+      "evidencia_trecho": "preços apresentadas na Tomada de preços 02/2023, no qual a empresa THOMAZ ANTONIO FERREIRA SILVA EIRELI, inscrita no CNPJ nº 18.327.497/0001-12, apresentou proposta de menor valor global de R$ 2.666.353,34, sendo, portanto vencedora a proposta apresentada pela empresa THOMAZ ANTONIO FERREIRA SILVA EIRELI.",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Resultado de julgamento da Tomada de Preços 02/2023 com empresa vencedora, CNPJ e valor global de R$ 2.666.353,34.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2024-03-04",
+      "evidencia_trecho": "O Município de Belo Monte/AL, através de sua Comissão Permanente de Licitação torna público o resultado de julgamento das propostas de preços apresentadas na Tomada de preços 02/2023",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Publicação de resultado de julgamento de licitação (Tomada de Preços 02/2023) com potencial impacto fiscal.",
+      "confianca_rotulador": "media"
+    }
+  ],
+  "usage": null
+}

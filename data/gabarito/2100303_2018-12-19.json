@@ -1,5 +1,116 @@
 {
   "territory_id": "2100303",
   "date": "2018-12-19",
-  "atos": []
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "SEM ATOS OFICIAIS ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "NESTA DATA. ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 954,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "SALÁRIO MÍNIMO (R$)  ...............................................954,00 ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 9.25,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TAXA SELIC (%) ............................................................9,25 ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 7,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TJLP (% ao mês) ..........................................................7,00 ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 0.6392,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "POUPANÇA (% - 1º DIA DO MÊS) ................................ 0,63920 ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 0.1385,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TR (% - 1º DIA DO MÊS) .............................................. 0,1385 ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "José Reis",
+      "evidencia": "José Reis \nPrefeito Municipal ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Itamar Soares Ramos",
+      "evidencia": "Itamar Soares Ramos \n\nVice – Prefeito ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Alexandre Magno Ferreira do Nascimento Júnior",
+      "evidencia": "Alexandre Magno Ferreira do Nascimento \nJúnior \n\nControle Interno ",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06096853000155",
+      "contratado": "MUNICIPIO DE ALDEIAS ALTAS",
+      "evidencia": "\tMUNICIPIO DE ALDEIAS ALTAS:06096853000155",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
 }

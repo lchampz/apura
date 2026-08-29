@@ -1,0 +1,19 @@
+{
+  "case_id": "3133808_2013-12-19",
+  "territory_id": "3133808",
+  "date": "2013-12-19",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "termo aditivo tem como objeto o acréscimo de 25% (vinte e cinco por cento) ao valor do Primeiro Termo Aditivo de Prorrogação ao Contrato de Prestação de Serviços nº 14/2012, firmado entre as partes em 20 de novembro de 2012, nos termos previstos no art. 65, I da Lei 8.666/93. DO",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "case_id": "2704302_2026-08-05",
+  "territory_id": "2704302",
+  "date": "2026-08-05",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA N°.4627 MACEIÓ/AL, 05 DE AGOSTO DE 2026. O CHEFE DE GABINETE DO PREFEITO, no uso de suas atribuições e prerrogativas legais,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.108
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA N°.4629 MACEIÓ/AL, 05 DE AGOSTO DE 2026. ANO XXXI - Maceió/AL, Quarta-Feira, 05 de Agosto de 2026 - Nº 7461a - Edição Extraordinária",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.091
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": 24386136,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 24.386.136,00 (VINTE E QUATRO MILHÕES, TREZENTOS E OITENTA E SEIS MIL, CENTO E TRINTA E SEIS REAIS). O PREFEITO DO MUNICÍPIO DE MACEIÓ, usando das atribuições que lhe são outorgadas pelo inciso IV do art",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

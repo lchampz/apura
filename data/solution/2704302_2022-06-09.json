@@ -1,0 +1,41 @@
+{
+  "case_id": "2704302_2022-06-09",
+  "territory_id": "2704302",
+  "date": "2022-06-09",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 1180000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 1.180.000,00 (HUM MILHÃO, CENTO E OITENTA MIL REAIS). O PREFEITO DO MUNICÍPIO DE MACEIÓ, usando das atribuições que lhe são outorgadas pelo inciso IV do art.29 da Constituição Estadual e autorizado pelo",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "18.826.789/0001-08",
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº. 035/2022 MACEIÓ/AL, 09 DE JUNHO DE 2022. A FUNDAÇÃO MUNICIPAL DE AÇÃO CULTURAL - FMAC, no uso das atribuições que lhe são conferidas pela a Lei nº. 4.513, de",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.108
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº. 0814 MACEIÓ/AL, 08 DE JUNHO DE 2022. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.103
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "4317202_2023-09-19",
+  "territory_id": "4317202",
+  "date": "2023-09-19",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 81171.48,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Decreto Municipal n° 184/10, e das demais normas legais aplicáveis, tornar público o Extrato da ATA DE REGISTRO DE PREÇO do objeto da licitação abaixo relacionada: PREGÃO ELETRÔNICO Nº 65/2023 Pregão Eletrônico nº 68/2023: REGISTRO DE PREÇOS para futuras e eventuais aquisições de",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

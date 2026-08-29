@@ -1,0 +1,70 @@
+{
+  "case_id": "2100105_2023-07-10",
+  "territory_id": "2100105",
+  "date": "2023-07-10",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T00:53:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Francisco Elisvando Livramento Dias",
+      "cnpj_cpf": "079.228.293-02",
+      "data_ato": "2023-07-07",
+      "evidencia_trecho": "Tornar público a ASSUNÇÃO do suplente de presidente, Sr. Francisco Elisvando Livramento Dias, à presidência do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA – CMDCA-AC/MA:",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Assunção de suplente à presidência do CMDCA — ato de pessoal em cargo de conselho municipal.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2023-07-07",
+      "evidencia_trecho": "CONSIDERANDO o pedido de desligamento do então presidente do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA;",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Menciona desligamento do presidente titular do CMDCA, ato de pessoal relacionado à sucessão na presidência.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_ou_nomeado": "Francisco Elisvando Livramento Dias",
+      "cnpj_cpf": "079.228.293-02",
+      "data_ato": "2022-03-11",
+      "evidencia_trecho": "CONSIDERANDO a Portaria nº 008/2022 – GAB, de 11 de março de 2022;",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Referência a portaria de nomeação/designação anterior do presidente do CMDCA, com CPF no rodapé do ato.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Francisco Elisvando Livramento Dias",
+      "cnpj_cpf": "079.228.293-02",
+      "data_ato": "2023-07-07",
+      "evidencia_trecho": "Elisvando Livramento Dias  \nPortaria nº 008/2022 CPF: 079.228.293-02 \nPresidente CMDCA – Afonso Cunha – MA",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Assinatura do ato com identificação de cargo e CPF do titular da presidência do CMDCA.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MUNICIPIO DE AFONSO CUNHA",
+      "cnpj_cpf": "06096655000191",
+      "data_ato": "2023-07-10",
+      "evidencia_trecho": "MUNICIPIO DE AFONSO CUNHA:06096655000191",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Metadado do documento com CNPJ do ente municipal publicante.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": null
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "5201405_2022-10-27",
+  "territory_id": "5201405",
+  "date": "2022-10-27",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 599040,
+      "contratado_cnpj": "29.180.983/0001-77",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 808/2018-SEL, CELEBRADO EN- TRE O MUNICÍPIO DE APARECIDA DE GOIÂNIA POR INTERMÉDIO DA SECRETÁRIA MUNICIPAL DE DESENVOLVIMENTO URBANO E A EM- PRESA VALE NORTE CONSTRUTORA LTDA, NA FORMA QUE SEGUE: DAS PARTES CONTRANTE: PREFEITURA MUNICIPAL DE APARECIDA",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.05
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "4309209_2026-08-03",
+  "territory_id": "4309209",
+  "date": "2026-08-03",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 4466,
+      "contratado_cnpj": "23.450.809/0001-10",
+      "fundamento": null,
+      "evidencia_trecho": "Dispensa EXTRATO DE DISPENSA DISPENSA DE LICITAÇÃO: 50/2026PROCESSO: 362/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: 23.450.809 VLADIMIR OLIVEIRA DO CANTOCNPJ: 23.450.809/0001-10OBJETO: Contratação direta, por dispensa de licitação, em procedimento presencial para aquisição de 22 (vinte e duas) unidades de cavalete de sinalização viária móvel, dobrável, tipo A, destinados à sinalização temporária diurna de frentes de serviço em vias públicas.VALOR: R$ 4.466,00DOTAÇÃO ORÇAMENTÁRIA: 3386 - 29.001.2561.33390304400000000000.00000000BASE LEGAL: Lei Federal 14.133/2021; Artigo 75; Dispositivo II; para contratação que envolva valores inferiores a R$ 65.492,11 (sessenta e cinco mil quatrocentos e noventa e dois reais e onze centavos), no caso de outros serviços e compras.",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.309
+    }
+  ]
+}

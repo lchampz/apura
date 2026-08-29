@@ -1,0 +1,142 @@
+{
+  "case_id": "2100303_2018-12-19",
+  "territory_id": "2100303",
+  "date": "2018-12-19",
+  "model": "composer-2.5 (via cursor-agent)",
+  "generated_at": "2026-08-29T00:56:00.000Z",
+  "atos_propostos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "SEM ATOS OFICIAIS ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Declaração explícita de que não há atos oficiais nesta edição do diário.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "NESTA DATA. ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Complemento da declaração de ausência de atos oficiais na data.",
+      "confianca_rotulador": "alta"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "publicacao_rubrica",
+      "valor": 954,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "SALÁRIO MÍNIMO (R$)  ...............................................954,00 ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Publicação de indicador financeiro com valor de referência para cálculos fiscais e de pessoal.",
+      "confianca_rotulador": "media"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "publicacao_rubrica",
+      "valor": 9.25,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "TAXA SELIC (%) ............................................................9,25 ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Indicador financeiro publicado no serviço financeiro do diário, com potencial uso em atualização monetária.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "publicacao_rubrica",
+      "valor": 7,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "TJLP (% ao mês) ..........................................................7,00 ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Taxa TJLP publicada com valor percentual — referência para contratos e financiamentos.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "publicacao_rubrica",
+      "valor": 0.6392,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "POUPANÇA (% - 1º DIA DO MÊS) ................................ 0,63920 ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Índice de poupança publicado no serviço financeiro com valor explícito.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "publicacao_rubrica",
+      "valor": 0.1385,
+      "contratado_ou_nomeado": null,
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "TR (% - 1º DIA DO MÊS) .............................................. 0,1385 ",
+      "relevante_proposto": true,
+      "justificativa_relevancia": "Taxa TR publicada com valor percentual no serviço financeiro.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "José Reis",
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "José Reis \nPrefeito Municipal ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do Prefeito Municipal no expediente do diário.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Itamar Soares Ramos",
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "Itamar Soares Ramos \n\nVice – Prefeito ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do Vice-Prefeito no expediente do diário.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "valor": null,
+      "contratado_ou_nomeado": "Alexandre Magno Ferreira do Nascimento Júnior",
+      "cnpj_cpf": null,
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "Alexandre Magno Ferreira do Nascimento \nJúnior \n\nControle Interno ",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Identificação do responsável pelo Controle Interno no expediente.",
+      "confianca_rotulador": "baixa"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_ou_nomeado": "MUNICIPIO DE ALDEIAS ALTAS",
+      "cnpj_cpf": "06096853000155",
+      "data_ato": "2018-12-19",
+      "evidencia_trecho": "\tMUNICIPIO DE ALDEIAS ALTAS:06096853000155",
+      "relevante_proposto": false,
+      "justificativa_relevancia": "Metadado do documento com CNPJ do ente municipal publicante.",
+      "confianca_rotulador": "baixa"
+    }
+  ],
+  "usage": null
+}

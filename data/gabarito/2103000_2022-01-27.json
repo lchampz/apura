@@ -1,5 +1,186 @@
 {
   "territory_id": "2103000",
   "date": "2022-01-27",
-  "atos": []
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA  AO  EDITAL  Nº  01/2022/PREFEITURA MUNICIPAL DE CAXIAS/MA.",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "        6.4 As inscrições para este Programa serão",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "efetuadas  no  período  de  24/01  a  11/02/2022,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "     6.4  As  inscrições  para  este  Programa  serão",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "efetuadas  no  período  de  24/01  a  04/02/2022,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Período de Inscrição no Programa PROUNI Municipal",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "da Comissão Técnica - 07/02 a 11/02/2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "da IES UniFacema ¬- 15/02/2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Divulgação do resultado final do Programa PROUNI",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Municipal - 17/02/2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "subsidio",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Período  de  Matrícula  na  IES  UniFacema  -  17  a  22/02/",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "05.281.738/0001-98",
+      "contratado": null,
+      "evidencia": "CNPJ: 05.281.738/0001-98, Prefeito Fábio José",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06.082.820/0001-56",
+      "contratado": null,
+      "evidencia": "MUNICIPIO DE CAXIAS:06082820000156",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LYCIA MAYARA WAQUIM",
+      "evidencia": "LYCIA MAYARA WAQUIM",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ADENILSON DIAS DE SOUZA",
+      "evidencia": "ADENILSON DIAS DE SOUZA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MANOEL JOSÉ MACEDO SIMÃO",
+      "evidencia": "MANOEL JOSÉ MACEDO SIMÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRENO SILVEIRA LEITÃO",
+      "evidencia": "BRENO SILVEIRA LEITÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FÁBIO JOSÉ GENTIL PEREIRA ROSA",
+      "evidencia": "FÁBIO JOSÉ GENTIL PEREIRA ROSA",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
 }

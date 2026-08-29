@@ -1,0 +1,19 @@
+{
+  "case_id": "3133808_2015-04-17",
+  "territory_id": "3133808",
+  "date": "2015-04-17",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": 121637.25,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo é o realinhamento dos preços referente ao Contrato nº 001/2015 VALOR:VALOR: O valor contratado foi R$ 2,58 (dois reais e cinquenta e oito centavos); e o valor DEFERIDO foi R$ 2,73 (dois reais e se- tenta e três centavos). OITAVO ADITI- VO AO CONTRA- TO Nº 034/2011 C",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.073
+    }
+  ]
+}

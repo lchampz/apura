@@ -1,0 +1,19 @@
+{
+  "case_id": "3305406_2024-12-10",
+  "territory_id": "3305406",
+  "date": "2024-12-10",
+  "modo": "pipeline_hibrido_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "27.936.781/0001-87",
+      "fundamento": null,
+      "evidencia_trecho": "HOMOLOGO a presente Dispensa de Licitação nº 20/2024, Processo 11629/2024, Autuado em 05/11/2024, tendo como fundamento legal o Artigo 75, § 3º da Lei Federal",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.15
+    }
+  ]
+}

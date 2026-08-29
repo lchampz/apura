@@ -1,6 +1,26 @@
 {
   "territory_id": "2700904",
   "date": "2024-03-05",
-  "atos": [],
-  "notas_rotulador": "resultado de julgamento de propostas — convocatória, sem contrato firmado no diário"
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2666353.34,
+      "contratado_cnpj": "18.327.497/0001-12",
+      "contratado": "THOMAZ ANTONIO FERREIRA SILVA EIRELI",
+      "evidencia": "preços apresentadas na Tomada de preços 02/2023, no qual a empresa THOMAZ ANTONIO FERREIRA SILVA EIRELI, inscrita no CNPJ nº 18.327.497/0001-12, apresentou proposta de menor valor global de R$ 2.666.353,34, sendo, portanto vencedora a proposta apresentada pela empresa THOMAZ ANTONIO FERREIRA SILVA EIRELI.",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O Município de Belo Monte/AL, através de sua Comissão Permanente de Licitação torna público o resultado de julgamento das propostas de preços apresentadas na Tomada de preços 02/2023",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
 }

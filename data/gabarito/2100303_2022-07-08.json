@@ -3,15 +3,84 @@
   "date": "2022-07-08",
   "atos": [
     {
-      "id": "ato-001",
-      "tipo": "nomeacao",
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
       "relevante": true,
+      "valor": 1212,
+      "contratado_cnpj": "102.419.811-15",
+      "contratado": "JOSE CORRÊA LIMA",
+      "evidencia": "Art. 1º. Conceder o benefício da aposentadoria por idade, com proventos proporcionais, ao servidor JOSE CORRÊA LIMA, portador do RG nº 114693 SSP/PI e CPF nº 102.419.811-15, ingressou no serviço público mediante concurso público em 05/ 05/2011, para o cargo de professor Nivel I.",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1212,
+      "contratado_cnpj": "102.419.811-15",
+      "contratado": "JOSE CORRÊA LIMA",
+      "evidencia": "Art. 2º. Os proventos proporcionais serão no valor de R$ 1212,00 (mil duzentos e doze reais), calculados na forma do art. 57 e art. 58 ambos da Lei Municipal nº228/2008",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 3644.66,
+      "contratado_cnpj": "102.419.811-15",
+      "contratado": "JOSE CORRÊA LIMA",
+      "evidencia": "I- Salário Base de R$ 3.644,66 (três mil seiscentos e quarenta e quatro reais e sessenta e seis centavos);",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 364.47,
+      "contratado_cnpj": "102.419.811-15",
+      "contratado": "JOSE CORRÊA LIMA",
+      "evidencia": "II- 10% a título de gratificação por tempo de serviço, na quantia de R$ 364,47 (trezentos e quarenta e quatro reais e quarenta e sete centavos);",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "102.419.811-15",
+      "contratado": "JOSE CORRÊA LIMA",
+      "evidencia": "DECRETO N.º 174 DE 08 DE JULHO DE 2022.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": 1212,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "SALÁRIO MÍNIMO (R$)  ...............................................1.212,00",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": false,
       "valor": null,
       "contratado_cnpj": null,
-      "fundamento": null,
-      "evidencia_trecho": "DECRETO N.º 174 DE 08 DE JULHO DE 2022. “CONCEDE APOSENTADORIA POR IDADE PARA JOSE CORRÊA LIMA, COM PROVENTOS PROPORCIONAIS",
-      "gravidade": "baixa",
-      "notas_rotulador": "aposentadoria nova no ano do diário — relevante, não republicação"
+      "contratado": "KEDSON ARAÚJO LIMA",
+      "evidencia": "PREFEITO MUNICIPAL DE ALDEIAS ALTAS - MA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "06096853000155",
+      "contratado": null,
+      "evidencia": "MUNICIPIO DE ALDEIAS ALTAS:06096853000155",
+      "fonte_decisao": "residuo-nao-revisado"
     }
   ]
 }

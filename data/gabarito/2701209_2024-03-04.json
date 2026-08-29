@@ -3,15 +3,214 @@
   "date": "2024-03-04",
   "atos": [
     {
-      "id": "ato-001",
+      "id": "prop-001",
       "tipo": "dispensa_licitacao",
       "relevante": true,
-      "valor": 275600.0,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Face aos constantes nos autos do procedimento de Inexigibilidade de",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Licitação nº 001/2024, referente ao Processo Administrativo nº",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "001.018.260224. Objeto: Contratação para Treinamento Qualificação",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Qualificação Profissional (Prestação dos serviços especializados,",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "contratação direta de instituição considerando a singularidade dos seus",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "promover a capacitação de professores da rede de ensino público do",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "município de Cacimbinhas). AUTORIZO o objeto do certame, sob os",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "INSTITUTO DE DESENVOLVIMENTO SOCIOAMBIENTAL JOÃO DE BARROS",
+      "evidencia": "da empresa: INSTITUTO DE DESENVOLVIMENTO",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
       "contratado_cnpj": "22.831.828/0001-24",
-      "fundamento": "Fundamentação Legal: art. 74, inciso III, ´´f``, da Lei Federal n° 14.133/2021",
-      "evidencia_trecho": "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Face aos constantes nos autos do procedimento de Inexigibilidade de Licitação nº 001/2024, referente ao Processo Administrativo nº 001.018.260224. Objeto: Contratação para Treinamento Qualificação Profissional",
-      "gravidade": "media",
-      "notas_rotulador": "aviso com AUTORIZO + Contrato nº 004/2024 — contratação concretizada, não mera convocatória"
+      "contratado": "INSTITUTO DE DESENVOLVIMENTO SOCIOAMBIENTAL JOÃO DE BARROS",
+      "evidencia": "direito privado, inscrita no CNPJ/MF nº 22.831.828/0001-24,",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 275600,
+      "contratado_cnpj": "22.831.828/0001-24",
+      "contratado": "INSTITUTO DE DESENVOLVIMENTO SOCIOAMBIENTAL JOÃO DE BARROS",
+      "evidencia": "CEP 57.319-990. Valor Total: 275.600,00.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Espécie: Contrato nº 004/2024. Processo Administrativo nº",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "001.018.260224. Contratação: Inexigibilidade de Licitação nº",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "001/2024. Fundamentação Legal: art. 74, inciso III, ´´f``, da Lei",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Federal n° 14.133/2021. Objeto: Contratação para Treinamento",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "atividades no sentido de promover a capacitação de professores da",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "rede de ensino público do município de Cacimbinhas/AL).",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "12.227.971/0001-58",
+      "contratado": "PREFEITURA MUNICIPAL DE CACIMBINHAS/AL",
+      "evidencia": "Contratante: PREFEITURA MUNICIPAL DE CACIMBINHAS/AL",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "12.227.971/0001-58",
+      "contratado": "INSTITUTO DE DESENVOLVIMENTO SOCIOAMBIENTAL JOÃO DE BARROS",
+      "evidencia": "(CNPJ/MF 12.227.971/0001-58). Contratado: INSTITUTO DE",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 275600,
+      "contratado_cnpj": "22.831.828/0001-24",
+      "contratado": "INSTITUTO DE DESENVOLVIMENTO SOCIOAMBIENTAL JOÃO DE BARROS",
+      "evidencia": "INSCRITA NO CNPJ/MF DE Nº 22.831.828/0001-24. Valor Total:",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 275600,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "R$ 275.600,00.",
+      "fonte_decisao": "R20 materialidade"
     }
   ]
 }
