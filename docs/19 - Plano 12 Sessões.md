@@ -134,12 +134,12 @@ rotulagem assistida é honesta (hipótese H2 de [[18 - Visão e Roadmap Evolutiv
 não dá para distinguir "sem efeito" de "não exercitado". Re-rodar na S4 com corpus
 grande é o que transforma a tabela de indício em prova.
 
-### Bloco B — CAMADA ELEITORAL (S5–S6) · o insight, na versão defensável
+### Bloco B — CAMADA ELEITORAL (S7–S8) · o insight, na versão defensável
 
 | S | Escopo | Humano? | Gate |
 |---|---|---|---|
-| **S5** | Desenho da camada + **validação da base legal** + gabarito próprio de vedações (10–20 atos rotulados dentro/fora de período vedado) | **ALTO** (base legal) | gabarito congelado, fonte legal citada |
-| **S6** | Validador determinístico de vedação temporal + métrica de **precisão** + integração ao boletim e à fila humana | baixo | precisão medida e publicada |
+| **S7** | Desenho da camada + **validação da base legal** + gabarito próprio de vedações (10–20 atos rotulados dentro/fora de período vedado) | **ALTO** (base legal) | gabarito congelado, fonte legal citada |
+| **S8** | Validador determinístico de vedação temporal + métrica de **precisão** + integração ao boletim e à fila humana | baixo | precisão medida e publicada |
 
 **Regras inegociáveis:**
 
@@ -154,19 +154,52 @@ grande é o que transforma a tabela de indício em prova.
 - Todo achado da camada entra na **fila de revisão humana** por padrão,
   independentemente de confiança.
 
-### Bloco C — CROSS-MUNICIPAL (S7–S8) · agora viável
+### Bloco C — ~~CROSS-MUNICIPAL~~ → **PRIORIZAÇÃO** (S5–S6)
 
-Com 20+ municípios em 8+ UFs, o grafo passa a ter sinal. Com 7 municípios, não teria.
+**Cross-municipal está morto, e os dados mataram.** Medido no corpus rotulado:
+191 CNPJs distintos, **zero aparecendo em mais de um município**.
+
+A causa é de desenho, não de implementação: para testar generalização (H1) foram
+escolhidos 27 municípios espalhados por 13 UFs. Fornecedor de Gravataí/RS não
+aparece em Mascote/BA. **Cross-municipal exige municípios vizinhos; generalização
+exige municípios distantes.** São requisitos opostos e um corpus não serve aos dois.
+
+Fica registrado como restrição de desenho para qualquer corpus futuro, não como
+feature pendente.
+
+---
+
+**O que ocupa a vaga: score de priorização.**
+
+O problema real da entrega atual: **544 atos relevantes em 99 edições**. Nenhum
+observatório social lê 544 itens. Recall alto sem ordenação não é produto — é
+arquivo. E, ao contrário do bloco eleitoral, isto **conserta um defeito** em vez de
+adicionar superfície.
 
 | S | Escopo | Humano? | Gate |
 |---|---|---|---|
-| **S7** | Grafo fornecedor↔município + detectores: mesmo CNPJ em N municípios, valores idênticos entre cidades, justificativa de emergência similar entre municípios | baixo | achados gerados com evidência |
-| **S8** | **Julgamento de valor editorial** dos achados — hipótese H4 | **ALTO** | veredito honesto, inclusive "não achou nada" |
+| **S5** | Score combinando sinais já existentes; boletim passa a sair ordenado | baixo | top-10 gerado |
+| **S6** | Precisão@20 julgada por humano; integração ao site e à fila | **médio** | número publicado |
 
-**H4 é a hipótese mais fácil de enganar a si mesmo.** "Padrão estatisticamente
-interessante" ≠ "pauta". Se nenhum achado tiver valor editorial real, **publique
-isso** — um bloco de cross-municipal que não achou nada, reportado honestamente,
-vale mais na rubric que um que finge ter achado.
+**Sinais (todos verificáveis, nenhum julga):**
+
+1. valor no percentil alto do próprio município — 349 dos 544 atos têm valor numérico
+2. modalidade menos competitiva — dispensa e inexigibilidade acima de pregão
+3. fornecedor recorrente **no mesmo** município — 261 atos têm CNPJ
+4. proximidade da vedação eleitoral — vira sinal, não lista paralela
+5. **opacidade** — ato sem CNPJ ou sem valor é sinal, não ausência de sinal
+
+**Fronteira inviolável:** o score **ordena, não julga**. Nunca "esta compra é
+irregular" nem "não faz sentido" — isso é mérito administrativo, não tem gabarito,
+e viola o ADR-002. O sistema mostra o número ao lado da mediana e o humano conclui.
+
+**O que fica de fora e por quê:** comparação de preço unitário entre municípios.
+Os objetos são texto livre — "ar-condicionado" pode ser 9.000 ou 60.000 BTU, com ou
+sem instalação. Comparar sem normalizar unidade gera falso positivo que acusa
+pessoas reais publicamente.
+
+**Medição sem ground truth:** precisão@20. As 20 primeiras do ranking, um
+jornalista diz quantas publicaria. É a hipótese H4, reaproveitada.
 
 ### Bloco D — CALIBRAÇÃO (S9) · último bloco de feature
 
@@ -190,9 +223,9 @@ vale mais na rubric que um que finge ter achado.
 
 Se o prazo apertar, corte **de baixo para cima**, nunca de cima para baixo:
 
-1. **Bloco C (cross-municipal)** — o mais descartável; vira "trabalho futuro" documentado
+1. **Bloco B (eleitoral)** — dói, mas a submissão sobrevive sem ele
 2. **Bloco D (calibração)** — vira linha de roadmap
-3. **Bloco B (eleitoral)** — dói, mas a submissão sobrevive sem ele
+3. **Bloco C (priorização)** — só cortar se o boletim já estiver legível
 4. **Bloco A (dados)** — **nunca corte.** É o que resolve a fraqueza real da
    submissão hoje, que é um denominador de 19 atos
 5. **Bloco E** — nunca corte; sem ele nada do resto é entregável
