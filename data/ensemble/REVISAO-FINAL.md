@@ -1,35 +1,22 @@
 # Fila final de revisão humana
 
+**203 itens.** Marque `[x]` se for ato relevante, deixe `[ ]` se não.
+Não altere os comentários `<!-- ... -->` — são os identificadores.
+
 | | Itens |
 |---|---:|
-| Atos propostos no corpus | 1552 |
-| Decididos pela régua editorial | 798 |
-| Decididos por consenso do ensemble | 545 |
-| **Fila para você** | **209** |
+| Atos no corpus | 1552 |
+| Decididos pela régua editorial | 807 |
+| Decididos por consenso do ensemble | 542 |
+| **Fila para você** | **203** |
 
-Gabarito resultante: **544 atos relevantes** (contra 19 no gabarito antigo).
+Gabarito parcial: **544 atos relevantes** (contra 19 no gabarito antigo).
 
-A régua humana tem precedência sobre o consenso das máquinas — ela foi aplicada ao
-corpus inteiro, não só aos divergentes, porque o ensemble não a conhecia quando votou.
-Isso resgatou 14 falsos negativos do consenso, incluindo um extrato de contrato de
-aquisição que os três juízes haviam descartado.
+**Princípio da régua:** relevante = dinheiro público **comprometido** OU regra
+institucional de **controle democrático** alterada. Intenção, trâmite e rotina não.
 
 ---
 
-## Itens — marque `[x]` se for relevante
-
-
-<!-- 2408003_2022-06-30::prop-009 -->
-- [ ] **outros_relevantes** | valor: — | MARIA MARLEIDE DA CUNHA MATIAS
-  - "CONCEDER Licença para Atividade Política, com remuneração, à servidora MARIA MARLEIDE DA CUNHA MATIAS matrícula n.º 0081027-1"
-
-<!-- 2704302_2022-05-10::prop-009 -->
-- [ ] **outros_relevantes** | valor: 3954.24 | METALFRIO SOLUTIONS S.A.
-  - "04.821.041/0001-08a APLICAÇÃO DA MULTA no valor de R$ 3.954,24(Três mil e novecentos e cinquenta e quatro reais e vinte e quatro centavos)"
-
-<!-- 2704302_2022-05-10::prop-010 -->
-- [ ] **outros_relevantes** | valor: 2632.64 | MARTHA HAIR E ESTETICA LTDA
-  - "CNPJ 43.892.633/0001-64a APLICAÇÃO DA MULTA no valor de R$ 2.632,64(Dois mil seiscentos e trinta e dois reais e sessenta e quatro centavos)"
 
 <!-- 2704302_2022-05-10::prop-012 -->
 - [ ] **expediente** | valor: — | CONCEITO – CONENGE PROJETO 02 EMPREENDIMENTO IMOBILIÁRIO SPE LTDA
@@ -58,14 +45,6 @@ aquisição que os três juízes haviam descartado.
 <!-- 2704302_2022-05-10::prop-033 -->
 - [ ] **expediente** | valor: — | —
   - "alterar a composição da Comissão Provisória de Sindicância e Processo Administrativo Disciplinar, constituída pela Portaria nº 17/2022, publicada no DOEM de 30 de março de 2022"
-
-<!-- 2704302_2022-05-10::prop-034 -->
-- [ ] **outros_relevantes** | valor: 1100 | MARIA SALETE DA SILVA ARAÚJO MERCEARIA – MERCADINHO ARAÚJO
-  - "Por derradeiro, decido pela penalidade de MULTA no valor de R$1.100,00 (mil e cem reais), com fulcro no art. 44, inciso II e artigo 45, inciso I da Lei Municipal nº 7.028/2020."
-
-<!-- 2704302_2022-05-10::prop-035 -->
-- [ ] **outros_relevantes** | valor: 900 | CASA DO PIRÃO PÁTIO LTDA
-  - "Por derradeiro, decido pela penalidade de MULTA no valor de R$900,00 (novecentos reais), com fulcro no art. 44, inciso II e artigo 45, inciso I da Lei Municipal nº 7.028/2020."
 
 <!-- 2704302_2022-05-10::prop-037 -->
 - [ ] **outros_relevantes** | valor: 9342.5 | APOTEK DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES LTDA. - EPP
@@ -242,10 +221,6 @@ aquisição que os três juízes haviam descartado.
 <!-- 2704302_2022-05-10::prop-090 -->
 - [ ] **expediente** | valor: — | —
   - "NOTIFICAR, todos os condutores infratores de trânsito, abaixo relacionados, consoante o que dispõe o Art. 281, Parágrafo Único, Inciso II, da Lei nº. 9.503/1997(CTB)."
-
-<!-- 2704302_2026-08-06::prop-018 -->
-- [ ] **outros_relevantes** | valor: 3603 | J W ALVES TEOTONIO LTDA - EPP
-  - "decido pela penalidade de MULTA no valor de R$ 3.603,00 (três mil seiscentos e três reais), com fulcro no artigo 42, inciso III da Lei 5.318"
 
 <!-- 2704302_2026-08-06::prop-028 -->
 - [ ] **outros_relevantes** | valor: — | EWERTON RUAN ALVES

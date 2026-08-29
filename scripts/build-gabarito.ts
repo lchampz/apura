@@ -17,6 +17,9 @@ const REGRAS: Array<{ id: string; rel: boolean; re: RegExp }> = [
   { id: "R9 notificacao-a-particular", rel: false, re: /notificacao de tombamento|tombamento|notificar que esta promovendo|dirige-se a vossa senhoria|notificacao (extrajudicial|de lancamento)|auto de infracao|intimacao/ },
   { id: "R12 relatorio-ruido", rel: false, re: /relatorio (de gestao|resumido|bimestral|quadrimestral|anual|de atividades)|balancete|prestacao de contas|demonstrativo|ata da (sessao|reuniao)|pauta da sessao|expediente do dia|comunicado interno|circular|memorando/ },
 
+  { id: "R13 multa-a-particular", rel: false, re: /aplicacao da multa|aplicar multa|multa no valor|penalidade de multa|sancao administrativa/ },
+  { id: "R14 licenca-politica", rel: true, re: /licenca para atividade politica|afastamento para (concorrer|candidatura)|licenca.{0,20}candidat/ },
+
   { id: "R11 risco-democratico", rel: true, re: /regimento interno|voto secreto|voto aberto|\bquorum\b|sessao secreta|emenda a lei organica|comissao (especial|parlamentar|de inquerito)|perda de mandato|cassacao|prerrogativa/ },
   { id: "R7 contrato-firmado", rel: true, re: /extrato (do |de )?(contrato|ata|termo)|contrato (n|no|nº)|ata de registro de precos|termo de (contrato|colaboracao|fomento|convenio)|firmado entre|homologa(r|cao|do).{0,40}(pregao|licitacao|processo)|adjudica(r|cao|do)|ratifica(r|cao).{0,30}(dispensa|inexigibilidade)|dispensa de licitacao|inexigibilidade|contratacao emergencial|termo aditivo|aquisicao de/ },
   { id: "R3b pessoal-serie", rel: false, re: /\bnomear\b|nomeacao|dar posse|tomar posse|posse dos?|\bexonerar\b|exoneracao|dispensar? do cargo|destitui|designar.{0,30}(secretari|diretor|chefe|coordenador)|admissao|contratacao temporaria|conceder? (bonus|gratificacao|abono|diaria)|cobertura de despesa|ressarcimento|reembolso/ },
