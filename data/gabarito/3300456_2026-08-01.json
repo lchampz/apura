@@ -1,0 +1,206 @@
+{
+  "territory_id": "3300456",
+  "date": "2026-08-01",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRUNA DA SILVA PINTO; CARLA DA CONCEIÇÃO RIBEIRO; RAYSSA HOLANDA SILVA DE SOUSA",
+      "evidencia": "resolve EXONERAR do cargo em comissão de Assessor de Serviço, símbolo DAS-8, da Secretaria Municipal de Saúde:\nBRUNA DA SILVA PINTO\nCARLA DA CONCEIÇÃO RIBEIRO\nRAYSSA HOLANDA SILVA DE SOUSA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GABRIELLY DA SILVA TRINDADE; PRISCILA DA FONSECA DOS SANTOS FRANKLIN; MARIA EDUARDA HOLANDA DA SILVA",
+      "evidencia": "resolve NOMEAR para exercer o cargo em comissão de Assessor de Serviço, símbolo DAS-8, na Secretaria Municipal de Saúde:\nGABRIELLY DA SILVA TRINDADE",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARYANNA SINGELLO SOUZA",
+      "evidencia": "resolve EXONERAR, a contar de 31 de julho de 2026, MARYANNA SINGELLO SOUZA do cargo em comissão de Assessor de Serviço, símbolo DAS-8",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RUI BARBOSA DE OLIVEIRA SILVA",
+      "evidencia": "resolve NOMEAR RUI BARBOSA DE OLIVEIRA SILVA para exercer o cargo em comissão de Assessor de Serviço, símbolo DAS-8, na Secretaria Municipal de Saúde.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRO POLICARPO FERNANDES LEAL",
+      "evidencia": "resolve EXONERAR SANDRO POLICARPO FERNANDES LEAL do cargo em comissão de Gestor do SUAS, símbolo DAS-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WESLEY ALMEIDA DA ROCHA DA FONSECA",
+      "evidencia": "resolve NOMEAR WESLEY ALMEIDA DA ROCHA DA FONSECA para exercer o cargo em comissão de Gestor do SUAS, símbolo DAS-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público aos licitantes participantes e a quem mais possa interessar o adiamento sine die do Pregão Eletrônico nº 013/2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica aprovado o Anexo do Referencial Curricular da Rede Municipal de Ensino de Belford Roxo, referente à implementação da Base Nacional Comum Curricular (BNCC) - Computação",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica aprovada a alteração e complementação do Referencial Curricular do Sistema Municipal de Ensino de Belford Roxo/RJ, com a inserção da Computação na Educação Básica",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCEDER, LICENÇA-MATERNIDADE às servidoras abaixo mencionadas",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCEDER LICENÇA PARA TRATAMENTO DE SAÚDE aos servidores abaixo mencionados",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDRÉA INÊS LOURENÇO DE OLIVEIRA",
+      "evidencia": "EXONERAR a pedido, a servidora ANDRÉA INÊS LOURENÇO DE OLIVEIRA, matrícula nº 10/149521, do cargo efetivo de Professora do 1º ao 5º ano",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSUE JOVINO",
+      "evidencia": "EXONERAR a pedido, o servidor JOSUE JOVINO, matrícula nº 10/148820, do cargo efetivo de Professor do 1º ao 5º ano",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "NATACHA THAMIRES TAVARES DA COSTA",
+      "evidencia": "EXONERAR a pedido, a servidora NATACHA THAMIRES TAVARES DA COSTA, matrícula nº 10/148861, do cargo efetivo de Professora do 1º ao 5º ano",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRUNA CAMILA PEREIRA DA SILVA",
+      "evidencia": "EXONERAR a pedido, a servidora BRUNA CAMILA PEREIRA DA SILVA, matrícula nº 10/149247, do cargo efetivo de Professora de Matemática",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THAIS LIGIA RIBEIRO SILVA VILLELA",
+      "evidencia": "PRORROGAÇÃO DA LICENÇA SEM VENCIMENTO PARA TRATO DE ASSUNTOS PARTICULARES, de 01 (um) ano, de 01/04/2026 a 31/03/2027",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SUELI MARIA DE LEMOS",
+      "evidencia": "INDEFERIR o pedido de ABONO DE FALTAS, formulado pela servidora SUELI MARIA DE LEMOS, matrícula nº 10/5597",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ MATIAS DE SALES",
+      "evidencia": "AVERBAR em ficha funcional do servidor JOSÉ MATIAS DE SALES, matrícula nº 10/19570, Motorista, para efeito de aposentadoria e disponibilidade, o tempo de 731 (setecentos e trinta e um) dias",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LIANE WILLE AUEL",
+      "evidencia": "AVERBAR em ficha funcional da servidora LIANE WILLE AUEL, matrícula nº 10/19477, Pediatra, para efeito de aposentadoria e disponibilidade, o tempo de 4.085 (quatro mil e oitenta e cinco) dias",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANE DE PAULA REIS CALMON",
+      "evidencia": "DESAVERBAR da ficha funcional da servidora, ROSANE DE PAULA REIS CALMON, matrícula nº 10/15420, Professora Pré-Escolar",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

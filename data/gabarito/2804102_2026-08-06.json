@@ -1,0 +1,56 @@
+{
+  "territory_id": "2804102",
+  "date": "2026-08-06",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 599360,
+      "contratado_cnpj": "40.563.604/0001-60",
+      "contratado": "MANUEL DE JESUS SANTOS",
+      "evidencia": "Após constatada a regularidade dos atos procedimentais, o(a) PREFEITO, HOMOLOGA nos termos do Inciso IV do Art. 71 da Lei nº 14.133/2021, o resultado do procedimento licitatório em epígrafe",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1426000,
+      "contratado_cnpj": "02.139.189/0001-23",
+      "contratado": "CONSTRUTORA NORDESTE LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇO n° 35/2026 ... RESOLVE registrar os preços da empresa CONSTRUTORA NORDESTE LTDA, inscrita no CNPJ N'02.139.189i0001-23",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1426000,
+      "contratado_cnpj": "02.139.189/0001-23",
+      "contratado": "CONSTRUTORA NORDESTE LTDA",
+      "evidencia": "EXTRATO DE ATA REGISTRO DE PREçO N'3í2026 PREGÃO ELETRÔNICO NO 14'2026 ... VALOR TOTAL REGISTRADO: R$ 1.426.000,00 (um milhão quatrocêntos e vinte e seis mil reais).",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 571420,
+      "contratado_cnpj": "02.139.189/0001-23",
+      "contratado": "CONSTRUTORA NORDESTE LTDA",
+      "evidencia": "Lote: í Ou.ntidadê:2.oo0,oo lJnidade: CHP li'la.ca: SERVIÇO Modêlo: SERVIÇO PrêCp Unltátlo: Rs 2ô5,71 velor Tot l: R$571.420,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "652.669.865-49",
+      "contratado": "VAGNER COSTA DA CUNHA",
+      "evidencia": "representado pelo seu Gestor, o Sr VAGNER COSTA DA CUNHA, casado, maior, portador do CPF No 652.669.86549, RG No 760960 SSP/SE",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

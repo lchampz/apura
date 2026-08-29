@@ -1,0 +1,26 @@
+{
+  "territory_id": "2913903",
+  "date": "2024-05-13",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE ADIAMENTO DE LICITAÇÃO\n\nPREGÃO ELETRÔNICO Nº: 008/2024-SRP\nPROCESSO ADMINISTRATIVO Nº: 035/2024",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ÍNDICE DO DIÁRIO\nPREGÃO ELETRÔNICO\n\nAVISO DE ADIAMENTO DE LICITAÇÃO PREGÃO 008/2024-SRP",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

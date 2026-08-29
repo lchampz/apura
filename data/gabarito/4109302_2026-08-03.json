@@ -1,0 +1,126 @@
+{
+  "territory_id": "4109302",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE DISPENSA LICITAÇÃO .......................................................................................................... 2",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 89782,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º Transferir no orçamento programado no Município para o exercício de 2026, realocações de recursos entre categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho, que não oneram o limite autorizado pelo Artigo 6º da Lei Municipal nº 1662/2025-LOA, no valor de R$ 89.782,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TACIANE FERREIRA",
+      "evidencia": "Contratado (a) TACIANE FERREIRA\n\nObjeto Extrato Termo  Contratual\n\nData da Prorrogação 03/08/2026\n\nData de Demissão 18/12/2026\n\nCargo Professor P.S",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º A rede pública de saúde do Município de Guaraniaçu deverá fornecer medicamentos prescritos por profissionais médicos legalmente habilitados, mesmo quando não vinculados ao Sistema Único de Saúde – SUS",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DEBORA CARNEIRO",
+      "evidencia": "Art. 1º Designar para assumir período extraordinário, em regime suplementar para substituição temporária - 20 horas semanais, o professor abaixo relacionado:",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUIZA RIBEIRO DIAS",
+      "evidencia": "35674/2\n LUIZA \nRIBEIRO \nDIAS\n\nProfessora A\n\n03/08/2026\n\nA\n\n31/08/2026\n\nEscola Municipal Jean Piaget",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Luiz Carlos Fogaça",
+      "evidencia": "Art. 1º Fica revogada a partir de 03 de agosto de 2026, a Portaria n.º 5638/2025, que nomeia Luiz Carlos Fogaça, portador da Cédula de Identidade Civil RG n.º 1.***.375-* SSP/PR e CPF n.º ***.153.***-87, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes Interino",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Paulo Cezar dos Santos",
+      "evidencia": "Art. 1º Nomear Paulo Cezar dos Santos, portador da Cédula de Identidade Civil RG n.º 6.***.185-* SSP/PR e CPF n.º ***.137.***-15, para exercer o cargo de Secretário de Obras, Urbanismo e Transportes  do Município de Guaraniaçu, a partir de 03 de agosto de 2026.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 34850,
+      "contratado_cnpj": "81.038.267/0001-70",
+      "contratado": "HOTEL CANTARELLI LTDA",
+      "evidencia": "torna público a INEXIGIBILIDADE de licitação para o Contratação de serviços de hotelaria em Guaraniaçu-PR, pela inviabilidade de competição visto que o referido é o único estabelecimento do ramo no município",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4180,
+      "contratado_cnpj": "53.537.364/0001-71",
+      "contratado": "J.J.A. ENXOVAIS LTDA",
+      "evidencia": "resolvem aditar a cláusula do vencimento, passando de 01.08.2026 para 01.08.2027. Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 185,00 (cento e oitenta e cinco reais) a título de equilíbrio econômico financeiro",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 12122,
+      "contratado_cnpj": "23.379.637/0001-36",
+      "contratado": "COMERCIAL HIGI TEX LTDA",
+      "evidencia": "Aplica-se ao valor do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento), ou R$ 540,00 (quinhentos e quarenta reais) a título de equilíbrio econômico financeiro, com base no IPCA, passando o total do contrato de R$ 11.582,00 (onze mil e quinhentos e oitenta e dois reais), para R$ 12.122,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 55019.42,
+      "contratado_cnpj": "41.976.130/0001-41",
+      "contratado": "D. LEVISKI SERVIÇOS DESPACHANTE",
+      "evidencia": "resolvem aditar o prazo de execução do referido contrato, passando a vigência de 25.07.2026 para 25.07.2027. Aplica-se ao valor total do contrato o percentual de 4,64% (quatro virgula sessenta e quatro por cento) ou R$ 2.439,46 (dois mil quatrocentos e trinta e nove reais quarenta e seis centavos) a título de equilíbrio econômico financeiro",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "territory_id": "4317202",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Dispensa de Licitação n° 283/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Dispensa de Licitação n° 284/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 410901.06,
+      "contratado_cnpj": null,
+      "contratado": "Carpenedo & Cia Ltda",
+      "evidencia": "Extrato do Contrato nº 167/2024 – Concorrência nº 18/2024 – Aditivo 2 (Supressão)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LIANE NOEMIA MARX",
+      "evidencia": "CONCEDE à servidora LIANE \nNOEMIA MARX, estatutária,  ajudante de serviços públicos Q.S. ,  nível  II,  matrícula n.º  204854-0,  lotada na \nSecretaria  Municipal  de  Educação  e  Cultura,  ADICIONAL  de  25%  sobre  seu  vencimento  básico",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FABIANE DUTRA REIMANN",
+      "evidencia": "CONCEDE 1 MÊS DE LICENÇA PRÊMIO EM GOZO à servidora FABIANE DUTRA REIMANN, \nestatutária,  professora  de  séries  e/ou  anos  finais,  nível  M4.B,  matrícula  n.º  875457-0",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA SIRLEI PERASSOLO LIMA",
+      "evidencia": "AVERBA  tempo  de  contribuição  da  servidora  MARIA  SIRLEI  \nPERASSOLO  LIMA,  estatutária,  professora  de  educação  infantil,  nível  M4.A,  na  função  de  Assessora  de  \nPolíticas  para  as  Mulheres  –  FG4",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CONVOCAÇÃO N.º 69/2026\nCONTRATO TEMPORÁRIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DISPENSA ELETRÔNICA Nº 07/2026.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 39485.4,
+      "contratado_cnpj": "02.255.187/0001-08",
+      "contratado": "UNIFIQUE TELECOMUNICACOES S/A",
+      "evidencia": "CONTRATO N°52/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 914484.5,
+      "contratado_cnpj": "44.139.800/0001- 63",
+      "contratado": "ALPHAENERGY COMERCIO VAREJISTA DE MATERIAIS ELETRICOS LTDA",
+      "evidencia": "TERMO ADITIVO N°115/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 633600,
+      "contratado_cnpj": "29.843.841.0001-42",
+      "contratado": "MEDENF IVOTI SERVIÇOS MEDICOS E DE ENFERMAGEM LTDA",
+      "evidencia": "TERMO ADITIVO N°114/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 181056.6,
+      "contratado_cnpj": "15.865.630/0001-04",
+      "contratado": "FULL TIME LOGÍSTICA",
+      "evidencia": "TERMO ADITIVO N°107/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MAGALÍ LARSON",
+      "evidencia": "EXONERA,  a  pedido,  a  servidora  MAGALÍ  LARSON,  estatutária,  Técnica  em",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2209.44,
+      "contratado_cnpj": null,
+      "contratado": "ALEXANDRE CHAVES MACHADO",
+      "evidencia": "CONCEDE  APOSENTADORIA  ESPECIAL,  a  contar  de  03/08/2026,  ao  servidor  ALEXANDRE  \nCHAVES  MACHADO,  matrícula  582077-00,  cargo  de  Ajudante  de  serviços  públicos  Q.S.,  nível  II",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4633.33,
+      "contratado_cnpj": null,
+      "contratado": "CLAUDIO ANTONIO COGO",
+      "evidencia": "CONCEDE  APOSENTADORIA  POR  TEMPO  DE  CONTRIBUIÇÃO,  a  \ncontar  de  03/08/2026,  ao  servidor  CLAUDIO  ANTONIO  COGO,  matrícula  358860-00,  cargo  de  Motorista,  \nnível  VI",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    }
+  ]
+}

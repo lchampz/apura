@@ -58,11 +58,11 @@
     },
     "1718808_2024-03-04::prop-015": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "1718808_2024-03-11::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "1718808_2026-08-12::prop-001": {
       "rel": false,
@@ -114,15 +114,15 @@
     },
     "2408003_2022-06-28::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R15 diaria-viagem"
     },
     "2408003_2022-06-28::prop-006": {
       "rel": false,
       "fonte": "R1 pessoal-individual"
     },
     "2408003_2022-06-28::prop-007": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2408003_2022-06-28::prop-008": {
       "rel": false,
@@ -213,8 +213,8 @@
       "fonte": "R3b pessoal-serie"
     },
     "2408003_2022-06-28::prop-030": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "2408003_2022-06-28::prop-031": {
       "rel": true,
@@ -250,11 +250,11 @@
     },
     "2408003_2022-06-28::prop-039": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "2408003_2022-06-28::prop-040": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R15 diaria-viagem"
     },
     "2408003_2022-06-28::prop-041": {
       "rel": false,
@@ -274,7 +274,7 @@
     },
     "2408003_2022-06-30::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R15 diaria-viagem"
     },
     "2408003_2022-06-30::prop-005": {
       "rel": false,
@@ -318,31 +318,31 @@
     },
     "2408003_2022-06-30::prop-015": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R15 diaria-viagem"
     },
     "2408003_2022-06-30::prop-016": {
       "rel": true,
       "fonte": "R7 contrato-firmado"
     },
     "2408003_2022-06-30::prop-017": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2408003_2022-06-30::prop-018": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2408003_2022-06-30::prop-019": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2408003_2022-06-30::prop-020": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2408003_2026-08-03::prop-001": {
-      "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
     },
     "2408003_2026-08-03::prop-002": {
       "rel": false,
@@ -410,7 +410,7 @@
     },
     "2408003_2026-08-03::prop-018": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "2408003_2026-08-03::prop-019": {
       "rel": false,
@@ -426,15 +426,15 @@
     },
     "2408003_2026-08-03::prop-022": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2408003_2026-08-03::prop-023": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2408003_2026-08-03::prop-024": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "2408003_2026-08-03::prop-025": {
       "rel": false,
@@ -504,13 +504,17 @@
       "rel": false,
       "fonte": "consenso"
     },
+    "2704302_2022-05-10::prop-012": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
     "2704302_2022-05-10::prop-014": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2704302_2022-05-10::prop-015": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2704302_2022-05-10::prop-016": {
       "rel": true,
@@ -576,13 +580,97 @@
       "rel": false,
       "fonte": "R5 licitacao-futura"
     },
+    "2704302_2022-05-10::prop-037": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-038": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-039": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-040": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-041": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-042": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-043": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-045": {
+      "rel": true,
+      "fonte": "R19 clausula-contratual"
+    },
+    "2704302_2022-05-10::prop-046": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
     "2704302_2022-05-10::prop-047": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
+    },
+    "2704302_2022-05-10::prop-048": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-049": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-050": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-051": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-052": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-055": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
+    },
+    "2704302_2022-05-10::prop-056": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
+    },
+    "2704302_2022-05-10::prop-057": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
+    },
+    "2704302_2022-05-10::prop-058": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
+    },
+    "2704302_2022-05-10::prop-059": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
+    },
+    "2704302_2022-05-10::prop-060": {
+      "rel": false,
+      "fonte": "R18 beneficio-individual"
     },
     "2704302_2022-05-10::prop-061": {
       "rel": false,
       "fonte": "R1 pessoal-individual"
+    },
+    "2704302_2022-05-10::prop-062": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "2704302_2022-05-10::prop-064": {
       "rel": false,
@@ -608,9 +696,21 @@
       "rel": false,
       "fonte": "R3b pessoal-serie"
     },
+    "2704302_2022-05-10::prop-074": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
     "2704302_2022-05-10::prop-086": {
       "rel": false,
       "fonte": "R2 simbolico-sem-despesa"
+    },
+    "2704302_2022-05-10::prop-087": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "2704302_2022-05-10::prop-088": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2704302_2022-05-10::prop-089": {
       "rel": false,
@@ -766,7 +866,7 @@
     },
     "2704302_2026-08-05::prop-011": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2704302_2026-08-05::prop-012": {
       "rel": false,
@@ -778,7 +878,7 @@
     },
     "2704302_2026-08-06::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2704302_2026-08-06::prop-002": {
       "rel": true,
@@ -786,11 +886,11 @@
     },
     "2704302_2026-08-06::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2704302_2026-08-06::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2704302_2026-08-06::prop-005": {
       "rel": true,
@@ -814,7 +914,7 @@
     },
     "2704302_2026-08-06::prop-010": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "2704302_2026-08-06::prop-011": {
       "rel": true,
@@ -826,7 +926,7 @@
     },
     "2704302_2026-08-06::prop-013": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "2704302_2026-08-06::prop-014": {
       "rel": false,
@@ -884,6 +984,14 @@
       "rel": true,
       "fonte": "consenso"
     },
+    "2704302_2026-08-06::prop-028": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
+    },
+    "2704302_2026-08-06::prop-029": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
+    },
     "2704302_2026-08-06::prop-030": {
       "rel": false,
       "fonte": "consenso"
@@ -922,7 +1030,7 @@
     },
     "2704302_2026-08-06::prop-039": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2704302_2026-08-06::prop-040": {
       "rel": false,
@@ -966,7 +1074,7 @@
     },
     "2804102_2023-05-24::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2804102_2023-05-24::prop-002": {
       "rel": true,
@@ -994,15 +1102,19 @@
     },
     "2804102_2026-08-06::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2804102_2026-08-06::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2804102_2026-08-06::prop-003": {
       "rel": true,
       "fonte": "R7 contrato-firmado"
+    },
+    "2804102_2026-08-06::prop-004": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "2804102_2026-08-06::prop-005": {
       "rel": false,
@@ -1038,7 +1150,7 @@
     },
     "2807204_2018-08-03::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2807204_2018-08-03::prop-003": {
       "rel": true,
@@ -1046,7 +1158,7 @@
     },
     "2807204_2018-08-03::prop-004": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "2807204_2018-08-03::prop-005": {
       "rel": true,
@@ -1074,7 +1186,7 @@
     },
     "2807204_2026-08-03::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "2807204_2026-08-03::prop-004": {
       "rel": false,
@@ -1178,27 +1290,27 @@
     },
     "2913903_2024-03-05::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-007": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2024-03-05::prop-008": {
       "rel": false,
@@ -1226,7 +1338,7 @@
     },
     "2913903_2026-08-03::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2026-08-03::prop-003": {
       "rel": false,
@@ -1242,11 +1354,11 @@
     },
     "2913903_2026-08-11::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2026-08-11::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2026-08-11::prop-003": {
       "rel": false,
@@ -1254,11 +1366,11 @@
     },
     "2913903_2026-08-11::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2026-08-11::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2913903_2026-08-11::prop-006": {
       "rel": false,
@@ -1274,7 +1386,7 @@
     },
     "2913903_2026-08-11::prop-009": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "2913903_2026-08-11::prop-010": {
       "rel": true,
@@ -1282,11 +1394,11 @@
     },
     "2920908_2012-06-26::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2920908_2012-06-26::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2012-06-26::prop-003": {
       "rel": true,
@@ -1306,7 +1418,7 @@
     },
     "2920908_2024-03-06::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2024-03-06::prop-004": {
       "rel": false,
@@ -1314,11 +1426,11 @@
     },
     "2920908_2026-08-03::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-03::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-03::prop-003": {
       "rel": true,
@@ -1334,7 +1446,7 @@
     },
     "2920908_2026-08-03::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-03::prop-007": {
       "rel": true,
@@ -1362,35 +1474,35 @@
     },
     "2920908_2026-08-14::prop-001": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-14::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2920908_2026-08-14::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2920908_2026-08-14::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2920908_2026-08-14::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-14::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-14::prop-007": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "2920908_2026-08-14::prop-008": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "2920908_2026-08-14::prop-009": {
       "rel": true,
@@ -1474,7 +1586,7 @@
     },
     "3133808_2013-12-19::prop-017": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2013-12-19::prop-018": {
       "rel": true,
@@ -1490,31 +1602,31 @@
     },
     "3133808_2013-12-19::prop-021": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-022": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-023": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-024": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-025": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-026": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-027": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2013-12-19::prop-028": {
       "rel": false,
@@ -1554,7 +1666,7 @@
     },
     "3133808_2013-12-19::prop-038": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2013-12-19::prop-039": {
       "rel": true,
@@ -1570,7 +1682,7 @@
     },
     "3133808_2013-12-19::prop-042": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2013-12-19::prop-043": {
       "rel": true,
@@ -1578,7 +1690,7 @@
     },
     "3133808_2013-12-19::prop-044": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2013-12-19::prop-045": {
       "rel": false,
@@ -1597,8 +1709,8 @@
       "fonte": "R4 remanejamento-contabil"
     },
     "3133808_2013-12-19::prop-049": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3133808_2013-12-19::prop-050": {
       "rel": false,
@@ -1610,7 +1722,7 @@
     },
     "3133808_2013-12-19::prop-052": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2013-12-19::prop-053": {
       "rel": true,
@@ -1662,7 +1774,7 @@
     },
     "3133808_2015-04-17::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2015-04-17::prop-003": {
       "rel": false,
@@ -1686,7 +1798,7 @@
     },
     "3133808_2015-04-17::prop-008": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2015-04-17::prop-011": {
       "rel": false,
@@ -1706,11 +1818,11 @@
     },
     "3133808_2015-04-17::prop-016": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2015-04-17::prop-017": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2015-04-17::prop-018": {
       "rel": true,
@@ -1742,47 +1854,47 @@
     },
     "3133808_2015-04-17::prop-025": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-026": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-027": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-028": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-029": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-030": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-031": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-032": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-033": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-034": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-035": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2015-04-17::prop-036": {
       "rel": false,
@@ -1850,7 +1962,7 @@
     },
     "3133808_2026-08-03::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2026-08-03::prop-003": {
       "rel": true,
@@ -1950,15 +2062,15 @@
     },
     "3133808_2026-08-18::prop-004": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2026-08-18::prop-005": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3133808_2026-08-18::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3133808_2026-08-18::prop-007": {
       "rel": true,
@@ -1982,7 +2094,7 @@
     },
     "3133808_2026-08-18::prop-012": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3133808_2026-08-18::prop-013": {
       "rel": false,
@@ -2002,23 +2114,27 @@
     },
     "3136652_2024-06-03::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2024-06-03::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2024-06-03::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2024-06-13::prop-001": {
       "rel": false,
       "fonte": "R3b pessoal-serie"
     },
     "3136652_2024-06-13::prop-002": {
-      "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
+    "3136652_2024-06-13::prop-003": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3136652_2026-08-03::prop-001": {
       "rel": true,
@@ -2066,19 +2182,23 @@
     },
     "3136652_2026-08-03::prop-012": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2026-08-03::prop-013": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2026-08-03::prop-014": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3136652_2026-08-03::prop-015": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
+    },
+    "3136652_2026-08-03::prop-016": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3136652_2026-08-04::prop-001": {
       "rel": false,
@@ -2109,16 +2229,16 @@
       "fonte": "consenso"
     },
     "3136652_2026-08-04::prop-010": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3136652_2026-08-04::prop-011": {
       "rel": true,
       "fonte": "consenso"
     },
     "3136652_2026-08-04::prop-012": {
-      "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3136652_2026-08-04::prop-013": {
       "rel": false,
@@ -2127,6 +2247,10 @@
     "3136652_2026-08-04::prop-015": {
       "rel": true,
       "fonte": "R7 contrato-firmado"
+    },
+    "3205309_2018-04-03::prop-001": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
     },
     "3205309_2018-04-03::prop-002": {
       "rel": false,
@@ -2178,31 +2302,31 @@
     },
     "3205309_2018-04-12::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-007": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-008": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-009": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-010": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-011": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-012": {
       "rel": false,
@@ -2218,7 +2342,7 @@
     },
     "3205309_2018-04-12::prop-015": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3205309_2018-04-12::prop-016": {
       "rel": false,
@@ -2282,7 +2406,7 @@
     },
     "3205309_2018-04-12::prop-031": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2018-04-12::prop-032": {
       "rel": false,
@@ -2291,6 +2415,10 @@
     "3205309_2026-08-03::prop-001": {
       "rel": false,
       "fonte": "consenso"
+    },
+    "3205309_2026-08-03::prop-002": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3205309_2026-08-03::prop-003": {
       "rel": false,
@@ -2334,7 +2462,7 @@
     },
     "3205309_2026-08-03::prop-013": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2026-08-03::prop-014": {
       "rel": false,
@@ -2514,11 +2642,11 @@
     },
     "3205309_2026-08-14::prop-030": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2026-08-14::prop-031": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3205309_2026-08-14::prop-032": {
       "rel": true,
@@ -2534,7 +2662,11 @@
     },
     "3205309_2026-08-14::prop-035": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "3205309_2026-08-14::prop-036": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3205309_2026-08-14::prop-037": {
       "rel": true,
@@ -2614,11 +2746,11 @@
     },
     "3300456_2023-03-20::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2023-03-20::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2023-03-20::prop-004": {
       "rel": false,
@@ -2804,6 +2936,30 @@
       "rel": false,
       "fonte": "R3b pessoal-serie"
     },
+    "3300456_2023-03-20::prop-089": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
+    "3300456_2023-03-20::prop-092": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
+    "3300456_2023-03-20::prop-093": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
+    "3300456_2023-03-20::prop-094": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
+    "3300456_2023-03-20::prop-095": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
+    "3300456_2023-03-20::prop-096": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
+    },
     "3300456_2023-05-26::prop-001": {
       "rel": false,
       "fonte": "R1 pessoal-individual"
@@ -2982,7 +3138,7 @@
     },
     "3300456_2023-05-26::prop-045": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2023-05-26::prop-046": {
       "rel": true,
@@ -3010,11 +3166,11 @@
     },
     "3300456_2023-05-26::prop-052": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2023-05-26::prop-053": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "3300456_2023-05-26::prop-054": {
       "rel": true,
@@ -3093,12 +3249,12 @@
       "fonte": "consenso"
     },
     "3300456_2026-08-01::prop-018": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3300456_2026-08-01::prop-019": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3300456_2026-08-01::prop-020": {
       "rel": false,
@@ -3177,24 +3333,24 @@
       "fonte": "consenso"
     },
     "3300456_2026-08-04::prop-019": {
-      "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3300456_2026-08-04::prop-020": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2026-08-04::prop-021": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2026-08-04::prop-022": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2026-08-04::prop-023": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3300456_2026-08-04::prop-024": {
       "rel": false,
@@ -3206,19 +3362,19 @@
     },
     "3305406_2024-12-10::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3305406_2024-12-10::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3305406_2024-12-10::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3305406_2024-12-10::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3305406_2024-12-10::prop-006": {
       "rel": true,
@@ -3226,11 +3382,15 @@
     },
     "3305406_2024-12-10::prop-007": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3305406_2024-12-10::prop-008": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
+    },
+    "3305406_2024-12-11::prop-001": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "3305406_2024-12-11::prop-002": {
       "rel": false,
@@ -3265,8 +3425,8 @@
       "fonte": "R4 remanejamento-contabil"
     },
     "3305406_2024-12-11::prop-010": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3305406_2026-08-03::prop-001": {
       "rel": false,
@@ -3288,9 +3448,17 @@
       "rel": false,
       "fonte": "R5 licitacao-futura"
     },
+    "3305406_2026-08-03::prop-006": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
+    "3305406_2026-08-03::prop-007": {
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
+    },
     "3305406_2026-08-03::prop-008": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3305406_2026-08-03::prop-009": {
       "rel": true,
@@ -3354,7 +3522,7 @@
     },
     "3512605_2021-05-12::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3512605_2021-05-12::prop-004": {
       "rel": true,
@@ -3398,7 +3566,7 @@
     },
     "3512605_2021-05-14::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3512605_2021-05-14::prop-003": {
       "rel": true,
@@ -3406,7 +3574,7 @@
     },
     "3512605_2021-05-14::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3512605_2021-05-14::prop-005": {
       "rel": true,
@@ -3430,11 +3598,11 @@
     },
     "3512605_2021-05-14::prop-010": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3512605_2021-05-14::prop-011": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3512605_2021-05-14::prop-012": {
       "rel": false,
@@ -3470,7 +3638,7 @@
     },
     "3512605_2026-08-05::prop-001": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "3512605_2026-08-05::prop-002": {
       "rel": false,
@@ -3584,6 +3752,10 @@
       "rel": false,
       "fonte": "consenso"
     },
+    "3512605_2026-08-07::prop-017": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
     "3531803_2024-03-27::prop-001": {
       "rel": true,
       "fonte": "consenso"
@@ -3591,6 +3763,14 @@
     "3531803_2024-03-27::prop-002": {
       "rel": true,
       "fonte": "consenso"
+    },
+    "3531803_2024-03-27::prop-005": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
+    "3531803_2024-03-27::prop-006": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3531803_2024-03-27::prop-009": {
       "rel": false,
@@ -3609,12 +3789,12 @@
       "fonte": "consenso"
     },
     "3531803_2024-04-08::prop-001": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3531803_2024-04-08::prop-002": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3531803_2024-04-08::prop-003": {
       "rel": false,
@@ -3674,11 +3854,11 @@
     },
     "3531803_2026-08-01::prop-004": {
       "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "fonte": "R18 beneficio-individual"
     },
     "3531803_2026-08-01::prop-005": {
       "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "fonte": "R18 beneficio-individual"
     },
     "3531803_2026-08-01::prop-006": {
       "rel": false,
@@ -3686,7 +3866,7 @@
     },
     "3531803_2026-08-01::prop-007": {
       "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "fonte": "R18 beneficio-individual"
     },
     "3531803_2026-08-01::prop-008": {
       "rel": false,
@@ -3694,7 +3874,7 @@
     },
     "3531803_2026-08-01::prop-009": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3531803_2026-08-01::prop-010": {
       "rel": true,
@@ -3725,12 +3905,12 @@
       "fonte": "consenso"
     },
     "3531803_2026-08-03::prop-001": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3531803_2026-08-03::prop-002": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "3531803_2026-08-03::prop-003": {
       "rel": false,
@@ -3774,7 +3954,7 @@
     },
     "3531803_2026-08-03::prop-013": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R19 clausula-contratual"
     },
     "3531803_2026-08-03::prop-014": {
       "rel": false,
@@ -3798,7 +3978,7 @@
     },
     "3531803_2026-08-03::prop-020": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "3531803_2026-08-03::prop-021": {
       "rel": true,
@@ -3830,7 +4010,7 @@
     },
     "4109302_2021-12-02::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R16 aposentadoria-pensao"
     },
     "4109302_2021-12-02::prop-007": {
       "rel": true,
@@ -3861,8 +4041,8 @@
       "fonte": "R7 contrato-firmado"
     },
     "4109302_2026-08-03::prop-002": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "4109302_2026-08-03::prop-003": {
       "rel": true,
@@ -3898,11 +4078,11 @@
     },
     "4109302_2026-08-03::prop-011": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4109302_2026-08-03::prop-012": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4109302_2026-08-04::prop-001": {
       "rel": false,
@@ -3910,11 +4090,11 @@
     },
     "4109302_2026-08-04::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4109302_2026-08-04::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4109302_2026-08-04::prop-004": {
       "rel": true,
@@ -3936,6 +4116,14 @@
       "rel": false,
       "fonte": "R3b pessoal-serie"
     },
+    "4109302_2026-08-04::prop-009": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
+    },
+    "4109302_2026-08-04::prop-010": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
+    },
     "4109302_2026-08-04::prop-011": {
       "rel": false,
       "fonte": "consenso"
@@ -3948,13 +4136,17 @@
       "rel": true,
       "fonte": "consenso"
     },
+    "4117453_2021-08-19::prop-003": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
     "4117453_2021-08-19::prop-004": {
       "rel": false,
       "fonte": "consenso"
     },
     "4117453_2021-08-19::prop-006": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "4117453_2021-08-19::prop-007": {
       "rel": false,
@@ -3966,19 +4158,19 @@
     },
     "4117453_2024-05-10::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4117453_2024-05-10::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4117453_2024-05-10::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4117453_2024-05-10::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4117453_2024-05-10::prop-006": {
       "rel": true,
@@ -3991,6 +4183,10 @@
     "4117453_2026-08-03::prop-002": {
       "rel": false,
       "fonte": "R3b pessoal-serie"
+    },
+    "4117453_2026-08-03::prop-003": {
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
     },
     "4117453_2026-08-03::prop-004": {
       "rel": false,
@@ -4070,19 +4266,23 @@
     },
     "4309209_2019-09-19::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R16 aposentadoria-pensao"
     },
     "4309209_2019-09-19::prop-007": {
       "rel": true,
       "fonte": "consenso"
     },
     "4309209_2019-09-19::prop-011": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "4309209_2019-09-19::prop-012": {
       "rel": false,
       "fonte": "consenso"
+    },
+    "4309209_2019-09-19::prop-014": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "4309209_2019-09-19::prop-018": {
       "rel": false,
@@ -4262,7 +4462,7 @@
     },
     "4309209_2022-09-30::prop-005": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4309209_2022-09-30::prop-006": {
       "rel": false,
@@ -4293,8 +4493,8 @@
       "fonte": "consenso"
     },
     "4309209_2022-09-30::prop-013": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R15 diaria-viagem"
     },
     "4309209_2022-09-30::prop-014": {
       "rel": false,
@@ -4306,7 +4506,7 @@
     },
     "4309209_2022-09-30::prop-016": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4309209_2022-09-30::prop-017": {
       "rel": true,
@@ -4722,11 +4922,11 @@
     },
     "4317202_2023-09-19::prop-002": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4317202_2023-09-19::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4317202_2023-09-19::prop-004": {
       "rel": true,
@@ -4742,7 +4942,7 @@
     },
     "4317202_2023-09-19::prop-007": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4317202_2023-09-19::prop-008": {
       "rel": true,
@@ -4838,11 +5038,11 @@
     },
     "4317202_2026-08-03::prop-014": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R16 aposentadoria-pensao"
     },
     "4317202_2026-08-03::prop-015": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R16 aposentadoria-pensao"
     },
     "4317202_2026-08-06::prop-001": {
       "rel": true,
@@ -4854,7 +5054,7 @@
     },
     "4317202_2026-08-06::prop-003": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "4317202_2026-08-06::prop-004": {
       "rel": true,
@@ -4966,7 +5166,7 @@
     },
     "5003256_2005-02-21::prop-023": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2005-02-21::prop-024": {
       "rel": true,
@@ -4978,11 +5178,11 @@
     },
     "5003256_2005-02-21::prop-026": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2005-02-21::prop-027": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5003256_2023-12-08::prop-001": {
       "rel": false,
@@ -5006,7 +5206,7 @@
     },
     "5003256_2023-12-08::prop-006": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2023-12-08::prop-007": {
       "rel": true,
@@ -5014,11 +5214,15 @@
     },
     "5003256_2023-12-08::prop-008": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2023-12-08::prop-009": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
+    "5003256_2023-12-08::prop-010": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "5003256_2026-08-03::prop-001": {
       "rel": false,
@@ -5066,7 +5270,7 @@
     },
     "5003256_2026-08-03::prop-012": {
       "rel": true,
-      "fonte": "R7 contrato-firmado"
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5003256_2026-08-03::prop-013": {
       "rel": true,
@@ -5082,7 +5286,7 @@
     },
     "5003256_2026-08-03::prop-016": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2026-08-03::prop-017": {
       "rel": false,
@@ -5090,19 +5294,23 @@
     },
     "5003256_2026-08-03::prop-018": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5003256_2026-08-04::prop-001": {
       "rel": false,
       "fonte": "R3b pessoal-serie"
     },
     "5003256_2026-08-04::prop-002": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "5003256_2026-08-04::prop-003": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
+    "5003256_2026-08-04::prop-004": {
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "5201405_2020-08-07::prop-002": {
       "rel": false,
@@ -5145,12 +5353,12 @@
       "fonte": "consenso"
     },
     "5201405_2022-10-27::prop-001": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "5201405_2022-10-27::prop-002": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R20 materialidade"
     },
     "5201405_2022-10-27::prop-003": {
       "rel": false,
@@ -5181,8 +5389,8 @@
       "fonte": "R3b pessoal-serie"
     },
     "5201405_2022-10-27::prop-011": {
-      "rel": false,
-      "fonte": "R3b pessoal-serie"
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "5201405_2022-10-27::prop-012": {
       "rel": false,
@@ -5194,7 +5402,7 @@
     },
     "5201405_2022-10-27::prop-014": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2022-10-27::prop-015": {
       "rel": true,
@@ -5212,13 +5420,17 @@
       "rel": false,
       "fonte": "consenso"
     },
+    "5201405_2022-10-27::prop-020": {
+      "rel": true,
+      "fonte": "R20 materialidade"
+    },
     "5201405_2022-10-27::prop-021": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2022-10-27::prop-022": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2022-10-27::prop-023": {
       "rel": false,
@@ -5238,19 +5450,23 @@
     },
     "5201405_2026-08-03::prop-004": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
+    },
+    "5201405_2026-08-03::prop-005": {
+      "rel": true,
+      "fonte": "R16 aposentadoria-pensao"
     },
     "5201405_2026-08-03::prop-006": {
       "rel": true,
       "fonte": "R7 contrato-firmado"
     },
     "5201405_2026-08-03::prop-007": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5201405_2026-08-03::prop-008": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5201405_2026-08-03::prop-009": {
       "rel": false,
@@ -5302,23 +5518,23 @@
     },
     "5201405_2026-08-04::prop-017": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-018": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-019": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-020": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-021": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-022": {
       "rel": true,
@@ -5330,7 +5546,7 @@
     },
     "5201405_2026-08-04::prop-024": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-025": {
       "rel": true,
@@ -5354,19 +5570,19 @@
     },
     "5201405_2026-08-04::prop-031": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R19 clausula-contratual"
     },
     "5201405_2026-08-04::prop-032": {
       "rel": true,
-      "fonte": "consenso"
+      "fonte": "R20 materialidade"
     },
     "5201405_2026-08-04::prop-033": {
       "rel": true,
       "fonte": "R7 contrato-firmado"
     },
     "5201405_2026-08-04::prop-034": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5201405_2026-08-04::prop-035": {
       "rel": false,
@@ -5385,8 +5601,8 @@
       "fonte": "consenso"
     },
     "5201405_2026-08-04::prop-039": {
-      "rel": false,
-      "fonte": "consenso"
+      "rel": true,
+      "fonte": "R17 adjudicacao-por-item"
     },
     "5201405_2026-08-04::prop-040": {
       "rel": false,
@@ -5398,43 +5614,20 @@
     }
   },
   "fila": [
-    "2704302_2022-05-10::prop-012",
     "2704302_2022-05-10::prop-013",
     "2704302_2022-05-10::prop-021",
     "2704302_2022-05-10::prop-030",
     "2704302_2022-05-10::prop-031",
     "2704302_2022-05-10::prop-032",
     "2704302_2022-05-10::prop-033",
-    "2704302_2022-05-10::prop-037",
-    "2704302_2022-05-10::prop-038",
-    "2704302_2022-05-10::prop-039",
-    "2704302_2022-05-10::prop-040",
-    "2704302_2022-05-10::prop-041",
-    "2704302_2022-05-10::prop-042",
-    "2704302_2022-05-10::prop-043",
     "2704302_2022-05-10::prop-044",
-    "2704302_2022-05-10::prop-045",
-    "2704302_2022-05-10::prop-046",
-    "2704302_2022-05-10::prop-048",
-    "2704302_2022-05-10::prop-049",
-    "2704302_2022-05-10::prop-050",
-    "2704302_2022-05-10::prop-051",
-    "2704302_2022-05-10::prop-052",
     "2704302_2022-05-10::prop-053",
     "2704302_2022-05-10::prop-054",
-    "2704302_2022-05-10::prop-055",
-    "2704302_2022-05-10::prop-056",
-    "2704302_2022-05-10::prop-057",
-    "2704302_2022-05-10::prop-058",
-    "2704302_2022-05-10::prop-059",
-    "2704302_2022-05-10::prop-060",
-    "2704302_2022-05-10::prop-062",
     "2704302_2022-05-10::prop-063",
     "2704302_2022-05-10::prop-068",
     "2704302_2022-05-10::prop-069",
     "2704302_2022-05-10::prop-070",
     "2704302_2022-05-10::prop-071",
-    "2704302_2022-05-10::prop-074",
     "2704302_2022-05-10::prop-075",
     "2704302_2022-05-10::prop-076",
     "2704302_2022-05-10::prop-077",
@@ -5446,14 +5639,9 @@
     "2704302_2022-05-10::prop-083",
     "2704302_2022-05-10::prop-084",
     "2704302_2022-05-10::prop-085",
-    "2704302_2022-05-10::prop-087",
-    "2704302_2022-05-10::prop-088",
     "2704302_2022-05-10::prop-090",
-    "2704302_2026-08-06::prop-028",
-    "2704302_2026-08-06::prop-029",
     "2804102_2024-02-23::prop-001",
     "2804102_2024-02-23::prop-005",
-    "2804102_2026-08-06::prop-004",
     "2804102_2026-08-14::prop-002",
     "2804102_2026-08-14::prop-005",
     "2807204_2018-08-03::prop-007",
@@ -5468,17 +5656,12 @@
     "3133808_2026-08-03::prop-022",
     "3136652_2024-06-03::prop-007",
     "3136652_2024-06-03::prop-008",
-    "3136652_2024-06-13::prop-003",
-    "3136652_2026-08-03::prop-016",
     "3136652_2026-08-03::prop-017",
     "3136652_2026-08-03::prop-018",
     "3136652_2026-08-04::prop-002",
     "3136652_2026-08-04::prop-006",
     "3136652_2026-08-04::prop-014",
-    "3205309_2018-04-03::prop-001",
     "3205309_2018-04-03::prop-007",
-    "3205309_2026-08-03::prop-002",
-    "3205309_2026-08-14::prop-036",
     "3205309_2026-08-14::prop-038",
     "3205309_2026-08-14::prop-050",
     "3205309_2026-08-14::prop-054",
@@ -5521,26 +5704,14 @@
     "3300456_2023-03-20::prop-086",
     "3300456_2023-03-20::prop-087",
     "3300456_2023-03-20::prop-088",
-    "3300456_2023-03-20::prop-089",
     "3300456_2023-03-20::prop-090",
     "3300456_2023-03-20::prop-091",
-    "3300456_2023-03-20::prop-092",
-    "3300456_2023-03-20::prop-093",
-    "3300456_2023-03-20::prop-094",
-    "3300456_2023-03-20::prop-095",
-    "3300456_2023-03-20::prop-096",
-    "3305406_2024-12-11::prop-001",
-    "3305406_2026-08-03::prop-006",
-    "3305406_2026-08-03::prop-007",
     "3305406_2026-08-05::prop-004",
     "3512605_2026-08-05::prop-004",
     "3512605_2026-08-05::prop-006",
     "3512605_2026-08-07::prop-016",
-    "3512605_2026-08-07::prop-017",
     "3531803_2024-03-27::prop-003",
     "3531803_2024-03-27::prop-004",
-    "3531803_2024-03-27::prop-005",
-    "3531803_2024-03-27::prop-006",
     "3531803_2024-03-27::prop-007",
     "3531803_2024-03-27::prop-008",
     "3531803_2026-08-01::prop-001",
@@ -5548,17 +5719,12 @@
     "3531803_2026-08-03::prop-016",
     "4109302_2021-12-02::prop-010",
     "4109302_2026-08-03::prop-001",
-    "4109302_2026-08-04::prop-009",
-    "4109302_2026-08-04::prop-010",
-    "4117453_2021-08-19::prop-003",
     "4117453_2021-08-19::prop-005",
-    "4117453_2026-08-03::prop-003",
     "4117453_2026-08-03::prop-006",
     "4309209_2019-09-19::prop-008",
     "4309209_2019-09-19::prop-009",
     "4309209_2019-09-19::prop-010",
     "4309209_2019-09-19::prop-013",
-    "4309209_2019-09-19::prop-014",
     "4309209_2019-09-19::prop-015",
     "4309209_2019-09-19::prop-016",
     "4309209_2019-09-19::prop-017",
@@ -5586,14 +5752,10 @@
     "4309209_2026-08-03::prop-026",
     "4309209_2026-08-06::prop-042",
     "4317202_2026-08-03::prop-004",
-    "5003256_2023-12-08::prop-010",
-    "5003256_2026-08-04::prop-004",
     "5201405_2020-08-07::prop-001",
     "5201405_2020-08-07::prop-011",
     "5201405_2022-10-27::prop-004",
     "5201405_2022-10-27::prop-018",
-    "5201405_2022-10-27::prop-020",
-    "5201405_2026-08-03::prop-005",
     "5201405_2026-08-04::prop-001",
     "5201405_2026-08-04::prop-003",
     "5201405_2026-08-04::prop-005",

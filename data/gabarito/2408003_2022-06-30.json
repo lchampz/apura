@@ -1,0 +1,206 @@
+{
+  "territory_id": "2408003",
+  "date": "2022-06-30",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 2888100.72,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Abre Crédito Suplementar por Excesso de Arrecadação no valor de R$ R$ 2.888.100,72 para os fins que especifica e dá outras providências.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 700000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º Fica aberto, no corrente exercício, Crédito Suplementar por Excesso de Arrecadação no valor de R$ R$ 700.000,00 (setecentos mil reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCOS ANTONIO BEZERRA DE MEDEIROS",
+      "evidencia": "EXONERAR,   a pedido, o  servidor  MARCOS ANTONIO BEZERRA DE MEDEIROS  do cargo em comissão de Diretor-Executivo, símbolo CC3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3000,
+      "contratado_cnpj": null,
+      "contratado": "JACQUELINE MORGANA DANTAS MONTENEGRO",
+      "evidencia": "Conceder 4.0  (QUATRO DIÁRIAS) à  Sra. JACQUELINE MORGANA DANTAS MONTENEGRO, matricula nº 507784",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MAQUEZIA EMILIA DE MORAIS",
+      "evidencia": "CONCEDER o afastamento, para gozo da LICENÇA-MATERNIDADE, à servidora MAQUEZIA EMILIA DE MORAIS, matrícula nº 5096669-1",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ADRIANA DE SOUZA E SILVA",
+      "evidencia": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSÂNGELA MARIA SILVA DO NASCIMENTO",
+      "evidencia": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses, referente ao respectivo período aquisitivo de 05-2004 a  05-2009",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA LÚCIA ROCHA DA COSTA",
+      "evidencia": "CONCEDER Licença Especial, por tempo de serviço e assiduidade, pelo período de 03 (três) meses, referente ao respectivo período aquisitivo de 09-1989 a  09-1994",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA MARLEIDE DA CUNHA MATIAS",
+      "evidencia": "CONCEDER Licença para Atividade Política, com remuneração, à servidora MARIA MARLEIDE DA CUNHA MATIAS matrícula n.º 0081027-1",
+      "fonte_decisao": "R14 licenca-politica"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão Eletrônico Nº 04/2022 - SEMAD+ ... Objeto:  futura e eventual contratação de empresa especializada em serviços de fornecimento e entrega de água mineral acondicionada em garrafão de 20L",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão Eletrônico Nº 05/2022 - SEMAD+ ... Objeto:  registro de preços para aquisição de café, açúcar e chá para atender às necessidades das Secretarias do Município de Mossoró/RN",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Constitui a subcomissão de coordenadores (as) que irão organizar as modalidades esportivas do XXIII Jogos Escolares de Mossoró - JEMs.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANTONIA ROSÂNGELA LOPES",
+      "evidencia": "referente a Dispensa nº 02/2022, , tem como objeto: Locação de um terreno medindo 720,00 m2, com área coberta de 365,00 m2, localizado a Rua Aderaldo F. Bezerra",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TORNA PÚBLICO que será(ão) julgados em segunda instância administrativa, na sessão ordinária do dia 05 de julho de 2022",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2400,
+      "contratado_cnpj": null,
+      "contratado": "RICHARDESON FAGNER DE OLIVEIRA GRANGEIRO",
+      "evidencia": "Conceder 4,0 (QUATRO  DIÁRIAS) ao Sr. RICHARDESON FAGNER DE OLIVEIRA GRANGEIRO, Matricula nº 120898-2",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO Nº 06-2022 - SMC ... Objeto: aquisição de material permanente e instrumentos musicais para Escola de Artes de Mossoró/RN",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6464.65,
+      "contratado_cnpj": "143.917.244-72",
+      "contratado": "FRANCISCA EUGENIA DE SOUSA",
+      "evidencia": "benefício de APOSENTADORIA POR IDADE E TEMPO DE CONTRIBUIÇÃO, no valor de R$ 6.464,65",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 8158.39,
+      "contratado_cnpj": "480.874.754-53",
+      "contratado": "CARLOS EDUARDO FERNANDES FERREIRA",
+      "evidencia": "benefício de APOSENTADORIA POR TEMPO DE CONTRIBUIÇÃO, no valor de R$ 8.158,39 (oito mil cento cinquenta e oito reais e trinta e nove centavos)",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4497.8,
+      "contratado_cnpj": "812.402.604-15",
+      "contratado": "MARIA LUZINETE DE OLIVEIRA",
+      "evidencia": "benefício de APOSENTADORIA POR TEMPO DE CONTRIBUIÇÃO, no valor de R$ 4.497,80 (quatro mil quatrocentos e noventa e sete reais e oitenta centavos)",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2386.43,
+      "contratado_cnpj": "441.353.864-15",
+      "contratado": "MARIA GOMES DA COSTA",
+      "evidencia": "benefício de APOSENTADORIA POR INVALIDEZ, com proventos integrais no valor de R$.2.386,43",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    }
+  ]
+}

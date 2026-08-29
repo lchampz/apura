@@ -1,0 +1,126 @@
+{
+  "territory_id": "2807204",
+  "date": "2026-08-18",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "coNvocAÇÃo lururn MEDtcA coNcuRSo PUBLtco o1t2o23",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ToRNA rUBLICA n ReraçÀo DE CANDIDATOS APRovADos A REALIZAREM A Jr-rNTA NlÉuc.q No DIA 2y08t2026, AS 07 HoRAS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "017.XXX.XXX-01",
+      "contratado": "VAGNER DOS REIS NUNES",
+      "evidencia": "VAGNER DOS REIS NUNES 017.XXX.XXX-o1",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "035.XXX.XXX-67",
+      "contratado": "TASSIO ALMEIDA OLIVEIRA",
+      "evidencia": "TASSIO ALMEIOA OLIVEIRA 035.XXX.XXX-67 VARREDOR DE RUA (GARI)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "066.XXX.XXX-02",
+      "contratado": "GEOVANE FERNANDES SANTANA SILVA",
+      "evidencia": "GEOVANE FERNANDES\n\nSANTANA SILVA\n\nVARREDOR DE RUA (GARI)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "068.XXX.XXX-70",
+      "contratado": "MARIANY DOS SANTOS",
+      "evidencia": "MARIANY DOS SANTOS 068.XXX.XXX-70 VARREDOR DE RUA (GARI)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "028.XXX.XXX-64",
+      "contratado": "LAYSA KAROLINE SILVA GOES",
+      "evidencia": "LAYSA KAROLINE SILVA GOES 028 XXX.XXX-64 VARREDOR DE RUA (GARI)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "296.XXX.XXX-30",
+      "contratado": "SUELY SANTOS SANTANA",
+      "evidencia": "SUELY SANTOS SANTANA 296.XXX.XXX-30 AUX. DE SERVIÇOS GERAIS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "080.XXX.XXX-37",
+      "contratado": "GISLAINE LOURENÇO DA SILVA",
+      "evidencia": "GISLAINE LOURENÇO DA SILVA 080.xxx.xxx-37 CUIDADOR DE CRECHE",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "025.XXX.XXX-27",
+      "contratado": "KARLA LETICIA LIMA MOURA",
+      "evidencia": "KARLA LETICIA LIMA MOURA 025.XXX.XXX-27 PSrC LOGO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "963.XXX.XXX-68",
+      "contratado": "AURELIA DA SILVA BARRETO",
+      "evidencia": "AURELIA DA SILVA BARRETO 963 XXX XXX-68 PSIC LOGO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Ano I Edição Nº 1590 de terça-feira, 18 de agosto de 2026  Nº de páginas: 2",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

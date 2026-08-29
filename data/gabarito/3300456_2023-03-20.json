@@ -1,0 +1,966 @@
+{
+  "territory_id": "3300456",
+  "date": "2023-03-20",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "46.429.951/0001-81",
+      "contratado": "BOX RIO COMÉRCIO E SERVIÇOS LTDA",
+      "evidencia": "A empresa BOX RIO COMÉRCIO E SERVIÇOS LTdA, \nCNPJ 46.429.951/0001-81, torna público que recebeu da \nSecretaria Municipal de Agricultura e Meio Ambiente SE-\nMAM",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 110760,
+      "contratado_cnpj": null,
+      "contratado": "WP SISTEMAS REPROGRÁFICOS E IMPRESSÃO LTDA.",
+      "evidencia": "vencedora de todos os itens no valor total de R$ 110.760,00 \n(cento e dez mil, setecentos e sessenta reais)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 294381.36,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "VALOR MÁXIMO ADMITIDO: R$ \n294.381,36 (duzentos e noventa e quatro mil, trezentos \ne oitenta e um reais e trinta e seis centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "andRÉ de oLiVeiRa FeRReiRa",
+      "evidencia": "ConVoCa o Sr. andRÉ de oLiVeiRa FeRReiRa (an-\ndRÉ FeiJão), Primeiro Suplente do PaRTido soLidaRie-\ndade",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "andRÉ VieiRa",
+      "evidencia": "ConVoCa o Sr. andRÉ VieiRa (andRÉ da PResTa-\nção), sexto Suplente do PaRTido PMdB",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "art. 4º - As despesas com a organização e realização \nda Xi Conferência Municipal de saúde de Belford \nRoxo correrão por conta de recursos orçamentários \nconsignados na Secretaria Municipal de Saúde",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Tornar sem efeito, a PORTARIA Nº 047/GP/2023 dE \n17 dE MARÇO dE 2023, publicada no Jornal Hora H \nem 18/03/2023.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JADER PEREIRA DE OLIVEIRA",
+      "evidencia": "JAdER PEREIRA dE OLIVEIRA, do cargo em comissão \nde Secretário Municipal de direitos Humanos e Igualda-\nde Racial, Símbolo sM",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RENATA BRIATA DA CONCEIÇÃO",
+      "evidencia": "RENATA BRIATA dA CONCEIÇÃO, do cargo em co-\nmissão de Secretário Municipal de Agricultura, Símbolo \nSM",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JADER PEREIRA DE OLIVEIRA",
+      "evidencia": "JADER PEREIRA DE OLIVEIRA, para exercer o cargo \nem comissão de Secretário Municipal de Agricultura",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL LUIZ DE MILAN BARROS FILHO",
+      "evidencia": "RAFAEL LUIZ dE MILAN BARROS FILHO, para \nexercer o cargo em comissão de Secretário Municipal \nde direitos Humanos e Igualdade Racial",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "UBIRACI DA CUNHA",
+      "evidencia": "Conceder ao servidor UBiRaCi da CUnHa, ocupante \ndo cargo de Eletricista de Alta Tensão, Secretaria Muni-\ncipal de Conservação, matrícula nº 10/19.501",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CECI CORDEIRO DE OLIVEIRA",
+      "evidencia": "Conceder a servidora CeCi CoRdeiRo de oLiVeiRa, \nocupante do cargo de Professor 1ª a 4ª Série, Secretaria \nMunicipal de Educação, matrícula nº 10/05.610",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VERAILDES ARAUJO SILVA",
+      "evidencia": "Conceder a servidora VeRaiLdes aRaUJo siLVa, \nocupante do cargo de Trabalhador Braçal, Secretaria \nMunicipal de Conservação, matrícula nº 10/18.297",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LINICE CILLER BATISTA DOS SANTOS",
+      "evidencia": "Conceder a servidora LiniCe CiLLeR BaTisTa dos \nsanTos, ocupante do cargo de Professor 1ª a 4ª Sé-\nrie",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIZABETH LIMA DO NASCIMENTO",
+      "evidencia": "Conceder a servidora eLiZaBeTH LiMa do nasCi-\nMenTo, ocupante do cargo de Professor 1ª a 4ª Sé-\nrie",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SILVIA VALERIA SOUZA DOS SANTOS MATHEUS",
+      "evidencia": "Conceder a servidora siLVia VaLeRia soUZa dos \nsanTos MaTHeUs, ocupante do cargo de Professor \nde Geografia",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EMIRIA DE LOURDES LAMAS DA SILVA",
+      "evidencia": "Conceder a servidora eMiRia de LoURdes LaMas \nda siLVa, ocupante do cargo de Professor de 1ª a 4ª \nSérie",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRA DE JESUS GOMES",
+      "evidencia": "Conceder a servidora sandRa de JesUs GoMes, \nocupante do cargo de Auxiliar Administrativo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OSCAR PEREIRA DOS SANTOS FILHO",
+      "evidencia": "Conceder ao servidor osCaR PeReiRa dos san-\nTos FiLHo, ocupante do cargo de Agente Administra-",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIZANE GOMES DA SILVA",
+      "evidencia": "Conceder a servidora eLiZane GoMes da siLVa, \nocupante do cargo de Professor de 1ª a 4ª Série",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BEATRIZ SOARES RAMOS DE SOUZA",
+      "evidencia": "Conceder a servidora BeaTRiZ soaRes RaMos de \nsoUZa, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DILMEA MARQUES MONTEIRO",
+      "evidencia": "Conceder a servidora diLMea MaRQUes MonTei-\nRo, ocupante do cargo de Professor de 1ª a 4ª Sé-",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SEVERINA LUCIA LIMA DE OLIVEIRA",
+      "evidencia": "Conceder a servidora seVeRina LUCia LiMa de oLi-\nVeiRa, ocupante do cargo de Professor II",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RICARDO ALVES CORDEIRO",
+      "evidencia": "Conceder ao servidor RiCaRdo aLVes CoRdeiRo, \nocupante do cargo de Professor de Educação Físi-",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA DE FATIMA SANTOS COUTINHO DA SILVA",
+      "evidencia": "Conceder a servidora MaRia de FaTiMa sanTos \nCoUTinHo da siLVa, ocupante do cargo de Super-\nvisor Escolar",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIANE LUIZA FERNANDES AIRES",
+      "evidencia": "Conceder a servidora eLiane LUiZa FeRnandes \naiRes, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EMILIA CRISTINA GOMES ROSA",
+      "evidencia": "Conceder a servidora eMiLia CRisTina GoMes \nRosa, ocupante do cargo de Professor II",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELAINE DE OLIVEIRA AQUINO CESAR",
+      "evidencia": "Conceder a servidora eLaine de oLiVeiRa aQUino \nCesaR, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDREA CASTILHO RACHADA",
+      "evidencia": "Conceder a servidora andRea CasTiLHo RaCHa-\nda, ocupante do cargo de Supervisor Escolar",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIANA MOREIRA MENDONÇA",
+      "evidencia": "Conceder a servidora eLiana MoReiRa Mendonça, \nocupante do cargo de Auxiliar Administrativo",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CRISTIANE DO ESPIRITO SANTO VIANA",
+      "evidencia": "Conceder a servidora CRisTiane do esPiRiTo san-\nTo Viana, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EDMILSON NASCIMENTO FREIRE",
+      "evidencia": "Conceder ao servidor edMiLson nasCiMenTo \nFReiRe, ocupante do cargo de Professor de Matemá-",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DENISE DA SILVA PEREIRA",
+      "evidencia": "Conceder a servidora denise da siLVa PeReiRa, \nocupante do cargo de Professor de 1ª a 4ª Série",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIZIA ROSA DOS SANTOS",
+      "evidencia": "Conceder a servidora eLiZia Rosa dos sanTos, \nocupante do cargo de Professor II",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ERICA MARTINS OLIVEIRA",
+      "evidencia": "Conceder a servidora eRiCa MaRTins oLiVeiRa, \nocupante do cargo de Professor de 1ª A 4ª Série",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANA APARECIDA DOS SANTOS",
+      "evidencia": "Conceder a servidora LUCiana aPaReCida dos \nsanTos, ocupante do cargo de Professor de Professor",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RUTH FERREIRA DE OLIVEIRA CHAVINHAS",
+      "evidencia": "Conceder a servidora RUTH FeRReiRa de oLiVeiRa \nCHaVinHas, ocupante do cargo de Professor de 1ª a",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANE ROSA DE JESUS SILVA",
+      "evidencia": "Conceder a servidora Rosane Rosa de JesUs \nsiLVa, ocupante do cargo de Professor de Geogra-",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLEUZENI LOPES BITENCOURT",
+      "evidencia": "Conceder a servidora CLeUZeni LoPes BiTen-\nCoURT, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TELMA LUCIA DA SILVA TORRAO LOPES",
+      "evidencia": "Conceder a servidora TeLMa LUCia da siLVa ToR-\nRao LoPes, ocupante do cargo de Professor de 1ª a",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JAILMA ABREU MARQUES",
+      "evidencia": "Conceder a servidora JaiLMa aBReU MaRQUes, \nocupante do cargo de Professor, Secretaria Municipal",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SUELI SANTOS AREAS ALVES",
+      "evidencia": "Conceder a servidora sUeLi sanTos aReas aL-\nVes, ocupante do cargo de Professor de 1ª a 4ª Sé-",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDREIA MENEGUCCI DE BRITO",
+      "evidencia": "Conceder a servidora andReia MeneGUCCi de BRi-\nTo, ocupante do cargo de Professor II",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELAINE PLINIO RISCADO CLACINO",
+      "evidencia": "Conceder a servidora eLaine PLinio RisCado \nCLaCino, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANGELA PEREIRA DE SANT'ANNA DOS SANTOS",
+      "evidencia": "Conceder a servidora RosanGeLa PeReiRa de \nsanT’anna dos sanTos, ocupante do cargo de",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARILENE FAUSTINO DOS SANTOS",
+      "evidencia": "Conceder a servidora MaRiLene FaUsTino dos \nsanTos, ocupante do cargo de Professor de 1ª a 4ª",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSEMARY CONCEIÇÃO MONTEIRO DO NASCIMENTO",
+      "evidencia": "Conceder a servidora RoseMaRY ConCeição MonTeiRo do nasCiMenTo, \nocupante do cargo de Professor de 1ª a 4ª Série",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ConCedeR LiCença PaRa TRaTaMenTo de saÚde",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MONIQUE PESSOA PAREDES",
+      "evidencia": "deFeRe o pedido de Mudança de nome, \nformulado pela Servidora MoniQUe Pessoa, matrícula nº 10/44.761",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOYCE DE OLIVEIRA DOS SANTOS",
+      "evidencia": "ConCedeR LiCença MaTeRnidade",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DANIELLE AQUINO RIBEIRO DA SILVA",
+      "evidencia": "dANIELLE AQUINO RIBEIRO dA SILVA, \n\npara exercer o cargo em comissão de Assessor Executivo de Divulgação, Símbolo \ndAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JULIANA DIAS MENEGUCI",
+      "evidencia": "JULIANA dIAS MENEGUCI, do cargo em comissão de \nAssessor Técnico, Símbolo dAS-5, na Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ENZO DA ROCHA SILVA",
+      "evidencia": "ENZO DA ROCHA SILVA, para exercer o cargo em co-\nmissão de Assessor Técnico, Símbolo dAS-5, na Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RODRIGO FALTINO DE SOUZA",
+      "evidencia": "excluir, ROdRIGO FALTINO dE SOUZA da PORTARIA Nº 0303/SEMAd/2023 dE \n10 dE MARÇO dE 2023",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-056",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Tornar sem efeito a portaria nº 274/SEMAD/2023 de 10/3/2023 publicada no jornal \nHora H em 11/03/2023.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-057",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELISA TENÓRIO DOS SANTOS",
+      "evidencia": "ELISA TENÓRIO dOS SANTOS, para exercer \no cargo em comissão de Secretário Executivo, Símbolo DAS-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-058",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROBERTA DE LIMA SILVA",
+      "evidencia": "ROBERTA DE LIMA SILVA, para exercer \no cargo em comissão de Assessor Regional de Articulação e Cidadania, Símbolo \nDAS-7",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-059",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "exercer o cargo em comissão de Assessor Executivo, Símbolo DAS-4, na Secretaria \nMunicipal de Assistência Social e Cidadania, da Mulher e do Combate à Fome.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-060",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "exercer o cargo em comissão de Assessor Técnico, Símbolo DAS-5, na Secretaria \nMunicipal de Assistência Social e Cidadania, da Mulher e do Combate à Fome.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-061",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "exercer o cargo em comissão de Gerente, Símbolo FG-1, na Secretaria Municipal de \nAssistência Social e Cidadania, da Mulher e do Combate à Fome.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-062",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANNA CAROLINA DE OLIVEIRA BARBOSA",
+      "evidencia": "ANNA CAROLINA dE OLIVEIRA BARBOSA, \ndo cargo em comissão de Assessor Regional de Articulação e Cidadania, Símbolo \nDAS-7",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-063",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANNA CAROLINA DE OLIVEIRA BARBOSA",
+      "evidencia": "ANNA CAROLINA dE OLIVEIRA BARBOSA, do \ncargo em comissão de Assessor Especial, Símbolo dAS-3, da Procuradoria Geral \ndo Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-064",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BIANCA OLIVEIRA GOMES DE SOUZA",
+      "evidencia": "BIANCA OLI-\nVEIRA GOMES dE SOUZA, do cargo em comissão de \nSecretário Executivo, Símbolo DAS-2, da Procuradoria \nGeral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-065",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "cargo em comissão de Subprocurador, Símbolo SS, da \nProcuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-066",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FLAVIA ROSA DE MATTOS",
+      "evidencia": "FLAVIA ROSA dE MATTOS, do cargo \nem comissão de diretor Jurídico, Símbolo dAS-3, da \nSecretaria Municipal de Saúde.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-067",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FLAVIA ROSA DE MATTOS",
+      "evidencia": "FLAVIA ROSA DE MATTOS, para exercer \no cargo em comissão de Consultor Jurídico, Símbolo \ndAS-2, da Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-068",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "cargo em comissão de Assessor de Gabinete, Símbolo \ndAS-8, da Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-069",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "exercer o cargo em comissão de Assessor Executivo, \nSímbolo dAS-4, da Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-070",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "IZABELE CARVALHO DE PAULO",
+      "evidencia": "IZABELE CARVALHO dE PAULO, do car-\ngo em comissão de Consultor Jurídico, Símbolo dAS-2, \nda Procuradoria Geral do Município.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-071",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PEDRO HENRIQUE SANT'ANNA PEREIRA",
+      "evidencia": "PEDRO HENRIQUE SANT’ANNA \nPEREIRA, para exercer o cargo em comissão de Assis-\ntente Jurídico, Símbolo dAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-072",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VANESSA DE SOUZA MAGALHÃES SILVA",
+      "evidencia": "VANESSA dE SOUZA MAGALHÃES \nSILVA, para exercer o cargo em comissão de Secretário \nExecutivo, Símbolo DAS-2, da Procuradoria Geral do \nMunicípio.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-073",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PAULO ANDRÉ DEFAVERI DE ANDRADE",
+      "evidencia": "PAULO ANdRÉ dEFAVERI dE ANdRAdE, \npara exercer o cargo em comissão de Coordenador de \nProdução, Símbolo dAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-074",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROGÉRIO NASCIMENTO DE ALMEIDA",
+      "evidencia": "ROGÉRIO NASCIMENTO dE ALMEIdA, \npara exercer o cargo em comissão de Coordenador de \nMídia Social, Símbolo dAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-075",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRUNA CRISTINA NOGUEIRA DE AMORIM",
+      "evidencia": "BRUNA CRISTINA NOGUEIRA dE \nAMORIM, para exercer o cargo em comissão de Asses-\nsor Especial de Saúde, Símbolo dAS-8",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-076",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Secretário Executivo, Símbolo DAS-2, da Secretaria \nMunicipal de Saúde.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-077",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL SANTOS SOARES ROCHA",
+      "evidencia": "RAFAEL SANTOS SOARES ROCHA, do cargo \nem comissão de Secretário Executivo, Símbolo DAS-2, \nna Secretaria Municipal de Saúde.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-078",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL SANTOS SOARES ROCHA",
+      "evidencia": "RAFAEL SANTOS SOARES ROCHA, \npara exercer o cargo em comissão de Subsecretário de \nEsporte e Lazer, Símbolo SS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-079",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SERGIO LUIZ ALVES",
+      "evidencia": "SERGIO LUIZ ALVES, para exercer o \ncargo em comissão de Secretário Executivo de Defesa \nCivil, Símbolo DAS-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-080",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Nas Portarias de Nº 0697/SEMAd/2023 a PORTARIA \nNº 0710/SEMAd/2023 dE 17 dE MARÇO dE 2023, pu-\nblicadas em 18/03/2023.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-081",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 061/seMoCaP/2022 \nde 26 de abril de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-082",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 095/seMoCaP/2022 \nde 28 de julho de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-083",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 0106/seMo-\nCaP/2021 de 26 de outubro de 2021",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-084",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro e dá nova redação à Portaria nº \n065/seMoCaP/2022 de 03 de maio de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-085",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 013/seMoCaP/2022 \nde 31 de janeiro de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-086",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 072/seMoCaP/2022 \nde 07 de maio de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-087",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro e dá nova redação à Portaria nº \n019/seMoCaP/2022 de 18 de fevereiro de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-088",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "substitui membro na Portaria nº 097/seMoCaP/2022 \nde 28 de julho de 2022",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-089",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 178588,
+      "contratado_cnpj": null,
+      "contratado": "LF COMERCIO E TRANSPORTE DE GAS LTDA",
+      "evidencia": "A LIQUIdAÇÃO E O PAGAMENTO dA IMPORTÂN-\nCIA DE R$ 178.588,00 (CENTO E SETENTA E OITO \nMIL QUINHENTOS E OITENTA E OITO REAIS), RE-\nCONHECIdA A dÍVIdA PELO MUNICÍPIO EM FAVOR \ndA PARTE",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-090",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ConVoCa os Senhores (as) Conselheiros Titulares e/\nou Suplentes para a Reunião Extraordinária no dia 22 \nde março de 2023",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-091",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "art.1º - PUBLICAR A RELAÇÃO dAS ENTIdAdES \nQUE PARTICIPARAM dAS 03 PRÉ-CONFERENCIAS \nMUNICIPAL DE SAUDE;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-092",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "670.131.807-00",
+      "contratado": "VIRGINIA PONTES DE ANDRADE",
+      "evidencia": "CanCeLaR a aposentadoria de ViRGinia PonTes \nde andRade, CPF 670.131.807-00, concedida pela \nPortaria 484/GP/2007 de 09 de outubro de 2007",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-093",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 425.1,
+      "contratado_cnpj": "006.915.657-32",
+      "contratado": "MAELI LEITE PEREIRA",
+      "evidencia": "aPosenTaR, por invalidez, MaeLi LeiTe PeReiRa, \nCPF 006.915.657-32, matrícula nº 10/015.937, efeti-\nva no cargo de merendeira",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-094",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1035.38,
+      "contratado_cnpj": null,
+      "contratado": "ELIANE DE CASTRO JORGE MUNIZ",
+      "evidencia": "aPosenTaR, voluntariamente, por Idade, a servido-\nra eLiane de CasTRo JoRGe MUniZ, matrícula \nnº 10/017.704, efetiva no cargo de Médica",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-095",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1806.72,
+      "contratado_cnpj": "636.916.717/72",
+      "contratado": "ROSANGELA DE CASTRO E SILVA",
+      "evidencia": "aPosenTaR, voluntariamente, por Idade, a ser-\nvidora RosanGeLa de CasTRo e siLVa, CPF \n636.916.717/72",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-096",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 973.54,
+      "contratado_cnpj": "703.300.507-53",
+      "contratado": "AUGUSTO VILLELA MARQUES",
+      "evidencia": "aPosenTaR, por invalidez, a contar de 31/10/2019, \naUGUsTo ViLLeLa MaRQUes, CPF 703.300.507-\n53, matrícula nº 10/19.569",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    }
+  ]
+}

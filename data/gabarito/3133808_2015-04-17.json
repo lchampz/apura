@@ -1,0 +1,516 @@
+{
+  "territory_id": "3133808",
+  "date": "2015-04-17",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.470.627/0001-31",
+      "contratado": "Center Posto Ltda",
+      "evidencia": "PRIMEIRO TERMO DE ADITAMENTO CONTRATUAL – RECOMPOSIÇÃO EXTRAORDINÁRIA DE PREÇO – REFERENTE AO CONTRATO DE AQUISIÇÃO E FORNECIMENTO DE PRODUTOS DE Nº 32/2014",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1211816.23,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Os imóveis desafetados foram avaliados, para fins de alienação, ao preço global de R$ 1.211.816,23",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI No 4.934, DE 8 DE ABRIL DE 2015 Denomina logradouro público: “Praça Lauzino Alves Pereira”.",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Héverson Gomes de Souza (e demais membros do Conselho Municipal de Transporte Coletivo Urbano)",
+      "evidencia": "Republicado por motivo de erro material DECRETO No 6.091, DE 12 DE JANEIRO DE 2015 Nomeia os membros do Conselho Municipal de Transporte Coletivo Urbano",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Héverson Gomes de Souza",
+      "evidencia": "TERMO DE POSSE Aos doze dias do mês de janeiro de 2015, perante o Excelentíssimo Prefeito Municipal de Itaúna",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica declarado ponto facultativo para os servidores públicos do Município de Itaúna no dia 20 de abril de 2015",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Wallace Corradi de Mello",
+      "evidencia": "DECRETO No 6.126, DE 6 DE ABRIL DE 2015 Substitui membro do Conselho Municipal de Defesa e Conservação do Meio Ambiente – CODEMA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 9100,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica autorizada a premiação dos campeões e vice-campeões com os respectivos valores especificados no Anexo deste Decreto.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI COMPLEMENTAR No 101, DE 6 DE ABRIL DE 2015 Dispõe sobre a regularização de edificações e dá outras providencias.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI COMPLEMENTAR No 102, DE 8 DE ABRIL DE 2015 Regulamenta a aplicação de penalidades relativas às atividades de edificação na área urbana do Município de Itaúna",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "088.477.636-06",
+      "contratado": "Jardel Joaquim Alves dos Santos",
+      "evidencia": "Art. 1o Nomear Jardel Joaquim Alves dos Santos, RG: MG-16.301.309, CPF: 088.477.636-06, aprovado e classificado em 24o lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna pública o processo licitatório na modalidade Concorrência 02/2015. Abertura para o dia 21/05/2015 às 14:00hs Objeto: permissao de uso para exploração comercial de lanchonetes",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público a 1ª retificação do edital do processo licitatório na modalidade Concorrência 01/2015, OBJETO–Contratação de Serviços para realização de processo seletivo e concurso público",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público a remarcação da abertura do edital do processo licitatório na modalidade Tomada de Preços 03/2015. nova abertura dia 19/05/2015",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2.73,
+      "contratado_cnpj": null,
+      "contratado": "PETROVILA COMBUSTÍVEIS LTDA",
+      "evidencia": "PRIMEIRO ADITIVO AO CONTRATO Nº 001/2015 CONTRATADA: PETROVILA COMBUSTÍVEIS LTDA ... O objeto deste Termo Aditivo é o realinhamento dos preços",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 58141.54,
+      "contratado_cnpj": null,
+      "contratado": "JOSIANE FERNANDA RIOS DAMASCENO & CIA LTDA",
+      "evidencia": "OITAVO ADITIVO AO CONTRATO Nº 034/2011 ... acrescer o Contrato original em aproximadamente 22% e prorrogar a vigência do Contrato nº 34/2011 de Serviços de Transporte Escolar",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 121637.25,
+      "contratado_cnpj": null,
+      "contratado": "JOSIANE FERNANDA RIOS DAMASCENO & CIA LTDA",
+      "evidencia": "OITAVO ADITIVO AO CONTRATO Nº 035/2011 ... acrescer o Contrato original em aproximadamente 25% e prorrogar a vigência do Contrato nº 35/2011 de Serviços de Transporte Escolar",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 13267800,
+      "contratado_cnpj": null,
+      "contratado": "INSTITUIÇÃO DE COOPERAÇÃO INTERMUNICIPAL DO MÉDIO PARAOPEBA - CISMEP",
+      "evidencia": "TERMO DE CONTRATO Nº 018/2015 ... MODALIDADE: DISPENSA DE LICITAÇÃO Nº 682/2014 OBJETO: Este contrato de programa tem por objeto a transferência, pelo CONTRATANTE ao CONTRATADO, da gestão do PRONTO SOCORRO DO MUNICÍPIO DE ITAÚNA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4000,
+      "contratado_cnpj": null,
+      "contratado": "FENIX TRACTOR LTDA",
+      "evidencia": "TERMO DE CONTRATO Nº 049/2015 ... CONTRATADA: FENIX TRACTOR LTDA. MODALIDADE: PREGÃO PRESENCIAL PARA REGISTRO DE PREÇOS Nº 137/2014",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 353754.62,
+      "contratado_cnpj": null,
+      "contratado": "CONSTRUTORA REICON LTDA",
+      "evidencia": "TERMO DE CONTRATO Nº 063/2015 ... CONTRATADA: CONSTRUTORA REICON LTDA. MODALIDADE: TOMADA DE PREÇOS Nº 001/2015",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1034.8,
+      "contratado_cnpj": null,
+      "contratado": "M.O.T.A. COMERCIAL LTDA",
+      "evidencia": "TERMO DE CONTRATO Nº 067/2015 ... CONTRATADA: M.O.T.A. COMERCIAL LTDA. MODALIDADE: PREGÃO ELETRÔNICO Nº 153/2014",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": 8040,
+      "contratado_cnpj": null,
+      "contratado": "LC PROJETOS E CONSTRUÇÕES ELÉTRICAS LTDA",
+      "evidencia": "MODALIDADE: DISPENSA DE LICITAÇÃO Nº 116/2015 OBJETO: Contratação de empresa especializada, credenciada na CEMIG D, para instalação, aluguel e desinstalação de um transformador de 150 KVA, para atendimento no prazo de 06 (seis) meses, em caráter emergencial",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Resultado da Tomada de Preços nº 03-15 julgamento 13/04/2015. ... FOI DESERTA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Viamed Comercial Ltda; Prodiet Nutrição Clínica Ltda; Maria da Aparecida Faria Soares; Pharmanutri Comércio de Medicamentos e Produtos Nutricionais Ltda",
+      "evidencia": "RESULTADO - PREGÃO PRESENCIAL 003-15 - A Prefeitura Municipal de Itaúna torna público o resultado do Pregão nº 003-15. Objeto: REGISTRO DE PREÇOS para eventual aquisição de nutrição enteral e leites em geral",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "04.612.844/0001-44",
+      "contratado": "NOVA BRITA BRITADORA NOVA SERRANA LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 019-15 ... a empresa NOVA BRITA BRITADORA NOVA SERRANA LTDA, inscrita no CNPJ nº 04.612.844/0001-44",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "07.230.548/0001-77",
+      "contratado": "PRÉ-MOLDADOS BELO BLOCO LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 020-15 ... a empresa PRÉ-MOLDADOS BELO BLOCO LTDA, inscrita no CNPJ nº 07.230.548/0001-77",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "20.119.422/0001-98",
+      "contratado": "MADSON AMARAL DE SOUZA EIRELI",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 021-15 ... a empresa MADSON AMARAL DE SOUZA EIRELI, inscrita no CNPJ nº 20.119.422/0001-98",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "17.535.675/0001-38",
+      "contratado": "DEPÓSITO PEDROSA LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 022-15 ... a empresa DEPÓSITO PEDROSA LTDA, inscrita no CNPJ nº 17.535.675/0001-38",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "09.145.098/0001-40",
+      "contratado": "THIAGO VIEIRA DE SOUZA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 023-15 ... a empresa THIAGO VIEIRA DE SOUZA, inscrita no CNPJ nº 09.145.098/0001-40",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "20.892.519/0001-39",
+      "contratado": "ANTÔNIO MARQUES FILHO E CIA LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 024-15 ... a empresa ANTÔNIO MARQUES FILHO E CIA LTDA, inscrita no CNPJ nº 20.892.519/0001-39",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "04.494.609/0001-15",
+      "contratado": "PREPAM – PRÉ-MOLDADOS PARÁ DE MINAS LTDA - EPP",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 025-15 ... a empresa PREPAM – PRÉ-MOLDADOS PARÁ DE MINAS LTDA - EPP, inscrita no CNPJ nº 04.494.609/0001-15",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "00.517.281/0001-54",
+      "contratado": "MACOVAN INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE CIMENTO LTDA ME",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 026-15 ... a empresa MACOVAN INDÚSTRIA E COMÉRCIO DE ARTEFATOS DE CIMENTO LTDA ME, inscrita no CNPJ nº 00.517.281/0001-54",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "08.021.517/0001-79",
+      "contratado": "DIRETRIZ COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO E HIDRÁULICOS LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 027-15 ... a empresa DIRETRIZ COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO E HIDRÁULICOS LTDA, inscrita no CNPJ nº 08.021.517/0001-79",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "07.528.036/0001-91",
+      "contratado": "ARENNA INFORMÁTICA LTDA ME",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 028-15 ... a empresa ARENNA INFORMÁTICA LTDA ME, inscrita no CNPJ nº 07.528.036/0001-91",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "20.821.116/0001-07",
+      "contratado": "MARCÍLIA AZEVEDO GROSSI",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS Nº 029-15 ... a empresa MARCÍLIA AZEVEDO GROSSI, inscrita no CNPJ nº 20-821.116/0001-07",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "BALANCETE CONTÁBIL SINTÉTICO CONSOLIDADO RELATIVO AO MÊS DE DEZEMBRO/2014",
+      "fonte_decisao": "R12 relatorio-ruido"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL RESUMIDO PREGÃO N.º 20/15 ... tendo como objeto aquisição de roçadeiras, com horário inicial de credenciamento marcado para as 09 horas do dia 06/05/2015",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL RESUMIDO PREGÃO N.º 21/15 ... tendo como objeto a aquisição de materiais elétricos, com horário inicial de credenciamento marcado para as 09 horas do dia 05/05/2015",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "17.184.037/0001-10",
+      "contratado": "BANCO MERCANTIL DO BRASIL S/A",
+      "evidencia": "Termo Aditivo ao Contrato nº 22/14 – Objeto Prestação de serviços de recebimento de tributos, taxas, tarifas e demais receitas do Município de Itaúna",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.786.562/0001-38",
+      "contratado": "AVS IMPORTAÇÃO E EXPORTAÇÃO LTDA",
+      "evidencia": "Termo Aditivo ao Contrato nº 93/14 – Objeto: Aquisição de hidrômetros a serem utilizados em ligações novas",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 596450,
+      "contratado_cnpj": "17.462.714/0001-14",
+      "contratado": "POSTO DELTA ITAÚNA LTDA",
+      "evidencia": "EXTRATO DE CONTRATO Nº 41/15 ... Objeto: Aquisição de combustíveis para o abastecimento da frota desta Autarquia. Contratada: POSTO DELTA ITAÚNA LTDA, CNPJ: 17.462.714/0001-14. Valor total R$ 596.450,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 596450,
+      "contratado_cnpj": "17.462.714/0001-14",
+      "contratado": "POSTO DELTA ITAÚNA LTDA",
+      "evidencia": "TERMO DE HOMOLOGAÇÃO ... torna público o Ato Homologatório de licitação na modalidade de Pregão n.º 12/15, para a aquisição de combustíveis",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA n° 034, de 06 de abril de 2015. Instaura Processo Administrativo Disciplinar, Designa Comissão Processante",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Aline Raquel Antunes Guimarães",
+      "evidencia": "Homologar a conclusão do estágio probatório de Aline Raquel Antunes Guimarães, servidora efetiva no cargo “Técnico Químico”",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Agnaldo Rosa Matias",
+      "evidencia": "Homologar a conclusão do estágio probatório de Agnaldo Rosa Matias, servidor efetivo no cargo “Encanador”",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Hélcio Moreira Marques",
+      "evidencia": "Homologar a conclusão do estágio probatório de Hélcio Moreira Marques, servidor efetivo no cargo “Fiscal”",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "André da Silva Rezende",
+      "evidencia": "Designa o servidor André da Silva Rezende, Mat. 1109, efetivo no cargo “Auxiliar de Serviços Gerais II”, V-2 Grau E, para substituir interina e temporariamente",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Márcio Heleno da Silva",
+      "evidencia": "Designa o servidor Márcio Heleno da Silva, Matrícula 1782, efetivo do cargo “Auxiliar de Serviços Gerais II”, Nível V-2, Grau B, para substituir temporariamente",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 22300,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 6123 DE 30 DE MARÇO DE 2015 Abre crédito suplementar no valor de R$ 22.300,00",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 172000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 6125 DE 30 DE MARÇO DE 2015 Abre crédito suplementar no valor de R$ 172.000,00",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 25700,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 6129 DE 15 DE ABRIL DE 2015 Abre crédito suplementar no valor de R$ 25.700,00",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    }
+  ]
+}

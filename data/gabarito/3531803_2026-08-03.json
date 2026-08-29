@@ -1,0 +1,226 @@
+{
+  "territory_id": "3531803",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1059970,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 7004 de 31 de julho de 2026 “Dispõe sobre  abertura  de  Créditos Adicionais Suplementares no valor de  R$ 1 . 0 5 9 . 9 7 0 , 0 0",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 605692.95,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 7005 de 03 de agosto de 2026 “Dispõe sobre  abertura  de  Créditos Adicionais Suplementares no valor de R$ 605.692,95",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 38000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 7006 de 03 de agosto de 2026 “Dispõe sobre  abertura  de  Crédito Adicional Suplementar no valor de R$ 3 8 . 0 0 0 , 0 0  (trinta e oito mil reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "E.D.S. (matrícula nº 2708)",
+      "evidencia": "Art. 1º O Servidor E.D.S., matrícula nº 2708, efetivo no cargo de Operário, fica  readaptado, de acordo com suas limitações físicas e/ou mentais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "E.R.R.M. (matrícula nº 1889)",
+      "evidencia": "Art. 1º O Servidor E.R.R.M., matrícula nº 1889, efetivo no cargo de Operador de Máquina, fica readaptado",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Simone Aparecida Fernandes",
+      "evidencia": "Fica autorizada a Licença Sem Remuneração, pelo período de até dois anos, para tratar de assuntos particulares, da Sra. Simone Aparecida Fernandes, efetiva no cargo de PEB II Ingês, matrícula 7221.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Simone Peixoto",
+      "evidencia": "Fica autorizada a Licença Sem Remuneração, pelo período de até dois anos, para tratar de  assuntos particulares,  da  Sra. Simone  Peixoto,  efetiva  no  cargo  de  Secretária  de  Escola, matrícula 2089.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Vanderlei Soares; Maria Tereza Gomes Carneiro",
+      "evidencia": "Portaria nº 9275 de 03 de agosto de 2026. “Dispõe sobre exoneração de servidores dos respectivos Cargos em Comissão",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Vanderlei Soares; Maria Tereza Gomes Carneiro; Marcos Sandro da Silva; Stephanie de Barros Souza Rodrigues",
+      "evidencia": "Artigo 1º – Fica nomeados para ocuparem os cargos abaixo relacionados: VANDERLEI SOARES SECRETÁRIO MUNICIPAL DE MEIO AMBIENTE E AGRICULTURA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "472.***.***-27",
+      "contratado": "Gabriel Eller Correa Salomão",
+      "evidencia": "Fica autorizado a dirigir veículos municipais, o Sr.  GABRIEL ELLER CORREA SALOMÃO – matricula 25128",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Marcelo Luis Silvério; Luana Fernandes Prado; Andreia Camacho Barreto",
+      "evidencia": "Ficam nomeados para compor a Comissão Permanente de Sindicância Administrativa os seguintes servidores: Marcelo Luis Silvério – Presidente",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Sidney Eunis Martins",
+      "evidencia": "Artigo 1º – Exonerar, do respectivo cargo em comissão, abaixo relacionado: SIDNEY EUNIS MARTINS CHEFE DE LIMPEZA URBANA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 22408.08,
+      "contratado_cnpj": "44.976.402/0001-00",
+      "contratado": "VR SOLUÇÕES EM CLIMATIZAÇÃO LTDA",
+      "evidencia": "3º Termo Aditivo ao Contrato nº 05/2023 ... Contratada: VR SOLUÇÕES EM CLIMATIZAÇÃO LTDA CNPJ: 44.976.402/0001-00 Valor Global: R$ 22.408,08",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "430.***.***-97",
+      "contratado": "Leticia Bull Machado",
+      "evidencia": "Nomear LETICIA BULL MACHADO, portadora do RG nº 52.***.***-0, CPF nº 430.***.***-97, para ocupar o cargo de provimento comissionado de Assessora Parlamentar",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "INFORMA a realização da próxima reunião ordinária do Conselho: Data: 10 de agosto de 2026 (segunda-feira)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TERMO DE VERIFICAÇÃO E RECEBIMENTO DEFINITIVO DE OBRA - TVO",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 72/2026 - PREENCHIMENTO DE VAGAS PARA PROFESSOR COORDENADOR PEDAGÓGICO NAS ESCOLAS MUNICIPAIS DE MONTE MOR",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL RESUMIDO PREGÃO ELETRÔNICO Nº 31/2026 ... REGISTRO DE PREÇO PARA AQUISIÇÃO DE CAFÉ TORRADO E MOÍDO E FILTROS DE PAPEL PARA CAFÉ",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Veronica Freitas Pereira Faleiros",
+      "evidencia": "CONVOCA o candidato Classificado e Aprovado no Concurso Público nº 001/2023 ... ENTREVISTADOR DE CADASTRO ÚNICO – Nº DE VAGAS: 01 VERONICA FREITAS PEREIRA FALEIROS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 52042.2,
+      "contratado_cnpj": null,
+      "contratado": "Camargo Assessoria Contábil Eireli",
+      "evidencia": "Contratada: Camargo Assessoria Contábil Eireli Objeto: Contratação de empresa para assessoria contábil especializada em Regime Próprio de Previdência. Valor do global do contrato: R$ 52.042,20",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 132000,
+      "contratado_cnpj": null,
+      "contratado": "APOIOPLUS CONSULTORIA E SERVIÇOS ADMINISTRATIVOS LTDA/ME",
+      "evidencia": "EXTRATO DE CONTRATO Nº 157/2026 DA INEXIGIBILIDADE DE LICITAÇÃO Nº 33/2026 ... Contratado: APOIOPLUS CONSULTORIA E SERVIÇOS ADMINISTRATIVOS LTDA/ME. Valor Total: R$ 132.000,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 64800,
+      "contratado_cnpj": null,
+      "contratado": "S. M. KEKES LOCAÇÕES EIRELI",
+      "evidencia": "EXTRATO DE CONTRATO Nº 160/2026 DA DISPENSA DE LICITAÇÃO Nº 83/2026 ... Contratada: S. M. KEKES LOCAÇÕES EIRELI. Valor Total: R$ 64.800,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

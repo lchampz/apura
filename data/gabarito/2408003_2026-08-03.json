@@ -1,0 +1,306 @@
+{
+  "territory_id": "2408003",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA EDUARDA DA SILVA BRITO",
+      "evidencia": "Art. 1º – Exonerar a senhora MARIA EDUARDA DA SILVA BRITO, do cargo de COORDENADOR DE CONTROLE E FISCALIZAÇÃO DE DIÁRIAS E ABASTECIMENTO",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARINA MAYARA OLIVEIRA DA SILVA",
+      "evidencia": "Art. 1º – Exonerar a senhora MARINA MAYARA OLIVEIRA DA SILVA, do cargo de COORDENADOR DE SAÚDE, ASSISTÊNCIA SOCIAL E SEGURANÇA DO TRABALHO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GABRIEL MEDEIROS NÓBREGA",
+      "evidencia": "Art. 1º – Nomear o senhor GABRIEL MEDEIROS NÓBREGA, para ocupar o cargo de DIRETOR DE COMUNICAÇÃO INSTITUCIONAL",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KERVERSON PEREIRA DE ALMEIDA",
+      "evidencia": "Art. 1º – Nomear o senhor KERVERSON PEREIRA DE ALMEIDA, para ocupar o cargo de ASSISTENTE CONSULTIVO DA MESA DIRETORA I",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 130800,
+      "contratado_cnpj": null,
+      "contratado": "JWM EMPREENDIMENTOS LTDA",
+      "evidencia": "EXTRATO DE ADITIVO Nº 001, DO CONTRATO Nº 039/2025 ... CONTRATADA.........: JWM EMPREENDIMENTOS LTDA ... VALOR TOTAL............:R$ 130.800,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 4353.6,
+      "contratado_cnpj": "10.683.029/0001-79",
+      "contratado": "LOGOS INFORMATICA, COMERCIO E SERVIÇOS LTDA",
+      "evidencia": "RECONHEÇO E RATIFICO a Dispensa Simplificada de Licitação fundamentada nos arts. 75, inciso II, e 70, inciso III, da Lei Federal n°14.133/2021",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1561657.03,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Abre Crédito Suplementar no valor de R$ 1.561.657,03 para os fins que especifica e dá outras providências.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º CONCEDER aos servidores a seguir relacionados, lotados na Secretaria Municipal de Educação, PROGRESSÃO FUNCIONAL, de acordo com o nível especificado",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º CONCEDER aos servidores a seguir relacionados, PROGRESSÃO FUNCIONAL, de acordo com a referência especificada, no mesmo cargo e categoria funcional",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º CONCEDER aos servidores a seguir relacionados, lotados na Secretaria Municipal da Saúde, ADICIONAL DE TITULAÇÃO, de acordo com o curso e percentual especificados",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º CONCEDER aos servidores a seguir relacionados, ADICIONAL DE INCENTIVO À QUALIFICAÇÃO, de acordo com o curso e percentual especificado",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONSIDERANDO o disposto na Lei Complementar n° 201 de 23 de novembro de 2023, que institui Plano de Cargos, Carreiras e Remunerações dos servidores efetivos do Quadro de Servidores Gerais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º CONCEDER aos servidores a seguir relacionados, lotados na Secretaria Municipal de Saúde, PROGRESSÃO FUNCIONAL, de acordo com o nível especificado",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JAIRTON LOPES MENDES",
+      "evidencia": "CONCEDER o servidor JAIRTON LOPES MENDES, matrícula nº 55308/01, ocupante do cargo de Professor – Nível III, lotada na Secretaria Municipal de Educação, LICENÇA PARA TRATAR DE INTERESSES PARTICULARES, sem remuneração",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4768,
+      "contratado_cnpj": "21.588.655/0001-00",
+      "contratado": "Raquel Oliveira da Silva LTDA",
+      "evidencia": "Contrato Nº 05/2026. Processo Administrativo n° 24.000946/2026-64. Pregão n° 06/2026-SEMAD. Objeto: Contratação de empresa para fornecimento contínuo de água mineral natural",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIEDSON FERREIRA LOPES",
+      "evidencia": "Art. 1º Designar o servidor ELIEDSON FERREIRA LOPES, Matrícula nº 50897702, para atuar como GESTOR DO CONTRATO nº 09/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JONATAS PORCIANO DE SOUZA",
+      "evidencia": "Art. 1º  Designar o servidor JONATAS PORCIANO DE SOUZA, matricula de nº 508721, para atuar como GESTOR DO CONTRATO n° 18/2023, firmado entre a PREFEITURA DE MUNICIPAL DE MOSSORÓ e a empresa SANDRA S DE LIMA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "00.779.059/0001-20",
+      "contratado": "Construtora Luiz Costa LTDA",
+      "evidencia": "Aditivo nº 03/2026 – Contrato Nº 02/2024. Concorrência nº 13/2023-SEINFRA. Objeto: Promover a prorrogação do prazo de vigência do contrato pelo período de 12 (doze) meses.",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EDILSON DE OLIVEIRA BEZERRA JÚNIOR",
+      "evidencia": "TORNO PÚBLICO a presente convocação de Reunião Extraordinária prevista para o dia 07 de agosto de 2026, a partir das 10h",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 339593.75,
+      "contratado_cnpj": "15.617.138/0001-01",
+      "contratado": "CLIVEM Clínica Veterinária de Mossoró LTDA",
+      "evidencia": "Aditivo nº 04/2026 – Contrato Nº 40/2022. Inexigibilidade nº 04/2022 - SMS. Objeto: Promover a renovação contratual pelo período de 12 (doze) meses.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 364957.45,
+      "contratado_cnpj": "27.997.819/0001-21",
+      "contratado": "GRID Comunicação Visual, Sinalização e Eventos LTDA",
+      "evidencia": "Aditivo nº 04/2026 – Contrato Nº 13/2023. Pregão nº 08/2022 - SEMAD +. Objeto: Promover a renovação contratual pelo período de 12 (doze) meses.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 120436.72,
+      "contratado_cnpj": "35.747.014/0001-58",
+      "contratado": "E R DA SILVA DANTAS",
+      "evidencia": "ARP Nº 06/2026-SEMASC – Empresa: E R DA SILVA DANTAS (CNPJ: 35.747.014/0001-58). Valor: R$ 120.436,72",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 150000,
+      "contratado_cnpj": "08.356.674/0001-35",
+      "contratado": "TRENZINHO DA ALEGRIA NOS TRILHOS DA EDUCAÇÃO, TRANPORTE DE PASSAGEIROS LTDA",
+      "evidencia": "ARP Nº 05/2026-SEMASC – Empresa: TRENZINHO DA ALEGRIA NOS TRILHOS DA EDUCAÇÃO, TRANPORTE DE PASSAGEIROS LTDA (CNPJ: 08.356.674/0001-35). Valor: R$ 150.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 22158580.92,
+      "contratado_cnpj": "29.253.884/0001-78",
+      "contratado": "LOCATUDO BRASIL SERVIÇOS E LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS EIRELI",
+      "evidencia": "Valor Global: R$ 22.158.580,92 (vinte e dois milhões e cento e cinquenta e oito mil e quinhentos e oitenta reais e noventa e dois centavos). Empresa: LOCATUDO BRASIL SERVIÇOS E LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS EIRELI",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna público o Plano de ação 2026 do Instituto Municipal de Previdência Social dos Servidores de Mossoró – PREVI Mossoró.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna público o Plano de Ação de capacitação 2026 do Instituto Municipal de Previdência Social dos Servidores de Mossoró",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna pública a Política de Segurança da Informação do Instituto Municipal de Previdência Social dos Servidores de Mossoró",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna pública a Ata da 1ª Assembleia Geral Extraordinária de 2026 do Conselho Previdenciário",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna pública a Ata da 5ª Assembleia Geral Ordinária de 2026 do Conselho Previdenciário",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Torna pública a Ata da 6ª Assembleia Geral Ordinária de 2026 do Conselho Previdenciário",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "territory_id": "2807204",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "954.***.***-49",
+      "contratado": "EDIRALDO HORACIO DOS SANTOS",
+      "evidencia": "Art. 1'. NOMEIA o (a) Senhor (a) EDIRALDO HORACIO DOS SANTOS, portador (a) do CPF no 954.***.***49, no cargo de ASSISTENTE DE DIVISÃO, de provimento em comissão, símbolo CCM/07. Com lotaçáo no Fundo Municipal de Educaçâo.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 208995.34,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCORRÊNCIA ELETRÔNICA  002/2026/PMS ... OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA, PARA A CONSTRUÇÃO DA PRAÇA DO CONJUNTO ALBANO FRANCO ... VALOR GLOBAL MÁXIMO PARA CONTRATAÇÃO: R$208.995,34",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º - Fica convocada a VIII Conferência Municipal de Saúde de Siriri/SE ... Art. 4º - As despesas com a organização e realização da VIII Conferência Municipal de Saúde serão custeadas com recursos orçamentários e financeiros consignados pela Secretaria Municipal de Saúde.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "941.***.***-53",
+      "contratado": "JOSE RODRIGUES DOS SANTOS NETO",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) JOSE RODRIGUES DOS SANTOS NETO, portador (a) do CPF nº 941.***.***-53, do cargo de SECRETÁRIO MUNICIPAL DE TRANSPORTES, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "724.***.***-91",
+      "contratado": "JOSE DE ALENCAR ALVES BARROSO",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) JOSE DE ALENCAR ALVES BARROSO, portador (a) do CPF nº 724.***.***-91, do cargo de SECRETÁRIO MUNICIPAL DE COMPRAS, LICITAÇÕES E CONTRATOS, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "048.***.***-42",
+      "contratado": "THIAGO PINTO DOS SANTOS",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) THIAGO PINTO DOS SANTOS, portador (a) do CPF nº 048.***.***-42, do cargo de COORDENADOR CHEFE DIV. CONTABILIDADE, de provimento em comissão, símbolo CCM/03.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "409.***.***-06",
+      "contratado": "MARIA CRISTINA SANTOS OLIVEIRA",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) MARIA CRISTINA SANTOS OLIVEIRA, portador (a) do CPF nº 409.***.***-06, do cargo de SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "574.***.***-53",
+      "contratado": "MARIA DE LOURDES PEREIRA SILVA",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) MARIA DE LOURDES PEREIRA SILVA, portador (a) do CPF nº 574.***.***-53, do cargo de SECRETÁRIA ADJUNTA, de provimento em comissão, símbolo CCM/02.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "006.***.***-98",
+      "contratado": "FABIO SANTOS SILVA",
+      "evidencia": "Art. 1°. EXONERAR o (a) Senhor (a) FABIO SANTOS SILVA, portador (a) do CPF nº 006.***.***-98, do cargo de COORDENADOR DE TRANSPORTES, de provimento em comissão, símbolo CCM/03.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "941.***.***-53",
+      "contratado": "JOSE RODRIGUES DOS SANTOS NETO",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) JOSE RODRIGUES DOS SANTOS NETO, portador (a) do CPF nº 941.***.***-53, no cargo de SECRETÁRIO MUNICIPAL DE COMPRAS, LICITAÇÕES E CONTRATOS, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "724.***.***-91",
+      "contratado": "JOSE DE ALENCAR ALVES BARROSO",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) JOSE DE ALENCAR ALVES BARROSO, portador (a) do CPF nº 724.***.***-91, no cargo de SECRETÁRIO MUNICIPAL DE EDUCAÇÃO, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "409.***.***-06",
+      "contratado": "MARIA CRISTINA SANTOS OLIVEIRA",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) MARIA CRISTINA SANTOS OLIVEIRA, portador (a) do CPF nº 409.***.***-06, no cargo de SECRETÁRIA ADJUNTA, de provimento em comissão, símbolo CCM/02. Com lotação no Fundo Municipal de Educação.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "574.***.***-53",
+      "contratado": "MARIA DE LOURDES PEREIRA SILVA",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) MARIA DE LOURDES PEREIRA SILVA, portador (a) do CPF nº 574.***.***-53, no cargo de ASSISTENTE DE SECRETÁRIO, de provimento em comissão, símbolo CCM/03. Com lotação no Fundo Municipal de Educação.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "006.***.***-98",
+      "contratado": "FABIO SANTOS SILVA",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) FABIO SANTOS SILVA, portador (a) do CPF nº 006.***.***-98, no cargo de SECRETÁRIO MUNICIPAL DE TRANSPORTES, de provimento em comissão, símbolo CCM/01.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "048.***.***-42",
+      "contratado": "THIAGO PINTO DOS SANTOS",
+      "evidencia": "Art. 1°. NOMEIA o (a) Senhor (a) THIAGO PINTO DOS SANTOS, portador (a) do CPF nº 048.***.***-42, no cargo de SECRETÁRIO ADJUNTO, de provimento em comissão, símbolo CCM/02.",
+      "fonte_decisao": "R3b pessoal-serie"
+    }
+  ]
+}

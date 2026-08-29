@@ -1,0 +1,496 @@
+{
+  "territory_id": "2704302",
+  "date": "2026-08-06",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 98000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Informou-se ainda a destinação de R$ 98.000,00 para consultoria especializada visando à elaboração do PLAMSAN",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1053000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "a implantação da Cozinha Comunitária contará com investimento de R$ 1.053.000,00, encontrando-se em andamento os processos de locação do imóvel e aquisição de equipamentos",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 216000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Quanto ao Centro de Educação Alimentar e Nutricional (CEAN), foi informado investimento de R$ 216.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 81000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Registrou-se também aporte adicional de R$ 81.000,00 para a realização de cursos de Educação Alimentar e Nutricional",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 500000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Destacou-se a aprovação de R$ 500.000,00 para execução do Programa de Aquisição de Alimentos (PAA), na modalidade Compra com Doação Simultânea, conforme a Portaria SESAN/MDS nº 80/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TATIANA BOIA MAGALHÃES",
+      "evidencia": "DESIGNAR a servidora pública municipal, Sra. TATIANA BOIA MAGALHÃES, matrícula nº 0974448-7, ocupante do cargo em comissão de Superintendente de Governança e Gestão Interna, Símbolo DAS-6",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WILLIAM RICARDO DE ALCÂNTARA EXPERIDIÃO",
+      "evidencia": "DESIGNAR o servidor público municipal, Sr. WILLIAM RICARDO DE ALCÂNTARA EXPERIDIÃO, matrícula nº 0976673-1, ocupante do cargo em comissão de Diretor Técnico de Tecnologia da Informação, Símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EMPRESA SYNERGY LTDA",
+      "evidencia": "responder como GESTORA do Contrato pactuado entre a SECRETARIA MUNICIPAL DE ESTRATÉGIAS DISRUPTIVAS E ECONOMIA DIGITAL - SEDIGI e a EMPRESA SYNERGY LTDA, no Processo Administrativo nº.13000.40876.2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "REGULAMENTA A LEI Nº. 7.766, DE 04 DE AGOSTO DE 2026, QUE INSTITUI O PROGRAMA DE RECUPERAÇÃO FISCAL — PREFIS, DESTINADO À REGULARIZAÇÃO DE CRÉDITOS TRIBUTÁRIOS E NÃO TRIBUTÁRIOS DO MUNICÍPIO DE MACEIÓ",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "12.156.592/0001-14",
+      "contratado": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DE ALAGOAS – CREA/AL",
+      "evidencia": "O presente termo aditivo tem por objeto a prorrogação do prazo de vigência do Contrato nº. 035/2024/SEMINFRA por mais 12(doze) meses, a partir de 02 de agosto de 2026 até 02 de agosto de 2027",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "54.475.254/0001-95",
+      "contratado": "CONSÓRCIO MERCADOS BENEDITO BENTES E JACINTINHO",
+      "evidencia": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DAS OBRAS DE REFORMA DOS MERCADOS DOS BAIRROS DO BENEDITO BENTES E JACINTINHO, EM MACEIÓ/AL – LOTE 02",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "07.478.417/0001-03",
+      "contratado": "METRO ENGENHARIA E CONSULTORIA LTDA.",
+      "evidencia": "prorrogação dos prazos de vigência e de execução do Contrato nº. 0304/2022, cujo objeto consiste na Contratação de empresa de engenharia para execução das obras de contenção de encosta e estabilização de taludes, na Encosta do Mirante São Rafael",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONSÓRCIO DCH (EMPRESAS DP BARROS, HIDROTÉCNICA E COHIDRO)",
+      "evidencia": "Pelo presente ficam acrescidos 04(quatro) meses ao prazo de vigência do contrato ora aditado, contado a partir da data de seu vencimento, em 01 de julho de 2026, levando o vencimento para 01 de novembro de 2026",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EMANUEL LIMA BINA",
+      "evidencia": "Modificar, de forma permanente, o período de gozo das férias regulamentares do servidor abaixo nominado, anteriormente previsto para o mês de abril, para o mês de junho",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RETOMAR os prazos processuais do Processo Administrativo Disciplinar nº 13000.48445/2024 a partir da data desta publicação",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto: APARELHO DE CPAP + MÁSCARA NASAL, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VANESSA MARIA DE ARAÚJO ALBUQUERQUE PIMENTEL",
+      "evidencia": "acolho o Relatório final da CDP/PGM, para aplicar à servidora VANESSA MARIA DE ARAÚJO ALBUQUERQUE PIMENTEL, Assistente/Serv. Administrativos, matrícula Nº 943165-9, a penalidade de ADVERTÊNCIA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 3603,
+      "contratado_cnpj": "26.399.191/0001-08",
+      "contratado": "J W ALVES TEOTONIO LTDA - EPP",
+      "evidencia": "decido pela penalidade de MULTA no valor de R$ 3.603,00 (três mil seiscentos e três reais), com fulcro no artigo 42, inciso III da Lei 5.318",
+      "fonte_decisao": "R13 multa-a-particular"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROCESSO Nº 5800.128912.2025 / AUTOS Nº 0738216-81.2025.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROCESSO Nº 5800.37827.2026 / AUTOS Nº 802149-94.2026.8.02.0000\n\n Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto: Cadeira de rodas adaptada, para atender a Secretaria Municipal de Saúde.\n  \n  Prazo para envio das propostas com máxima urgência de 48(quarenta e oito) horas",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto: Prótese transtibial com encaixe TSWB em fibra de carbono, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto: CLORIDRATO DE PONATINIBE 15MG, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto: FACECTOMIA COM IMPLANTE DE LENTE INTRA-OCULAR EM OLHO ESQUERDO, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Processo nº 5800.88581.2026 / AUTOS Nº 0728379-65.2026.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Processo nº 5800.88585.2026 / AUTOS Nº 0721515-112026.8.02.0001\n  \n  Objeto: HOME CARE, para atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Processo nº5800.88590.2026/ AUTOS N° 0721516-93.2026.8.02.0001\n  \n  Objeto: HOME CAREpara atender a Secretaria Municipal de Saúde.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "132.507.134-06",
+      "contratado": "EWERTON RUAN ALVES",
+      "evidencia": "Quantidade de diárias: 04 e ½ (quatro e meia) diárias\nPeríodo de deslocamento: 10/08/2026 a 14/08/2026\nDestino: Foz do Iguaçu/PR\nObjetivo do deslocamento: Curso de capacitação e imersão em compliance previdenciário",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "107.476.764-02",
+      "contratado": "CLAUDINEY VITORINO DA SILVA",
+      "evidencia": "Nome do Beneficiário: CLAUDINEY VITORINO DA SILVA\nCPF nº.107.476.764-02\nMatrícula nº. 980185-5\nCargo: Coordenador Geral de Planejamento, Orçamento e Finanças\nQuantidade de diárias: 04 e ½ (quatro e meia) diárias",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "12.314.902/0001-81",
+      "contratado": "MOTORAL INVESTIMENTOS LTDA",
+      "evidencia": "notifica o proprietário (a): MOTORAL INVESTIMENTOS LTDA - CPF/CNPJ: 12314902/0001-81 referente ao imóvel situado na: AV. FERNANDES LIMA Nº 3595",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "12.157.467/0001-29",
+      "contratado": "IGREJA EVANGÉLICA DE DEUS NO ESTADO DE ALAGOAS",
+      "evidencia": "notifica o proprietário (a): IGREJA EVANGÉLICA DE DEUS NO ESTADO DE ALAGOAS - CPF/CNPJ: 12157467/0001-29 referente ao imóvel situado na: AV. MOREIRA LMA Nº 476",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1.99,
+      "contratado_cnpj": "52.448.548/0001-00",
+      "contratado": "BIONDI & BUSCH MATERIAIS HOSPITALARES LTDA. - EPP",
+      "evidencia": "registro de preços para futura e eventual contratação de empresa especializada no fornecimento de correlatos integrantes da RECOR/2024 ((itens fracassados do PE nº 030/2026",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6.15,
+      "contratado_cnpj": "49.074.484/0001-02",
+      "contratado": "CALIXTO MEDICAMENTOS LTDA",
+      "evidencia": "Registro de preços para a eventual contratação de empresa especializada no FORNECIMENTO DE MEDICAMENTOS que fazem parte do rol de medicamentos padronizados, integrantes da REMUME 2024",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "485.293.384-72",
+      "contratado": "JOSIVALDO SERAFIM DA SILVA",
+      "evidencia": "DESIGNAR o servidor público municipal Sr.JOSIVALDO SERAFIM DA SILVA, inscrito no CPF/MF sob o nº. 485.293.384-72, bem como o servidor público municipal Sr.REINALDO ANTÔNIO DA SILVA JÚNIOR",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "63.122.593/0001-89",
+      "contratado": "DARIO FARIA CORDEIRO",
+      "evidencia": "Credenciamento de Microempreendedores Individuais – MEI´S para a prestação de serviços de pintor, para pequenos reparos em prédios públicos utilizados pela PREFEITURA MUNICIPAL DE MACEIÓ",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "08.778.201/0001-26",
+      "contratado": "DROGAFONTE LTDA",
+      "evidencia": "O prazo de vigência da Ata de Registro de Preços nº. 0427/2025 fica prorrogada por mais 12(doze) meses, contados a partir de 04/08/2026 a 04/08/2027",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PORTAL COMÉRCIO DE ALIMENTOS LTDA. - ME",
+      "evidencia": "O presente Termo Aditivo tem como objeto a prorrogação da vigência contratual por um lapso temporal de mais 12(doze) meses, mantendo-se as demais cláusulas do instrumento.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.297.645/0001-63",
+      "contratado": "CONSERG EMPREENDIMENTOS E SERVIÇOS AMBIENTAIS LTDA",
+      "evidencia": "Constitui objeto do presente Termo Aditivo a PRORROGAÇÃO EXCEPCIONAL da vigência do Termo do Contrato nº. 049/2021.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 100000,
+      "contratado_cnpj": "01.611.866/0005-25",
+      "contratado": "PJ REFEIÇÕES COLETIVAS LTDA",
+      "evidencia": "registro de preços para a eventual contratação de empresa especializada na execução de SERVIÇOS DE BUFFET, para atender à necessidade dos órgãos e entidades da Prefeitura Municipal de Maceió",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "19.406.627.0001/75",
+      "contratado": null,
+      "evidencia": "TERMO DE ERRATA PARA RETIFICAÇÃO DO NÚMERO DO CNPJ DA SEMED DA CHAMADA PÚBLICA AGRICULTURA FAMILIAR Nº. 001/2026.",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUIZ WALTER DE ARAÚJO BORGES JÚNIOR",
+      "evidencia": "ALTERAR a COMISSÃO PERMANENTE DE LICITAÇÃO, instituida por Portaria nº. 024/2024 de 21.08.2024, publicada no DOEM em 22.08.2024, para processamento e julgamento dos procedimentos de licitação realizados pela COMARHP",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "informa que está recebendo cotações para CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE COMBUSTÍVEL (GASOLINA COMUM)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DISPÕE SOBRE DIRETRIZES PARA A POSSÍVEL ADESÃO DO MUNICÍPIO DE MACEIÓ À PLATAFORMA CONTRATA+BRASIL, DO GOVERNO FEDERAL, COMO INSTRUMENTO DE FOMENTO À CONTRATAÇÃO DIRETA DE MICROEMPREENDEDORES INDIVIDUAIS (MEIS)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "025.795.784-71",
+      "contratado": "WINKLER ALBERT LEÇA VIANA",
+      "evidencia": "Exonerar WINKLER ALBERT LEÇA VIANA – CPF 025.795.784-71, do cargo em comissão de TÉCNICO PARLAMENTAR, símbolo TP03, do gabinete do(a) Vereador(a) LEONARDO DIAS.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "40.154.293/0001-86",
+      "contratado": "ODONTOFACE MACEIÓ LTDA. - EPP",
+      "evidencia": "Torna público que requereu ao INSTITUTO DE PESQUISA, PLANEJAMENTO E LICENCIAMENTO URBANO E AMBIENTAL DE MACEIÓ - (IPLAM) - Maceió/AL, a RENOVAÇÃO da AUTORIZAÇÃO AMBIENTAL MUNICIPAL",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "61.471.733/0001-07",
+      "contratado": "GRANO RESTAURANTE LTDA. - EPP",
+      "evidencia": "a AUTORIZAÇÃO AMBIENTAL MUNICIPAL de ―REGULARIZAÇÃO DE OPERAÇÃO‖, para o empreendimento denominado ―GRANO‖",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "13.423.448/0001-60",
+      "contratado": "RESTAURANTE BAR V VANDERLEY FORNECIMENTO DE ALIMENTOS LTDA. - ME",
+      "evidencia": "Torna público que requereu ao INSTITUTO DE PESQUISA, PLANEJAMENTO E LICENCIAMENTO URBANO E AMBIENTAL DE MACEIÓ - (IPLAM) - Maceió/AL, a AUTORIZAÇÃO AMBIENTAL MUNICIPAL de ―REGULARIZAÇÃO DE OPERAÇÃO‖",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESERVA PARA A CARREIRA DE GUARDA CIVIL MUNICIPAL",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "NOTIFICAR, todos os CONDUTORES INFRATORES DE TRÂNSITO, abaixo relacionados, consoante o que dispõe o Art. 281, Parágrafo Único, Inciso II, da Lei nº. 9.503/1997(CTB).",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

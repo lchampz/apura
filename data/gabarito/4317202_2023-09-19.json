@@ -1,0 +1,186 @@
+{
+  "territory_id": "4317202",
+  "date": "2023-09-19",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Aquisição de peças (02 braços de direção e bateria selada) para conserto da retroescavadeira Massey \nFerguson, modelo MF86, ano 2002, patrimônio 17900, da Secretaria Municipal de Serviços Urbanos e Obras \n– SMSUO. Dispensa de licitação, artigo 75, § 7°, da Lei 14.133/2021.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 30240,
+      "contratado_cnpj": null,
+      "contratado": "J. L. MADALOZZO DA ROSA & CIA LTDA - ME",
+      "evidencia": "79/2023 – J. L. MADALOZZO DA ROSA & CIA LTDA - ME - R$ 30.240,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 105025,
+      "contratado_cnpj": null,
+      "contratado": "TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA",
+      "evidencia": "80/2023 – TRES DE MAIO COMERCIO DE MATERIAIS DE CONSTRUCAO LTDA - R$ 105.025,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Aquisição de baterias para uso nos equipamentos eletrônicos da Escolinha de Trânsito - 02 (dois) mini \nsemáforos e 01 (um) mini medidor de velocidade",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Conserto de dois (2) ares condicionados, marca Komeco, um na sala de ISSQN (patrimônio 117101) e outro \nno Atendimento (patrimônio 117103), ambos no Departamento de Receitas - SMAF. Dispensa de licitação, \nartigo 75, inciso II, da Lei 14.133/2021.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 14715,
+      "contratado_cnpj": "07.639.809/0001-07",
+      "contratado": "ITR INDUSTRIA DE TRANSFORMADORES RODEIO LTDA",
+      "evidencia": "Espécie: Inexigibilidade de licitação com fundamento no artigo 25, inciso I, da Lei Federal n.° 8.666/93. Contratante: \nMUNICÍPIO DE SANTA ROSA, RS. Contratada: ITR INDUSTRIA DE TRANSFORMADORES RODEIO LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 24000,
+      "contratado_cnpj": "14.805.201/0003-32",
+      "contratado": "CINE GLOBO EXIBIÇÕES CINEMATOGRÁFICAS LTDA (FILIAL)",
+      "evidencia": "Objeto: Contratação para o fornecimento de até 800 combos cinema para o \nprojeto “UM OLHAR PARA O FUTURO DE SANTA ROSA”",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Engecon Engenharia e Construções Ltda",
+      "evidencia": "Extrato do Contrato nº 06/2023 – Tomada de Preço  nº 65/2022 – Aditivo 2",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Servicons Construções Especializadas Ltda.",
+      "evidencia": "Extrato do Contrato nº 214/2021 – Aditivo 4 – Concorrência nº 05/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 81171.48,
+      "contratado_cnpj": null,
+      "contratado": "Abase Sistemas e Soluções Ltda",
+      "evidencia": "Extrato do Contrato nº 111/2020 – Pregão Presencial nº 38/2020 – Aditivo 4 - Prorrogação",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1171223.46,
+      "contratado_cnpj": null,
+      "contratado": "IPM Sistemas Ltda",
+      "evidencia": "Extrato do Contrato nº 110/2020 – Pregão Presencial nº 38/2020 – Aditivo 6 - Prorrogação",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Carlos Alberto Marchioro Nasi",
+      "evidencia": "Aprova o desmembramento de área de terras de propriedade de Carlos Alberto Marchioro Nasi, no Bairro \nSão Francisco.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 780500,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Abre crédito adicional suplementar no montante de R$ 780.500,00, para a Fundação Municipal de Saúde de \nSanta Rosa – FUMSSAR.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "REJANE SCHULZ DRESCH",
+      "evidencia": "EXONERA, a pedido, a servidora REJANE \nSCHULZ DRESCH, estatutária, professora de educação infantil, nível M4, matrícula n.º 885215-1, lotada na Secretaria \nMunicipal de Educação e Cultura",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OSMAR MEDEIROS RAMOS",
+      "evidencia": "AVERBA tempo de contribuição do servidor OSMAR MEDEIROS RAMOS, estatutário, motorista Q.S., matrícula n.º \n95591-0, lotado na Secretaria Municipal de Educação e Cultura",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THEMIS MARIA DO NASCIMENTO E SILVA",
+      "evidencia": "CONCEDE horário especial - com redução de 50% do horário na matrícula de 40 horas \nsemanais, à servidora THEMIS MARIA DO NASCIMENTO E SILVA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ALICE NOELI KLEIN",
+      "evidencia": "CONCEDE LICENÇA PARA TRATAR DE ASSUNTOS PARTICULARES, no período de 13 de setembro de 2023 a \n12 de setembro de 2025, à servidora ALICE NOELI KLEIN, técnica de enfermagem, nível IV, matrícula 823597",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 213, DE 19 DE SETEMBRO DE 2023.\nAVERBA TEMPO DE SERVIÇO",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "territory_id": "4109302",
+  "date": "2026-08-04",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 44/2026 “REGISTRO DE PREÇOS - SRP”",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 8405,
+      "contratado_cnpj": "59.764.011/0001-90",
+      "contratado": "TOLEQUIP VENDAS LTDA",
+      "evidencia": "Contratado: TOLEQUIP VENDAS LTDA (59764011000190) com os lotes: 2, 3, 5, 6, 7 e 8 no valor total de R$ 8.405,00 (oito mil e quatrocentos e cinco reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6130,
+      "contratado_cnpj": "46.186.229/0001-63",
+      "contratado": "AVANTI OFFICE LTDA",
+      "evidencia": "Contratado: AVANTI OFFICE LTDA (46186229000163) com os lotes: 1 e 4 no valor total de R$ 6.130,00 (seis mil e cento e trinta reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 8405,
+      "contratado_cnpj": "59.764.011/0001-90",
+      "contratado": "TOLEQUIP VENDAS LTDA",
+      "evidencia": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1402, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6130,
+      "contratado_cnpj": "46.186.229/0001-63",
+      "contratado": "AVANTI OFFICE LTDA",
+      "evidencia": "Espécie: ATA DE REGISTRO DE PREÇOS n° 1403, decorrente do PREGÃO ELETRÔNICO nº 42/2026.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2926.12,
+      "contratado_cnpj": "064.***.969-**",
+      "contratado": "NEUZA DE OLIVEIRA DA SILVA",
+      "evidencia": "Fica concedida a partir de 01 de julho de 2026, pensão a que faz jus, somente a companheira NEUZA DE OLIVEIRA DA SILVA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Luiz Carlos Fogaça; Volnei Antonio Dall’Agnolo; Paulo Cezar dos Santos; Luiz Moraes de Jesus; Rosangela Maria Anghinoni Ramos; David Silveira; Soelany Corso Pozzan; Valcir Antonio Guarda; Marcia Malanchem",
+      "evidencia": "Art. 1º Alterar os Gestores de Contratos, por área de atuação, como representantes da Administração",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "João Pedro Daniel Belaver; Gabriela Marinello; Eronildes Josefi de Oliveira; Andrey Felipe Busatta; Thais Barbiero Denega; entre outros",
+      "evidencia": "Art. 3º Designar os seguintes Fiscais de Contratos, por área de atuação, com atribuições administrativas",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RELATÓRIO DE DIÁRIAS JULHO/2026",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RELATÓRIO DE DIÁRIAS JULHO/2026 - CMG",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fabiane T. de Barba Moreto",
+      "evidencia": "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

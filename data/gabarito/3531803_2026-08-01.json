@@ -1,0 +1,166 @@
+{
+  "territory_id": "3531803",
+  "date": "2026-08-01",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "José Maria Rodrigues",
+      "evidencia": "Fica exonerado do cargo efetivo de PEB II Matemática o Sr. José Maria Rodrigues, matrícula nº 7852, admitido em 07 de maio de 2024, em razão de reprovação no estágio probatório",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Everaldo Pacheco",
+      "evidencia": "Fica designado o Sr. Everaldo Pacheco, para a função de Coordenação da Frota da Garagem Municipal.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "S. A. S. da S. (matrícula nº 3496)",
+      "evidencia": "Fica demitido do Serviço Público Municipal o servidor S. A. S. da S., matrícula nº 3496, ocupante  do  cargo  de  Agente  de  Controle  de  Endemias",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Marcos Sandro da Silva",
+      "evidencia": "Exonerar, a pedido, o servidor MARCOS SANDRO DA SILVA, matrícula nº 231, do cargo de provimento comissionado de Diretor Geral da Câmara Municipal de Monte Mor, referência C-I",
+      "fonte_decisao": "R18 beneficio-individual"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Jailson Geovane Ribeiro Silva",
+      "evidencia": "Exonerar o servidor JAILSON GEOVANE RIBEIRO SILVA, matrícula nº 286, do cargo de provimento comissionado de Chefe de Gabinete da Câmara Municipal de Monte Mor, referência C-II",
+      "fonte_decisao": "R18 beneficio-individual"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "465.XXX.XXX-70",
+      "contratado": "Jailson Geovane Ribeiro Silva",
+      "evidencia": "Nomear JAILSON GEOVANE RIBEIRO SILVA, matrícula nº 286, portador do RG nº 49.XXX.XXX-5 e CPF nº 465.XXX.XXX-70, para o cargo de provimento em comissão de Diretor Geral da Câmara Municipal de Monte Mor, com vencimento classificado na referência C-I",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Vanessa Regina Martimiano de Oliveira",
+      "evidencia": "Exonerar a servidora VANESSA REGINA MARTIMIANO DE OLIVEIRA, matrícula nº 304, do cargo de provimento comissionado de Assessora Parlamentar do Vereador-Presidente",
+      "fonte_decisao": "R18 beneficio-individual"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "341.XXX.XXX-35",
+      "contratado": "Vanessa Regina Martimiano de Oliveira",
+      "evidencia": "Nomear a servidora VANESSA REGINA MARTIMIANO DE OLIVEIRA, matrícula nº 304, portadora do RG nº 40.XXX.XXX-6 e CPF nº 341.XXX.XXX-35, para ocupar o cargo de provimento em comissão de Chefe de Gabinete",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5720,
+      "contratado_cnpj": "11.044.929/0001-39",
+      "contratado": "INFO DISTRIBUIÇÃO LTDA",
+      "evidencia": "Dispensa de Licitação Nº 14/2026– Processo nº 286/2026 ... Contratado: INFO DISTRIBUIÇÃO LTDA CNPJ nº 11.044.929/0001-39 Valor Global: R$ 5.720,00",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2800,
+      "contratado_cnpj": "29.069.639/0001-05",
+      "contratado": "RCG CONSTRUTORA – RHAYLANDER CHRISTIAN GARCIA",
+      "evidencia": "Dispensa de Licitação Nº 15/2026– Processo nº 298/2026 ... Contratado: RCG CONSTRUTORA – RHAYLANDER CHRISTIAN GARCIA CNPJ nº 29.069.639/0001-05 Valor da contratação: R$ 2.800,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 71/2026, de 31 de julho de 2026 (Dispõe sobre atribuição de Turmas/Classes e Aulas aos Titulares de Cargo do Quadro do Magistério Municipal de Monte Mor, a título de Carga Suplementar",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "convoca os conselheiros e os interessados para participarem da Reunião Extraordinaria que ocorrerá no dia 06 de agosto de 2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 03/2026 – RETIFICAÇÃO EDITAL Nº 01/2026 - COMEMM ... Fica alterado o local de realização do pleito eleitoral",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 515532.96,
+      "contratado_cnpj": null,
+      "contratado": "Irineu Augusto Menis e Nilza Aparecida Canesin Menis",
+      "evidencia": "EXTRATO DE CONTRATO Nº 161/2026 DA INEXIGIBILIDADE DE LICITAÇÃO Nº 39/2026 ... Valor Total: R$ 515.532,96 (quinhentos e quinze mil e quinhentos e trinta e dois reais e noventa e seis centavos)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": 694032,
+      "contratado_cnpj": null,
+      "contratado": "FLEXRENT SOLUÇÕES LTDA",
+      "evidencia": "EXTRATO DE CONTRATO Nº 169/2026 DA DISPENSA DE LICITAÇÃO EMERGENCIAL Nº 41/2026 ... Contratada: FLEXRENT SOLUÇÕES LTDA. Valor Total: R$ 694.032,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O Diário Oficial Eletrônico do Município de Monte Mor (Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

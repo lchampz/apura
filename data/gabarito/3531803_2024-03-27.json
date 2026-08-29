@@ -1,0 +1,126 @@
+{
+  "territory_id": "3531803",
+  "date": "2024-03-27",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "A CÂMARA MUNICIPAL DE MONTE MOR, Estado de São Paulo, por seu Presidente, fazendo uso de suas atribuições legais, TORNA PÚBLICO a abertura do CONCURSO PÚBLICO visando à seleção de pessoal para preenchimento de vagas no quadro de cargos efetivos da Câmara Municipal",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXTRATO DO EDITAL N. 001/2024 – ABERTURA E REGULAMENTO GERAL",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA",
+      "evidencia": "O Concurso Público será realizado pela empresa EMBRASIL – Desenvolvimento Institucional e de Carreiras - LTDA, encarregado do planejamento, organização, elaboração, aplicação e correção das provas",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 4729.33,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Assistente Administrativo 02 40 h/s R$ 4.729,33 Ensino médio completo; Conhecimento de Informática; Redação Própria;",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9959.58,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Controlador Interno 01 40 h/s R$ 9.959,58 Ensino superior completo: em Direito, Ciências Contábeis, Economia ou Administração.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9428.42,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Contador CR 40 h/s R$ 9.428,42 Superior Completo em Ciências Contábeis com registro no CRC",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 850,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Os servidores públicos municipais ativos do Poder Legislativo receberão a título de auxílio-refeição o valor de R$ 850,00 (oitocentos e cinquenta reais) mensais. (Resolução 3, de 16 de fevereiro de 2024.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 850,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O Servidor receberá ainda o valor de R$ 850,00 (oitocentos e cinquenta reais) a título de vale alimentação.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Em atendimento a Lei Municipal nº 3156, de 07 de dezembro de 2023, ficam isentos do pagamento do valor da inscrição o candidato que:",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 47,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TAXA DE INSCRIÇÃO ... R$ 47,00",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "com fiscalização da Comissão Avaliadora de Concurso Público da Câmara Municipal de Monte Mor nomeada pelo Chefe do Poder Legislativo Municipal.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O Diário Oficial Eletrônico do Município de Monte Mor (Lei Municipal n° 2.630, de 14 de agosto de 2018 e regulamentada pelo Decreto n° 5073, de 12 de setembro de 2019)",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "territory_id": "2913903",
+  "date": "2026-08-11",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 224337.7,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CHAMAMENTO PÚBLICO 01/2026 \nVIRADA CULTURAL DE IPIAÚ 2026 – ECOS E VOZES \nAPOIO A PROJETOS CULTURAIS EM LINGUAGENS ARTÍSTICAS, ARTESANATO, CULTURAS POPULARES E DE MATRIZ AFRICANA, ATRAVÉS DA POLÍTICA NACIONAL ALDIR BLANC - PNAB",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 224337.7,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O valor total deste Edital é de R$ 224.337,70 (duzentos e vinte e quatro mil, trezentos e trinta e sete reais, setenta centavos), distribuídos em 34 (trinta e quatro) propostas",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fonte: 17190000 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura\nElemento: 3.3.90.31.00 - Premiações Culturais, Artísticas, Científicas, Desportivas e Outras.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 32654.69,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CHAMAMENTO PÚBLICO 02/2026 \nPROFESSORA MIRALVA RIOS REZENDE \nSELEÇÃO DE INICIATIVAS CULTURAIS PARA RECEBER SUBSÍDIO PARA EXECUÇÃO DE PROJETOS OU AÇÕES CONTINUADAS, COM RECURSOS DA POLÍTICA NACIONAL ALDIR BLANC – PNAB",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 32654.69,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O valor total deste Edital é de R$ 32.654,69 (trinta e dois mil, seiscentos e cinquenta e quatro reais, sessenta e nove centavos), distribuídos em 4 (quatro) propostas",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Elemento: 3.3.50.43.00 - Subvenções Sociais.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "integrantes da equipe técnica da empresa especializada contratada pelo Município para prestação de serviços de consultoria, operacionalização e análise de projetos da Política Nacional Aldir Blanc – PNAB",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 16000,
+      "contratado_cnpj": "086.378.49X-XX",
+      "contratado": "NILSON FERNANDES DOS SANTOS",
+      "evidencia": "RETIFICAÇÃO\n2º TERMO DE ADITIVO\nCONTRATO nº 185/2024\nINEX/078/2024",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 208000,
+      "contratado_cnpj": "086.378.49X-XX",
+      "contratado": "NILSON FERNANDES DOS SANTOS",
+      "evidencia": "O valor global do contrato, ora aditado, passa para R$208.000,00 (duzentos e oito mil reais), correspondentes à soma do valor inicial do contrato no valor de R$192.000,00",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 16000,
+      "contratado_cnpj": "086.378.49X-XX",
+      "contratado": "NILSON FERNANDES DOS SANTOS",
+      "evidencia": "CONTRATO nº 185/2024 - Contrato de locação de imóvel para depósito cenográfico.",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

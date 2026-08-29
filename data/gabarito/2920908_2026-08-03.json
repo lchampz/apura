@@ -1,0 +1,126 @@
+{
+  "territory_id": "2920908",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6861,
+      "contratado_cnpj": "044.085.745-70",
+      "contratado": "NAIARA SANTOS ALMEIDA",
+      "evidencia": "2º ADITIVO DE PRORROGAÇÃO DE VALOR 25 % E PRAZO AO CONTRATO 040/2025 FME",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6861,
+      "contratado_cnpj": "044.085.745-70",
+      "contratado": "NAIARA SANTOS ALMEIDA",
+      "evidencia": "Valor do contrato é de R$ 6.861,00 (Seis mil oitocentos e sessenta e um reais)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 48000,
+      "contratado_cnpj": "34.028.316/0001-03",
+      "contratado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "evidencia": "DESPACHO DE HOMOLOGAÇÃO\nINEXIGIBILIDADE DE LICITAÇÃO Nº 018/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 48000,
+      "contratado_cnpj": "34.028.316/0001-03",
+      "contratado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "evidencia": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 040/2026\nINEXIGIBILIDADE DE LICITAÇÃO N. 018/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 48000,
+      "contratado_cnpj": "34.028.316/0001-03",
+      "contratado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "evidencia": "torna público o resultado do Processo n. 040/2026, \nInexigibilidade de Licitação n. 018/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 48000,
+      "contratado_cnpj": "34.028.316/0001-03",
+      "contratado": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "evidencia": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº040/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 018/2026",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000,
+      "contratado_cnpj": "043.416.435-68",
+      "contratado": "ARNOLDO FEITOSA GUIMARÃES",
+      "evidencia": "LOCAÇÃO DE IMÓVEL, PARA ALUGUEL SOCIAL COM APOIO A FAMILIA EM SITUAÇÃO DE VULNERABILIDADE E RISCO SOCIAL JUNTO AO MUNICIPIO DE MASCOTE/BA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000,
+      "contratado_cnpj": "354.928.645-72",
+      "contratado": "SIDALVA RODRIGUES BOMFIM",
+      "evidencia": "CONTRATADO: SIDALVA RODRIGUES BOMFIM – CPF: 354.928.645-72 \nCONTRATO Nº  008/2026 - FMAS",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000,
+      "contratado_cnpj": "043.416.435-68",
+      "contratado": "ARNOLDO FEITOSA GUIMARAES",
+      "evidencia": "Contratado: ARNOLDO FEITOSA GUIMARAES, inscrito no CPF sob o nº \n043.416.435-68 \nBeneficiária: Luciana Oliveira de Jesus",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000,
+      "contratado_cnpj": "043.416.435-68",
+      "contratado": "ARNOLDO FEITOSA GUIMARÃES",
+      "evidencia": "DESPACHO/AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO \nNº050/2026 \nINEXEGIBILIDADE DE LICITAÇÃO N° 026/2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "095.472.015-65",
+      "contratado": "Mauro Leal Almeida",
+      "evidencia": "fiscalização sobre a execução do presente contrato através do servidores Mauro\nLeal Almeida, portaria nº 010/2026 cadastrado no CPF sob o nº 095.472.015-65",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "273.768.505-20",
+      "contratado": "Alvacy Oliveira dos Santos",
+      "evidencia": "Alvacy Oliveira dos Santos,\nportaria nº 010/2026 cadastrado no CPF sob o nº. 273.768.505-20",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

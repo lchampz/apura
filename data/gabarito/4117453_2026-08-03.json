@@ -1,0 +1,76 @@
+{
+  "territory_id": "4117453",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Institui o Comitê Estratégico Municipal do Compromisso Nacional Criança Alfabetizada e da Política Municipal de \nAlfabetização do Município de Ouro Verde do Oeste – Paraná e dá outras providências.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIZIARA CORREA DA ROCHA",
+      "evidencia": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nELIZIARA CORREA DA ROCHA, ocupante do cargo efetivo de Professor Licenciatura \nPlena, matrícula nº 2910000-01, por motivo de ordem particular.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 466.7,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL DOS SANTOS FERREIRA",
+      "evidencia": "A diária ora concedida tem como finalidade o transporte \n\nde paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia \n30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diária e 30% de 1(uma) diária, no \nvalor total de R$ 466,70",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LEILA MARIA JUCOSKI",
+      "evidencia": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nLEILA MARIA JUCOSKI, ocupante do cargo efetivo de Agente de Apoio, matrícula nº \n18961-04, por motivo de ordem particular.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOICE FERNANDA FAVARÃO",
+      "evidencia": "Art. 1º Fica exonerado, a contar de 03 de agosto de 2026, a servidora \n\nJOICE FERNANDA FAVARÃO, ocupante do cargo efetivo de Professor, matrícula nº \n2910350-01, por motivo de ordem particular.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "1º lugar Placa de homenagem e prêmio no valor de R$ \n\n1.000,00 (mil reais).",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "25.279.552/0001-01",
+      "contratado": "DISTRIBUIDORA DE MEDICAMENTOS BACKES EIRELI ME",
+      "evidencia": "CLAÚSULA PRIMEIRA – DA SUBSTITUIÇÃO: Fica substituída a marca do \nproduto, conforme especificado no Primeiro Termo Aditivo.",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

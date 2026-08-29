@@ -1,0 +1,16 @@
+{
+  "territory_id": "1718808",
+  "date": "2024-03-11",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 39302.7,
+      "contratado_cnpj": "04.243.087/0001-89",
+      "contratado": "N C C DA FONSECA COMERCIO LTDA",
+      "evidencia": "EXTRATO  DE  CONTRATO  Nº  047/2024,  assinado  em 08/03/2024. Objeto: Contratação de empresa para fornecimento de  materiais  visando  à  realização  da  manutenção  dos  poços artesianos do Município de Sampaio – TO. Processo Administrativo nº 046/2024. Modalidade: Dispensa sem Disputa nº  016/2024.",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

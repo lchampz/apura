@@ -1,0 +1,86 @@
+{
+  "territory_id": "2804102",
+  "date": "2026-08-14",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Liliane dos Santos Costa; Daniela Gois da Silva; Wilma Barreto Costa; Carmen Virgínia Dias Barbosa Andrade; Deidiane de Jesus Andrade; Maria do Carmo da Mota; Rosângela Maria da Silva Farias; Amisa Dayane Lima de Gois; Joyce Izabel de Gois Costa; Igor Caio Moreira de Paula; Rafaela Gois de Jesus; Tauany Barreto Santos; Mirna Cristina Santos de Andrade Mota; Roniela de Carvalho Gois Mendonça; Geovane Alves Lima; Jussimara Teles dos Santos; Jocivaldo Almeida Barreto Júnior; Flávia Gabrielle Lima Andrade",
+      "evidencia": "§14 Ficam nomeados membros do CMRPC:\n\nt- Representantes da Secretaria Municipal de Assistência Social\n\na) Tltular- Liliane dos Santos Costa - Secretária Municipal de\n\nAssistência Social - CPF /MF - ns 004.XXX.XXX'08",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO N93212026 DE 12 DEAGOSTODE2026 Dispõe sobre a criação do Comitê Municipal de GestÍio Colegiada da Rede de Cuidado e de Proteção Social das Crianças e dos Adolescentes Vítimas ou Testemunhas de Violência (CMRPC)",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "03.790.167/0001-50",
+      "contratado": "Fundo de Arrendamento Residencial (FAR) / Caixa Econômica Federal",
+      "evidencia": "ArL 1a Fica o Poder Execuüvo Municipal autorizado a doar ao Fundo de Arrendamento Residencial (FARJ, CNPJ ns 03.790.167 /0001-50, representádo pela Caixa Econômica Federal",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Beneficiários do Programa Minha Casa, Minha Vida - MCMV/FAR",
+      "evidencia": "ArL 1s Fica concedida a isenção do Imposto sobre a Transmissão de Bens Imóveis \"inter vivos\", a qualquer título, por ato oneroso (ITBI), incidente sobre a primeira transmissão de propriedade das 50 (cinquental unidades habitacionais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "A Prefeitura Municipal de Moita Bonita/SE torna pública a SUSPENSÃO da Dispensa Eletrônica nº 11/2026, cujo objeto é o FORNECIMENTO DE UNIFORMES DESTINADOS À FANFARRA MUNICIPAL DA SECRETARIA DE EDUCAÇÃO.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "39.795.713/0001-24",
+      "contratado": "BASE ARQUITETURA E CONSTRUÇÕES LTDA",
+      "evidencia": "EXTRATO DO 2º TERMO ADITIVO AO CONTRATO Nº 19/2025 CONTRATANTE: MUNICÍPIO DE MOITA BONITA/SE. CONTRATADA: BASE ARQUITETURA E CONSTRUÇÕES LTDA, CNPJ nº 39.795.713/0001-24.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "● DECISÃO ADMINISTRATIVA.  - DECISÃO ADMINISTRATIVA.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Ano I Edição Nº 896 de sexta-feira, 14 de agosto de 2026  Nº de páginas: 17 PREFEITURA MUNICIPAL DE MOITA BONITA",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

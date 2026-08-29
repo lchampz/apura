@@ -1,0 +1,86 @@
+{
+  "territory_id": "3305406",
+  "date": "2024-12-10",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 3500,
+      "contratado_cnpj": "27.936.781/0001-87",
+      "contratado": "PCG CONSTRUÇÕES E CONSULTORIA LTDA",
+      "evidencia": "HOMOLOGO a presente Dispensa de Licitação nº 20/2024, Processo 11629/2024, Autuado em 05/11/2024, tendo como fundamento legal o Artigo 75, § 3º da Lei Federal nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 111047.54,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO Nº 15/2024 PROCESSO LICITATÓRIO 10665/2024 TERMO DE HOMOLOGAÇÃO",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 17898.86,
+      "contratado_cnpj": "24.009.233/0001-13",
+      "contratado": "M.R. HOSPITALAR LTDA",
+      "evidencia": "Fornecedor : M.R. HOSPITALAR LTDA - 24.009.233/0001-13",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 42830.02,
+      "contratado_cnpj": "45.763.951/0001-50",
+      "contratado": "SLIM MED PRODUTOS HOSPITALARES LTDA",
+      "evidencia": "Fornecedor : SLIM MED PRODUTOS HOSPITALARES LTDA - 45.763.951/0001-50",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 31438.16,
+      "contratado_cnpj": "10.377.864/0001-80",
+      "contratado": "CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAUDE LTDA",
+      "evidencia": "Fornecedor : CARE MED DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA\nSAUDE LTDA - 10.377.864/0001-80",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3288.92,
+      "contratado_cnpj": "51.685.649/0001-24",
+      "contratado": "KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+      "evidencia": "Fornecedor : KASMEDI DISTRIBUIDORA DE MEDICAMENTOS LTDA - 51.685.649/0001-24",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5632.2,
+      "contratado_cnpj": "49.539.365/0001-88",
+      "contratado": "GHC MED DISTRIBUIDORA LTDA",
+      "evidencia": "Fornecedor : GHC MED DISTRIBUIDORA LTDA - 49.539.365/0001-88",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9959.38,
+      "contratado_cnpj": "12.212.583/0001-01",
+      "contratado": "MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA",
+      "evidencia": "Fornecedor : MEDCIM PRODUTOS HOSPITALARES E SERVICOS LTDA - 12.212.583/0001-\n01",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "territory_id": "3136652",
+  "date": "2024-06-13",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSE LUIZ RODRIGUES",
+      "evidencia": "Art.1º Determinar o retorno do (a) Servidor (a) JOSE\nLUIZ RODRIGUES da  Licença Para Desempenho de Mandato\nClassista, conforme Artigo 99 da LC 227/2024, a partir de 06/06/2024.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA APARECIDA PACHECO",
+      "evidencia": "Art.1º - Exonerar por Motivo de Aposentadoria, conforme Artigo 32º\nda LC 227/2024, o (a) Servidor (a) MARIA APARECIDA PACHECO\ncargo de AUXILIAR DE SERVIÇOS GERAIS, matrícula 001767",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 150000,
+      "contratado_cnpj": "05.340.639/0001-",
+      "contratado": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+      "evidencia": "Ratifico a Adesão á ata de\nregistro de preços para a contratação da empresa PRIME\nCONSULTORIA E ASSESSORIA EMPRESARIAL LTDA- CNPJ:\n05.340.639/0001- para prestação de serviços por empresa\nespecializada em gerenciamento e controle de manutenção preventiva\ne corretiva",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

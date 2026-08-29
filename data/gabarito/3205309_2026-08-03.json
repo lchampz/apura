@@ -1,0 +1,286 @@
+{
+  "territory_id": "3205309",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE NOTIFICAÇÃO Nº 049/2026 - A Secretaria Municipal de Meio Ambiente, por meio da Gerência de Fiscalização",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 645879.35,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 006 ... Dar publicidade, na forma do Anexo Único desta Portaria, à relação de restos a pagar a serem cancelados",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Bruno Mascarenhas Campos Gomes",
+      "evidencia": "Art. 1º. Nomear Bruno Mascarenhas Campos Gomes para exercer o cargo comissionado de Gerente de Encaminhamento ao Mercado, PC-T, na Secretaria de Cidadania, Direitos Humanos e Trabalho",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Magno Neves de Brito",
+      "evidencia": "Art. 1º. Nomear Magno Neves de Brito para exercer o cargo comissionado de Gerente de Limpeza Urbana, PC-T, na Central de Serviços",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA DA PORTARIA Nº 264, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO DE VITÓRIA EM 08.07.2026, EDIÇÃO 2919, PÁGINA 7. ONDE SE LÊ: ,..., PC-T,...,  LEIA-SE: ,..., FG-T,...,",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Prorrogar, por um período de 60 (sessenta) dias, o afastamento preventivo do(a) servidor(a) de matrícula 577646, do exercício das suas atividades profissionais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Prorrogar, por um período de 60 (sessenta) dias, o afastamento preventivo do(a) servidor(a) de matrícula 642892, do exercício das suas atividades profissionais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA DA PORTARIA Nº 294, PUBLICADA NO DIÁRIO OFICIAL DO MUNICÍPIO DE VITÓRIA EM 16.07.2026, EDIÇÃO 2925, PÁGINA 38. ONDE SE LÊ: ,..., PC-OP1,..., LEIA-SE: ,..., FG-OP1,...,",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5000,
+      "contratado_cnpj": "33.299.374/0001-09",
+      "contratado": "ERICK E EDUARDO PRODUÇÕES LTDA",
+      "evidencia": "RATIFICO a contratação da Pessoa Jurídica ERICK E EDUARDO PRODUÇÕES LTDA, CNPJ 33.299.374/0001-09, por INEXIGIBILIDADE DE LICITAÇÃO, com fulcro no art. 74, II, da Lei Federal nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5000,
+      "contratado_cnpj": "33.024.360/0001-82",
+      "contratado": "MOVIMENTO PRODUCOES LTDA",
+      "evidencia": "RATIFICO a contratação da Pessoa Jurídica MOVIMENTO PRODUCOES LTDA, CNPJ 33.024.360/0001-82, por INEXIGIBILIDADE DE LICITAÇÃO, com fulcro no art. 74, II, da Lei Federal nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 3500,
+      "contratado_cnpj": "46.731.500/0001-02",
+      "contratado": "FABIO DE LACERDA TRAJANO PINEL",
+      "evidencia": "RATIFICO a contratação da Pessoa Jurídica FABIO DE LACERDA TRAJANO PINEL *****8417**, CNPJ 46.731.500/0001-02, por INEXIGIBILIDADE DE LICITAÇÃO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VIACOOPS Cooperativa de Solução em Transportes",
+      "evidencia": "Objeto do Termo de Rescisão: Rescisão Consensual, a partir de 03/08/2026, do Contrato nº 322/2020, em face da conclusão do procedimento licitatório",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 11040,
+      "contratado_cnpj": "10.786.517/0001-01",
+      "contratado": "WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA",
+      "evidencia": "Contratada: WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA, CNPJ nº 10.786.517/0001-01. Objeto do Contrato: prestação de serviços de locação de sistema de gestão de ponto eletrônico",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ZERO 1 GASTRO BAR LTDA",
+      "evidencia": "RESOLUÇÃO Nº 013/2026 INTERESSADO: ZERO 1 GASTRO BAR LTDA RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE INFRAÇÃO Nº 135/2025",
+      "fonte_decisao": "R9 notificacao-a-particular"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONDOMINIO DO EDIFICIO MANAUS",
+      "evidencia": "RESOLUÇÃO Nº 019/2026 INTERESSADO: CONDOMINIO DO EDIFICIO MANAUS RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE INFRAÇÃO Nº 3.510/25",
+      "fonte_decisao": "R9 notificacao-a-particular"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LPTT PARTICIPAÇÕES LTDA",
+      "evidencia": "RESOLUÇÃO Nº 024/2026 INTERESSADO: LPTT PARTICIPAÇÕES LTDA RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE CONSTATAÇÃO Nº 110/2024",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROWENA PETTERSEN DOELINGER",
+      "evidencia": "RESOLUÇÃO Nº 025/2026 INTERESSADO: ROWENA PETTERSEN DOELINGER ... deliberamos pelo DEFERIMENTO do recurso interposto",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELBER DA SILVA SIMÕES",
+      "evidencia": "RESOLUÇÃO Nº 039/2026 INTERESSADO: ELBER DA SILVA SIMÕES RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE INFRAÇÃO Nº 20.012/18",
+      "fonte_decisao": "R9 notificacao-a-particular"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCAS DA SILVA NEPOMUCENO",
+      "evidencia": "RESOLUÇÃO Nº 073/2026 INTERESSADO: LUCAS DA SILVA NEPOMUCENO RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE INFRAÇÃO Nº 034/2026",
+      "fonte_decisao": "R9 notificacao-a-particular"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "HORÁCIO LOPES DE OLIVEIRA",
+      "evidencia": "RESOLUÇÃO Nº 074/2026 INTERESSADO: HORÁCIO LOPES DE OLIVEIRA RECURSO EM 1ª INSTÂNCIA, CONTRA O AUTO DE CONSTATAÇÃO Nº 122/2025",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIZA FANTIN DA SILVA",
+      "evidencia": "RESOLUÇÃO Nº 075/2026 INTERESSADO: ELIZA FANTIN DA SILVA RECURSO EM 1ª INSTÂNCIA solicitando mudança de polo passivo das infrações",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI Nº 10.370 Altera o Anexo I da Lei nº 9.278, de 8 de junho de 2018, que institui o Calendário Oficial de Eventos e Datas Comemorativas do Município de Vitória",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI Nº 10.371 Dispõe sobre a obrigatoriedade da identificação patrimonial visível em carrinhos de compras utilizados por estabelecimentos comerciais no Município de Vitória",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Sarita Faustino dos Santos",
+      "evidencia": "Autoriza o afastamento da servidora Sarita Faustino dos Santos, matrículas nº 529301 e 582287, lotada na Secretaria de Educação, para participar e apresentar o trabalho",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Luiza Brandemburg da Silva Pereira",
+      "evidencia": "DECRETO Nº 27.091 ... Exonera Luiza Brandemburg da Silva Pereira do cargo comissionado de Oficial de Gabinete, PC-OP4, na Secretaria de Governo",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Luiza Brandemburg da Silva Pereira",
+      "evidencia": "DECRETO Nº 27.092 ... Nomeia Luiza Brandemburg da Silva Pereira para exercer o cargo comissionado de Oficial de Gabinete, PC-OP4, na Secretaria de Cidadania, Direitos Humanos e Trabalho",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3634.93,
+      "contratado_cnpj": null,
+      "contratado": "AGO TERCEIRAÇÃO DE MÃO DE OBRA LTDA - EPP",
+      "evidencia": "Aditivo nº 01 ao Contrato de Prestação de Serviços nº: 10/2025 ... Repactuar o valor contratual, com base na variação dos custos relativos à mão de obra ... Valor da repactuação: R$ 3.634,93",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ETEH ARQUITETURA LTDA.",
+      "evidencia": "Errata do Extrato de Termo de Aditivo celebrado com a contratada ETEH ARQUITETURA LTDA., publicado no Diário Oficial do Município de Vitória no dia 28/07/2026",
+      "fonte_decisao": "R3a concurso-procedimental"
+    }
+  ]
+}

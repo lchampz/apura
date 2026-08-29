@@ -1,0 +1,736 @@
+{
+  "territory_id": "4309209",
+  "date": "2019-09-19",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto 17460/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto 17461/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto 17459/2019, de 11/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Decreto 17469/2019, de 13/09/2019\n\nDispõe sobre a abertura de Crédito Suplementar.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Lei 4119/2019, de 19/09/2019\n\nDenomina ruas do Município.",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1732.94,
+      "contratado_cnpj": "452.587.240-34",
+      "contratado": "Valeria Molina da Silveira",
+      "evidencia": "CONCEDE  APOSENTADORIA  POR  INVALIDEZ  PERMANENTE,  a\ncontar  de  16/09/2019,  à  servidora  Valeria  Molina  da  Silveira,  CPF  452.587.240-34,  matrícula  nº  18916-01",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3421.12,
+      "contratado_cnpj": "514.613.310-72",
+      "contratado": "Iara Consuelo Gomes Paes",
+      "evidencia": "à  servidora  Iara\nConsuelo Gomes Paes, CPF 514.613.310-72, matrícula nº 6016-01, admitida em 08/04/1998, no cargo de Professor",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1851.39,
+      "contratado_cnpj": "369.929.410-20",
+      "contratado": "Paulo Celso de Souza Sperry",
+      "evidencia": "ao  servidor  Paulo  Celso  de  Souza  Sperry,  CPF  369.929.410-20,  matrícula  7732-01,  no  cargo  de  Operário",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 3320.5,
+      "contratado_cnpj": "408.558.990-34",
+      "contratado": "Janaina Lima da Silva",
+      "evidencia": "à  servidora  Janaina  Lima  da  Silva,  CPF  408.558.990-34,  matrícula\n8076-01, no cargo de Professor",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 4238.64,
+      "contratado_cnpj": "319.754.370-04",
+      "contratado": "Evilásio Romano de Jesus Filho",
+      "evidencia": "ao  servidor  Evilásio  Romano  de  Jesus  Filho,  CPF  319.754.370-04,  matrícula  8877-01,  no  cargo  de",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 10809.21,
+      "contratado_cnpj": "401.160.850-53",
+      "contratado": "Rosane Rossoni de Souza Dalpiaz",
+      "evidencia": "retifica  Portaria  203/2017  que\npassa  a  vigorar  com  a  seguinte  redação",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Designar nova composição a Comissão Permanente Inventariante de almoxarifado do IPG",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 2488.95,
+      "contratado_cnpj": "292.899.980-91",
+      "contratado": "Maria Claurinice Menezes",
+      "evidencia": "à  servidora  Maria Claurinice Menezes,  CPF  292.899.980-91,  matrícula\n11745-01, cargo Auxiliar de Enfermagem",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5197.71,
+      "contratado_cnpj": "435.087.900-53",
+      "contratado": "Silvana Cristina Born",
+      "evidencia": "à servidora Silvana Cristina Born, CPF 435.087.900-53, matrícula 11142-01, no cargo de Psicólogo",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 751.87,
+      "contratado_cnpj": "238.536.030-68",
+      "contratado": "Maria Ines Ramos Pires",
+      "evidencia": "à  servidora  Maria  Ines  Ramos  Pires,  CPF  238.536.030-68,  matrícula  26939-01",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 927.32,
+      "contratado_cnpj": "263.807.220-68",
+      "contratado": "Helenita Gonçalves Cardoso",
+      "evidencia": "à  servidora  Helenita Gonçalves Cardoso,  CPF  263.807.220-68,  matrícula\n24122-01, cargo Auxiliar de Enfermagem",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 4735.35,
+      "contratado_cnpj": "514.613.310-72",
+      "contratado": "Iara Consuelo Gomes Paes",
+      "evidencia": "à  servidora  Iara\nConsuelo  Gomes  Paes,  CPF  514.613.310-72,  matrícula  nº  6016-02,  admitida  em  03/12/2014,  no  cargo  de  Especialista  em  Educação",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARLY TERESINHA DA SILVA OLIVEIRA",
+      "evidencia": "Conceder à servidora municipal MARLY TERESINHA DA SILVA OLIVEIRA, matrícula nº 5512-2, lotada na SMED, no cargo de Professora",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANA MORAES DE SOUZA",
+      "evidencia": "Conceder à servidora municipal LUCIANA MORAES DE SOUZA, matrícula nº 10144-5, lotada na SMED, no cargo de Professora",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KATIA FONSECA SOARES DO NASCIMENTO",
+      "evidencia": "Instaurar Processo Administrativo Disciplinar em desfavor de servidora",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA MARIA FREITAS DE OLIVEIRA",
+      "evidencia": "Conceder Gratificação de Função, GF-1, à servidora municipal por contrato emergencial ANA MARIA FREITAS DE OLIVEIRA, matrícula nº 37698-2",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JULIANA COSTA ZETTERMANN",
+      "evidencia": "Substituir o servidor MOACIR DUTRA pela servidora JULIANA COSTA ZETTERMANN, como membro da Comissão Processante",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "chama  candidatos\nclassificados  através  do  Processo  Seletivo  Simplificado,  aberto  pelo  Edital  n°  123/2018  para  ingresso  no  quadro  de\nservidores  municipais,  nos  emprego  públicos  temporários  de  Professor",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 113.58,
+      "contratado_cnpj": "62.410.352/0002-53",
+      "contratado": "Livraria Cultura SA",
+      "evidencia": "Dispensa de Licitação n° 189/2019 - Objeto: Livros - Fundamento legal: Artigo 24, Inc.II da Lei 8.666/1993",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 703.71,
+      "contratado_cnpj": "08.065.700/0001-76",
+      "contratado": "Exito Distribuidora e Comércio de Livros Ltda",
+      "evidencia": "Contratada:  Exito  Distribuidora  e  Comércio  de  Livros  Ltda  -  CNPJ:  08.065.700/0001-76  -  Valor:  R$\n703,71",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 1661.93,
+      "contratado_cnpj": "01.795.809/0001-10",
+      "contratado": "A Página Distribuidora de Livros Ltda",
+      "evidencia": "Contratada: A Página Distribuidora de Livros Ltda - CNPJ: 01.795.809/0001-10 - Valor: R$ 1.661,93",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 240,
+      "contratado_cnpj": "04.087.392/0001-29",
+      "contratado": "Ecco Bandeiras Industria e Comercio Ltda",
+      "evidencia": "Dispensa  de  Licitação  n°  190/2019  -  Objeto:  Bandeiras  -  Fundamento  legal:  Artigo  24,  Inc.II  da  Lei  8.666/1993",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 840,
+      "contratado_cnpj": "03.145.819/0001-35",
+      "contratado": "N.J.L. Neubarth e Cia Ltda",
+      "evidencia": "Dispensa  de  Licitação  n°  191/2019  -  Objeto:  Material  de  Consumo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 795,
+      "contratado_cnpj": "16.568.329/0001-93",
+      "contratado": "R Duarte Carimbos - ME",
+      "evidencia": "Dispensa  de  Licitação  n°  192/2019  -  Objeto:  Material  de  Expediente",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 420,
+      "contratado_cnpj": "88.144.068/0001-95",
+      "contratado": "Sindicato do Comércio Varejista de Gravatai",
+      "evidencia": "Dispensa de Licitação n° 193/2019 - Objeto: Locação de Espaço",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 1200,
+      "contratado_cnpj": "24.912.477/0001-01",
+      "contratado": "Radar - Comércio de Peças Agricolas Ltda",
+      "evidencia": "Dispensa  de  Licitação  n°  194/2019  -  Objeto:  Material  para  Manutenção  de  Veículo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 4000,
+      "contratado_cnpj": "04.196.645/0001-00",
+      "contratado": "Imprensa Nacional",
+      "evidencia": "Dispensa de Licitação n° 195/2019 - Objeto: Publicidade Legal - Fundamento legal: Artigo 24, Inc.VIII da Lei 8.666/1993",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 130,
+      "contratado_cnpj": "09.425.001/0001-52",
+      "contratado": "Rosemari dos Santos Freitas",
+      "evidencia": "Dispensa  de  Licitação  n°  196/2019  -  Objeto:  Material  de  Sinalização",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 742.8,
+      "contratado_cnpj": "92.757.798/0001-39",
+      "contratado": "Empresa Jornalistica Caldas Junior Ltda",
+      "evidencia": "Inexigibilidade  de  Licitação  n°  202/2019  -  Objeto:  Renovação  de  Assinatura  de  Jornal",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCORRÊNCIA PÚBLICA Nº 019/2019 \n\nObjeto: Contratação de empresa para pavimentação das ruas Coronel Bordini, Capitão Montanha, Circular e Estrada da Cavalhada",
+      "fonte_decisao": "R12 relatorio-ruido"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCORRÊNCIA PÚBLICA Nº 020/2019 \n\nObjeto:  Contratação  de  empresa  para  pavimentação  das  ruas  Maranhão,  Circular  e  Rio  de  Janeiro",
+      "fonte_decisao": "R12 relatorio-ruido"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "04.889.315/0001-92",
+      "contratado": "S & R Distribuidora Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  296/2019  -  Contratada:  S  &  R  Distribuidora  Ltda  -  CNPJ:  04.889.315/0001-92",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "10.310.873/0001-54",
+      "contratado": "Mcmed Comercio de Material Medico Hospitalar Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  306/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "08.846.833/0001-80",
+      "contratado": "Pricila Ruana de Souza Silva & Cia Ltda",
+      "evidencia": "Ata de Registro de Preços nº 335/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "07.052.779/0001-38",
+      "contratado": "Alci N. Becker & Cia Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  338/2019  -  Contratada:  Alci  N.  Becker  &  Cia  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "08.846.833/0001-80",
+      "contratado": "Pricila Ruana de Souza Silva & Cia Ltda",
+      "evidencia": "Ata de Registro de Preços nº 356/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "18.641.075/0001-71",
+      "contratado": "Licitare Produtos, Materiais e Serviços Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  357/2019  -  Contratada:  Licitare  Produtos,  Materiais  e  Serviços  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "22.850.731/0001-69",
+      "contratado": "Bmh Materiais Hidráulicos Ltda",
+      "evidencia": "Ata de Registro de Preços nº 367/2019 - Contratada: Bmh Materiais Hidráulicos Ltda",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "00.478.911/0001-29",
+      "contratado": "Digiplus Tecnologia Eireli",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  368/2019  -  Contratada:  Digiplus  Tecnologia  Eireli",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "15.826.354/0001-67",
+      "contratado": "Michels Moveis para Escritorio Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  372/2019  -  Contratada:  Michels  Moveis  para  Escritorio  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "29.843.035/0001-74",
+      "contratado": "Sentinela do Vale Comercial Eireli",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  373/2019  -  Contratada:  Sentinela  do  Vale  Comercial  Eireli",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "21.189.579/0001-52",
+      "contratado": "Boing Comercio Atacadista de Materiais Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  375/2019  -  Contratada:  Boing  Comercio  Atacadista  de  Materiais  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "91.083.212/0001-35",
+      "contratado": "Dentaria e Distribuidora Hospitalar Porto Alegrense Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  378/2019  -  Contratada:  Dentaria  e  Distribuidora  Hospitalar  Porto  Alegrense  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "00.802.002/0001-02",
+      "contratado": "Altermed Material Medico Hospitalar Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  380/2019  -  Contratada:  Altermed  Material  Medico  Hospitalar  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "10.310.873/0001-54",
+      "contratado": "Mcmed Comercio de Material Medico Hospitalar Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  383/2019  -  Contratada:  Mcmed  Comercio  de  Material  Medico  Hospitalar  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "71.505.564/0001-24",
+      "contratado": "Emige Materiais Odontologicos Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  384/2019  -  Contratada:  Emige  Materiais  Odontologicos  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "15.038.394/0001-44",
+      "contratado": "Claudia Cristiani Oliveira Ferreira",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  385/2019  -  Contratada:  Claudia  Cristiani  Oliveira  Ferreira",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "21.596.355/0001-65",
+      "contratado": "Dentax Comercio de Produtos Odontologicos Ltda",
+      "evidencia": "Ata de Registro de Preços nº 386/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "03.652.030/0001-70",
+      "contratado": "Centermedi - Comercio de Produtos Hospitalares Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  388/2019  -  Contratada:  Centermedi  -  Comercio  de  Produtos  Hospitalares  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "21.596.355/0001-65",
+      "contratado": "Dentax Comercio de Produtos Odontologicos Ltda",
+      "evidencia": "Ata de Registro de Preços nº 396/2019 - Contratada: Dentax Comercio de Produtos Odontologicos Ltda",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-056",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "10.423.779/0001-01",
+      "contratado": "Rti Locações Eireli",
+      "evidencia": "Ata de Registro de Preços nº 423/2019 - Contratada: Rti Locações Eireli",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-057",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "08.519.719/0001-45",
+      "contratado": "Impacto Vento Norte Produções Técnicas Eireli",
+      "evidencia": "Ata de Registro de Preços nº 424/2019 - Contratada: Impacto Vento Norte Produções Técnicas Eireli",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-058",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "11.452.649/0001-60",
+      "contratado": "E T S Energia e Sonorizações Ltda",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  426/2019  -  Contratada:  E  T  S  Energia  e  Sonorizações  Ltda",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-059",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "15.030.070/0001-60",
+      "contratado": "Plasma Pavimentadora e Construtora Eireli",
+      "evidencia": "Ata  de  Registro  de  Preços  nº  428/2019  -  Contratada:  Plasma  Pavimentadora  e  Construtora  Eireli",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-060",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "89.352.165/0001-36",
+      "contratado": "Centro de Tradições Gaúchas Aldeia dos Anjos",
+      "evidencia": "Contrato  de  Prestação  de  Serviços  nº  129/2019  -  Contratada:  Centro  de  Tradições  Gaúchas  Aldeia  dos  Anjos",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-061",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.207.800/0001-03",
+      "contratado": "Mecanicapina Limpeza Urbana Ltda",
+      "evidencia": "Contrato  de  Prestação  de  Serviços  nº  132/2019  -  Contratada:  Mecanicapina  Limpeza  Urbana  Ltda",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-062",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "32.396.643/0001-92",
+      "contratado": "Cidamaq Maquinas e Implementos Agricolas Eireli",
+      "evidencia": "Contrato  de  Compra  e  Venda  nº  007/2019  -  Contratada:  Cidamaq  Maquinas  e  Implementos  Agricolas  Eireli",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-063",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "12.085.614/0001-00",
+      "contratado": "Construtora Bom Principio Ltda",
+      "evidencia": "Contrato de Empreitada de Obra nº 014/2019 - Contratada: Construtora Bom Principio Ltda",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-064",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "89.218.523/0001-12",
+      "contratado": "Centro Educacional de Gravataí",
+      "evidencia": "Termo  de  Colaboração  nº  011/2019  -  Contratada:  Centro  Educacional  de  Gravataí",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-065",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "92.934.215/0001-06",
+      "contratado": "Banrisul Cartões S/A",
+      "evidencia": "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  031/2015  -  Contratada:  Banrisul  Cartões  S/A",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-066",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "09.232.154/0001-83",
+      "contratado": "Linlex Transportes Ltda - Me",
+      "evidencia": "Termo  Aditivo  nº  05  do  Contrato  de  Prestação  de  Serviços  nº  004/2016  -  Contratada:  Linlex  Transportes  Ltda  -  Me",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-067",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "34.798.190/0001-56",
+      "contratado": "ISSEG- Instituto de Saude dos Servidores de Gravatai",
+      "evidencia": "Termo Aditivo nº 05 do Contrato de Prestação de Serviços nº 070/2016 - Contratada: ISSEG- Instituto de Saude dos Servidores de",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-068",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "07.771.069/0001-68",
+      "contratado": "Metalurgica Dumont Ltda",
+      "evidencia": "Termo  Aditivo  nº  01  do  Contrato  de  Prestação  de  Serviços  nº  104/2019  -  Contratada:  Metalurgica  Dumont  Ltda",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-069",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "30.680.694/0001-16",
+      "contratado": "K R Rieth Construtora - Eireli",
+      "evidencia": "Termo  Aditivo  nº  01  do  Contrato  de  Empreitada  de  Obra  nº  001/2019  -  Contratada:  K  R  Rieth  Construtora  -  Eireli",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-070",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "90.341.561/0001-47",
+      "contratado": "Atacadão Comércio de Gêneros Alimentícios Ltda",
+      "evidencia": "Termo de Apostilamento n° 03 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-071",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "90.341.561/0001-47",
+      "contratado": "Atacadão Comércio de Gêneros Alimentícios Ltda",
+      "evidencia": "Termo de Apostilamento n° 04 da Ata de Registro de Preços nº 451/2018 - Contratada: Atacadão Comércio de Gêneros Alimentícios",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-072",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "03.505.185/0001-84",
+      "contratado": "CRVR - Rio Grandense Valorização de Resíduos Ltda",
+      "evidencia": "Termo Apostilamento nº 05 do Contrato de Prestação de Serviços nº 027/2017 - Contratada: CRVR - Rio Grandense Valorização de",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-073",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "08.846.833/0001-80",
+      "contratado": "Pricila Ruana de Souza Silva & Cia Ltda",
+      "evidencia": "Termo Apostilamento nº 01 do Contrato de Prestação de Serviços nº 125/2019 - Contratada: Pricila Ruana de Souza Silva & Cia Ltda",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    }
+  ]
+}

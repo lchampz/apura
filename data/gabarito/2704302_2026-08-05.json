@@ -1,0 +1,136 @@
+{
+  "territory_id": "2704302",
+  "date": "2026-08-05",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "777.151.104-00",
+      "contratado": "WASHINGTON RIOS DO NASCIMENTO",
+      "evidencia": "Art. 1º Exonerar, a Pedido, WASHINGTON RIOS DO NASCIMENTO, do cargo em comissão de Assessor de Apoio I, Símbolo DAS-1, CPF n°. 777.151.104-00, vinculado à SECRETARIA MUNICIPAL DE GESTÃO DE PESSOAS E PATRIMÔNIO - SEMGE",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "453.748.484-53",
+      "contratado": "MARIA SALETE DE ALBUQUERQUE TAVARES",
+      "evidencia": "Art. 1º Exonerar, a Pedido, MARIA SALETE DE ALBUQUERQUE TAVARES, do cargo em comissão de Assessor Especial I, Símbolo DAS-5, CPF n°. 453.748.484-53",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "096.781.494-43",
+      "contratado": "EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA",
+      "evidencia": "Art. 1º Exonerar, a Pedido, EVANYELLE NAIARA PEREIRA LOPES DE OLIVEIRA, do cargo em comissão de Assessor Técnico I, Símbolo DAS-3, CPF n°. 096.781.494-43",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "024.734.434-67",
+      "contratado": "ROMEU DE ANDRADE BEZERRA JÚNIOR",
+      "evidencia": "Art. 1º Exonerar, a Pedido, ROMEU DE ANDRADE BEZERRA JÚNIOR, do cargo em comissão de Assessor Técnico II, Símbolo DAS-4, CPF n°. 024.734.434-67",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "081.206.874-26",
+      "contratado": "JOHANN ALTIVINO ANDRADE MACEDO GOMES",
+      "evidencia": "Art. 1º Exonerar, a pedido, JOHANN ALTIVINO ANDRADE MACEDO GOMES, do cargo em comissão de Assessor Técnico I da Assessoria Técnica Jurídico-Legislativa, Símbolo DAS-3, CPF n°. 081.206.874-26, do(a) AUTARQUIA MUNICIPAL DE DESENVOLVIMENTO SUSTENTÁVEL E LIMPEZA URBANA - ALURB",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KATHIA MARIA LIMA CRUZ",
+      "evidencia": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal KATHIA MARIA LIMA CRUZ, ocupante do cargo Apoio Administrativo, sob a matrícula de nº 22893-1",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ÉRICA MALI ROSAS SILVA",
+      "evidencia": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal ÉRICA MALI ROSAS SILVA, ocupante do cargo Professora – História, sob a matrícula de nº 923373-3",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRA MARIA PONTES",
+      "evidencia": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipalSANDRA MARIA PONTES, ocupante do cargo Professora – Educação Física, sob a matrícula de nº 22917-2",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSENILDA CÍCERA DA SILVA RIOS",
+      "evidencia": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal JOSENILDA CÍCERA DA SILVA RIOS, ocupante do cargo Serviços Administrativos, sob a matrícula de nº 943956-0",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LINDALVA BARBOSA DOS SANTOS MACHADO",
+      "evidencia": "CONCEDER LICENÇA PRÊMIO, a servidora pública municipal LINDALVA BARBOSA DOS SANTOS MACHADO, ocupante do cargo Professora – Educação Infantil, sob a matrícula de nº 22408-1",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 1068852.35,
+      "contratado_cnpj": "24.472.029/0001-34",
+      "contratado": "INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE",
+      "evidencia": "DISPENSA DE CHAMAMENTO PÚBLICO ... Termo de Fomento celebrado como INSTITUTO DE PROMOÇÃO DO DESENVOLVIMENTO COMUNITÁRIO - PROMOVE,organização da sociedade civil, doravante denominada OSC, inscrita no CNPJ/MF sob o nº. 24.472.029/0001-34 ... no valor de R$ 1.068.852,35",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 24386136,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ABRE CRÉDITO ADICIONAL SUPLEMENTAR EM FAVOR DE DIVERSOS ÓRGÃOS, NO MONTANTE DE R$ 24.386.136,00 (VINTE E QUATRO MILHÕES, TREZENTOS E OITENTA E SEIS MIL, CENTO E TRINTA E SEIS REAIS)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXPEDIENTE DIÁRIO OFICIAL ELETRÔNICO DO MUNICÍPIO DE MACEIÓ RODRIGO SANTOS CUNHA PREFEITO DE MACEIÓ",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

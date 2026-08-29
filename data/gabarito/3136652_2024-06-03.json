@@ -1,0 +1,86 @@
+{
+  "territory_id": "3136652",
+  "date": "2024-06-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROCESSO SELETIVO 001/2024 PARA PROVIMENTO DOS CARGOS DE AGENTE COMUNITÁRIO DE SAÚDE E AGENTE DE COMBATE A ENDEMIAS RESULTADO FINAL E CLASSIFICAÇÃO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ITA MARTINS DE OLIVEIRA",
+      "evidencia": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE\nTRABALHO POR PRAZO DETERMINADO Nº. 248/2024 firmado entre\no Município de Juatuba e ITA MARTINS DE OLIVEIRA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "HIGO PINHEIRO VILAS BOAS",
+      "evidencia": "SEXTO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO\nPOR PRAZO DETERMINADO Nº. 279/2020 firmado entre o Município\nde Juatuba e HIGO PINHEIRO VILAS BOAS",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2965460.85,
+      "contratado_cnpj": null,
+      "contratado": "ELITE CONSTRUCOES LTDA",
+      "evidencia": "HOMOLOGO o procedimento licitatório para a contratação da empresa ELITE CONSTRUCOES LTDA, com o valor total de R$ 2.965.460,85",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 614450,
+      "contratado_cnpj": null,
+      "contratado": "BOM SABOR CESTA BÁSICA DE ALIMENTOS LTDA",
+      "evidencia": "HOMOLOGO o\nprocedimento licitatório para a contratação da empresa: BOM SABOR\nCESTA BÁSICA DE ALIMENTOS LTDA, com o valor total da\ncontratação estimado em R$614.450,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1636825,
+      "contratado_cnpj": null,
+      "contratado": "ITABRITA – BRITADORA ITATIAIUÇU LTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA & DAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E COMÉRCIO LTDA",
+      "evidencia": "HOMOLOGO o procedimento licitatório para a\ncontratação das empresas: ITABRITA – BRITADORA ITATIAIUÇU\nLTDA, PREMOLDADOS MATOSINHOS LTDA, ALMEIDA &\nDAMASCENO COMÉRCIO LTDA e TRANSMIG TRANSPORTE E\nCOMÉRCIO LTDA, com o valor total da contratação estimado em\nR$1.636.825,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "531.875.206-34",
+      "contratado": "MARIA APARECIDA PACHECO",
+      "evidencia": "MARIA APARECIDA PACHECO, matrícula nº 001767, inscrita no\nCPF sob o nº 531.875.206-34, PIS/PASEP sob o nº 121.06867.38.9,\ndetentora do cargo efetivo de AUXILIAR DE SERVIÇOS GERAIS",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.495.346-02",
+      "contratado": "MARISTELA MOREIRA DA SILVA",
+      "evidencia": "MARISTELA MOREIRA DA SILVA, matrícula nº 000361, inscrita no\nCPF sob o nº 000.495.346-02, PIS/PASEP sob o nº 124.64168.18.3,\ndetentora do cargo efetivo de PROFESSOR II",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
+}

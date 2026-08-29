@@ -1,0 +1,486 @@
+{
+  "territory_id": "4309209",
+  "date": "2026-08-06",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 39300,
+      "contratado_cnpj": "03.575.238/0001-33",
+      "contratado": "SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SUL",
+      "evidencia": "DISPENSA DE LICITAÇÃO: 52/2026PROCESSO: 366/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SULCNPJ: 03.575.238/0001-33",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 500000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 2º Fica aberto crédito especial, nas seguintes dotações orçamentárias, até o limite indicado:",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 104169.84,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 5º Fica aberto crédito especial, na seguinte dotação orçamentária, até o limite indicado:",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Designar  a  Comissão de Avaliação de Amostras  de Uniformes Escolares,  de acordo com Pregão nº  150/2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Autorizar o afastamento das referidas servidoras das suas atividades habituais em 1 (um) turno por mês, nos meses de outubro a \ndezembro  de  2026  e  de  fevereiro  a  maio  de  2027",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Determina  regras  para  o  controle  do  registro  do  \nponto dos servidores e dos estagiários.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Marcos Vinicius Soares Dorneles",
+      "evidencia": "20° Marcos Vinicius Soares Dorneles*",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TORNA PÚBLICO  o Resultado dos Recursos e a Homologação das Inscrições.",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PERLA RODRIGUES ARAUJO",
+      "evidencia": "Conceder  Adicional  de  Insalubridade  em  Grau  Máximo  à  servidora  municipal  celetista  PERLA  RODRIGUES",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LARISSA ZONTA MONTICELLI",
+      "evidencia": "Retificar a Portaria nº 4.445, de 19 de junho de 2026, que concede férias regulamentares, referente à servidora",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL DOS SANTOS",
+      "evidencia": "Tornar  sem  efeito  a  Portaria  nº  5.605,  de  22  de  julho  de  2026,  que  concede  Licença-Prêmio  Assiduidade  e  autoriza  o  gozo  do  \nservidor municipal RAFAEL DOS SANTOS, matrícula n° 20826-2",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL DOS SANTOS",
+      "evidencia": "Conceder ao servidor municipal RAFAEL DOS SANTOS, matrícula n° 20768-2, lotado na SMED, no cargo de",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CAROLINE GASPAR AGUIAR",
+      "evidencia": "a candidata CAROLINE GASPAR AGUIAR, aprovada em 111° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANAÍ ANTUNES DA SILVA",
+      "evidencia": "a candidata ANAÍ ANTUNES DA SILVA, aprovada em 121° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VITÓRIA CAROLINA BASSANI",
+      "evidencia": "a candidata VITÓRIA CAROLINA BASSANI, aprovada em 122° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SUELEN DE SOUZA DUARTE",
+      "evidencia": "a candidata SUELEN DE SOUZA DUARTE,  aprovada em 123° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FRANCIELLY FELCHICHER",
+      "evidencia": "a candidata FRANCIELLY FELCHICHER, aprovada em 20° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CAROLINA RIBEIRO ALVES",
+      "evidencia": "a candidata CAROLINA RIBEIRO ALVES, aprovada em 21° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FABRICIO MARTINS DA SILVA",
+      "evidencia": "o candidato FABRICIO MARTINS DA SILVA, aprovado em 38° lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KEVIN REIS ALVES",
+      "evidencia": "o candidato KEVIN REIS ALVES, aprovado em 39° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ALEXSANDRO DO NASCIMENTO DA SILVA",
+      "evidencia": "o  candidato  ALEXSANDRO DO NASCIMENTO DA SILVA,  aprovado  em 23°  lugar  no  Concurso",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDRÉ DA SILVEIRA SILVA",
+      "evidencia": "o candidato ANDRÉ DA SILVEIRA SILVA, aprovado em 17° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCAS CAMERON ZANONI MOREIRA",
+      "evidencia": "o candidato LUCAS CAMERON ZANONI MOREIRA, aprovado em 18° lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LAURA OESTE",
+      "evidencia": "a  candidata  LAURA  OESTE,  aprovada  em  19°  lugar  no  Concurso  Público  nº  02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KARINE DE SOUZA CHAVES VALMORBIDA",
+      "evidencia": "a  candidata  KARINE  DE  SOUZA  CHAVES  VALMORBIDA,  aprovada  em  27°  lugar",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TACIA MILENA DE SOUZA FARIAS",
+      "evidencia": "a  candidata  TACIA  MILENA  DE  SOUZA  FARIAS,  aprovada  em  28°  lugar  no  Concurso",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDERSON MENDES DA SILVA",
+      "evidencia": "o candidato ANDERSON MENDES DA SILVA, aprovado em 29° lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANO CARVALHO DA SILVA",
+      "evidencia": "o  candidato  LUCIANO  CARVALHO  DA  SILVA,  aprovado  em  27°  lugar  no  Concurso",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JONATHAN LIMA HAHN",
+      "evidencia": "o candidato JONATHAN LIMA HAHN, aprovado em 29° lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELISA DE DEUS CUNHA",
+      "evidencia": "a candidata ELISA DE DEUS CUNHA, aprovada em 30° lugar no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "OSCAR DA SILVA RODRIGUES",
+      "evidencia": "candidato OSCAR DA SILVA RODRIGUES, aprovado em 13° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TIAGO REIS TOLEDO",
+      "evidencia": "candidato TIAGO REIS TOLEDO, aprovado em 14° lugar no Concurso Público nº 02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DOUGLAS SILVA DA CONCEIÇÃO",
+      "evidencia": "candidato  DOUGLAS  SILVA  DA  CONCEIÇÃO,  aprovado  em  15°  lugar  no  Concurso  Público  nº  02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EVERTON WAGNER FACHINELLI",
+      "evidencia": "candidato  EVERTON  WAGNER  FACHINELLI,  aprovado  em  16°  lugar  no  Concurso  Público  nº  02/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANDRA MAXIMO CARDOSO",
+      "evidencia": "municipal SANDRA MAXIMO CARDOSO, matrícula n° 11386-5, Professora de Ensino Fundamental - Anos Finais - Ciências, para \n30 horas semanais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA REGINA CARDOSO",
+      "evidencia": "ANA REGINA CARDOSO, matrícula n° 26351-2, lotada na SMED, no cargo de Professora de Ensino Fundamental - Anos Finais -",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THIAGO SALCEDO BOTELHO",
+      "evidencia": "THIAGO  SALCEDO  BOTELHO,  matrícula  n°  38962-1,  lotado  na  SMED",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLAUDIO HENRIQUE SCHENK",
+      "evidencia": "CLAUDIO  HENRIQUE  SCHENK,  matrícula  n°  40430-3,  lotado  na  SMED",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CARLA ADRIANA DOS SANTOS MACHADO",
+      "evidencia": "CARLA  ADRIANA  DOS  SANTOS  MACHADO,  matrícula  n°  13812-3,  lotada  na  SMED",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SABRINA WEREN PEREIRA",
+      "evidencia": "SABRINA WEREN PEREIRA, matrícula n° 32022-2, lotada na SMED, no cargo de Professora de Educação Infantil",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PATRICIA LISBOA DA ROSA",
+      "evidencia": "PATRICIA LISBOA DA ROSA, matrícula n° 25949-1, lotada na SMED, no cargo de Atendente",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SIMONE ZAGONEL",
+      "evidencia": "Revogar a Gratificação de Função, GF-1, concedida por meio da Portaria nº 2.042/2026, retificada pela Portaria n° 2.085/2026",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SIMONE ZAGONEL",
+      "evidencia": "Alterar  a  lotação  da  convocação  da  servidora  SIMONE  ZAGONEL,  matrícula  n°  36345-1,  lotada  na  SMED",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Contratação Temporária de Orientadores Sociais, nos termos do Art. 5º da Lei Municipal nº 4.971/2025, com competência para a \naplicação dos critérios de seleção",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANNE CAROLINA SALDANHA SILVEIRA",
+      "evidencia": "Oficializar  a  cedência  em  forma  de  permuta  da  servidora  municipal  ANNE  CAROLINA  SALDANHA  SILVEIRA,",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SOGIL",
+      "evidencia": "deverão adotar, de imediato, todas as providências administrativas e operacionais necessárias à revisão dos \ncontroles, cálculos, coeficientes, medições, glosas, retenções e pagamentos relacionados ao CPS nº 029/2026 e ao Programa Pró-",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SOGIL",
+      "evidencia": "aplicando-se, inclusive, a regra de aplicação do desconto contratual de 15% ou ajuste nas gratuidades",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Deverá ser instaurado processo administrativo (ou processos apensados por segmentos) de revisão global dos \ncoeficientes, custos, receitas, subsídios, aportes e compensações",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

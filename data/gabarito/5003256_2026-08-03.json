@@ -1,0 +1,186 @@
+{
+  "territory_id": "5003256",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BRUNA GONCALVES PEREIRA",
+      "evidencia": "Art. 1º EXONERAR a servidora, BRUNA GONCALVES PEREIRA, CPF\n\nn° 083.******-30, matricula 599441/3, do cargo em comissão de Chefe de Divisão\n\nAdministrativa II",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DAYCE BARBOSA MORAES",
+      "evidencia": "Art. 1º EXONERAR a servidora, DAYCE BARBOSA MORAES, CPF n°\n\n023 *** ***-80, matricula 598240/2, do cargo em comissão de Chefe de Divisão\n\nAdministrativa II",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GEOVANA LUCENA SANTOS",
+      "evidencia": "Art. 1º EXONERAR a servidora, GEOVANA LUCENA SANTOS CPF n°\n\n082.******-36, matricula 600955/1, do cargo em comissão de Chefe de Divisão\n\nAdministrativos",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLAUDINEIDE DE SOUZA SILVA",
+      "evidencia": "Art. 1º Nomear, CLAUDINEIDE DE SOUZA SILVA, CPF n° 042.***.***-\n\n93 para ocupar o cargo em comissão de Diretor de Departamento I, lotada na Secretaria \n\nMunicipal de Assistência Social",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOILLY CAROLINE GOMES DE OLIVEIRA",
+      "evidencia": "Art. 1° Nomear, JOILLY CAROLINE GOMES DE OLIVEIRA, CPF n°\n\n063.******-26 para ocupar o cargo em comissão de Encarregado de Serviços Auxiliares.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SAMANTA RODRIGUES MORILA",
+      "evidencia": "Art. 1º Nomear, SAMANTA RODRIGUES MORILA, CPF n° 016.*** ***\n\n40 para ocupar o cargo em comissão de Chefe de Serviços Administrativos, lotada na Secretaria\n\nMunicipal de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUZIMAR DIAS COSTA",
+      "evidencia": "REVOGAR, a pedido, a Resolução SEMED n. 73 79 de 02 de março de 2026, que \n\nconvoca LUZIMAR DIAS COSTA para exercício da função de Professor Temporário",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "POL Y ANA DIAS DE OLIVEIRA",
+      "evidencia": "REVOGAR, a pedido, a Resolução SEMED n. 7323 de 11 de fevereiro de 2026, \n\nque convoca POL Y ANA DIAS DE OLIVEIRA para exercício da função de Professor \n\nTemporário",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CARLA FRANCINY DE SOUZA SILVA",
+      "evidencia": "CONCEDER, 10 (dez) dias de férias regulares a servidora CARLA \n\nFRANCINY DE SOUZA SILVA, matrícula nº 600940/1, ocupante do cargo em comissão \n\nde Chefe de Divisão Administrativa II",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 288351.37,
+      "contratado_cnpj": "50.663.922/0001-57",
+      "contratado": "COMERCIAL SANMAR LTDA",
+      "evidencia": "autorizo a celebração de \n\n2º Cancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a \n\nempresa COMERCIAL SANMAR LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 275538.54,
+      "contratado_cnpj": null,
+      "contratado": "BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA",
+      "evidencia": "autorizo a celebração de 1º \n\nCancelamento de Preços Registrados a Ata de Registro de Preços n° 01/2026, com a empresa \n\nBRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 203544.6,
+      "contratado_cnpj": "10.512.348/0001-11",
+      "contratado": "PIRES MALAQUIAS ASSESSORIA E CONSULTORIA MUNICIPAL LTDA EPP",
+      "evidencia": "AUTORIZO a Inexigibilidade de Licitação epigrafada, materializada no Termo de Referência \ne demais documentos dos autos, para contratação da Empresa “PIRES MALAQUIAS ASSESSORIA \nE CONSULTORIA MUNICIPAL LTDA”, inscrita no CNPJ nº 10.512.348/0001-11, valor total de R$ \n203.544,60",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESULTADO DO CREDENCIAMENTO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PETRÓLEO QUERÊNCIA LTDA",
+      "evidencia": "EDITAL – PETRÓLEO QUERÊNCIA \n\nLTDA - torna público que requereu da \n\nSecretaria de Turismo e Meio Ambiente - \n\nSEMTMA - Município de Costa Costa/MS, \n\nLICENÇA DE OPERAÇÃO (LO)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "XXXIV – 03 e 04 de agosto – APC – Atividade Pedagógica Complementar;\" (NR)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 10000,
+      "contratado_cnpj": null,
+      "contratado": "CONSEG – Conselho Comunitário de Segurança",
+      "evidencia": "ABERTURA DE PROCEDIMENTO PARA PAGAMENTO DE EMENDA \n\nPARLAMENTAR \n\nValor R$ 10.000,00 – Autor: Vereador ARTUR BAIRD (PP).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CONVOCAÇÃO Nº 09/2026\n\nAUDIÊNCIA PÚBLICA – PLDO 2027",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 53738.52,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "OBJETO: Contratação de empresa especializada para prestação de serviços de T.I., abrangendo \nserviços de manutenção e instalação de computadores, notebook, servidores, cabeamento estruturado, \nrede wireless e telefonia fixa",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

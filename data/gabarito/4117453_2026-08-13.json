@@ -1,0 +1,116 @@
+{
+  "territory_id": "4117453",
+  "date": "2026-08-13",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Declara  de  utilidade  pública,  para  fins  de  servidão  administrativa,  vias  urbanas  nesta  cidade  de  Ouro  Verde  do  \nOeste, destinadas à recapeamento de pavimentação.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FERNANDA SOUZA PEREIRA",
+      "evidencia": "que deferiu parcialmente a tutela de urgência para determinar ao Município de Ouro Verde do \nOeste/PR a nomeação da candidata FERNANDA SOUZA PEREIRA, aprovada em 1º lugar para \no cargo de Auxiliar de Farmácia no Concurso Público nº 001/2023, cujo prazo de validade se \nencerrou em 09 de agosto de 2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JAQUELINE DE OLIVEIRA DAL POZZO",
+      "evidencia": "PARA O CARGO DE AGENTE DE APOIO :",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 11351.24,
+      "contratado_cnpj": null,
+      "contratado": "CHSF DISTRIBUIDORA TÊXTIL LTDA",
+      "evidencia": "Ata de Registro de Preços nº 165/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e CHSF DISTRIBUIDORA TÊXTIL LTDA.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 12417,
+      "contratado_cnpj": null,
+      "contratado": "BEATRIZ SULZBACH CORNELIUS EIRELI",
+      "evidencia": "Ata de Registro de Preços nº 166/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e BEATRIZ SULZBACH CORNELIUS EIRELI.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3800,
+      "contratado_cnpj": null,
+      "contratado": "COMERCIAL GETRIX EIRELI EPP",
+      "evidencia": "Ata de Registro de Preços nº 167/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e COMERCIAL GETRIX EIRELI EPP.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2315,
+      "contratado_cnpj": null,
+      "contratado": "SCAN LIFE COMERCIAL LTDA",
+      "evidencia": "Ata de Registro de Preços nº 168/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SCAN LIFE COMERCIAL LTDA.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 493.8,
+      "contratado_cnpj": null,
+      "contratado": "ELLIAS NUNES MOTION LTDA",
+      "evidencia": "Ata de Registro de Preços nº 169/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e ELLIAS NUNES MOTION LTDA.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 272.88,
+      "contratado_cnpj": null,
+      "contratado": "SIMONE KACIANO DE ARAUJO ME",
+      "evidencia": "Ata de Registro de Preços nº 170/2026 oriunda do processo licitatório nº 078/2026, Pregão nº 040/2026 – Modalidade \nEletrônico. PARTES: MUNICÍPIO DE OURO VERDE DO OESTE e SIMONE KACIANO DE ARAUJO ME.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "José Carlos Negrini",
+      "evidencia": "CONVERTER 1/3 (um terço) das férias em Abono Pecuniário ao \n\nServidor, José Carlos Negrini, ocupante do Cargo de Contador desta Casa de \nLeis",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 3592,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE CONTRATAÇÃO DIRETA\n\nCÂMARA MUNICIPAL DE OURO VERDE DO OESTE – PARANÁ\n\nDISPENSA DE LICITAÇÃO – ART. 75, INCISO II, DA LEI FEDERAL Nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

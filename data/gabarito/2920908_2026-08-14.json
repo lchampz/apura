@@ -1,0 +1,126 @@
+{
+  "territory_id": "2920908",
+  "date": "2026-08-14",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9810.15,
+      "contratado_cnpj": "23.588.621/0001-33",
+      "contratado": "VITOR DIOGO WENDLING",
+      "evidencia": "CONTRATADO: VITOR  DIOGO  WENDLING,  PESSOA  JURÍDICA  DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº 23.588.621/0001-33 CONTRATO : 014/2026",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 40311.77,
+      "contratado_cnpj": "11.311.773/0001-05",
+      "contratado": "OKEY MED DIST. MED. HOSP. ODONT. LTDA",
+      "evidencia": "CONTRATADO: OKEY MED DIST. MED.  HOSP. ODONT. LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº 11.311.773/0001-05",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 25231.42,
+      "contratado_cnpj": "40.876.269/0001-50",
+      "contratado": "DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA",
+      "evidencia": "CONTRATADO: DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA,  PESSOA  JURÍDICA  DE  DIREITO  PRIVADO, INSCRITA NO CNPJ Nº 40.876.269/0001-50",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9440,
+      "contratado_cnpj": "52.112.686/0001-06",
+      "contratado": "MEDEIROS COSTA LTDA",
+      "evidencia": "CONTRATADO: MEDEIROS COSTA LTDA, PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 52.112.686/0001-06",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 14000,
+      "contratado_cnpj": "29.312.896/0001-26",
+      "contratado": "BHDENTAL COMERCIAL EIRELI",
+      "evidencia": "CONTRATADO: BHDENTAL COMERCIAL EIRELI,  PESSOA JURÍDICA DE DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.312.896/0001-26",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 16900,
+      "contratado_cnpj": "29.736.277/0001-69",
+      "contratado": "EVORA COMERCIO E SERVICOS DE EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA",
+      "evidencia": "CONTRATADO: EVORA COMERCIO  E  SERVICOS  DE  EQUIPAMENTOS MEDICOS E ODONTOLOGICOS LTDA, PESSOA JURÍDICA DE  DIREITO  PRIVADO,  INSCRITA  NO  CNPJ  Nº  : 29.736.277/0001-69",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2800,
+      "contratado_cnpj": "53.188.966/0001-60",
+      "contratado": "ZOE MED COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA",
+      "evidencia": "CONTRATADO: ZOE  MED  COMERCIO  DE  PRODUTOS  MEDICOS HOSPITALARES LTDA,  PESSOA JURÍDICA DE DIREITO PRIVADO, INSCRITA NO CNPJ Nº : 53.188.966/0001-60",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 614964.43,
+      "contratado_cnpj": "62.686.463/0001-27",
+      "contratado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "evidencia": "DESPACHO / AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO Nº051/2026 INEXEGIBILIDADE DE LICITAÇÃO N° 027/2026 ... AUTORIZA a contratação",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 614964.43,
+      "contratado_cnpj": "62.686.463/0001-27",
+      "contratado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "evidencia": "DESPACHO RESULTADO DO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... Empresa Contratada: PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 614964.43,
+      "contratado_cnpj": "62.686.463/0001-27",
+      "contratado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "evidencia": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 051/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 027/2026 ... CONTRATO:  043/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 614964.43,
+      "contratado_cnpj": "62.686.463/0001-27",
+      "contratado": "PEDRO HENRIQUE BARBOZA DA SILVA MARQUES – SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "evidencia": "DESPACHO DE HOMOLOGAÇÃO INEXIGIBILIDADE DE LICITAÇÃO Nº 027/2026 ... homologo o procedimento constante no Processo Administrativo nº. 051/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ÍNDICE EXTRATO EXTRATO DO CONTRATO Nº 014/2026 - AQUISIÇÃO DE AR-CONDICIONADO PARA UNIDADES BÁSICAS DE SAÚDE",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

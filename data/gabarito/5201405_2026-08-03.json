@@ -1,0 +1,106 @@
+{
+  "territory_id": "5201405",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AMANDA OLIVEIRA MARTINS",
+      "evidencia": "AMANDA OLIVEIRA MARTINS, CPF nº ***.337.411-**, do cargo em comis-\nsão de ASSESSORA JURIDICA, nível CC-1, lotada na PROCURADORIA GE-\nRAL DO MUNICÍPIO, com efeitos a partir de 22 de abril de 2026.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THIAGO FERREIRA DE ALMEIDA",
+      "evidencia": "THIAGO FERREIRA DE ALMEIDA, CPF nº ***.992.591-**, do cargo em co-\nmissão de ASSESSOR JURIDICO, nível CC-1, lotado na PROCURADORIA GE-\nRAL DO MUNICÍPIO, com efeitos a partir de 31 de julho de 2026.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ZÉLIA SOARES DA SILVA",
+      "evidencia": "ZÉLIA SOARES DA SILVA, CPF nº ***.757.661-**, do cargo em comissão de \nASSESSORA ESPECIAL IV, nível AEC-1, lotada na SECRETARIA MUNICI-\nPAL DE GOVERNO, a partir da data de publicação deste Decreto.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 22000,
+      "contratado_cnpj": "785.xxx.261-00",
+      "contratado": "Alzeni Cardoso de Cirqueira",
+      "evidencia": "Fica autorizada a entrega de um adiantamento no valor de 22.000,00 (vinte dois \nmil reais) à servidora Alzeni Cardoso de Cirqueira, ocupante do cargo Técnico \nAdministrativo",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 7176.35,
+      "contratado_cnpj": "434.XXX.XXX-87",
+      "contratado": "Joana D´Arc de Almeida",
+      "evidencia": "procede-se à REVISÃO da Portaria Nº 277 \nde 08 de Setembro de 2021 que concedeu Aposentadoria Especial do Professor, \ncom proventos integrais",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna públi-\nca a REVOGAÇÃO do Pregão Eletrônico nº 065/2026, Processo nº 2025.385.408, \ndestinado à aquisição de mobiliário para as unidades do CRAS Garavelo e do \nCRAS Vera cruz",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "publicacao_rubrica",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "20.176.050/0001-31",
+      "contratado": "AR MARMORARIA LTDA",
+      "evidencia": "DENOMINADA AR MARMORARIA LTDA INSCRITA NO CNPJ: \n20.176.050/0001-31 torna  público que requer a secretária municipal de meio am-\nbiente (semma), de aparecida de goiânia – go a licença ambiental simplificada (las)",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "publicacao_rubrica",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "45.725.555/0001-39",
+      "contratado": "IMPERKING IMPERMEABILIZANTES LTDA",
+      "evidencia": "IMPERKING IMPERMEABILIZANTES LTDA, INSCRITA NO CNPJ SOB O \nNº 45.725.555/0001-39, torna público que requereu à secretaria municipal de meio \nambiente e sustentabilidade (semma) de aparecida de goiânia - go, a licença am-\nbiental simplificada (las)",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "62.391.067/0001-51",
+      "contratado": "AXIALOG TRANSPORTES LTDA",
+      "evidencia": "AXIALOG TRANSPORTES LTDA, CNPJ: 62.391.067/0001-51, torna público \nque requereu à secretaria municipal de meio ambiente de aparecida de goiânia \n– semma, a licença ambiental simplificada (las)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXPEDIENTE\n\nAparecida de Goiânia,\n03 de Agosto de 2026, Segunda - Feira\n\nLeandro Vilela Velloso\nPrefeito Municipal",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

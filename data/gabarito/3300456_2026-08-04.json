@@ -1,0 +1,246 @@
+{
+  "territory_id": "3300456",
+  "date": "2026-08-04",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AGRIJEFFERSON SILVANO DA SILVA; ANTONIO FLORES DA SILVA; DIOGO NASCIMENTO DOS SANTOS",
+      "evidencia": "resolve EXONERAR do cargo em comissão de Assessor Especial de Serviço, símbolo DAS-8, da Secretaria Municipal de Conservação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ALEFE DOS SANTOS DINIZ; IVES OLIVEIRA SOUZA; JHONATAN DANEI PENA DE OLIVEIRA",
+      "evidencia": "resolve NOMEAR para exercer o cargo em comissão de Assessor Especial de Serviço, símbolo DAS-8, na Secretaria Municipal de Conservação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VITORIA FERNANDES CANDIDO SANTOS",
+      "evidencia": "resolve EXONERAR VITORIA FERNANDES CANDIDO SANTOS do cargo em comissão de Assistente Executivo, símbolo DAS-4, da Secretaria Municipal de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THAIANE CHAGAS MACHADO",
+      "evidencia": "resolve EXONERAR THAIANE CHAGAS MACHADO do cargo em comissão de Assessor Técnico, símbolo DAS-5, da Secretaria Municipal de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THAIANE CHAGAS MACHADO",
+      "evidencia": "resolve NOMEAR THAIANE CHAGAS MACHADO para exercer o cargo em comissão de Assistente Executivo, símbolo DAS-4, na Secretaria Municipal de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA TATIANE DOS REIS AVELINO",
+      "evidencia": "resolve NOMEAR MARIA TATIANE DOS REIS AVELINO para exercer o cargo em comissão de Assessor Técnico, símbolo DAS-5, na Secretaria Municipal de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 28588952.1,
+      "contratado_cnpj": null,
+      "contratado": "Fundo Municipal de Saúde - FMS",
+      "evidencia": "Abre o Orçamento Fiscal em favor do Fundo Municipal de Saúde - FMS, Crédito Suplementar na importância de R$ 28.588.952,10",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 9037720.14,
+      "contratado_cnpj": null,
+      "contratado": "Fundo Municipal de Saúde - FMS",
+      "evidencia": "Crédito Suplementar na importância de R$ 9.037.720,14 (nove milhões, trinta e sete mil, setecentos e vinte reais e quatorze centavos), com recursos do Superávit Financeiro do Exercício 2025",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARILIA CONCEIÇÃO BARCELLOS",
+      "evidencia": "CONCEDER à servidora MARILIA CONCEIÇÃO BARCELLOS, matrícula nº 10/6317, Merendeira, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DEBORA REJANE COUTINHO DA SILVA",
+      "evidencia": "CONCEDER à servidora DEBORA REJANE COUTINHO DA SILVA, matrícula nº 10/5614, Professora do 1º ao 5º ano, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SARA MARIA BARBOZA",
+      "evidencia": "CONCEDER à servidora SARA MARIA BARBOZA, matrícula nº 10/6291, Merendeira, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANGELA COSTA SOARES CABRAL",
+      "evidencia": "CONCEDER à servidora ROSANGELA COSTA SOARES CABRAL, matrícula nº 10/22452, Professora do 1º ao 5º ano, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VALVERTON ROSA DA SILVA",
+      "evidencia": "CONCEDER ao servidor VALVERTON ROSA DA SILVA, matrícula nº 10/19752, Gari, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUSIA DA SILVA",
+      "evidencia": "CONCEDER à servidora LUSIA DA SILVA, matrícula nº 10/15138, Auxiliar Administrativa, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CRISTIANE DE OLIVEIRA MARTINS CARVALHO",
+      "evidencia": "CONCEDER à servidora CRISTIANE DE OLIVEIRA MARTINS CARVALHO, matrícula nº 10/15666, Professora de Ciências, LICENÇA-PRÊMIO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WANDERLEI JESUINO",
+      "evidencia": "ARQUIVAR o Processo Administrativo Disciplinar nº 37/337/2015, instaurado por meio da Portaria nº 114/2015",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÔNICA VALÉRIA NASCIMENTO DOS SANTOS",
+      "evidencia": "ARQUIVAR o Processo Administrativo Disciplinar nº 37/3113/2015, instaurado por meio da Portaria nº 352/2015",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público aos licitantes participantes e a quem mais possa interessar o adiamento sine die do Pregão Eletrônico nº 012/2026, tendo por objeto a CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE VEÍCULOS AUTOMOTORES",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": 3804.34,
+      "contratado_cnpj": "###.263.7##-##",
+      "contratado": "SHEILA SILVA DE LIMA COSTA",
+      "evidencia": "APOSENTAR voluntariamente por Idade e Tempo de Contribuição, à Servidora SHEILA SILVA DE LIMA COSTA",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 203464.32,
+      "contratado_cnpj": null,
+      "contratado": "TELEFONICA BRASIL AS",
+      "evidencia": "VALOR: R$ 203.464,32 (duzentos e três mil, quatrocentos e sessenta e quatro reais e trinta e dois centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 60870,
+      "contratado_cnpj": null,
+      "contratado": "ECO PLAY COMÉRCIO DE BRINQUEDOS LTDA",
+      "evidencia": "CONTRATADA:  ECO PLAY COMÉRCIO DE BRINQUEDOS LTDA. OBJETO: FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS DE LAZER",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6150326.71,
+      "contratado_cnpj": null,
+      "contratado": "HASHIMOTO SOLUÇÕES EM ENERGIA LTDA",
+      "evidencia": "VALOR: R$ 6.150.326,71 (seis milhões, cento e cinquenta mil, trezentos e vinte e seis reais e setenta e um centavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 759076,
+      "contratado_cnpj": null,
+      "contratado": "L F COMÉRCIO E TRANSPORTE DE GÁS LTDA",
+      "evidencia": "FICA ACRESCIDO O OBJETO CONTRATUAL NO IMPORTE DE 25% (vinte e cinco por cento) DO VALOR TOTAL DO CONTRATO, DE MODO QUE O VALOR TOTAL DO CONTRATO PASSA A SER de R$ 759.076,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA BALANÇO ORÇAMENTÁRIO ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL",
+      "fonte_decisao": "R12 relatorio-ruido"
+    }
+  ]
+}

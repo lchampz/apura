@@ -1,0 +1,156 @@
+{
+  "territory_id": "1718808",
+  "date": "2024-03-04",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000.4,
+      "contratado_cnpj": null,
+      "contratado": "LÁZARO DHONY OLIVEIRA FREIRE",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 001/2024\nTERMO Nº: 001/2024\nPARTES:  PREFEITURA  MUNICIPAL  DE  SAMPAIO ... E  AGENTE  CULTURAL LÁZARO DHONY OLIVEIRA FREIRE ... VALOR: R$ 3.000,40",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 3000.4,
+      "contratado_cnpj": null,
+      "contratado": "MARCOS ALVES DE ALMEIDA",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 002/2024 ... E  AGENTE  CULTURAL MARCOS ALVES DE ALMEIDA ... VALOR: R$ 3.000,40",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 7000,
+      "contratado_cnpj": null,
+      "contratado": "LÁZARO DHONY OLIVEIRA FREIRE",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 003/2024 ... PROJETO  CULTURAL  A  HISTÓRIA  DE  SAMPAIO/TO ... VALOR: R$ 7.000,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 7000,
+      "contratado_cnpj": null,
+      "contratado": "LEONILDO LAGO MATOS",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 004/2024 ... E  AGENTE  CULTURAL LEONILDO LAGO MATOS ... VALOR: R$ 7.000,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 7000,
+      "contratado_cnpj": null,
+      "contratado": "MARCOS ALVES DE ALMEIDA",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 005/2024 ... PROJETO  CULTURAL  ARRAIÁ  DOS  CABACINHAS ... VALOR: R$ 7.000,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 4800.55,
+      "contratado_cnpj": null,
+      "contratado": "MANOEL DA LUZ FERREIRA DA COSTA",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 006/2024 ... PROJETO CULTURAL MEU TOCANTINS, CONTEMPLADO NO EDITAL Nº 002/2023 ... VALOR: R$ 4.800,55",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 6246.97,
+      "contratado_cnpj": null,
+      "contratado": "FRANCINEIDE DA SILVA SANTOS",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 007/2024 ... PROJETO  CULTURAL  CINEMA  PARA  TODOS ... VALOR: R$ 6.246,97",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 6246.97,
+      "contratado_cnpj": null,
+      "contratado": "FRANRILMA ALVES DA SILVA MATOS",
+      "evidencia": "EXTRATO DE TERMO DE EXECUÇÃO CULTURAL Nº 008/2024 ... PROJETO SESSÃO CINEMA, CONTEMPLADO NO EDITAL Nº 002/2023 ... VALOR: R$ 6.246,97",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 036/2024, DE 04 DE MARÇO DE 2024.\nDispõe sobre a Homologação do Resultado Final da Avaliação e Seleção  dos  Projetos  Habilitados  do  Edital  nº  001/2023  – FOMENTO  LEI  PAULO  GUSTAVO  2023",
+      "fonte_decisao": "R10 fomento-cultural"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 037/2024, DE 04 DE MARÇO DE 2024.\nDispõe sobre a Homologação do Resultado Final da Avaliação e Seleção  dos  Projetos  Habilitados  do  Edital  nº  002/2023  – FOMENTO  LEI  PAULO  GUSTAVO  2023, DE  APOIO  A PRODUÇÃO AUDIOVISUAL",
+      "fonte_decisao": "R10 fomento-cultural"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": 25000,
+      "contratado_cnpj": "740.009.001-10",
+      "contratado": "MARIANA LOPES CARDOSO",
+      "evidencia": "EXTRATO  DO  CONTRATO  DE  Nº  030/2024,  proveniente  do pregão  presencial  nº  001/2024;  CONTRATANTE:  FUNDO MUNICIPAL DE SAÚDE DE SAMPAIO - TO ... a Profissional MARIANA LOPES CARDOSO,  inscrita  no  CPF  nº  740.009.001-10 ... Valor: R$ 25.000,00",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": 25000,
+      "contratado_cnpj": "022.274.921-04",
+      "contratado": "ISAQUE FREIRE DOS SANTOS MONTEIRO",
+      "evidencia": "EXTRATO  DO  CONTRATO  DE  Nº  028/2024,  proveniente  do pregão  presencial  nº  001/2024 ... o Profissional ISAQUE FREIRE DOS SANTOS MONTEIRO, inscrita  no  CPF  nº  022.274.921-04. Objeto:  Contratação  de  Profissional  da  Área  da  Psicologia",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESULTADO FINAL\nEDITAL Nº 001/2023\nFOMENTO LEI PAULO GUSTAVO 2023, DE APOIO ÀS LINGUAGENS ARTÍSTICAS E CULTURAIS DO MUNICÍPIO SAMPAIO/TO",
+      "fonte_decisao": "R10 fomento-cultural"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESULTADO FINAL\nEDITAL Nº 002/2023\nFOMENTO LEI PAULO GUSTAVO 2023, DE APOIO A PRODUÇÃO AUDIOVISUAL DO MUNICÍPIO DE SAMPAIO/TO",
+      "fonte_decisao": "R10 fomento-cultural"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 6246.97,
+      "contratado_cnpj": null,
+      "contratado": "FABIANA ALVES DA SILVA ALCANTARA",
+      "evidencia": "U M\nC I N E M A\nPARA UM\nDIA FELIZ\nF A B I A N A\nA L V E S  D A\nS I L V A\nALCANTARA\nSAMPAIO/TO R $\n6.246,97\n55,0 APROVADO",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

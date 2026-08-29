@@ -1,0 +1,576 @@
+{
+  "territory_id": "3205309",
+  "date": "2026-08-14",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROCESSO SELETIVO SIMPLIFICADO \nEDITAL Nº 020/2026\nO Município de Vitória, por intermédio da Secretaria de Gestão e Planejamento – SEGES, faz saber que realizará, nos termos da Lei nº 7.534/2008, Processo Seletivo Simplificado em caráter de urgência para a contratação temporária de profissionais",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": 4441.14,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "2.1 – MÉDICO INFECTOLOGISTA ... VENCIMENTO \nMENSAL R$ 4.441,14 + gratificação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": 4441.14,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "2.2 – MÉDICO PEDIATRA – DIARISTA ... VENCIMENTO \nMENSAL R$ 4441,14 + gratificação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": 4441.14,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "2.3 – MÉDICO PSIQUIATRA ... VENCIMENTO \nMENSAL R$ 4.441,14 + gratificação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CONVOCAÇÃO Nº 217/2026\nO Secretário Municipal de Gestão e Planejamento, no uso de suas atribuições legais e considerando o que consta nos processos indicados abaixo, faz saber que:\n1 – Ficam convocados os candidatos aprovados nos Editais de Processos Seletivos Qualificados nº 20/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CONVOCAÇÃO Nº 218/2026 ... Ficam convocados os candidatos aprovados no Edital de Processo Seletivo Qualificado nº 021/2025  (realizado pelo IDCAP)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "36.422.673/0001-87",
+      "contratado": "IGR EVANG ASSEMBLEIA DE DEUS DO BAIRRO DA PENHA",
+      "evidencia": "EDITAL DE NOTIFICAÇÃO Nº 054/2026 ... torna pública a notificação referente ao Auto de Infração abaixo relacionado",
+      "fonte_decisao": "R9 notificacao-a-particular"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 379\nINTERDIÇÃO EM VIAS ... tendo em vista o evento “Chorinho na Praça”, a ser apoiado pela SEGOV",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 380\nINTERDIÇÃO EM VIAS ... evento  “Abertura da Quaresma de São Miguel Arcanjo”, a ser apoiado pela SEGOV",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA CONJUNTA Nº 007\nAprovar a Orientação Técnica CPDP nº 001/2026 - Orientar as unidades municipais da Prefeitura de Vitória quanto à ocultação de dados pessoais em documentos",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Soraya Ferreira de Almeida",
+      "evidencia": "PORTARIA Nº 102 ... Determinar a instauração de Procedimento Administrativo, na forma de SINDICÂNCIA, para apurar suposta irregularidade cometida por servidor(a) municipal",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Elzimar Evangelista Peixoto Pinto",
+      "evidencia": "PORTARIA Nº 103 ... Ficam designados os membros abaixo relacionados para compor a Comissão de Residência Multiprofissional em Saúde de Vitória (COREMU-Vitória)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 104\nRegulamenta o funcionamento da Central de Transporte Sanitário (CTS) no âmbito da Secretaria Municipal de Saúde de Vitória/ES.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 105 ... Prorrogar, por mais 60 (sessenta) dias, a contar de  17/08/2026, o prazo para a conclusão dos trabalhos da Comissão de Sindicância",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 163 ... Determinar o arquivamento do Procedimento Administrativo Disciplinar, na forma de SINDICÂNCIA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 164 ... Determinar a instauração de Procedimento Administrativo Disciplinar, na forma de INQUÉRITO ADMINISTRATIVO, para apurar supostas irregularidades cometidas pelos servidores municipais",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Tatiana Goltara Morgan Franco",
+      "evidencia": "PORTARIA Nº 007 ... Designar o servidor Tatiana Goltara Morgan Franco, matricula 614995 para substituir o servidor Anderson Nunes Corrêa, matrícula 530300, como Coordenador da Comissão Permanente de Informações de Obras",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Taynara Ferreira Queiroz Vitoria",
+      "evidencia": "PORTARIA Nº 357 ... Nomear Taynara Ferreira Queiroz Vitoria para exercer a função gratificada de Diretor de CMEITI “Eldina Maria Soares Braga”, FG-T, na Secretaria de Educação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Vera Lucia de Oliveira",
+      "evidencia": "PORTARIA Nº 358 ... Nomear Vera Lucia de Oliveira para exercer a função gratificada de Diretor de EMEF “Alberto de Almeida”, FG-T, na Secretaria de Educação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Brunella Magnago de Oliveira",
+      "evidencia": "PORTARIA Nº 359 ... Nomear Brunella Magnago de Oliveira para exercer a função gratificada de Gerente Administrativo, FG-T, na Secretaria de Educação",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Anna Marietta Teles Spinola",
+      "evidencia": "PORTARIA Nº 360 ... Nomear Anna Marietta Teles Spinola para exercer a função gratificada de Gerente do Trabalho em Saúde, FG-T, na Secretaria de Saúde",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Natalia Ramos Rosa",
+      "evidencia": "PORTARIA Nº 361 ... Nomear Natalia Ramos Rosa para exercer a função gratificada de Gerente de Prestação de Contas, FG-T, na Secretaria de Fazenda",
+      "fonte_decisao": "R12 relatorio-ruido"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 362 ... Tornar sem efeito a Portaria nº 356/2026, publicada no Diário Oficial do Município de Vitória em 12.08.2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 170175.2,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO Nº 146/2026 – PROCESSO Nº 5407170/2026 ... AQUISIÇÃO DE EQUIPAMENTO ODONTOLÓGICO (SISTEMA RADIOGRÁFICO DIGITAL) ... VALOR ESTIMADO: R$ 170.175,20",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LIDER COMÉRCIO E DISTRIBUIÇÃO LTDA",
+      "evidencia": "EXTRATO DE CANCELAMENTO DA ATA DE REGISTRO DE PREÇOS 231/2025 ... Compromissário fornecedor: LIDER COMÉRCIO E DISTRIBUIÇÃO LTDA. Objeto da Ata: REGISTRO DE PREÇOS VISANDO AQUISIÇÃO DE FRALDA INFANTIL",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SANTA MARIA ENGENHARIA EIRELI",
+      "evidencia": "Resumo de Termo Aditivo nº 01 ao Contrato de Prestação de Serviços nº 399/2025 ... Contratada: SANTA MARIA ENGENHARIA EIRELI ... Objeto do Aditivo: Prorrogação do prazo de execução em 90 (noventa) dias",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1872,
+      "contratado_cnpj": "10.786.517/0001-01",
+      "contratado": "WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA",
+      "evidencia": "Contrato de Prestação de Serviços nº 281/2026 ... Contratada: WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA, CNPJ nº 10.786.517/0001-01 ... Valor do Contrato: R$ 1.872,00",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2500,
+      "contratado_cnpj": "***.107.909-**",
+      "contratado": "ANDREA CARINA MENGARDA",
+      "evidencia": "RATIFICO a contratação da Pessoa Física ANDREA CARINA MENGARDA, CPF ***.107.909-**, por INEXIGIBILIDADE DE LICITAÇÃO, com fulcro no art. 74, III, “b”, da Lei Federal nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2500,
+      "contratado_cnpj": "***.**7.909-**",
+      "contratado": "ANDREA CARINA MENGARDA",
+      "evidencia": "Contrato de Prestação de Serviços nº 304/2026 ... Inexigibilidade de Licitação nº 190/2026 ... Valor do Contrato: R$ 2.500,00 (dois mil e quinhentos reais)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 12528,
+      "contratado_cnpj": "10.786.517/0001-01",
+      "contratado": "WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA",
+      "evidencia": "Contrato de Prestação de Serviços nº 303/2026 ... Valor do Contrato: R$ 12.528,00 (doze mil e quinhentos e vinte e oito reais)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 10464,
+      "contratado_cnpj": "10.786.517/0001-01",
+      "contratado": "WORKSERV DESENVOLVIMENTO E COMERCIO DE SOFTWARES LTDA",
+      "evidencia": "Contrato de Prestação de Serviços nº 289/2026 ... Valor do Contrato: R$ 10.464,00 (dez mil, quatrocentos e sessenta e quatro reais)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 1331195.1,
+      "contratado_cnpj": "02.980.103/0001-90",
+      "contratado": "FUNDAÇÃO ESPÍRITO-SANTENSE DE TECNOLOGIA – FEST",
+      "evidencia": "RATIFICO a contratação da empresa FUNDAÇÃO ESPÍRITO-SANTENSE DE TECNOLOGIA – FEST, CNPJ: 02.980.103/0001-90, por Dispensa de licitação, com fulcro no art. 75, inciso XV, da Lei Federal nº 14.133/2021",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2382000,
+      "contratado_cnpj": null,
+      "contratado": "Consórcio Cais Sudeste",
+      "evidencia": "Contrato nº 202/2026. Contratada: Consórcio Cais Sudeste. Objeto: Contratação Semi-Integrada de Empresa ou Consórcio Especializado na Elaboração do Projeto Executivo de Engenharia e Execução das Obras de Restauro do Cais do Hidroavião",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1947000,
+      "contratado_cnpj": null,
+      "contratado": "METAL EDIFICAÇÕES E ESTRUTURAS METÁLICAS LTDA",
+      "evidencia": "Contrato nº 267/2026. Contratada: METAL EDIFICAÇÕES E ESTRUTURAS METÁLICAS LTDA. Objeto: Execução da obra de implantação de uma área de lazer nas proximidades da Escadaria Santino Bruschi",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1827000,
+      "contratado_cnpj": "09.442.585/0001-74",
+      "contratado": "M.T.F CONSTRUÇÕES E MONTAGENS LTDA",
+      "evidencia": "CONCORRÊNCIA ELETRÔNICA Nº 016/2026 ... Valor: R$1.827.000,00 (um milhão, oitocentos e vinte e sete mil reais) ... Empresa Vencedora: M.T.F CONSTRUÇÕES E MONTAGENS LTDA. – CNPJ: 09.442.585/0001-74",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.201.230/0001-44",
+      "contratado": "ATIVA TERCEIRIZAÇÃO DE MÃO DE OBRA LTDA",
+      "evidencia": "AVISO DE PENALIDADE Nº 026/2026 ... TORNA PÚBLICA a aplicação da sanção de ADVERTÊNCIA à empresa ATIVA TERCEIRIZAÇÃO DE MÃO DE OBRA LTDA, inscrita no CNPJ nº 02.201.230/0001-44",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Confederação Brasileira de Remo – CBR",
+      "evidencia": "EXTRATO DE INEXIGIBILIDADE DE CHAMAMENTO PÚBLICO ... Celebração de Acordo de Cooperação destinado à implantação, desenvolvimento e operação do Centro Internacional de Desenvolvimento do Remo de Praia",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Izabel Cristina Klem Brum",
+      "evidencia": "DECRETO Nº 27.099 ... Exonera Izabel Cristina Klem Brum do cargo comissionado de Assessora Técnica, PC-OP1, na Secretaria de Meio Ambiente",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Leticia Almeida José Segundo",
+      "evidencia": "DECRETO Nº 27.100 ... Nomeia Leticia Almeida José Segundo para exercer o cargo comissionado de Assessora Técnica, PC-OP1, na Secretaria de Meio Ambiente",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "decreto_emergencia",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 27.122\nAltera o Decreto nº 20.449, de 23 de fevereiro de 2022, para estender aos estagiários de pós-graduação da Procuradoria Geral do Município o direito ao reajuste já assegurado aos estagiários de 2º e 3º graus.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Rodolfo Alexandre Geraldo Pinto",
+      "evidencia": "DECRETO Nº 27.124 ... Exonera, a pedido, Rodolfo Alexandre Geraldo Pinto, matrícula 634204, lotado na Secretaria de Educação, do cargo de Professor Ed. Básica",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Juliana Pereira Mendes Ribeiro",
+      "evidencia": "DECRETO Nº 27.125 ... Fica autorizado o afastamento da servidora Juliana Pereira Mendes Ribeiro, matrícula nº 642362, lotada na Secretaria de Educação, para participar do II Seminário Internacional",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Evandro Bergami dos Santos",
+      "evidencia": "DECRETO Nº 27.126 ... Fica autorizado o afastamento do servidor Evandro Bergami dos Santos, matrícula nº 565098, lotado na Secretaria de Educação, para participar do 3º Simpósio Brasileiro",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Tania Mara Luiz dos Santos",
+      "evidencia": "DECRETO Nº 27.127 ... Fica autorizado o afastamento da servidora Tania Mara Luiz dos Santos, matrícula nº 606296, lotada na Secretaria de Educação, para participar da 17ª Reunião Regional da ANPEd Sudeste",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Kelen Antunes Lyrio Raposo",
+      "evidencia": "DECRETO Nº 27.128 ... Fica autorizado o afastamento da servidora Kelen Antunes Lyrio Raposo, matrícula nº 523145, lotada na Secretaria de Educação",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Graciela Alessandra Schuwartz",
+      "evidencia": "DECRETO Nº 27.130 ... Fica autorizado o afastamento do servidor Graciela Alessandra Schuwartz, matrícula nº 616097, lotado na Secretaria de Educação, para participar do “14º Congresso Educacional das Escolas Particulares do Espírito Santo”",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fernando Paes de Pontes",
+      "evidencia": "DECRETO Nº 27.131 ... Fica autorizado o afastamento do servidor Fernando Paes de Pontes, matrícula nº 580443, lotado na Secretaria de Esportes e Lazer, para participar dos Jogos Escolares Brasileiros – JEB’s 2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Sandra Mara de Castro",
+      "evidencia": "DECRETO Nº 27.132 ... Nomeia, Sandra Mara de Castro, para exercer o cargo comissionado de Diretor da Unidade Básica de Saúde “Ariovaldo Favalessa” - Alagoano, PC-T",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Rosemary de Oliveira Gonçalves",
+      "evidencia": "DECRETO Nº 27.133 ... Nomeia, Rosemary de Oliveira Gonçalves, para exercer o cargo comissionado de Diretor do Centro de Atenção Psicossocial São Pedro, PC-T",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Emmanuel Vidotto Miotto",
+      "evidencia": "DECRETO Nº 27.134 ... Exonera, a pedido, Emmanuel Vidotto Miotto da função gratificada de Coordenador da Guarda de Apoio Operacional, FG-OP1",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Wadirley Penido dos Santos",
+      "evidencia": "DECRETO Nº 27.135 ... Nomeia Wadirley Penido dos Santos para exercer a função gratificada de Coordenador da Guarda de Apoio Operacional, FG-OP1",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Adriana Monteiro Lima",
+      "evidencia": "DECRETO Nº 27.136 ... Nomeia Adriana Monteiro Lima para exercer o cargo comissionado de Coordenador de Políticas dos Direitos da População Negra, PC-OP1",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Juliana dos Santos Ramos",
+      "evidencia": "DECRETO Nº 27.137 ... Designa Juliana dos Santos Ramos para responder pelo cargo comissionado de Coordenador de Políticas dos Direitos da Juventude, PC-OP1",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Joanna Ventorim Pereira",
+      "evidencia": "DECRETO Nº 27.138 ... Exonera, Joanna Ventorim Pereira, do cargo comissionado de Coordenador de Políticas dos Direitos da Juventude, PC-OP1",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Joanna Ventorim Pereira",
+      "evidencia": "DECRETO Nº 27.139 ... Nomeia Joanna Ventorim Pereira para exercer o cargo comissionado de Assessora Técnica, PC-OP1, na Secretaria de Cidadania, Direitos Humanos e Trabalho",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-056",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pedal livre na capital: sistema de bicicletas compartilhadas terá acesso gratuito no domingo (16)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-057",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Qualificação que abre portas: Prefeitura de Vitória oferta mais de 100 vagas em cursos gratuitos",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

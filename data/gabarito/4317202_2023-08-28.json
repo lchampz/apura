@@ -1,0 +1,206 @@
+{
+  "territory_id": "4317202",
+  "date": "2023-08-28",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DISPENSA DE LICITAÇÃO PARA LOCAÇÃO DE PIRÂMIDES E ARQUIBANCADAS - PROCESSO Nº \n56740/2023",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA PAULA KUCYK",
+      "evidencia": "AVISA a servidora temporária ANA PAULA KUCYK, \nna função de professora de educação infantil temporária, que rescindirá o contrato administrativo de serviço \ntemporário, em consonância com a cláusula quinta, por inassiduidade habitual.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "A DIRETORA DO DEPARTAMENTO DE RECURSOS HUMANOS torna pública a CONVOCAÇÃO de candidato(a) para assumir \ncontrato temporário com a administração municipal",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna pública a homologação preliminar das inscrições.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TORNA-SE PÚBLICO A DIVULGAÇÃO DO GABARITO PRELIMINAR DO PROCESSO SELETIVO DE \nESTÁGIARIOS REMUNERADO N.º 02/2023, CONFORME DOCUMENTO EM ANEXO.",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3587.5,
+      "contratado_cnpj": null,
+      "contratado": "Bruna Alves de Souza",
+      "evidencia": "Extrato do Contrato nº 219/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 18872.55,
+      "contratado_cnpj": null,
+      "contratado": "Didio Brinquedos e Playground Ltda.",
+      "evidencia": "Extrato do Contrato nº 220/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4582.5,
+      "contratado_cnpj": null,
+      "contratado": "Exitus Comercial Produtos e Serviços Ltda.",
+      "evidencia": "Extrato do Contrato nº 221/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3955,
+      "contratado_cnpj": null,
+      "contratado": "Fitners Comércio Digital Ltda.",
+      "evidencia": "Extrato do Contrato nº 222/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2981.4,
+      "contratado_cnpj": null,
+      "contratado": "IRM Comércio de Equipamentos Ltda.",
+      "evidencia": "Extrato do Contrato nº 223/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 9900,
+      "contratado_cnpj": null,
+      "contratado": "Kalbrink Materiais e Equipamentos Educativos Ltda.",
+      "evidencia": "Extrato do Contrato nº 224/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1225,
+      "contratado_cnpj": null,
+      "contratado": "Leandro Stringari - ME",
+      "evidencia": "Extrato do Contrato nº 225/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3097,
+      "contratado_cnpj": null,
+      "contratado": "Mega Licitações Ltda.",
+      "evidencia": "Extrato do Contrato nº 226/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 8840,
+      "contratado_cnpj": null,
+      "contratado": "Rika Comercial de Produtos Governamentais Ltda.",
+      "evidencia": "Extrato do Contrato nº 227/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 68843.1,
+      "contratado_cnpj": null,
+      "contratado": "Titular Comércio Materiais Esportivos Ltda.",
+      "evidencia": "Extrato do Contrato nº 228/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 15664.64,
+      "contratado_cnpj": null,
+      "contratado": "Top Esporte Comércio de Artigos Esportivos Ltda.",
+      "evidencia": "Extrato do Contrato nº 229/2023 – Pregão Eletrônico nº 28/2023.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 123, DE 25 DE AGOSTO DE 2023.\nDeclara como hóspedes oficiais do Município de Santa Rosa a Senhora Marta Cristina Wieremiey de Motta, o",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROBERTO VANDERLEI DAUBERMANN",
+      "evidencia": "ADVERTE, com base no artigo 145, inciso I, da Lei Complementar n.º 37/2007, o servidor ROBERTO VANDERLEI \nDAUBERMANN, estatutário, zelador, nível III, matrícula n.º 222941-0, lotado na Secretaria Municipal de Mobilidade \nUrbana",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JANAINA RAQUEL COGO",
+      "evidencia": "EXONERA, a pedido, a servidora \nJANAINA RAQUEL COGO, estatutária, professora de educação infantil, nível M5.C, matrícula n.º 797570-2, lotada na \nSecretaria Municipal de Educação e Cultura.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROCESSO SELETIVO PÚBLICO Nº 01/2023 - EDITAL Nº 06 – GABARITOS PRELIMINARES DA PROVA TEÓRICO-OBJETIVA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    }
+  ]
+}

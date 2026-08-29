@@ -1,0 +1,106 @@
+{
+  "territory_id": "3205309",
+  "date": "2018-04-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4000,
+      "contratado_cnpj": null,
+      "contratado": "SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO SANTO – SINDIUPES",
+      "evidencia": "fixou multa diária de R$ 4.000,00 para o caso de não cumprimento da decisão liminar",
+      "fonte_decisao": "R15 diaria-viagem"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KATIANE ZANELATO NOVAIS",
+      "evidencia": "KATIANE ZANELATO NOVAIS do cargo de Assistente de Educação Infantil, matrícula n° 571574, lotado na SEME, a contar de 27.02.2018.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SILENE CRISTINA CRAVO",
+      "evidencia": "SILENE CRISTINA CRAVO do cargo de Assistente de Educação Infantil, matrícula n° 597399, lotado na SEME, a contar de 19.02.2018.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAQUEL CECILIA GUERRA DE AZEVEDO",
+      "evidencia": "RAQUEL CECILIA GUERRA DE AZEVEDO do cargo de Médico-Clínico Geral, matrícula n° 603248, lotado na SEMUS, a contar de 01.03.2018.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLAUDIA ISADORA SANTOS NASCIMENTO",
+      "evidencia": "ao Assistente Administrativo CLAUDIA ISADORA SANTOS NASCIMENTO, matrícula n° 579184, lotado na SEME, pelo período de 02 (dois) anos, a contar de 27.02.2018",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUANA CAMPOS PENIDO",
+      "evidencia": "ao Agente de Vigilância Sanitária LUANA CAMPOS PENIDO, matrícula n° 614185, lotado na SEMUS, a contar de 31.01.2018, pelo período de 06 (seis) meses",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "WAGNER SILVA NETO",
+      "evidencia": "do Agente Comunitário de Segurança WAGNER SILVA NETO, matrícula n° 580990, lotado na SEMSU, para participar do Campeonato Sul-Americano de Remo, no Chile",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARINETE CARVALHO DE SOUZA",
+      "evidencia": "o Professor PEB II MARINETE CARVALHO DE SOUZA, matrícula n° 528174, lotado na SEME, a contar de 01.02.2018",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fronzio Calheira Mota",
+      "evidencia": "Fica delegada ao Secretário Municipal de Segurança Urbana a prerrogativa pela assinatura e acompanhamento referente ao Acordo de Cooperação Técnica firmado entre a Secretaria Nacional de Segurança Pública – SENASP e o Município de Vitória",
+      "fonte_decisao": "R11 risco-democratico"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Luciano Santos Rezende",
+      "evidencia": "EXPEDIENTE\n\nPrefeito Municipal\nVice-Prefeito\n\nSecretário de Governo\nGerente de Documentação Oficial\n\nLuciano Santos Rezende",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

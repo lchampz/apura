@@ -1,0 +1,76 @@
+{
+  "territory_id": "2807204",
+  "date": "2018-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 158940,
+      "contratado_cnpj": "02.403.172/0001-31",
+      "contratado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "evidencia": "EXTRATO DO PREGÃO PRESENCIAL \nN° 04/2018\n \nOBJETO: Registro de Preços visando futura e eventual contratação de \nempresa especializada para a aquisição e o fornecimento parcelado de \nCestas Básicas de Alimentos, para o Fundo Municipal de Assistência Social \nde Siriri",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 242550,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "VALOR MÁXIMO ESTIMADO PARA O REGISTRO DE PREÇOS: \nR$ 242.550,00 (duzentos e quarenta e dois mil quinhentos e cinqüenta \nreais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 158940,
+      "contratado_cnpj": "02.403.172/0001-31",
+      "contratado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "evidencia": "ATA DE REGISTRO DE PREÇOS N° 01/2018 \n \nPROCEDIMENTO LICITATÓRIO:  \nPregão Presencial n° 04/2018.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 158940,
+      "contratado_cnpj": "02.403.172/0001-31",
+      "contratado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "evidencia": "VALOR TOTAL DA ATA DE REGISTRO DE PREÇOS:  \nO valor global é de R$ 158.940,00 (cento e cinqüenta e oito mil novecentos e quarenta reais).",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "02.403.172/0001-31",
+      "contratado": "REAL ALIMENTOS INDÚSTRIA E COMÉRCIO EIRELI - EPP",
+      "evidencia": "VIGÊNCIA DA ATA: \nO prazo de validade da Ata de Registro de Preços será de 12 (doze) meses a contar a partir da data de \nsua assinatura, qual seja: de 01/08/2018 a 31/07/2019.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GILDA CARDOSO LIMA OLIVEIRA",
+      "evidencia": "GILDA CARDOSO LIMA OLIVEIRA \nSecretária do Fundo Municipal de Assistência Social",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "HOMOLOGADO EM: 01/08/2018.",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
+}

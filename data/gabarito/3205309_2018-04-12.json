@@ -1,0 +1,326 @@
+{
+  "territory_id": "3205309",
+  "date": "2018-04-12",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO Nº 093/2018 - PROCESSO Nº 1133300/2018\nOBJETO: REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS PRESTAÇÕES DE SERVIÇOS DE ARBITRAGEM (MODALIDADES: FUTEBOL DE AREIA, CAMPO E SALÃO).",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRONICO Nº 094/2018 – PROCESSO Nº 7676233/2017\nObjeto: AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE (dispensador de senhas, canetas, pincéis atômicos e outros).",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão Eletrônico nº 021/2018 O Município de Vitória torna público que a licitação em referência, processo nº: 7629405/2017, que tem como objeto o REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EPI’s PARA USO MÉDICO-HOSPITALAR",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 59687.56,
+      "contratado_cnpj": null,
+      "contratado": "METAL EDIFICAÇÕES E ESTRUTURAS METÁLICAS EIRELI-EPP",
+      "evidencia": "Contrato nº 158/2018\nProcesso nº: 4985829/2017\nContratada: METAL EDIFICAÇÕES E ESTRUTURAS METÁLICAS EIRELI-EPP.\nObjeto: Contratação de Empresa para a Execução de Obras e Serviços de Construção de Dois Blocos de Nichos no Cemitério de Boa Vista",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 94950,
+      "contratado_cnpj": null,
+      "contratado": "CIMED INDUSTRIA DE MEDICAMENTOS LTDA",
+      "evidencia": "ARP - nº. 078/2018 - CIMED INDUSTRIA DE MEDICAMENTOS LTDA\nLOTE 06 - ÓXIDO DE ZINCO + RETINOL ... Qtd.: 45.000 –  Vr. Unit.: R$ 2,1100",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 129780,
+      "contratado_cnpj": null,
+      "contratado": "COMERCIAL CIRÚRGICA RIOCLARENSE LTDA",
+      "evidencia": "ARP - nº. 083/2018 - COMERCIAL CIRÚRGICA RIOCLARENSE LTDA\nLOTE 01 - CILOSTAZOL, Concentração [mg]: 100, Forma farmacêutica: Comprimido – Marca/Fabricante: CLAUDIC/BIOLAB - Qtd.: 309.000 –  Vr. Unit.: R$ 0,4200",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 440328,
+      "contratado_cnpj": null,
+      "contratado": "MEDILAR IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTOS MEDICO HOSPITALARES S/A",
+      "evidencia": "ARP - nº. 090/2018 - MEDILAR IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTOS MEDICO HOSPITALARES S/A\nLOTE 01 - IBUPROFENO, Concentração [mg]: 300 ... Qtd.: 3.600.000 –  Vr. Unit.: R$ 0,1190",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 130200,
+      "contratado_cnpj": null,
+      "contratado": "BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA",
+      "evidencia": "ARP - nº. 095/2018 - BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA\nLOTE 02 - SERINGA, Tipo: Estéril, descartável, Modelo: U50 - Insulina ... Qtd.: 420.000 –  Vr. Unit.: R$ 0,3100",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 540000,
+      "contratado_cnpj": null,
+      "contratado": "VOLPI DISTRIBUIDORA DE DROGAS EIRELI",
+      "evidencia": "ARP - nº. 096/2018 - VOLPI DISTRIBUIDORA DE DROGAS EIRELI\nLOTE 01 - SERINGA, Tipo: Estéril, descartável, Modelo: U100 ... Qtd.: 2.700.000 –  Vr. Unit.: R$ 0,2000",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 35900,
+      "contratado_cnpj": null,
+      "contratado": "SUPERMÉDICA DISTRIBUIDORA HOSPITALAR EIRELI",
+      "evidencia": "ARP - nº. 105/2018 - SUPERMÉDICA DISTRIBUIDORA HOSPITALAR EIRELI\nLOTE 02 - CAMPO CIRÚRGICO, Tipo: Descartável estéril ... Qtd.: 10.000 –  Vr. Unit.: R$ 3,5900",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 199100,
+      "contratado_cnpj": null,
+      "contratado": "BIOLAB SANUS FARMACÊUTICA LTDA",
+      "evidencia": "ARP - nº. 107/2018 - BIOLAB SANUS FARMACÊUTICA LTDA \nLOTE 01 - ÁCIDO VALPRÓICO, Concentração [mg]: 250 ... Qtd.: 800.000 –  Vr. Unit.: R$ 0,1780",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TORNA PÚBLICO A RELAÇÃO DOS ITENS E RESPECTIVOS PREÇOS REGISTRADOS NO SISTEMA REGISTRO DE PREÇOS – SEMUS",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 86800,
+      "contratado_cnpj": null,
+      "contratado": "BIOSTOCK DIAGNÓSTICOS COMÉRCIO, IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO DE MATERIAIS MÉDICOS LTDA",
+      "evidencia": "Contrato n.º 131/2018\nProcesso n.º 6281150/2017\nContratada: BIOSTOCK DIAGNÓSTICOS COMÉRCIO, IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO DE MATERIAIS MÉDICOS LTDA.\nValor: R$ 86.800,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3577.5,
+      "contratado_cnpj": null,
+      "contratado": "Mabol Comercial Ltda - ME",
+      "evidencia": "Contrato nº: 155/2018 – Processo nº 1140277/2018\nContratada: Mabol Comercial Ltda - ME\nObjeto: Fornecimento de Água Mineral (Garrafão)\nValor: R$ 3.577,50",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 68000,
+      "contratado_cnpj": "19.198.950/0001-09",
+      "contratado": "STARLEY BONFIM SILVA",
+      "evidencia": "RATIFICO a contratação do artista “STARLEY BONFIM SILVA”, inscrito no CNPJ sob o n.º 19.198.950/0001-09, por Inexigibilidade de Licitação, nos termos do Art. 25, III, da Lei nº 8.666/93",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º –  Prorrogar o afastamento preventivo, por mais 30 (trinta) dias, do servidor de matrícula 527846, do exercício das suas atividades profissionais.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS N° 07/2018",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fabrício Gandine Aquino",
+      "evidencia": "ERRATA DA PORTARIA N.º 114/2017 ... faz saber que ficam promovidas as seguintes alterações na Portaria nº 114/2017, publicada em 19/01/2018",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fabrício Gandine Aquino",
+      "evidencia": "ERRATA DA PORTARIA N.º 019/2018 ... ficam promovidas as seguintes alterações na Portaria nº 019/2018, publicada em 02/02/2018",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA EDITAL N.º 15/2017\nPROCESSO SELETIVO SIMPLIFICADO \nRESULTADO PARCIAL  - 1º ETAPA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA EDITAL N.º 15/2017\nPROCESSO SELETIVO SIMPLIFICADO \nHOMOLOGAÇÃO DO RESULTADO FINAL – 1ª ETAPA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA EDITAL N.º 16/2017\nPROCESSO SELETIVO SIMPLIFICADO\n HOMOLOGAÇÃO DO RESULTADO FINAL – 1º ETAPA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA EDITAL N.º 16/2017\nPROCESSO SELETIVO SIMPLIFICADO \nRESULTADO PARCIAL  - 1º ETAPA",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA EDITAL N.º 17/2017\nRESULTADO PARCIAL\nO Secretário de Gestão, Planejamento e Comunicação da Prefeitura Municipal de Vitória",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PROFESSOR DE EDUCAÇÃO BÁSICA - PEB IV - FUNÇÃO PEDAGÓGICA  procedido pelo Edital nº 17/2017 no Processo Seletivo, publicado em 07/02/2018",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA DO EDITAL DE CONVOCAÇÃO N.º 007/2018 E 011/2018 ... ficam promovidas as seguintes alterações nos Editais de Convocação nº 007/2018 e 011/2018",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "ERRATA DO EDITAL DE CONVOCAÇÃO N.º 008/2018 ... ficam promovidas as seguintes alterações no Edital de Convocação nº 008/2018, publicado em 15/01/2018",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 7166426,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 17.358\nAbre crédito adicional suplementar. ... Art. 1º. Fica aberto o crédito adicional suplementar, no valor de R$ 7.166.426,00",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "INTERDIÇÃO DE VIAS\nO Secretário torna público pelo presente Edital e ALERTA aos condutores e pedestres",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MAURICIO ROCHA SALUME",
+      "evidencia": ". MAURICIO ROCHA SALUME para exercer o cargo comissionado de Gerente Administrativo do Centro Esportivo Tancredo de Almeida Neves, PC-T.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 7801134,
+      "contratado_cnpj": null,
+      "contratado": "Speed Serv Comércio, Prestação de Serviços e Limpeza Eireli",
+      "evidencia": "Aditivo nº 08 – Processo nº 901192/2018 ... Contratada: Speed Serv Comércio, Prestação de Serviços e Limpeza Eireli \nObjeto do contrato original: Prestação de serviços de porteiro ... Valor do aditivo: R$ 7.801.134,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "A Companhia de Desenvolvimento de Vitória torna público que o Pregão eletrônico 001/2018, referente à Contratação futura de Instituição Financeira para Execução de Serviços de Cobrança Bancária ... foi declarada Deserta",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

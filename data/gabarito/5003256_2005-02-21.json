@@ -1,0 +1,276 @@
+{
+  "territory_id": "5003256",
+  "date": "2005-02-21",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Tribunal de Justiça de Mato Grosso do Sul",
+      "evidencia": "para repasse de recursos, a titulo de\ndoação, com a finalidade especifica\npara construção da sede do Fórum",
+      "fonte_decisao": "R8 emergencia-subsidio"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica ainda, o Município\nde Costa Rica, por intermédio da\nPrefeitura Municipal autorizado a\nfazer serviços de terraplanagem\nno terreno onde será edificada a\nobra do Fórum Judiciário.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.755.711-61",
+      "contratado": "LÁZARA KÁTIA FERREIRA SANTANA",
+      "evidencia": "Exonerar, LÁZARA KÁ-\nTIA FERREIRA SANTANA, portado-\nra da Cédula de Identidade RG n.º\n001414051-SSP/MS e CPF n.º\n000.755.711-61",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.004.071-19",
+      "contratado": "APARECIDA CRISTIANA BARBOSA DA SILVEIRA",
+      "evidencia": "Exonerar, APARECIDA\nCRISTIANA BARBOSA DA SILVEI-\nRA, portadora da Cédula de Identi-\ndade RG n.º 001381807-SSP/MS e\nCPF n.º 000.004.071-19",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DISPÕE SOBRE A MODALIDADE\nDE LICITAÇÃO DENOMINADA\nPREGÃO PARA AQUISIÇÃO DE\nBENS E SERVIÇOS",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Confederação Nacional de Municípios",
+      "evidencia": "IV – a Confederação Nacional de\nMunicípios é a entidade respon-\nsável pelo apoio técnico e opera-\ncional, que atuará como provedo-\nra do sistema eletrônico de com-\npras denominado Cidadecompras;",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 10.12,
+      "contratado_cnpj": null,
+      "contratado": "LAURA VIVIANE GOMES DE OLIVEIRA",
+      "evidencia": "no valor de R$\n10,12 (dez reais e doze centavos), a\nServidora LAURA VIVIANE GOMES\nDE OLIVEIRA, Chefe de Divisão\nAdministrativo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 70,
+      "contratado_cnpj": "860.806.441-34",
+      "contratado": "CLAUDETE TEODORO DE SOUZA PAULINO",
+      "evidencia": "no valor de R$ 70,00\n(setenta reais), a Servidora CLAU-\nDETE TEODORO DE SOUZA PAU-\nLINO",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "810.298.451-15",
+      "contratado": "EUCI GARGANTINI LUGLIO",
+      "evidencia": "Nomeia, EUCI GARGANTI-\nNI LUGLIO,  titular da Cédula de\nIdentidade RG nº 4.000.3134-SSP/\nPR, inscrita no CPF nº\n810.298.451-15",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 115.62,
+      "contratado_cnpj": null,
+      "contratado": "EUCI GARGANTINI LUGLIO",
+      "evidencia": "115,62 (cento e quinze reais e ses-\nsenta e dois centavos), a Servidora\nEUCI GARGANTINI LUGLIO, Chefe\nde Divisão Administrativo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "006.406.611-81",
+      "contratado": "EDINA FRANCISCA DA SILVA",
+      "evidencia": "Nomeia, EDINA FRANCIS-\nCA DA SILVA,  titular da Cédula de\nIdentidade RG nº 001032293-SSP/\nMS, inscrita no CPF nº\n006.406.611-81",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 115.62,
+      "contratado_cnpj": null,
+      "contratado": "EDINA FRANCISCA DA SILVA",
+      "evidencia": "115,62 (cento e quinze reais e ses-\nsenta e dois centavos), a Servidora\nEDINA FRANCISCA DA SILVA, Che-\nfe de Divisão Administrativo",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "011.841.911-07",
+      "contratado": "JOELMA INÁCIO PAES",
+      "evidencia": "Nomeia, JOELMA INÁCIO\nPAES,  titular da Cédula de Identi-\ndade RG nº 001437725-SSP/MS,\ninscrita no CPF nº 011.841.911-07",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 40.21,
+      "contratado_cnpj": null,
+      "contratado": "JOELMA INÁCIO PAES",
+      "evidencia": "40,21 (quarenta reais e vinte e um\ncentavos), a Servidora JOELMA INÁ-\nCIO PAES",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.755.711-61",
+      "contratado": "LÁZARA KÁTIA FERREIRA SANTANA",
+      "evidencia": "Nomeia LÁZARA KÁTIA\nFERREIRA SANTANA,  titular da\nC.I. nº 001414051-SSP/MS e CPF\nnº 000.755.711-61",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 33.63,
+      "contratado_cnpj": null,
+      "contratado": "LÁZARA KÁTIA FERREIRA SANTANA",
+      "evidencia": "33,63 (trinta e três reais e sessenta\ne três centavos), a Servidora LÁZA-\nRA KÁTIA FERREIRA SANTANA",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "000.004.071-19",
+      "contratado": "APARECIDA CRISTIANA BARBOSA DA SILVEIRA",
+      "evidencia": "Nomeia APARECIDA CRIS-\nTIANA BARBOSA DA SILVEIRA,  ti-\ntular da C.I. nº 001381807-SSP/MS\ne CPF nº 000.004.071-19",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PUBLICA A ESTRUTURA ADMI-\nNISTRATIVA DA SECRETARIA\nMUNICIPAL DE TRANSPORTES,\nURBANIZAÇÃO E OBRAS PÚBLI-\nCAS.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Averaldo Batista de Amorim",
+      "evidencia": "Nomear em primeira e\nsegunda instância a Junta de Re-\ncursos Fiscais da Prefeitura Mu-\nnicipal",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "a pessoa concursada abaixo\nrelacionada, classificada no Concur-\nso Público realizado no dia 05 de\noutubro de 2003",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Objeto:  Contratação de Empresa\npara Prestação de serviços de\nObras e Engenharia – Execução\nde Drenagem  de Águas Pluviais\nJd Buenos Aires",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Tomada de Preços nº 001/2005\nProcesso 6.247/2005\n\nObjeto: Aquisição de 01 (um) Tra-\ntor Agrícola.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 51000,
+      "contratado_cnpj": null,
+      "contratado": "Tago Auditoria & Assessoria S/C Ltda",
+      "evidencia": "Nota de Anulação de Empenho n°\n550\nValor: R$ 51.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Delta Engenharia e Construções Ltda",
+      "evidencia": "Extrato do 2° Termo Aditivo ao Con-\ntrato 341/2004\nProcesso: 5669/2004\nConvite: 019/20004",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Delta Engenharia e Construções Ltda",
+      "evidencia": "Extrato do 2° Termo Aditivo ao Con-\ntrato 355/2004\nProcesso: 5999/2004\nTomada De Preços 027/2004",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5200,
+      "contratado_cnpj": null,
+      "contratado": "Elen Auditoria e Consultoria Ltda",
+      "evidencia": "Amparo Legal: Lei n.º 8.666/93, arti-\ngo 25 Inciso II c/c o artigo 13 Inciso\nII e VI",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 706967.46,
+      "contratado_cnpj": "01.945.088/0001-87",
+      "contratado": "Delta Engenharia e Construções Ltda",
+      "evidencia": "Empresa Vencedora: Delta Engenha-\nria e Construções Ltda CNPJ nº\n01.945.088/0001-87, com preço glo-\nbal de R$ 706.967,46.",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    }
+  ]
+}

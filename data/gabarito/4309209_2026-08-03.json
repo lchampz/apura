@@ -1,0 +1,266 @@
+{
+  "territory_id": "4309209",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 4466,
+      "contratado_cnpj": "23.450.809/0001-10",
+      "contratado": "23.450.809 VLADIMIR OLIVEIRA DO CANTO",
+      "evidencia": "DISPENSA DE LICITAÇÃO: 50/2026PROCESSO: 362/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: 23.450.809 VLADIMIR OLIVEIRA DO CANTO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "João Vitor Ayroso de Alencastro Campos",
+      "evidencia": "Art. 1º São nomeados no Conselho Municipal da Saúde - CMS, representando o Sindicato dos Trabalhadores Públicos e Servidores",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Noemi Cornellus Taca",
+      "evidencia": "Art. 1º São nomeadas no Conselho Municipal da Saúde - CMS, representando a Associação Unidos por Um Bem Maior - AUBEM,",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Tatiane Teixeira  Mulet",
+      "evidencia": "Benefícios do Instituto de Previdência dos Servidores Municipais de Gravataí, nomeada por meio do Decreto nº 24.328/2026.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Guilherme  de  Oliveira  Castanho",
+      "evidencia": "Castanho, matrícula nº 30190-4, do cargo em comissão de Assessor Jurídico da Procuradoria-Geral do Município",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 1500,
+      "contratado_cnpj": null,
+      "contratado": "LIANE DA S. PEREIRA",
+      "evidencia": "TERMO DE DISPENSA DE LICITAÇÃO Nº 05/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Nádia Cristina dos Santos Jaques",
+      "evidencia": "Interromper a licença prêmio concedida à servidora Nádia Cristina dos Santos Jaques",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JUAREZ PEREIRA DA SILVEIRA",
+      "evidencia": "Homologa a adesão ao Programa de Incentivo à Demissão Voluntária - PDV.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOEL  SANTOS  DA  SILVEIRA",
+      "evidencia": "cargo  de  Vigia  de  Escola  Municipal,  03  (três)  meses  de  Licença-Prêmio  Assiduidade",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AURELISE BRAUN NEVES MOREIRA",
+      "evidencia": "Conceder  5  (cinco)  dias  de  férias  regulamentares,  a  partir  de  17  de  agosto  de  2026,  à  Secretária  Municipal  da  Educação,",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROBERTA KELLER MARQUES",
+      "evidencia": "3.383/2023, à servidora ROBERTA KELLER MARQUES, matrícula n° 12682-9, lotada na SMASP, no cargo de Guarda Municipal",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LILIAN GEISEKELE DA SILVA FRANCISCO",
+      "evidencia": "Retificar  a  Portaria  nº  5.727,  de  24  de  julho  de  2026,  que  concede  saldo  de  férias  regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA  CARINA  SANTOS  DO  NASCIMENTO",
+      "evidencia": "SMS, no cargo de Odontóloga, Licença por motivo de doença em pessoa da família no dia 08 de julho de 2026.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "KARINE  DE  ALMEIDA  MULLER",
+      "evidencia": "doença em pessoa da família a contar de 27 de julho de 2026.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RITA DE CASSIA BALDONI DA SILVA",
+      "evidencia": "cargo de Enfermeira, 30 (trinta) dias de Licença por motivo de doença em pessoa da família a contar de 28 de julho de 2026.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DANIELA DAVILA DIAS CARDOSO",
+      "evidencia": "1.  Conceder à servidora municipal  DANIELA DAVILA DIAS CARDOSO,  matrícula n° 35757-1,  lotada na SMED,",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GERSON MENEZES NUNES",
+      "evidencia": "Conceder  horário  especial  de trabalho,  no período de 12/08/2026 a 23/12/2026,  ao servidor  estudante GERSON",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSEANE BECKER SOARES",
+      "evidencia": "municipal estatutária JOSEANE BECKER SOARES, matrícula n° 31134-2, lotada na SMED, admitida em 04 de maio de 2026.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LEONARDO SILVEIRA TEIXEIRA",
+      "evidencia": "Exonerar  do  cargo  de  Agente  Administrativo  II,  a  pedido  e  a  contar  de  18  de  agosto  de  2026",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JEFERSON  PAULO  INACIO  DE  MELLO",
+      "evidencia": "Revogar a convocação para Regime Especial de Trabalho ? Regime de Plantão, concedida por meio da Portaria nº 4.929/2022",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "29.920.228/0001-81",
+      "contratado": "DDC  IMUNIZAÇÕES  LTDA",
+      "evidencia": "contratual  por  parte  da  empresa DDC  IMUNIZAÇÕES  LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "09.110.229/0001-53",
+      "contratado": "SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA",
+      "evidencia": "contratual  por  parte  da  empresa SÃO  LOURENÇO  COMÉRCIO  DE  PRODUTOS  DE  LIMPEZA  LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "93.920.361/0001.37",
+      "contratado": "REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA",
+      "evidencia": "contratual por parte da empresa REIFLEX INDUSTRIA E COMÉRCIO DE MÓVEIS LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "33.393.503/001-23",
+      "contratado": "J BORELLA & BORELLA LTDA",
+      "evidencia": "contratual por parte da empresa J BORELLA & BORELLA LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "22.160.735/0001-15",
+      "contratado": "AMBIENTALMAX SOLUÇÕES",
+      "evidencia": "penalidade de ADVERTÊNCIA, nos termos da decisão, à acusada.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "44.639.579/0001-02",
+      "contratado": "OESTE  PRODUTOS  DE  LIMPEZA  LTDA",
+      "evidencia": "apurou  a  acusação  de  descumprimento  contratual  por  parte  da  pessoa  jurídica  OESTE  PRODUTOS  DE  LIMPEZA  LTDA",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
+}

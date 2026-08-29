@@ -1,0 +1,116 @@
+{
+  "territory_id": "4109302",
+  "date": "2021-12-02",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "453.060.879-49",
+      "contratado": "Antonia de Fátima do Nascimento da França",
+      "evidencia": "Art. 1º Reintegrar ao cargo a servidora Antonia de Fátima do Nascimento da França, Matricula 1164/9, portadora do RG 1.808.358 SSP/PR e CPF 453.060.879-49, cargo Professora F",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 2000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Abrir no orçamento programado do Município, para o exercício de 2021, Crédito Adicional Suplementar, no valor de R$ 2.000,00 (dois mil reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Polyana Michels Marinello",
+      "evidencia": "Art. 1º Conceder Licença Maternidade em conformidade com Atestado Médico à servidora abaixo relacionada",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONCURSO PÚBLICO 001/2021 – GERAL - COMUNICADO 01",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 163/2021",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "502.677.799-68",
+      "contratado": "Cícera Correia da Conceição",
+      "evidencia": "Art. 1º Revogar benefício de pensão por morte de Cícera Correia da Conceição, Matrícula n° 25/6, portador(a) da Cédula de Identidade Civil RG. n.º 5.157.617-9 SSP/PR, inscrita no CPF n° 502.677.799-68",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2500,
+      "contratado_cnpj": null,
+      "contratado": "Associação Comunitária Bairro Cazella",
+      "evidencia": "Associação Comunitária Bairro Cazella 01 2.500,00 Apto",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 4300,
+      "contratado_cnpj": null,
+      "contratado": "Yasmin Bernardi Braz",
+      "evidencia": "Yasmin Bernardi Braz 04 4.300,00 Apto",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 2500,
+      "contratado_cnpj": null,
+      "contratado": "Matheus Welington Picolli MEI",
+      "evidencia": "Matheus Welington Picolli MEI 01 2.500,00 Apto",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CHAMAMENTO PÚBLICO Nº 009/2021\nRESULTADO DE HABILITAÇÃO, JULGAMENTO.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 18000,
+      "contratado_cnpj": "42.422.253/0001-01",
+      "contratado": "EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA – DATAPREV S.A.",
+      "evidencia": "INEXIGIBILIDADE de licitação para Contratação do sistema COMPREV da Previdência para Fundo de Previdência do município, com base no artigo 25 inciso I da Lei Federal nº 8.666/93",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

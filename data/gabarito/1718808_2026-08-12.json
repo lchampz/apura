@@ -1,0 +1,46 @@
+{
+  "territory_id": "1718808",
+  "date": "2026-08-12",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "XXX.XXX.XX1-64",
+      "contratado": "TAYMARA COSTA LIMA DE MELO",
+      "evidencia": "Art. 1º Nomear, a partir de 09 de fevereiro de 2026, a Sra. TAYMARA COSTA LIMA DE MELO, inscrita no CPF sob nº XXX.XXX.XX1-64, no Cargo Comissionado de Secretária Executiva dos Conselhos",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5000,
+      "contratado_cnpj": "008.188.961-59",
+      "contratado": "SELCIANO MARTINS DE SOUSA",
+      "evidencia": "EXTRATO DE TERMO ADITIVO AO CONTRATO Nº 140/2025, assinado em 05/08/2026. Objeto: Primeiro Termo Aditivo de Prazo ao Contrato de nº 140/2025 cujo objeto é a Locação de imóvel Urbano para instalação de almoxarifado",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5000,
+      "contratado_cnpj": "008.188.961-59",
+      "contratado": "SELCIANO MARTINS DE SOUSA",
+      "evidencia": "Processo Administrativo nº 134/2025. Modalidade: Inexigibilidade nº 028/2025. CONTRATANTE: Secretaria de Educação, CNPJ nº 29.989.975/0001-76",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Diário Oficial do Município INSTITUÍDO PELA LEI MUNICIPAL N° 064/2014  Rua Manoel Matos nº 210, Centro, CEP: 77.980-000 – Sampaio - TO",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

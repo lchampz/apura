@@ -1,0 +1,46 @@
+{
+  "territory_id": "2920908",
+  "date": "2024-03-06",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 162000,
+      "contratado_cnpj": "08.279.326/0001-01",
+      "contratado": "F.A.M COM. ATACADISTA DE ALIMENTOS LTDA.",
+      "evidencia": "ADJUDICA os itens constantes do Processo de Licitação nº 001/2024, modalidade Pregão Eletrônico nº 001/2024, cujo objeto é a aquisição de 9.000 kg (nove mil quilogramas de peixe congelado, tipo corvina",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "27.486.182/0138-63",
+      "contratado": "VIAÇÃO ÁGUIA BRANCA S A",
+      "evidencia": "2º TERMO DE APOSTILAMENTO AO CONTRATO ADMINISTRATIVO Nº. 052/2022 FMAS",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 162000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AUTORIZAÇÃO DE CONTRATAÇÃO DECORRENTE DO PROCESSO Nº001/2024\n\nPREGÃO ELETRÔNICO N° 001/2024",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLÁUDIO ROBERTO SANTOS MOREIRA",
+      "evidencia": "O Pregoeiro do Município de Mascote/BA, designado pelo Decreto Municipal nº 064/2021 de 26 de fevereiro de 2021",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

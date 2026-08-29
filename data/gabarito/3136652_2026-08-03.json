@@ -1,0 +1,186 @@
+{
+  "territory_id": "3136652",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ASSOCIAÇÃO DE SERVIÇOS COMPOSTOS INTEGRADOS A PARCERIAS PÚBLICAS PRIVADAS",
+      "evidencia": "fica HOMOLOGADO o presente certame, convocando-se a OSC vencedora para a assinatura do Termo de Colaboração, nos termos do Edital.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JAQUELINE FILOMENA FERREIRA DA SILVA",
+      "evidencia": "Art.1º - Nomear o (a) Servidor (a) JAQUELINE FILOMENA FERREIRA DA SILVA, inscrito no CPF: XXX.XXX.XXX-XX no cargo de ASSESSOR I lotado (a) na SECRETARIA MUNICIPAL DE GOVERNO E COMUNICAÇÃO a partir de 08/07/2026",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FRANCIELE CRISTINA MORAIS",
+      "evidencia": "Art.1º - Nomear o (a) Servidor (a) FRANCIELE CRISTINA MORAIS, inscrito no CPF: XXX.XXX.XXX-XX no cargo de ASSESSOR II lotado (a) na SECRETARIA MUNICIPAL DE ADMINISTRACAO a partir de 02/07/2026",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LOHRANY ARIEL DOS SANTOS",
+      "evidencia": "Conceder Prorrogação da Licença Para Tratar de Interesse Particular sem remuneração, conforme artigo 98 da Lei Complementar nº 227 de 03 de abril de 2024",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LIRIAN ANGELICA REZENDE DE MORAES",
+      "evidencia": "Art.1º - Exonerar a pedido o (a) Servidor (a) LIRIAN ANGELICA REZENDE DE MORAES no cargo de PEDAGOGO DA EDUCACAO BASICA",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": 2124.95,
+      "contratado_cnpj": null,
+      "contratado": "RAELLY GONCALVES ROCHA",
+      "evidencia": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 426/2026 Firmado entre o Município de Juatuba e RAELLY GONCALVES ROCHA Objeto: Prestação de Serviços na função de MONITOR CUIDADOR Valor: R$ 2.124,95",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": 8047.6,
+      "contratado_cnpj": null,
+      "contratado": "LIDIANE MARA DOS SANTOS",
+      "evidencia": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 427/2026 Firmado entre o Município de Juatuba e LIDIANE MARA DOS SANTOS Objeto: Prestação de Serviços na função de ENFERMEIRO PSF",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RODRIGO GODINHO VIANA MAIA",
+      "evidencia": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 394/2024 firmado entre o Município de Juatuba e RODRIGO GODINHO VIANA MAIA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THYAGO SANTOS GONCALVES",
+      "evidencia": "TERCEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 032/2025 firmado entre o Município de Juatuba e THYAGO SANTOS GONCALVES",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AGNUS DE OLIVEIRA E SILVA",
+      "evidencia": "PRIMEIRO TERMO DE ADITAMENTO AO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 475/2025 firmado entre o Município de Juatuba e AGNUS DE OLIVEIRA E SILVA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão Eletrônico nº 90058/2026, PA 177/2026 – Prestação de serviços de locação de terminal de controle de acesso com autenticação multibiométrica",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 170000,
+      "contratado_cnpj": null,
+      "contratado": "Associação de Pais e Amigos dos Excepcionais de Juatuba – APAE",
+      "evidencia": "Aprovar o Plano de Trabalho da Associação de Pais e Amigos dos Excepcionais de Juatuba – APAE referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de 170.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 80000,
+      "contratado_cnpj": null,
+      "contratado": "Centro Social dos Bairros Unidos do Distrito de Francelinos",
+      "evidencia": "Aprovar o Plano de Trabalho do Centro Social dos Bairros Unidos do Distrito de Francelinos referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 80.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 200000,
+      "contratado_cnpj": null,
+      "contratado": "AMADEC - Associação dos Moradores dos Bairros Diamantina e Carioca",
+      "evidencia": "Aprovar o Plano de Trabalho da Associação dos Moradores dos Bairros Diamantina e Carioca, referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 200.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 150000,
+      "contratado_cnpj": null,
+      "contratado": "Associação Comunitária do Bairro Cidade Satélite",
+      "evidencia": "Aprovar o Plano de Trabalho da Associação Comunitária do Bairro Cidade Satélite,  referente ao recurso do  FIA – Fundo da Infância  e da Adolescência, no valor de R$ 150.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDREA FERNANDES TAMPIERI",
+      "evidencia": "Conceder aposentadoria voluntária por idade com PROVENTOS PROPORCIONAIS a contar de 01 DE AGOSTO DE 2026",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIA APARECIDA SANTOS SOARES",
+      "evidencia": "MARIA APARECIDA SANTOS SOARES, matrícula nº 001710 inscrito(a) no CPF sob o nº 0XX.XXX.XXX-XX, PIS/PASEP sob o nº XXX.XXX.XXX-X1, detentor(a) do cargo efetivo de AGENTE DE SERVIÇOS ESCOLARES DA ED. BASICA",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSE DOS SANTOS GUIMARAES",
+      "evidencia": "JOSE DOS SANTOS GUIMARAES, matrícula nº 001582 inscrito(a) no CPF sob o nº XXX.XXX.2XX-XXX, PIS/PASEP sob o nº 1XX.XXXXX.XX.4, detentor(a) do cargo efetivo de GUARDA PATRIMONIAL",
+      "fonte_decisao": "residuo-nao-revisado"
+    }
+  ]
+}

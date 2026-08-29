@@ -1,0 +1,36 @@
+{
+  "territory_id": "4109302",
+  "date": "2021-12-09",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 20831.04,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO N.º 5075/2021\n \nSÚMULA: Dispõe sobre Abertura de Crédito Adicional Suplementar e estabelece outras providências.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3750,
+      "contratado_cnpj": "42.018.950/0001-93",
+      "contratado": "ANDREIA SORNBERGER DE MORAES ME",
+      "evidencia": "resolvem aditar o quantitativo do contrato, bem como a cláusula do valor em 10,34% (dez virgula trinta e quatro por cento) ou R$ 3.750,00 (três mil setecentos e cinquenta reais), passando o valor total de R$ 36.250,00 (trinta e seis mil duzentos e cinquenta reais) para R$ 40.000,00 (quarenta mil reais).",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Comunicamos a alteração do aviso de homologação e extrato do contrato da licitação acima, datado de 07.12.2021, publicado no Diário Oficial Eletrônico do Município, Edição nº 148 de 08.12.2021 fls. 04",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

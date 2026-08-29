@@ -1,0 +1,236 @@
+{
+  "territory_id": "5201405",
+  "date": "2022-10-27",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 44056095.35,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "no valor de R$ 44.056.095,35 , para reforço das seguintes dotações orçamentarias:",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3123107.45,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "inscrições em Restos a Pagar do Passivo Financeiro da Prefeitura Municipal de \nAparecida de Goiânia - Gestão 03, no valor de R$   3.123.107,45",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "29.180.983/0001-77",
+      "contratado": "EMPREENDIMENTO IMOBILIÁRIO JARDIM DOS IPES - SPE LTDA",
+      "evidencia": "Dispõe sobre remembramento e desmembramento de imóveis situados no lotea-\nmento JARDIM IPÊ, neste município.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "loteamento denominado Marista Sul em Aparecida de Goiânia, objeto de procedi-\nmento administrativo, fica classificada como REGULARIZAÇÃO FUNDIÁRIA \nURBANA DE INTERESSE SOCIAL – REURB “S”",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º Fica declarado ponto facultativo, no âmbito da Administração Pública Mu-\nnicipal, o dia 28 de outubro de 2022",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "040.179.501-24",
+      "contratado": "DANYELLE CALDEIRA SILVA",
+      "evidencia": "Art. 1º - Fica nomeado (a) o (a) senhor (a), DANYELLE CALDEIRA SILVA, \nCPF – 040.179.501-24, para ocupar em comissão o cargo de COORDENADOR \n(A) – CRAS III - GARAVELO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "837.141.381-53",
+      "contratado": "WEILER RUEDA DA COSTA BORGO",
+      "evidencia": "para ocupar em comissão o cargo de ASSESSOR \nESPECIAL III, constantes do quadro de pessoal da Administração Municipal, \ncom vencimento nível AED-1.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "553.779.205-20",
+      "contratado": "INES ROSANA NEVES DE SOUZA",
+      "evidencia": "para ocupar em comissão o cargo de CHEFE DE UNI-\nDADE DE SAUDE - UBS JARDIM DOS BURITIS",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "018.263.351-96",
+      "contratado": "MARCIUS ERNANE NUNES SILVA",
+      "evidencia": "do cargo em comissão deASSESSOR ESPECIAL I, na SE-\nCRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "THATIANY DE JESUS SILVA BERNARDES",
+      "evidencia": "DEMITIR O (A) SERVIDOR (A),THATIANY DE JESUS SILVA BERNAR-\nDES, POR ABANDONO DE CARGO E DÁ OUTRAS PROVIDENCIAS.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "837.909.931-15",
+      "contratado": "GENI MADUREIRA DE PINHO",
+      "evidencia": "Art. 1º Exonerar em virtude da  APOSENTADORIA,  a partir de 01/08/2022, \no (a) servidor (a) GENI MADUREIRA DE PINHO",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOÃO BATISTA DORNELES GOMES",
+      "evidencia": "II- Aplica-se pena de ADVERTÊNCIA POR ESCRITO, por incorrer na se-\nguinte infração capitulada",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DIONISIA ANA ROSA",
+      "evidencia": "I – Conceder Licença Prêmio, remunerada ao (a) servidor (a)DIONISIA ANA \nROSA por (03) três meses",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 599040,
+      "contratado_cnpj": "00.083.334/0001-76",
+      "contratado": "ACTIONLASER ENGENHARIA, CONSULTORIA E \nINFORMATICA EIRELI",
+      "evidencia": "VALOR: R$ 599.040,00 (quinhentos e noventa e nove mil e quarenta reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 24506,
+      "contratado_cnpj": "06.065.614/0001-38",
+      "contratado": "SUPERMEDICA DISTRIBUIDORA HOSPITALAR EIRELI",
+      "evidencia": "Constitui objeto do contrato a aquisição de produtos para tratamento \nde feridas, visando abastecer as unidades de saúde do Município de Aparecida de \nGoiânia-Goiás",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "14.394.884/0001-32",
+      "contratado": "B&J. COM. LTDA",
+      "evidencia": "Ressaltamos que a Seinfra está totalmente sem estoque dos produtos solicitados, \ne no momento não está executando nenhum tipo de serviço de manutenção no sis-\ntema de drenagem em todo município.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "fica ADIADA para o dia 30 de novembro de 2022, às 9h, em razão da retificação \nda qualificação técnica",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "de empresa para fornecimento de pneus para frota de veículos da Secretaria de \nEducação, que compõem o Transporte Escolar.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "479.294.991-20",
+      "contratado": "Cássia Regina Mendes da Silva",
+      "evidencia": "reduzir a \nmulta formal aplicado ao valor equivalente de 62,50 UVFA’s.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 264629.1,
+      "contratado_cnpj": "04.724.729/0001-61",
+      "contratado": "MAXLAB PRODUTOS PARA DIAGNOSTICOS E \nPESQUISAS LTDA",
+      "evidencia": "Valor total de R$: 264.629,10 (duzentos e sessenta e quatro mil, seiscentos e vinte e nove reais e dez \ncentavos)",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 24688586.32,
+      "contratado_cnpj": "09.528.940/0001-22",
+      "contratado": "VALE NORTE CONSTRUTORA LTDA",
+      "evidencia": "prorrogando seu \nprazo de vigência por mais 12 (doze) meses, ou seja, do dia 15 de outubro de 2022 \na 15 de outubro de 2023.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 253458.24,
+      "contratado_cnpj": "33.380.006/0001-90",
+      "contratado": "BJ CONSTRUTORA EIRELI",
+      "evidencia": "serviços essenciais por sua natureza, podendo-se destacar: Operações tapa bu-\nracos, pavimentação asfáltica pela administração direta, recapeamento das vias \npavimentadas (nos locais onde os serviços de tapa buracos já não são suficientes, \netc), sem a devida cobertura contratual.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE NOTIFICAÇÃO DA AUTUAÇÃO POR \nINFRAÇÃO DE TRÂNSITO Nº 63/2022",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

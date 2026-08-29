@@ -1,0 +1,46 @@
+{
+  "territory_id": "1718808",
+  "date": "2026-08-18",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANTÔNIO WEVERTHON ALVES FERREIRA GRAJAÚ",
+      "evidencia": "DECRETO Nº 0125/2026, DE 18 DE AGOSTO DE 2026.\n\nDispõe  sobre  a  Convocação  para  Posse  de  Excedentes  no\nConcurso Público, concernente ao Edital nº 001/2023",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CONSIDERANDO o Decreto Municipal nº 0124/2026, de 17 de agosto de 2026, que Dispõe sobre a Nomeação de Excedentes no Concurso Público",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art.  1º  Fica  Decretado  FERIADO  MUNICIPAL  no  âmbito  da\nAdministração Pública Municipal, órgãos públicos, sociedade de\neconomia mista federal, empresas públicas, privadas, federais e\nbancos,  o  dia  21/08/2026,  em  comemoração  ao  “Dia  do\nEvangélico”",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 54000,
+      "contratado_cnpj": "44.279.832/0001-64",
+      "contratado": "TRIBUTARI ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA",
+      "evidencia": "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO Nº\n148/2025,  assinado  em  18/08/2026. [...] Modalidade: Dispensa sem Disputa nº 038/2025. [...] Valor  Global:  R$ 54.000,00 (cinquenta  e\nquatro mil reais)",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

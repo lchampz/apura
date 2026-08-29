@@ -1,0 +1,176 @@
+{
+  "territory_id": "3512605",
+  "date": "2026-08-07",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO RETIFICADO Nº 16/2026 PROCESSO LICITATÓRIO Nº 60/2026 EDITAL Nº 18/2026",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 43507.8,
+      "contratado_cnpj": null,
+      "contratado": "PAULO CÉSAR CARDOSO",
+      "evidencia": "EXTRATO 1º TERMO DE ADITAMENTO CONTRATUAL PROCESSO LICITATÓRIO Nº 82/2025 INEXIGIBILIDADE Nº 11/2025 CONTRATO ADMINISTRATIVO Nº 52/2025 CONTRATADO: PAULO CÉSAR CARDOSO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSELI DE OLIVEIRA QUEIROZ",
+      "evidencia": "Ficam concedidos à funcionária ROSELI DE OLIVEIRA QUEIROZ, RG: 26.773.431-X, 30 (trinta) dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ALICE DE JESUS LIMA",
+      "evidencia": "Ficam concedidos à funcionária ALICE DE JESUS LIMA, RG: 57.406.588-X, 30 (trinta) dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "FERNANDA NERES BARBOSA DE LIMA",
+      "evidencia": "Fica concedida à funcionária FERNANDA NERES BARBOSA DE LIMA, RG: 46.834.967-4, admitida no cargo de ENFERMEIRO-II a 2ª Licença Prêmio em DESCANSO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Jair Batagin Junior; Kairo Dias da Costa; Hudson da Silva Trindade",
+      "evidencia": "DESIGNAR como gestor do contrato o servidor Jair Batagin Junior/Dirigente Municipal de Educação, e como fiscais do contrato os servidores Kairo Dias da Costa",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Processo nº 72/2026 - Dispensa nº 38/2026 – Contrato nº 57/2026, tendo por objeto a Contratação de empresa para elaboração de Projetos Elétricos Executivos",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VITORINO BATISTA VEIGA NETO",
+      "evidencia": "Fica concedida ao funcionário VITORINO BATISTA VEIGA NETO, RG: 18.111.038, admitido no cargo de MOTORISTA MUNICIPAL, a 2ª Licença Prêmio em DESCANSO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Marta Nogueira da Silva; Rosa Maria de Almeida Dias; Juliana Cristina Silva",
+      "evidencia": "Nomear COMISSÃO DE AVALIAÇÃO DE AMOSTRAS para análise e avaliação dos produtos apresentados por ocasião do processo de AQUISIÇÃO DE PRODUTOS DE HIGIENE, LIMPEZA E UTENSÍLIOS DE COZINHA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Ingra Tânia Mota Parente; Juliana Aparecida de Oliveira",
+      "evidencia": "DESIGNAR como gestora do contrato a servidora Ingra Tânia Mota Parente/Agente de Gestão, e como fiscal do contrato a servidora Juliana Aparecida de Oliveira/Assistente Social Municipal",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Processo nº 69/2026 - Dispensa nº 35/2026 - Contrato nº 55/2026, tendo por objeto a Aquisição de óculos completos (lentes e armação), destinados ao atendimento de munícipes adultos e infantis",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "322.501.498-28",
+      "contratado": "LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES",
+      "evidencia": "Fica concedido à funcionária municipal LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES, RG nº 29.066.624-7, CPF nº 322.501.498-28, admitida em 02/02/2026 no cargo de VICE-DIRETOR, o 4º QUINQUÊNIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "322.501.498-28",
+      "contratado": "LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES",
+      "evidencia": "Fica concedida à funcionária municipal LUCIMEIRE APARECIDA DE OLIVEIRA SIMÕES, RG nº 29.066.624-7, CPF nº 322.501.498-28, admitida em 02/02/2026 no cargo de VICE-DIRETOR, a SEXTA-PARTE",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "289.061.728-93",
+      "contratado": "ZELINDA FLOR DA SILVA",
+      "evidencia": "Fica concedido à funcionária municipal ZELINDA FLOR DA SILVA, RG nº 27.808.426-6, CPF nº 289.061.728-93, admitida em 07/11/2011 no cargo de PROFESSOR-I, o 4º QUINQUÊNIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "289.061.728-93",
+      "contratado": "ZELINDA FLOR DA SILVA",
+      "evidencia": "Fica concedida à funcionária municipal ZELINDA FLOR DA SILVA, RG nº 27.808.426-6 CPF nº 289.061.728-93, admitida em 07/11/2011 no cargo de PROFESSOR-I, a SEXTA-PARTE",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 100/2026 ... ALTERA A REDAÇÃO DO DECRETO Nº 113, DE 07 DE DEZEMBRO DE 2023, QUE REGULAMENTA ... AS CONTRATAÇÕES DIRETAS A QUE SE REFERE A LEI Nº 14.133, DE 01 DE ABRIL DE 2021",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 37800,
+      "contratado_cnpj": "46.634.192/0001-99",
+      "contratado": null,
+      "evidencia": "Fica alterado o Plano de Contratações Anual - PCA do Município de Coronel Macedo, para o exercício de 2026, mediante a inclusão do Item 44 - Contratação de serviços de terceiros - pessoa física",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

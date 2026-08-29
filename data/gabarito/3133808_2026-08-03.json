@@ -1,0 +1,246 @@
+{
+  "territory_id": "3133808",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONSTRUTORA SILVA E TOMAZ EMPREENDIMENTOS LTDA",
+      "evidencia": "QUINTO TERMO ADITIVO AO CONTRATO Nº 014/2023\nCONTRATANTE: MUNICÍPIO DE ITAÚNA\nCONTRATADA: CONSTRUTORA SILVA E TOMAZ EMPREENDIMENTOS LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 10000,
+      "contratado_cnpj": "16.813.719/0001-81",
+      "contratado": "Fundação Granja Escola São José",
+      "evidencia": "Valor total do repasse: R$10.000,00 (Dez mil reais), provenientes das Emendas Impositivas nº223 de 2025, referentes a Lei Orçamentária de 2026.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 10000,
+      "contratado_cnpj": "16.813.719/0001-81",
+      "contratado": "Fundação Granja Escola São José",
+      "evidencia": "TERMO DE INEXIGIBILIDADE DE CHAMAMENTO PÚBLICO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Camilla de Oliveira Busatti Alves",
+      "evidencia": "foi nomeada Sra. Camilla de Oliveira Busatti Alves, ocupante do cargo comissionado de Gerente Superior Administrativo, inscrita sob a matrícula 115.779-8, conforme Portaria da SEMDS, nº 1 de 17 de setembro de 2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Pedro Augusto Santos Almeida; Marcelo Moreira Magalhães; Neurivan Gonçalves Aguilar; Jéssica Graziele Antunes da Silva; Rosana Carla de Carvalho; Ednéia Sotero da Silva Alves",
+      "evidencia": "designa com fim único e exclusivo a comissão de monitoramento e avaliação da parceria instituída pela Portaria nº 6.183 de 11 de março de 2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE PUBLICAÇÃO 052-2026\nJULGAMENTO DE RECURSOS – 1ª INSTÂNCIA – JARI",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE PUBLICAÇÃO 054-2026\nJULGAMENTO DE RECURSOS – 1ª INSTÂNCIA – JARI",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Clelton de Faria Pacheco",
+      "evidencia": "Art. 1o Nomear Clelton de Faria Pacheco, CPF: XXX.XXX.XXX-XX, residente em Itaúna-MG, para provimento, a partir da presente data, do cargo comissionado de Gerente II – Gerência Administrativa, PC.12, Nível V-15",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Clelton de Faria Pacheco",
+      "evidencia": "TERMO DE POSSE\nNo vigésimo oitavo dia do mês de julho de 2026, perante o Excelentíssimo Prefeito do Município de Itaúna",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Clelton de Faria Pacheco",
+      "evidencia": "Art. 1o Exonerar, na presente data, o servidor público Clelton de Faria Pacheco, CPF: XXX.XXX.XXX-XX, do cargo comissionado de Subsecretário Municipal de Saúde, PC.05, Nível V-18",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Cristiane Alves de Oliveira",
+      "evidencia": "Art. 1o Exonerar, na presente data, a servidora pública Cristiane Alves de Oliveira, CPF: XXX.XXX.XXX-XX, do cargo comissionado de Chefe do Setor de Controle Interno, PC.17, Nível V-14",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Magdo Helder Marques",
+      "evidencia": "Art. 1o Nomear Magdo Helder Marques, CPF: XXX.XXX.XXX-XX, residente em Itaúna-MG, para provimento, a partir da presente data, do cargo comissionado de Subsecretário de Saúde, PC.05, Nível V-18",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Magdo Helder Marques",
+      "evidencia": "nomeado mediante Portaria de mesma data, para provimento do cargo comissionado de Subsecretário de Saúde, PC.05, Nível V-18",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 450000,
+      "contratado_cnpj": "13.761.170/0001-30",
+      "contratado": "INSTITUTO BRASILEIRO DE GESTÃO E PESQUISA - IBGP",
+      "evidencia": "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 71/2026 – Processo Administrativo nº 104/2026. Objeto: Contratação de instituição especializada para prestação de serviços de planejamento, organização e realização de Concurso Público",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO - EDITAL N.º 28/2026 ... para a aquisição de grupo gerador de energia, de 32 a 50Kva",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PREGÃO ELETRÔNICO - EDITAL N.º 33/2026 ... visando o registro de preços para a aquisição de registros de corte",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 65201.3,
+      "contratado_cnpj": "14.937.152/0001-20",
+      "contratado": "3 PODERES COMÉRCIO LTDA",
+      "evidencia": "Ata de Registro de Preço nº54/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: 3 PODERES COMÉRCIO LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 37999.98,
+      "contratado_cnpj": "30.083.358/0001-96",
+      "contratado": "BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA",
+      "evidencia": "Ata de Registro de Preço nº55/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 7300,
+      "contratado_cnpj": "55.103.526/0001-99",
+      "contratado": "MAIS COMÉRCIO E ASSESSORIA LTDA",
+      "evidencia": "Ata de Registro de Preço nº58/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MAIS COMÉRCIO E ASSESSORIA LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 208100,
+      "contratado_cnpj": "25.836.495/0001-14",
+      "contratado": "MERCEARIA CAMPOS E RABELO LTDA",
+      "evidencia": "Ata de Registro de Preço nº59/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MERCEARIA CAMPOS E RABELO LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 74089.5,
+      "contratado_cnpj": "51.565.187/0001-01",
+      "contratado": "NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA",
+      "evidencia": "Ata de Registro de Preço nº60/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "L. N. P. LTDA.",
+      "evidencia": "designa os servidores a seguir relacionados para compor Comissão de Processo Administrativo com a finalidade de apurar eventual responsabilidade da empresa L. N. P. LTDA.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "determina a abertura de Processo Seletivo Simplificado visando à contratação temporária de profissionais para atender às necessidades do Serviço Autônomo de Água e Esgoto - SAAE",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 37998.84,
+      "contratado_cnpj": "12.305.622/0001-07",
+      "contratado": "PONTUAL LOC CAR LTDA",
+      "evidencia": "2º Termo Aditivo ao Contrato nº 74/2025 (Pregão Eletrônico nº 01/2025). Objeto: locação de veículos leves. Contratada: PONTUAL LOC CAR LTDA",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

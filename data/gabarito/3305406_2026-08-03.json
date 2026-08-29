@@ -1,0 +1,166 @@
+{
+  "territory_id": "3305406",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Wecirléa Levindo da Costa Monteiro",
+      "evidencia": "Conceder 90 (noventa) dia(s) de licença prêmio por assiduidade, à servidora Wecirléa Levindo da Costa Monteiro, matrícula 10/3105-04 - DOC I - Professor Ensino Fundamental - 1º Segmento",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Bianca Soares de Jesus; Maria Victória Meneguitti Belo Moura; Tiago Andrade Vieira Maciel; Graziele Ramos Charles; Victorya Jesus Xavier de Almeida; Jorge Augusto Veiga Costa; Ely Felipe Souza Barboza; Aryella Silva Martins; Humberto de Mello Gonçalves; Marcelo Silva Soares",
+      "evidencia": "NOMEAR de acordo com o inciso inciso I do artigo 17 e artigos 61 a 71, da Lei Municipal nº. 2.609/2015, os candidatos aprovados no Concurso Público objeto do Edital nº. 001/2024, para o cargo efetivo",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Geisilaine Silvério de Souza",
+      "evidencia": "Exonerar  a pedido a servidora Geisilaine Silvério de Souza, ocupante do cargo efetivo de Auxiliar Educacional, matrícula nº 10/4539-01",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público o adiamento da Licitação – Pregão Eletrônico nº 15/2026,  cujo objeto é a Formação de Registro de Preços para futura e eventual contratação de serviços especializados para manutenção preventiva e corretiva dos equipamentos médico-hospitalares",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "realizará Pregão Eletrônico nº 25/2026, cujo objeto é Formação de registro de preços para futura e eventual aquisição de suprimentos de informática em atendimento às Secretarias Municipais",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "28.922.328/0001-84",
+      "contratado": "DROGARIAS SERRANA2 DE MACUCO LTDA",
+      "evidencia": "ATA N.01.9/2026 – DROGARIAS SERRANA2 DE MACUCO LTDA, inscrita no CNPJ sob o nº. 28.922.328/0001-84",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 311550,
+      "contratado_cnpj": "05.439.182/0001-15",
+      "contratado": "ELIZÂNGELA DE OLIVEIRA PONTE FAGUNDES SERVIÇOS MÉDICOS LTDA",
+      "evidencia": "ATA N.01.10/2026 – ELIZÂNGELA DE OLIVEIRA PONTE FAGUNDES SERVIÇOS MÉDICOS LTDA, inscrita no CNPJ Nº 05.439.182/0001-15",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 46047.4,
+      "contratado_cnpj": "14.878.232/0001-51",
+      "contratado": "DIAG RIO PRODUTOS PARA LABORATÓRIO LTDA",
+      "evidencia": "TERMO ADITIVO A ATA RP N. 01.32025 – DIAG RIO PRODUTOS PARA LABORATÓRIO LTDA, inscrita no CNPJ Nº 14.878.232/0001-51",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 11250,
+      "contratado_cnpj": "36.496.065/0001-17",
+      "contratado": "IMUNI HOUSE DEDETIZAÇÃO LTDA",
+      "evidencia": "EXTRATO DE TERMO ADITIVO  Nº 03.75/2024 ... IMUNI HOUSE DEDETIZAÇÃO LTDA CNPJ nº 36.496.065/0001-17 ... VALOR R$ 11.250,00(onze mil, duzentos e cinquenta reais)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 60000,
+      "contratado_cnpj": null,
+      "contratado": "Ulysses de Oliveira Miranda Carvalho",
+      "evidencia": "ADJUDICA E HOMOLOGA a Inexigibilidade nº 2/2026, processo administrativo nº. 6791/2026, que tem por objeto a locação do imóvel não residencial localizado na Rua Drº. Antônio Aguiar, nº. 109",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 4600,
+      "contratado_cnpj": "68.020.360/0001-99",
+      "contratado": "68.020.360 RONALDI DOS SANTOS DE CARVALHO",
+      "evidencia": "ADJUDICA E HOMOLOGA a Inexigibilidade nº 3/2026, Processo Administrativo nº. 7154/2026, que tem por objeto a Contratação de empresa especializada para fornecimento e instalação de 02 (duas) portas de vidro temperado (blindex)",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5600,
+      "contratado_cnpj": "65.974.745/0001-05",
+      "contratado": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+      "evidencia": "Inexigibilidade nº 22/2026, Processo Administrativo nº. 7014/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Boa Sorte",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 10900,
+      "contratado_cnpj": "65.974.745/0001-05",
+      "contratado": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+      "evidencia": "Inexigibilidade nº 23/2026, Processo Administrativo nº. 7015/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Santa Cruz",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 7800,
+      "contratado_cnpj": "65.974.745/0001-05",
+      "contratado": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+      "evidencia": "Inexigibilidade nº 24/2026, Processo Administrativo nº. 7016/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada do Brogonha",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 5900,
+      "contratado_cnpj": "65.974.745/0001-05",
+      "contratado": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+      "evidencia": "Inexigibilidade nº 25/2026, Processo Administrativo nº. 7018/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada do Souza, Pião",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 2800,
+      "contratado_cnpj": "65.974.745/0001-05",
+      "contratado": "65.974.745 MAURÍCIO GONÇALVES GOMES",
+      "evidencia": "Inexigibilidade nº 26/2026, Processo Administrativo nº. 7019/2026, que tem por objeto a Contratação de empresa especializada em prestação de serviço de Poda de árvores e arbustos na Estrada da Minerva",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

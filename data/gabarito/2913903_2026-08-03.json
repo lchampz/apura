@@ -1,0 +1,56 @@
+{
+  "territory_id": "2913903",
+  "date": "2026-08-03",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 294232.91,
+      "contratado_cnpj": "23.425.927/0001-79",
+      "contratado": "ENERGIZALIFE REFRIGERAÇÃO LTDA",
+      "evidencia": "PRIMEIRO TERMO ADITIVO À ATA DE REGISTRO DE PREÇO PARA A EVENTUAL CONTRATAÇÃO DE SERVIÇO DE MANUTENÇÃO EM APARELHOS DE AR CONDICIONADO, NA FORMA QUE INDICA.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 12959.46,
+      "contratado_cnpj": "23.425.927/0001-79",
+      "contratado": "ENERGIZALIFE REFRIGERAÇÃO LTDA",
+      "evidencia": "acrescido do valor de R$12.959,46 (doze mil, novecentos e cinquenta e nove reais e quarenta e seis centavos), por força do presente aditivo.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "PATRÍCIA SOUZA DOS SANTOS",
+      "evidencia": "Art. 1.º - Nomear a Conselheira Tutelar, PATRÍCIA SOUZA DOS SANTOS, eleita a 1.ª suplente em 01 de outubro de 2023, para compor o Conselho Tutelar da Criança e do Adolescente deste município",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANTONIO COSTA DE SANTANA",
+      "evidencia": "CONSIDERANDO a Portaria de nº 160 de 20 de julho de 2026, a qual concedeu férias por 30 dias ao Conselheiro Tutelar Titular, ANTONIO COSTA DE SANTANA, no período de 01 de agosto de 2026 a 30 de agosto de 2026.",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Art. 1º Prorrogar o prazo do PAA Nº 001/2026 por 15 (quinze) dias, para a conclusão dos trabalhos e elaboração do relatório final.",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

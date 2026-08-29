@@ -1,0 +1,46 @@
+{
+  "territory_id": "5003256",
+  "date": "2026-08-04",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANA PAULA NEVES LINS",
+      "evidencia": "Art. 1º TORNAR SEM EFEITOS a nomeação da Sr.ª. ANA PAULA NEVES LINS, \n\natravés da Portaria “P” n. 375 de 03 de junho de 2026",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": 16726783.02,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "BOLETIM   DIARIO TESOURARIA 31/07/2026",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": 51792356.3,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "BOLETIM   DIARIO TESOURARIA 03/08/2026",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1900000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "B.BRASIL - CUSTEIO    EMENDA              - 38.541-7 UNIÃO 1.900.000,00",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

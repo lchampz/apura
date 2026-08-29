@@ -1,0 +1,46 @@
+{
+  "territory_id": "2920908",
+  "date": "2012-06-26",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 689273.37,
+      "contratado_cnpj": "12.050.619/0001-90",
+      "contratado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "evidencia": "adjudicamos a contratação em favor da Empresa FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME, pessoa jurídica de direito privado, inscrita no CNPJ sob o n° 12.050.619/0001-90",
+      "fonte_decisao": "R17 adjudicacao-por-item"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 689273.37,
+      "contratado_cnpj": "12.050.619/0001-90",
+      "contratado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "evidencia": "HOMOLOGO a presente Licitação para que surta os seus efeitos jurídicos e legais e determino a contratação Empresa FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 689273.37,
+      "contratado_cnpj": "12.050.619/0001-90",
+      "contratado": "FERREIRA LIMA ENGENHARIA E CONSTRUÇÕES LTDA ME",
+      "evidencia": "EXTRATO DO CONTRATO N° 135/2012, REFERENTE PROCESSO ADMINISTRATIVO N° 214/2012, TOMADA DE PREÇO N° 002/2012",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Índice do diário\n\nLicitações\nLicitação - ADJ. T.P N°002/2012\nLicitação - HOM. T.P N°002/2012",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

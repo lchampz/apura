@@ -1,0 +1,656 @@
+{
+  "territory_id": "3133808",
+  "date": "2013-12-19",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RENATA NOGUEIRA GUIMARÃES MARINHO",
+      "evidencia": "CONCEDER – à servidora RENATA NOGUEIRA GUIMARÃES MARINHO, ocupante do cargo de provimento efetivo de “Técnico Legislativo”, nomeada através do “Ato Administrativo nº 023/2004, de 31 de maio de 2004” – “ADICIONAL POR TEMPO DE SERVIÇO A TÍTULO DE QUINQUÊNIO”",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÔNICA ANTUNES MOREIRA",
+      "evidencia": "CONCEDER “FÉRIAS REGULAMENTARES” à servidora MÔNICA ANTUNES MOREIRA, ocupante do cargo de provimento efetivo de “Agente Prático”",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANDRÉ FELIPE PENIDO",
+      "evidencia": "ANDRÉ FELIPE PENIDO, ocupante do cargo de provimento efetivo de “Zelador Porteiro”, nomeado através do“Ato Administrativo nº 015/2004, de 23 de março de 2004”",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCO ANTÔNIO GONÇALVES DE PAULA",
+      "evidencia": "MARCO ANTÔNIO GONÇALVES DE PAULA, ocupante do cargo de provimento efetivo de “Técnico Contábil”, nomeado através do “Ato Administrativo  nº  009/1996",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GEISIMARA SILVA SANTOS CASSEMIRO",
+      "evidencia": "GEISIMARA SILVA SANTOS CASSEMIRO, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeada através do“Ato Administrativo nº 016/2013",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GEISIANE TELES PARREIRAS",
+      "evidencia": "GEISIANE TELES PARREIRAS, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeada através do“Ato Administrativo nº 015/2013",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "IGOR RAMOS SILVA",
+      "evidencia": "IGOR RAMOS SILVA, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MÁRIO HENRIQUE NOGUEIRA DE OLIVEIRA E MOREIRA",
+      "evidencia": "MÁRIO HENRIQUE NOGUEIRA DE OLIVEIRA E MOREIRA, ocupante do cargo de provimento em comissão de “Assessor Parlamentar”, nomeado através do “Ato Administrativo  nº  002/2013",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "BÁRBARA POLINE MENDES OLIVEIRA",
+      "evidencia": "CONCEDER “RECESSO REMUNERADO” às estagiárias:\n\nA) BÁRBARA POLINE MENDES OLIVEIRA que firmou o “Termo de Compromisso de Estágio”",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CAROLINE ASSAD SILVA MITRE",
+      "evidencia": "CAROLINE ASSAD SILVA MITRE, que firmou o “Termo de Compromisso de Estágio”, com esta Casa Legislativa, com vigência a partir de 16/01/2013 a 31/03/14",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DAIANE TEIXEIRA CAMARGOS",
+      "evidencia": "DAIANE TEIXEIRA CAMARGOS,  que firmou o “Termo de Compromisso de Estágio”, com esta Casa Legislativa, com vigência a partir de 16/01/2013 a 31/12/2014",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSÉ WAGNER DE SOUZA",
+      "evidencia": "JOSÉ WAGNER DE SOUZA, ocupante do cargo de provimento em comissão de livre nomeação e exoneração de “Assessor de Gabinete de Vereador”, nomeado através do “Ato Administrativo nº 014/2013",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCOS VINÍCIUS FERREIRA LEAL",
+      "evidencia": "MARCOS VINÍCIUS FERREIRA LEAL, ocupante do cargo de provimento em comissão de “Assessor de Gabinete de Vereador”, nomeado através do “Ato Administrativo nº 018/2013",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GISELE DE OLIVEIRA PEIXOTO",
+      "evidencia": "DESTITUIR a partir de 31 de dezembro de 2013, a servidora  GISELE DE OLIVEIRA PEIXOTO da função de confiança de “controlador”",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAMON DE ALMEIDA PEREIRA",
+      "evidencia": "DESIGNAR e CONCEDER – a partir da janeiro de 2014 – ao  servidor RAMON DE ALMEIDA PEREIRA, ocupante do cargo de provimento efetivo de “Técnico Legislativo” ... o exercício da “função de confiança de controlador”, com a respectiva “GRATIFICAÇÃO” de 50% (cinquenta por cento)",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EMENDA À LEI ORGÂNICA Nº 03/2013\n\nEstabelece o voto aberto na Câmara de Vereadores de Itaúna, alterando os artigos 58 e 71 da Lei Orgânica Municipal",
+      "fonte_decisao": "R11 risco-democratico"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 12500,
+      "contratado_cnpj": null,
+      "contratado": "Predial e Manutenção Ltda",
+      "evidencia": "Primeiro Termo de Aditamento Contratual – acréscimo de valor contratual – ao Contrato de Prestação de Serviço nº 14/2012 celebrado entre a Câmara Municipal de Itaúna e a empresa Predial e Manutenção Ltda.",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 1236.25,
+      "contratado_cnpj": null,
+      "contratado": "META X INDÚSTRIA E COMÉRCIO LTDA",
+      "evidencia": "acréscimo de 25% (vinte e cinco por cento) ao valor do Contrato de Prestação de Serviços nº 22/2013,  firmado entre as partes em 12 de setembro",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 31549.8,
+      "contratado_cnpj": "07.929.575/0001-32",
+      "contratado": "Trindade Suporte e Consultoria Ltda",
+      "evidencia": "Sexto Termo Aditivo de Prorrogação  ao Contrato de Prestação de Serviços nº 12/2010 celebrado entre a Câmara Municipal de Itaúna e a empresa Trindade Suporte e Consultoria Ltda.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Édio Gonçalves Pinto; Hudson Bernardes; Leonardo Santos Rosenburg",
+      "evidencia": "Art. 1º Designar os vereadores abaixo relacionados para comporem a Comissão Especial que emitirá parecer sobre a Proposta de Emenda à Lei Orgânica nº 05/2013",
+      "fonte_decisao": "R11 risco-democratico"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 65434.86,
+      "contratado_cnpj": "02.131.390/0001-64",
+      "contratado": "ITAÚNA ARTE VÍDEO COMUNICAÇÃO PRODUÇÕES ARTÍSTICAS E JORNALÍSTICAS LTDA",
+      "evidencia": "prorrogação do Contrato de Prestação de Serviço Nº 16/2013,  passando este a vigorar até a data de 31 de Dezembro de 2014. VALOR GLOBAL DA PRORROGAÇÃO: Dá-se à presente prorrogação de contrato o valor global estimado de R$ 65.434,86",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 44496,
+      "contratado_cnpj": "14.320.018/0001-85",
+      "contratado": "PRESERVAR PRESTAÇÃO DE SERVIÇOS LTDA",
+      "evidencia": "prorrogação do Contrato de Prestação de Serviço nº 20/2013,  passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$44.496,00",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 7380,
+      "contratado_cnpj": "03.323.627/0001-71",
+      "contratado": "MAX COPY LTDA",
+      "evidencia": "prorrogação do contrato em epígrafe nos termos do artigo 57, inciso IV da Lei 8.666/93 ... o valor global estimado de R$7.380,00(sete mil trezentos e oitenta reais)",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 50000,
+      "contratado_cnpj": "13.444.766/0001-07",
+      "contratado": "VANDERLEI ALVES VITOR / SMF Predial e Manutenção LTDA",
+      "evidencia": "prorrogação do Contrato de Prestação de Serviço nº 14/2012,  passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$50.000,00 (cinquenta mil reais)",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 6700,
+      "contratado_cnpj": "02.968.985/0001-79",
+      "contratado": "JATTEL TELECOMUNICAÇÕES LTDA",
+      "evidencia": "prorrogação do Contrato de Prestação de Serviço nº 10/2009,  passando este a vigorar até a data de 05 de abril de 2014 ... o valor global estimado de R$6.700,00 (seis mil e setecentos reais)",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 10950,
+      "contratado_cnpj": "08.866.837/0001-20",
+      "contratado": "IBTECH ASSESSORIA E TECNOLOGIA DA INFORMAÇÃO LTDA-EPP",
+      "evidencia": "prorrogação do Contrato de Prestação de Serviços nº19/2009, passando este a vigorar até a data de 31 de maio de 2014 ... o valor global estimado de R$10.950,00",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 13392,
+      "contratado_cnpj": "03.323.627/0001-71",
+      "contratado": "MAX COPY LTDA",
+      "evidencia": "prorrogação do Contrato  de Prestação de Serviços de Locação de nº 04/2011, passando este a vigorar até a data de 31 de Dezembro de 2014 ... o valor global estimado de R$13.392,00",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESOLUÇÃO Nº 28/2013\n\nDisciplina a concessão, de forma condicional, do benefício da Gratificação Natalina aos vereadores da Câmara Municipal de Itaúna – MG",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RESOLUÇÃO Nº 27/2013 (Autor: Vereador Márcio Gonçalves Pinto) Altera o artigo 193 e revoga o artigo 197 do Regimento Interno da Câmara para abolir o voto secreto",
+      "fonte_decisao": "R11 risco-democratico"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "A Sec. Munic. de Educação e Cultura torna público que fará realizar licitação na modalidade Concorrência nº 15/13. Objeto: Contratação de empresa especializada em aluguel de veículos a serem utilizados no transporte escolar",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DETERMINAR ao Departamento de Material e Patrimônio do Município que providencie a elaboração e publicação do competente Termo de Rescisão Unilateral com fulcro no art. 79 I da Lei 8.666/93",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CONSTRUTORA E TERRAPLENAGEM VFN LTDA",
+      "evidencia": "PRIMEIRO TERMO ADITIVO AO CONTRATO  Nº 49/2013.\nCONTRATANTE: MUNICÍPIO DE ITAÚNA.\nCONTRATADA:  CONSTRUTORA E TERRAPLENAGEM VFN LTDA.\nOBJETO:  O objeto deste Termo Aditivo é prorrogar o Contrato por mais 90 (noventa) dias",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Fazenda Comunicação e Marketing Ltda",
+      "evidencia": "Resultado da fase de habilitação Concorrência nº08-13. Objeto:  contratação de agência de publicidade. 1ª – Fazenda Comunicação e Marketing Ltda com 95 (noventa e cinco) pontos",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 95,
+      "contratado_cnpj": null,
+      "contratado": "Total Tratores do Brasil Comércio e Manutenção Ltda",
+      "evidencia": "resultado do pregão Presencial nº 080-13, cujo objeto é Fornecimento de peças e acessórios novos originais, baterias, óleos, aditivos e fluidos e manutenção preventiva e corretiva",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 29300,
+      "contratado_cnpj": null,
+      "contratado": "Comercial Vener Ltda",
+      "evidencia": "resultado do pregão Presencial nº 088-13, cujo objeto é aquisição de SACO PARA LIXO ... Comercial Vener Ltda, por seu lance no valor de R$ 29.300,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2909.58,
+      "contratado_cnpj": null,
+      "contratado": "Construmarla Cajuru Ltda",
+      "evidencia": "resultado do pregão Presencial nº 097-13, cujo objeto é aquisição de materiais diversos (ripa, pregos, cantoneira e emenda pvc) a serem utilizados na manutenção da Secretaria Municipal de Assistência Social",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 24000,
+      "contratado_cnpj": null,
+      "contratado": "Solar Administradora de Bens Imóveis Ltda",
+      "evidencia": "Reconheço e ratifico a Dispensa de Licitação, com fulcro no artigo 24, inc. X, da Lei 8.666/93 ... junto à empresa Solar administradora de Bens Imóveis Ltda, para locação de imóvel situado na rua Getúlio Vargas, nº 861",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 12000,
+      "contratado_cnpj": null,
+      "contratado": "Nilza Pedrosa de Resende",
+      "evidencia": "junto à Senhora Nilza Pedrosa de Resende, para locação de imóvel situado na rua Jacinto Ferreira, nº 161, Vila Tavares, Itaúna,  para para atender às necessidades da Secretaria Municipal de Saúde",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 63794.44,
+      "contratado_cnpj": null,
+      "contratado": "CGMP – Centro de Gestão de Meios de Pagamento S/A (Via Fácil)",
+      "evidencia": "Inexigibilidade de licitação, com fulcro no artigo 25, caput, da Lei 8.666/93 ... junto à empresa CGMP – Centro de Gestão de Meios de Pagamento S/A (Via Fácil), para prestação de serviços de pagamento eletrônico veicular",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 14000,
+      "contratado_cnpj": null,
+      "contratado": "Associação de Cultura Vereda Tropical – ACVETRO",
+      "evidencia": "Inexigibilidade de Licitação, com fulcro no artigo 25, inc. III, da Lei 8.666/93 ... junto à Associação de Cultura Vereda Tropical – ACVETRO para apresentação da Orquestra Vereda Tropical",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4000,
+      "contratado_cnpj": null,
+      "contratado": "Duarte Produções Artísticas Ltda",
+      "evidencia": "junto à Produtora Teatral “Duarte Produções Artísticas Ltda”, para realizar a apresentação da peça infantil “ A Bela Adormecida”",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 14000,
+      "contratado_cnpj": null,
+      "contratado": "Associação Beneficente Lar Fraterno de Itaúna",
+      "evidencia": "Extrato do Convênio nº 87/2013 ... Convenente: Associação Beneficente Lar Fraterno de Itaúna Objeto: Cooperação financeira para construção de cobertura e colocação de grama sintética",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 14100,
+      "contratado_cnpj": null,
+      "contratado": "Associação de Recuperação de Dependência Química Força e Luz",
+      "evidencia": "Convenente: Associação de Recuperação de Dependência Química Força e Luz Objeto: Cooperação financeira para contratação de psicólogo e para aquisição de materiais de consumo",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 24100,
+      "contratado_cnpj": null,
+      "contratado": "Obras Sociais da Paróquia Nossa Senhora da Piedade-Retiro Santa Helena",
+      "evidencia": "Convenente: Obras Sociais da Paróquia Nossa Senhora da Piedade-Retiro Santa Helena Objeto: Cooperação financeira para construção de quiosque para atividades de esporte e lazer",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 226000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 5.933 DE 10 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 226.000,00 (Duzentos e vinte e seis mil reais) às dotações das unidades orçamentárias que menciona.",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 22500,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 5.934 DE 10 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 22.500,00 (Vinte e dois mil e quinhentos reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 1622500,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 5.937 DE 13 DE DEZEMBRO DE 2013\n\nAbre crédito suplementar no valor de R$ 1.622.500,00 (Hum milhão seiscentos e vinte e dois mil e quinhentos reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 350000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO 5.939 DE 18 DE DEZEMBRO DE 2013\n\nAbre crédito especial no valor de R$ 350.000,00 (Trezentos e cinquenta mil reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 678,
+      "contratado_cnpj": "527.347.906-10",
+      "contratado": "MARIA DE FÁTIMA DE RESENDE",
+      "evidencia": "resolve conceder a Sra. MARIA DE FÁTIMA DE RESENDE, esposa ... o benefício de PENSÃO POR MORTE ... a partir de 18/11/2013, no valor de R$ 678,00",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Graziela Fernanda da Silva Matos",
+      "evidencia": "Art. 1º. Designar a servidora  “Graziela Fernanda da Silva Matos “  ocupante do cargo “Coordenador  I”,  Mat. 69, para substituir interinamente, pelo período de 30 (trinta) dias",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Mônica Aparecida dos Santos",
+      "evidencia": "Art. 1º. Designar a servidora Monica Aparecida dos Santos, ocupante do cargo “Coordenador  II”,  Mat. 62, para substituir interinamente, pelo período de 30 (trinta) dias",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 14100,
+      "contratado_cnpj": null,
+      "contratado": "Associação de Recuperação de Dependência Química Força e Luz",
+      "evidencia": "Fica o Executivo Municipal autorizado a repassar recurso, em caráter de subvenção social, até o limite de R$ 14.100,00 (catorze mil e cem reais), à Associação de Recuperação de Dependência Química Força e Luz",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI No 4.803, DE 16 DE DEZEMBRO DE 2013\n\nInstitui a Operação Urbana Consorciada, em conformidade com os artigos 58 a 60 da Lei Complementar no 49",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "16.492.870/0001-65",
+      "contratado": "Associação BS Competições",
+      "evidencia": "Fica declarada de utilidade pública a Associação BS Competições, entidade sem fins lucrativos fundada em 27 de junho de 2012",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "20.927.802/0001-59",
+      "contratado": "Tropical Tênis Clube",
+      "evidencia": "Fica declarado de utilidade pública o Tropical Tênis Clube, entidade sem fins lucrativos fundada em 9 de julho de 1985",
+      "fonte_decisao": "R2 simbolico-sem-despesa"
+    },
+    {
+      "id": "prop-056",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica denominado Praça Marquinho Viana o logradouro público situado na Quadra 56, Lote 01, Zona 10",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-057",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Fica denominado Rua Tonico Alegre o logradouro público (Rua 03-Zona 2) que tem seu início no terreno do Sr. José Moreira Santiago",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-058",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": 29570.93,
+      "contratado_cnpj": null,
+      "contratado": "Construtora Silva Tomaz Empreendimentos Ltda",
+      "evidencia": "Fica aplicada à empresa Construtora Silva Tomaz Empreendimentos Ltda a multa contratual de 0,034% por dia de atraso sobre o valor global do contrato ... resultando em multa no valor de R$29.570,93",
+      "fonte_decisao": "R13 multa-a-particular"
+    },
+    {
+      "id": "prop-059",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI COMPLEMETAR No 88, DE 18 DE DEZEMBRO DE 2013\n\nAltera dispositivo da Lei Complementar no 26, de 30 de dezembro de 2002",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-060",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL DE CREDENCIAMENTO N.º 01/13 de 12/12/2013 ... Inexigibilidade de Licitação Nº 08/2013, do tipo Credenciamento, nos termos da Lei Federal nº 8.666/93",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-061",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "realizará Licitação na modalidade de Pregão n.º 71/13, tipo menor preço global, tendo como objeto a contratação de serviços de análises de água para consumo humano",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-062",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão n.º 72/13, tipo menor preço, tendo como objeto a locação de 01 (um) caminhão ¾” com motorista, ano de fabricação a partir de 2005",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-063",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Pregão n.º 73/13, tipo menor preço, tendo como objeto a aquisição de 02 (duas) caçambas 16” x 40 cm",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-064",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "RETIFICAÇÃO PREGÃO N.º 69/13 - O Serviço Autônomo de Água e Esgoto - SAAE ... tendo como objeto a locação de pick-up cabine dupla sofreu retificação",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-065",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA DE 13 DE DEZEMBRO DE 2013\nDispõe sobre a Lotação de Professores e Pedagogas da Rede Municipal de Ensino de Itaúna.",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

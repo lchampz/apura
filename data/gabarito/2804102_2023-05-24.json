@@ -1,0 +1,46 @@
+{
+  "territory_id": "2804102",
+  "date": "2023-05-24",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4699000,
+      "contratado_cnpj": "05.325.897/0001-47",
+      "contratado": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+      "evidencia": "ATA DE REGISTRO DE PREÇO Nº 37/2023 PMMB REGISTRO DE PREÇOS PARA PAVIMENTAÇÃO ASFÁLTICA EM DIVERSAS RUAS DO MUNICIPIO DE MOITA BONITA/SE",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4699000,
+      "contratado_cnpj": "05.325.897/0001-47",
+      "contratado": "CATEL EMPREENDIMENTOS E CONSTRUCOES LTDA",
+      "evidencia": "EXTRATO DE ATA REGISIRO DE PREçO N\" 3712023 PREGÃO ELETRÔMCO NO í5/2023 ... TOTAL REGISTRADO: R$ 4.699.000,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "612.669.865-49",
+      "contratado": "VAGNER COSTA DA CUNHA",
+      "evidencia": "representado pelo sêu Gestor, o Sr. VAGNER COSTA OA CUNHA, casado, ínaior, poÍtador do CPF Àlo 6Ít2.669.865-49",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "fica a sêr designado via poÍtaÍia o Ges{or da Ata de Regisfo de Preços um seMdor para acompanhar e fiscalizar a emissão das OÍdens de Fomecimênto",
+      "fonte_decisao": "R3b pessoal-serie"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "territory_id": "3305406",
+  "date": "2026-08-05",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "10.594.755/0001-15",
+      "contratado": "FAMA LOCACAO DE VEICULOS E PRESTACAO DE SERVICOS LTDA",
+      "evidencia": "Nos termos do Edital de Licitação, modalidade Pregão Presencial nº 17/2026, Processo nº 5457/2026, que tem como objeto a Formação de Registro de Preços  para futura e eventual locação de sanitários químicos",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna público o adiamento do  Pregão Eletrônico nº 25/2026, cujo objeto é Formação de registro de preços para futura e eventual aquisição de suprimentos de informática em atendimento às Secretarias Municipais",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANE ABREU SOFFE / PRISCILA LOUZADA RAPOZO MIRANDA CARVALHO",
+      "evidencia": "Art. 1º Fica autorizada, reconhecida e regulamentada a oferta da Educação Integral em Tempo Integral na Escola Municipal Dr.ª Maria de Lourdes Salomão",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROSANE PAIXÃO ABREU SOFFE",
+      "evidencia": "Art. 1º Fica regulamentada a carga horária semanal dos profissionais do magistério da rede municipal de ensino de Sapucaia, observadas as disposições deste Decreto.",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Conceder férias regulamentares no mês de JULHO/2026, aos servidores públicos municipais abaixo relacionados",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "José Luis da Costa",
+      "evidencia": "Art. 1º - Remanejar o servidor José Luis da Costa, Agente Comunitário de Saúde, matrícula nº 10/3336-01, atualmente lotado no Gabinete do Prefeito, para o desempenho das funções do seu cargo junto à Secretaria Municipal de Defesa Civil",
+      "fonte_decisao": "R3b pessoal-serie"
+    }
+  ]
+}

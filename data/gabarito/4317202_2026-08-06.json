@@ -1,0 +1,86 @@
+{
+  "territory_id": "4317202",
+  "date": "2026-08-06",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Dispensa de Licitação n° 288/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EXTRATO DE DIVULGAÇÃO DE SORTEADOS/SELECIONADOS – SELEÇÃO DE LIVREIROS PARA A 21ª \nFEIRA DO LIVRO DE SANTA ROSA – EDITAL DE CHAMAMENTO PÚBLICO Nº 02/2026",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 85229.24,
+      "contratado_cnpj": null,
+      "contratado": "Enphase Pavimentações Ltda",
+      "evidencia": "Contratada: Enphase Pavimentações Ltda, representada pelo Sr. Rafael Dilly Chitolina.\nObjeto: Contratação de empresa para execução de drenagem na Estrada Municipal Vilibaldo Karling, Bairro \nGuia  Lopes",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "subsidio",
+      "relevante": true,
+      "valor": 34325.52,
+      "contratado_cnpj": null,
+      "contratado": "Associação de Familiares e Amigos de Pessoas com Necessidades Especiais",
+      "evidencia": "Extrato do Termo de Fomento nº 108/2026 – Inexigibilidade nº 67/2026",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Izaias da Veiga Souza",
+      "evidencia": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 25109/2026 \nRequerente: 824658 – Izaias da Veiga Souza Assunto: Adoção de área pública, denominada área verde",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Mara Elisabete da Siva",
+      "evidencia": "AVISO DE APRESENTAÇÃO DE PROPOSTA DE ADOÇÃO DE ESPAÇO PÚBLICO Processo: 52727/2026 \nRequerente: 1734733 – Mara Elisabete da Siva Assunto: Adoção de área pública, denominada canteiro \ncentral",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "torna  pública  a  HOMOLOGAÇÃO  do  resultado  final  e  demais  \natos  do  Processo  Seletivo  Simplificado  n.º  07/2026,  em  caráter  emergencial,  por  tempo  determinado,  de  \nprofissionais  para  desempenhar  a  função  pública  equivalente  a  exercida  no  cargo  de  PROFESSOR(A)  DE \nSÉRIES  E/OU  ANOS  FINAIS  –  ÁREA  DE  PORTUGUÊS",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5622.7,
+      "contratado_cnpj": "61.198.164/0001-60",
+      "contratado": "PORTO SEGURO CIA DE SERVIÇOS GERAIS",
+      "evidencia": "TERMO ADITIVO N°116/2026\nCONTRATANTE:  Fundação  Municipal  de  Saúde  de  Santa  Rosa  –  FUMSSAR.  OBJETO:  Seguro  veicular;  \nPROCESSO  ADMINISTRATIVO:  88003/2025  –  CONTRATADO:  PORTO  SEGURO  CIA  DE  SERVIÇOS  \nGERAIS; CNPJ: 61.198.164/0001-60; Acréscimo de R$ 5.622,70",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

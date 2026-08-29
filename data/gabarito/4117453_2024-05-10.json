@@ -1,0 +1,66 @@
+{
+  "territory_id": "4117453",
+  "date": "2024-05-10",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "O PREFEITO DO MUNICÍPIO DE OURO VERDE DO OESTE, Estado do Paraná, no uso \nde suas atribuições legais, CONVOCA o(s) seguinte(s) aprovado(s) no Concurso Público nº \n002/2023",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 128800,
+      "contratado_cnpj": "51482170000190",
+      "contratado": "CONSTRUTORA FERREIRA LTDA",
+      "evidencia": "ADJUDICANDO em favor das \nempresas: CONSTRUTORA FERREIRA LTDA (51482170000190) com os lotes: 2 e 4 no valor total de R$ \n128.800,00 (cento e vinte e oito mil e oitocentos reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 28000,
+      "contratado_cnpj": "30956970000126",
+      "contratado": "CONSTRUTORA DI BERTI LTDA",
+      "evidencia": "CONSTRUTORA DI BERTI LTDA (30956970000126) com \no lote: 1 no valor total de R$ 28.000,00 (vinte e oito mil reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 295174.8,
+      "contratado_cnpj": "49198011000117",
+      "contratado": "INFINITE COMERCIO, CONSTRUTORA, CONSERVADORA, ASSESSORIA E SEGURANCA LTDA",
+      "evidencia": "INFINITE COMERCIO, CONSTRUTORA, \nCONSERVADORA, ASSESSORIA E SEGURANCA LTDA (49198011000117) com os lotes: 3, 5, 6, 7, 8 e 9 no valor \ntotal de R$ 295.174,80 (duzentos e noventa e cinco mil e cento e setenta e quatro reais e oitenta centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 7500,
+      "contratado_cnpj": "19895238000150",
+      "contratado": "MASTER PLANEJAMENTO E SERVIÇOS LTDA",
+      "evidencia": "ADJUDICANDO \nem favor da empresa: MASTER PLANEJAMENTO E SERVIÇOS LTDA (19895238000150) com o lote: 1 no valor \ntotal de R$ 7.500,00 (sete mil e quinhentos reais).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "38.007.920/0001-04",
+      "contratado": "V & V NUTRIÇÃO HOSPITALAR LTDA",
+      "evidencia": "CLAÚSULA PRIMEIRA – DO REEQUILÍBRIO ECONÔMICO \nFINANCEIRO - Após o reequilíbrio econômico financeiro, fica concedido o reajuste na ordem de 7.81% sobre o \nvalor do Lote 011, passando de R$31,00 (trinta e um reais) para R$ 33,42 (trinta e três reais e quarenta e dois \ncentavos).",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

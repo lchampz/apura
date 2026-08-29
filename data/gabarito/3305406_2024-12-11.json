@@ -1,0 +1,106 @@
+{
+  "territory_id": "3305406",
+  "date": "2024-12-11",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "Pedro Paulo Rodrigues de Mello",
+      "evidencia": "RESOLVE, declarar a vacância do cargo de MOTORISTA DE VEÍCULOS LEVES, ocupado pelo servidor Pedro Paulo Rodrigues de Mello, matrícula nº 20/0435-08, em virtude de aposentadoria, com eficácia a contar de 10/12/2024",
+      "fonte_decisao": "R16 aposentadoria-pensao"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 1179098.82,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.038 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$1.179.098,82",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 46025,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.039 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$46.025,00 (Quarenta e seis mil e vinte e cinco reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 597402.28,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.040 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$597.402,28",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 41917.66,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.041 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$41.917,66",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 165000,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.042 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$165.000,00 (Cento e sessenta e cinco mil reais)",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "decreto_emergencia",
+      "relevante": false,
+      "valor": 103212.94,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "DECRETO Nº 5.043 DE 11 DE DEZEMBRO DE 2024. Abre Crédito Adicional Suplementar no valor de R$103.212,94",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 23800,
+      "contratado_cnpj": "46.523.438/0001-55",
+      "contratado": "JOÃO PEDRO ERTHAL CARIELLO TORRES",
+      "evidencia": "EXTRATO DE CONTRATO N.15/2024 ... JOÃO PEDRO ERTHAL CARIELLO TORRES CNPJ sob o nº 46.523.438/0001-55 ... serviços de equipamentos recreativos (brinquedos infláveis) com monitores",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": 13116159.29,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "CÁLCULO DE SUPERÁVIT FINANCEIRO BALANCETE CONTÁBIL DE VERIFICAÇÃO EM 31/12/2023 FONTE DE RECURSO : 1.500.0000 - Impostos e Transferência de Impostos",
+      "fonte_decisao": "R4 remanejamento-contabil"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": true,
+      "valor": 1008923.38,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Relação de Restos a Pagar ... Total Geral: 253.361,35 253.361,35 0,00 1.008.923,38",
+      "fonte_decisao": "R20 materialidade"
+    }
+  ]
+}

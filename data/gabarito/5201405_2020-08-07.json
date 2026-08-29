@@ -1,0 +1,126 @@
+{
+  "territory_id": "5201405",
+  "date": "2020-08-07",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "LEI COMPLEMENTAR Nº 176, DE 05 DE AGOSTO DE",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "foi publicada erroneamente, pois havia duplicida-\nde de artigos. Sendo a Publicação da  Lei Complementar Nº 176 de 05 de Agosto \nde 2020 do diário nº 1448 Ano 7 anulada.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 16370,
+      "contratado_cnpj": "01.540.839/0001-85",
+      "contratado": "AUTO ESCOLA DINÂMICA LTDA",
+      "evidencia": "EXTRATO DE CONTRATO Nº 001/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 35890.92,
+      "contratado_cnpj": "878.723.311- 87",
+      "contratado": "TERESINHA LOBO GOMES",
+      "evidencia": "EXTRATO DO 3º TERMO ADITIVO N° 141/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 31565.07,
+      "contratado_cnpj": "02.340.985/0001-20",
+      "contratado": "RSN LOGÍSTICA- LOCAÇÃO E SERVIÇOS DE MÁQUINAS E EQUIPAMENTOS LTDA",
+      "evidencia": "EXTRATO DO 4º TERMO ADITIVO N° 143/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 197048.5,
+      "contratado_cnpj": "12.889.035/0001- 02",
+      "contratado": "INOVAMED COMÉRCIO DE MEDICAMENTOS LTDA",
+      "evidencia": "EXTRATO DO 1º TERMO ADITIVO N° 147/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 72586.7,
+      "contratado_cnpj": "07.529.243/0001- 60",
+      "contratado": "ZAGO EMPREENDIMENTOS E PARTICIPAÇÕES LTDA",
+      "evidencia": "EXTRATO DO 2º TERMO ADITIVO N° 149/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 152000,
+      "contratado_cnpj": "26.862.704/0001-67",
+      "contratado": "SANTER MED COMÉRCIO E PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO DE EQUIPAMENTOS HOSPITALARES EIRELI",
+      "evidencia": "EXTRATO DE CONTRATO Nº 873/2020.",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Data Abertura: 14 de agosto de 2020 às 09h. Objeto da Licitação: Aquisição de 02 \n(dois) veículos utilitários tipo pick-up",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "nomeacao",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "8º CONVOCAÇÃO POR FUNÇÃO PARA \nASSINATURA DE CONTRATO",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "Secretaria Municipal de Saúde de Aparecida de Goiânia informa que a 8ª lista \ndos convocados para serem credenciados para o Edital 001/2020",
+      "fonte_decisao": "residuo-nao-revisado"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "publicacao_rubrica",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "23.273.145/0001-61",
+      "contratado": "AMORA REAL COMERCIO EIRELI - ME",
+      "evidencia": "torna \npúblico que requereu à Secretaria Municipal de Meio Ambiente de Aparecida de \nGoiânia a Licença Ambiental Simplificada (LAS)",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

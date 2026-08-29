@@ -1,0 +1,556 @@
+{
+  "territory_id": "3300456",
+  "date": "2023-05-26",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SUELI TEODORO DA SILVA",
+      "evidencia": "Conceder a servidora SUELI TEODORO DA SILVA, ocupante do cargo de Auxiliar Serviços Gerias, Secretaria Municipal de Administração, matrícula nº 10/84.310, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SERGIO EDURADO DE OLIVEIRA",
+      "evidencia": "Conceder ao servidor SERGIO EDURADO DE OLIVEIRA, ocupante do cargo de Ajudante de Lavador de Auto, Secretaria Municipal de Transportes, matrícula nº 10/19.423, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CELIO SANTOS ANTONIO",
+      "evidencia": "Conceder ao servidor CELIO SANTOS ANTONIO, ocupante do cargo de Lavador de Auto, Secretaria Municipal de Transportes, matrícula nº 10/18.528, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GELIANA DIAS DE OLIVEIRA NASCIMENTO",
+      "evidencia": "Conceder a servidora GELIANA DIAS DE OLIVEIRA NASCIMENTO, ocupante do cargo de Professor 1ª a 4 1ª Série, Secretaria Municipal de Educação, matrícula nº 10/51.434, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ARIVALDO DA SILVA",
+      "evidencia": "Conceder ao servidor ARIVALDO DA SILVA, ocupante do cargo de Motorista, Secretaria Municipal de Transportes, matrícula nº 10/19.823, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCELO JOSE PIRES",
+      "evidencia": "Conceder ao servidor MARCELO JOSE PIRES, ocupante do cargo de Motorista, Secretaria Municipal de Transportes, matrícula nº 10/18.572, LICENÇA PRÊMIO",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 1705/SEMAD/2023 DE 26 DE MAIO DE 2023 ... CONCEDER LICENÇA PARA TRATAMENTO DE SAÚDE",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 1706/SEMAD/2023 DE 26 DE MAIO DE 2023 ... CONCEDER LICENÇA PARA TRATAMENTO DE SAÚDE",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "PORTARIA Nº 1707/SEMAD/2023 DE 26 DE MAIO DE 2023 ... CONCEDER LICENÇA MATERNIDADE",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "VANIA NASCIMENTO DA SILVA",
+      "evidencia": "INDEFIRO o pedido formulado pela servidora VANIA NASCIMENTO DA SILVA, Assistente Social, SEMASCM, matrícula nº 10/04.683 por ausência de amparo legal",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELISABETH DA SILVA FELIPE",
+      "evidencia": "CONCEDER A LICENÇA NOJO\n \nNOME PROCESSO MAT. CARGO DIAS PERÍODO\nELISABETH DA SILVA FELIPE 04/2505/2023",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JESSICA MACHADO DE QUEIROZ",
+      "evidencia": "DEFERE o pedido de READAPTAÇÃO NA MODALIDADE TEMPORÁRIA, POR 60(sessenta)dias no período de 25/04/2023 a 23/06/2023, formulado pela Servidora JESSICA MACHADO DE QUEIROZ",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ISADORA CRISTINA LOPES",
+      "evidencia": "DEFERE o pedido de Mudança de Nome, formulado pela Servidora ISADORA CRISTINA LOPES, matrícula nº 25/109.354, Zelador",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARIANA HILCENKO SOARES",
+      "evidencia": "DEFERE o pedido de Mudança de Nome, formulado pela Servidora MARIANA HILCENKO SOARES, matrícula nº 10/04.924, Farmacêutico",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CARLOS LACERDA DE JESUS SALME",
+      "evidencia": "DEFERE o pedido formulado pelo servidor CARLOS LACERDA DE JESUS SALME, Auxiliar de Enfermagem, matrícula nº 10/17.917, para enquadrar o servidor no percentual de 5% (cinco por cento)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JEFFERSON DA SILVA VALENTIM",
+      "evidencia": "DEFERE o pedido formulado pelo servidor JEFFERSON DA SILVA VALENTIM, Digitador, matrícula nº 10/20.312, para enquadrar o servidor no percentual de 15% (quinze por cento)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ELIANE DE ARAUJO LIMA PEREIRA",
+      "evidencia": "DEFERE o pedido formulado pela servidora ELIANE DE ARAUJO LIMA PEREIRA, Digitadora, matrícula nº 10/20.353, para enquadrar a servidora no percentual de 15% (quinze por cento)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ROBSON MARTINS BARBOZA",
+      "evidencia": "DEFERE o pedido formulado pelo servidor ROBSON MARTINS BARBOZA, Trabalhador Braçal, matrícula nº 10/19.764, para enquadrar o servidor no percentual de 15% (quinze por cento)",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MERY VIEIRA DA CONCEIÇÃO",
+      "evidencia": "DEFERE o pedido formulado pela servidora MERY VIEIRA DA CONCEIÇÃO, Professor de Geografia, matrícula nº 10/15.645, para enquadrar a servidora na LETRA “E” de 00 a 05 anos",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-020",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MAICON DE SOUZA GOMES",
+      "evidencia": "Exonerar, a contar desta data, com fundamento do disposto no inciso V, do art. 87, da Lei Orgânica Municipal, MAICON DE SOUZA GOMES, do cargo em comissão Chefe de Divisão Técnica, símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-021",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DAVID DA SILVA DE SOUZA",
+      "evidencia": "Nomear, a contar desta data, ... DAVID DA SILVA DE SOUZA, para exercer o cargo em comissão Chefe de Divisão Técnica, símbolo DAS-4, na Secretaria Municipal de Meio Ambiente",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-022",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLEBER PEREIRA DE OLIVEIRA",
+      "evidencia": "CLEBER PEREIRA DE OLIVEIRA, para exercer o cargo em comissão de Assessor Executivo, Símbolo DAS-4, no Gabinete do Prefeito",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-023",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RONDINELE GOMES VILHENA",
+      "evidencia": "RONDINELE GOMES VILHENA, para exercer o cargo em comissão de Secretário Executivo, Símbolo DAS-2, no Gabinete do Prefeito",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-024",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DANIELE BARBOSA MOREIRA; ELISABETH REGINA DE ALCÂNTARA; JONATAS DA SILVA GONÇALVES; JOÃO DE ASSIS",
+      "evidencia": "Nomear, a contar desta data, ... os servidores abaixo, para exercer o cargo em comissão de Assessor Executivo, Símbolo DAS-4, na Secretaria Municipal de Educação.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-025",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCELLO DE MELLO ALVES HOLANDA CAVALCANTI",
+      "evidencia": "MARCELLO DE MELLO ALVES HOLANDA CAVALCANTI, para exercer o cargo em comissão de Superintendente de Convênios, Contratos e Parcerias, Símbolo DAS-1",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-026",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "IVSON LEMOS DAHER DE OLIVEIRA",
+      "evidencia": "IVSON LEMOS DAHER DE OLIVEIRA, para exercer o cargo em comissão de Secretário Executivo, Símbolo DAS-2, da Secretaria Municipal de Esporte e Lazer",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-027",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ANGELA OLIVEIRA DE MELO SILVA",
+      "evidencia": "ANGELA OLIVEIRA DE MELO SILVA, para exercer o cargo em comissão de Diretor do Departamento de Esporte e Lazer, Símbolo DAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-028",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TAIS DO NASCIMENO NUNES DE MELLO",
+      "evidencia": "TAIS DO NASCIMENO NUNES DE MELLO, para exercer o cargo em comissão de Assessor Técnico da Divisão de Eventos de Lazer, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-029",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ALMIR ALVIM JUNIOR",
+      "evidencia": "ALMIR ALVIM JUNIOR, para exercer o cargo em comissão de Assessor Técnico de Eventos de Esporte, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-030",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EDUARDO ALVES CARNEIRO LIMA",
+      "evidencia": "EDUARDO ALVES CARNEIRO LIMA, para exercer o cargo em comissão de Assessor Técnico de Desenvolvimento do Esporte, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-031",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSE EFRAIN SANTOS DA SILVA",
+      "evidencia": "JOSE EFRAIN SANTOS DA SILVA, para exercer o cargo em comissão de Assessor Técnico de Esporte de Rendimento, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-032",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LORRANI COSTA DA SILVA FERREIRA",
+      "evidencia": "LORRANI COSTA DA SILVA FERREIRA, para exercer o cargo em comissão de Assessor Técnico de Esporte Educacional, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-033",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CRISTIANA DOS SANTOS CRUZ FERREIRA",
+      "evidencia": "CRISTIANA DOS SANTOS CRUZ FERREIRA, para exercer o cargo em comissão de Assessor Técnico de Esporte de Participação, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-034",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "TAINA SOARES DA FONSECA",
+      "evidencia": "TAINA SOARES DA FONSECA, para exercer o cargo em comissão de Assessor Técnico de Esporte PCD, Símbolo DAS-5",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-035",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MAICON CARVALHO DE MORAIS",
+      "evidencia": "MAICON CARVALHO DE MORAIS, para exercer o cargo em comissão de Diretor do Departamento de Unidades Esportivas, Símbolo DAS-3",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-036",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EDUARDA CAVALHO DA SILVA",
+      "evidencia": "EDUARDA CAVALHO DA SILVA, para exercer o cargo em comissão de Chefe do Setor Administrativo, Símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-037",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "EDINALDO CAMPOS MARQUES",
+      "evidencia": "EDINALDO CAMPOS MARQUES, para exercer o cargo em comissão de Chefe do Setor Técnico, Símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-038",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JEAN OLIVEIRA DA SILVA",
+      "evidencia": "JEAN OLIVEIRA DA SILVA, para exercer o cargo em comissão de Chefe do Setor de Serviços Gerais, Símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-039",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "ESPERANÇA MARIA DA CONCEIÇÃO MOULIN",
+      "evidencia": "ESPERANÇA MARIA DA CONCEIÇÃO MOULIN, para exercer o cargo em comissão de Assessor Executivo, Símbolo DAS-4",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-040",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUCIA HELENA LEITE PIMENTA",
+      "evidencia": "LUCIA HELENA LEITE PIMENTA, para exercer o cargo em comissão de Assessor Técnico, Símbolo DAS-5, da Secretaria Municipal de Esporte e Lazer",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-041",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "YASMIM DA SILVA MOREIRA e outros 19 nomeados",
+      "evidencia": "Nomear, a contar desta data, ... os servidores abaixo, para exercer o cargo em comissão de Assessor de Serviços, Símbolo DAS-8, da Secretaria Municipal de Esporte e Lazer.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-042",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUIZA MONTEIRO DE BARROS TEIXEIRA",
+      "evidencia": "Nomear, a contar de 08 de maio de 2023, ... LUIZA MONTEIRO DE BARROS TEIXEIRA, para exercer o cargo em comissão de Secretário Executivo, Símbolo DAS-2, no Gabinete do Prefeito",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-043",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "MARCOS VINICIUS PEREIRA ALVES; LUÍS CARLOS NASCIMENTO; TULIO MOREIRA TAYANO DIAS; LEONARDO ANTONIO DE CARVALHO LIMA",
+      "evidencia": "ERRATA:  \n\nNa PORTARIA Nº 1605/SEMAD/2023 DE 22 DE MAIO DE 2023, publicada no Jornal hora H em 23/05/2023.\nOnde se lê: MARCOS VINICIUS FERREIRA ALVES\nLeia-se: MARCOS VINICIUS PEREIRA ALVES",
+      "fonte_decisao": "R3a concurso-procedimental"
+    },
+    {
+      "id": "prop-044",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "TOMADA DE PREÇOS Nº 013/2023 ... CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO RAMO DE CONSTRUÇÃO CIVIL PARA EXECUÇÃO DE REFORMA DO CIEP 217 MUNICIPALIZADO EDVAL GUEIROS VIDAL",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-045",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 7650,
+      "contratado_cnpj": null,
+      "contratado": "UNIVERSIDADE DE DIREITO PÚBLICO LTDA",
+      "evidencia": "CONTRATADA: UNIVERSIDADE DE DIREITO PÚBLICO LTDA.  \nOBJETO: INSCRIÇÃO PARA PARTICIPAÇÃO NO CURSO DE CAPITAÇÃO – REGULARIZAÇÃO FUNDIÁRIA URBANA DO PAÍS  \nVALOR:  R$ 7.650,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-046",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 648000,
+      "contratado_cnpj": null,
+      "contratado": "LUCIANA NOVAES VILARÓ BATISTA",
+      "evidencia": "AUTORIZO e RATIFICO a presente DISPENSA DE LICITAÇÃO, com base no inciso X, artigo 24 da Lei Federal nº 8.666/1993, cujo objeto é LOCAÇÃO DE UM IMÓVEL, PERÍODO DE 36 (TRINTA E SEIS) MESES",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-047",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2163549.92,
+      "contratado_cnpj": null,
+      "contratado": "TECNO VOLT SERVIÇOS DE INSTALAÇÃO E COMÉRCIO DE INFORMÁTICA E COMUNICAÇÃO EIRELI",
+      "evidencia": "FICA PRORROGADO O PRAZO DE EXECUÇÃO DO CONTRATO Nº 009/SEMED/2021 POR MAIS 12(DOZE) MESES, A CONTAR DE 27/05/2023  \nVALOR DA PRORROGAÇÃO: R$ 2.163.549,92",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-048",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "SALUTE SERVIÇOS TERCEIRIZADOS EIRELI",
+      "evidencia": "O PRESENTE TERMO DE APOSTILAMENTO TEM POR OBJETIVO A CORREÇÃO DO ERRO MATERIAL, CONSTANTE NO CONTRATO Nº 003/SEMED/2023",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    },
+    {
+      "id": "prop-049",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 2568240,
+      "contratado_cnpj": null,
+      "contratado": "MAQSTAR COPIADORAS E SERVIÇOS GRAFICOS EIRELI",
+      "evidencia": "VALOR: R$ 2.568.240,00 (DOIS MILHÕES, QUINHENTOS E SESSENTA E OITO MIL E DUZENTOS E QUARENTA REAIS).  \nDA PRORROGAÇÃO DE PRAZO: PELO PRESENTE INSTRUMENTO FICA PRORROGADO O PRAZO DE EXECUÇÃO DO CONTRATO Nº 06/SEMED/2022",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-050",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JMM CONSTRUÇÕES E REFORMAS EIRELLI",
+      "evidencia": "O OBJETO DO PRESENTE TERMO É A RESCISÃO AMIGÁVEL DO CONTRATO ADMINISTRATIVO Nº 99/SEMOCAP/2022, POR ACORDO ENTRE AS PARTES",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-051",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3996000,
+      "contratado_cnpj": null,
+      "contratado": "S.M. SERVIÇOS LTDA",
+      "evidencia": "DO VALOR: O VALOR DO PRESENTE TERMO ADITIVO É DE R$ 3.996.000,00 (TRÊS MILHÕES, NOVECENTOS E NOVENTA E SEIS MIL REAIS).",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-052",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5350000,
+      "contratado_cnpj": null,
+      "contratado": "MODERNIZAÇÃO PÚBLICA E INFORMÁTICA LTDA",
+      "evidencia": "OBJETO: CONTRATAÇÃO DA EMPRESA PARA ESPECIALIZADA PARA  CESSÃO DE DIREITO DE USO DE SISTEMA INFORMATIZADO ESPECÍFICO PARA GESTÃO PÚBLICA MUNICIPAL INTEGRADO EM AMBIENTE WEB.  \nPRAZO: 12 (DOZE) MESES.  \nVALOR: R$ 5.350.000,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-053",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 500000,
+      "contratado_cnpj": null,
+      "contratado": "UNIVERSIDADE PATATIVA DO ASSARE (UPA)",
+      "evidencia": "VALOR GLOBAL ESTIMADO: R$ 500.000,00 (QUINHENTOS MIL REAIS) ... FUNDAMENTO: INCISO XIII DO ARTIGO 24, C/C ARTIGO 23, 8, Lei 8.666/93",
+      "fonte_decisao": "R19 clausula-contratual"
+    },
+    {
+      "id": "prop-054",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5463646.7,
+      "contratado_cnpj": null,
+      "contratado": "ESSENCIAL RIO DISTRIBUIDORA DE PRODUTOS MÉDICOS HOSPITALARES",
+      "evidencia": "O PRESENTE TERMO TEM POR FINALIDADE A CORREÇÃO, O VALOR TOTAL DO ITEM 347  E O QUANTITATIVO E O VALOR DO ITEN 456, AMBOS DO GRUPO II RELATIVO AO CONTRATO Nº: 05/SEMUS/2023",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-055",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "LUIZ SOARES DA SILVA; BENICIO JOSE DOS SANTOS NETO",
+      "evidencia": "INSTITUI a comissão de fiscalização para o Contrato de AQUISIÇÃO DE MEDICAMENTOS, INSUMOS E CORRELATOS, constante no Processo Administrativo 08/664/2021",
+      "fonte_decisao": "R6 gestao-interna-contrato"
+    }
+  ]
+}

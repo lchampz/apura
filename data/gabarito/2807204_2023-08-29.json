@@ -1,0 +1,36 @@
+{
+  "territory_id": "2807204",
+  "date": "2023-08-29",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "EDITAL Nº 001/2023 DE 29 DE AGOSTO DE 2023 ABERTURA DE INSCRIÇÕES PARA O PROCESSO SELETIVO DE ESTUDANTES DE INSTITUIÇÕES DE ENSINO SUPERIOR",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "0 candidato selecionado e convocado receberá bolsa de estágio no valor de 40% do salário-mínimo vigente no país, de acordo com a Lei no 375/2022.",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "As inscrições serão gratuitas e estarão abertas no período de 30/08/2023 à 05/09/2023 e deverão ser realizadas através do e-mail administracao@siriri.se.gov.br.",
+      "fonte_decisao": "consenso"
+    }
+  ]
+}

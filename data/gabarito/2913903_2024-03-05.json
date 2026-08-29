@@ -1,0 +1,106 @@
+{
+  "territory_id": "2913903",
+  "date": "2024-03-05",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 67790.14,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "CONTRATO nº 086/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia.   CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia. CONTRATADA: LOCADORA DE VEICULOS GONTIJO LTDA - (CNPJ: 32.680.878/0001-01).",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 151434.14,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 151.434,14 (cento e cinquenta e um mil e quatrocentos e trinta e quatro reais e quatorze centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 117377.04,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 117.377,04 (cento e dezessete mil, trezentos e setenta e sete reais e quatro centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 61094.11,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 61.094,11 (sessenta e um mil, noventa e quatro reais e onze centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 198347.6,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 198.347,60 (cento e noventa e oito mil, trezentos e quarenta e sete reais e sessenta centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 49586.9,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 49.586,90 (quarenta e nove mil e quinhentos e oitenta e seis reais e noventa centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 75048.71,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "contratado": "LOCADORA DE VEICULOS GONTIJO LTDA",
+      "evidencia": "VALOR DO ADITIVO: R$ 75.048,71 (setenta e cinco mil e quarenta e oito reais e setenta e um centavos).",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "015.244.875-62",
+      "contratado": "Priscilla Rodrigues Sousa",
+      "evidencia": "CONTRATADA: Priscilla Rodrigues Sousa, portadora do CPF nº 015.244.875-62. OBJETO DO ADITIVO: Prorrogar o prazo inicialmente pactuado por mais 12 (doze) meses, passando o contrato a viger do dia 02/03/2024 até o dia 01/03/2025",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "064.769.565-07",
+      "contratado": "Jamille dos Santos Nascimento",
+      "evidencia": "OBJETO: Rescisão do contrato a pedido do contratado, a partir de 06/03/2024. CONTRATADO: Jamille dos Santos Nascimento – CPF: 064.769.565-07.  FUNÇÃO: Técnica em Saúde Bucal.",
+      "fonte_decisao": "R3b pessoal-serie"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "contratacao_emergencial",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": "03.833.213/0001-92",
+      "contratado": "EPAN CONSTRUTORA LTDA",
+      "evidencia": "CONTRATO Nº 032/2023 – Contratação de empresa para a execução de serviços de engenharia para Serviços Emergenciais Para Recuperação De Pavimentação E Passeios Públicos Em Diversas Ruas Da Cidade",
+      "fonte_decisao": "R7 contrato-firmado"
+    }
+  ]
+}

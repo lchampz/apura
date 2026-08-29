@@ -1,0 +1,196 @@
+{
+  "territory_id": "3512605",
+  "date": "2021-05-14",
+  "atos": [
+    {
+      "id": "prop-001",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "AVISO DE LICITAÇÃO DE CHAMADA PÚBLICA \nPROCESSO Nº: 86/2021 \nCHAMADA PÚBLICA PARA CREDENCIAMENTO Nº: 02/2021 \nMODALIDADE: INEXIGIBILIDADE",
+      "fonte_decisao": "R5 licitacao-futura"
+    },
+    {
+      "id": "prop-002",
+      "tipo": "dispensa_licitacao",
+      "relevante": true,
+      "valor": 14850,
+      "contratado_cnpj": null,
+      "contratado": "INDUSTRIA E COMERCIO DE CARDANS E PEÇAS CABEÇÃO LTDA",
+      "evidencia": "CONTRATADA: INDUSTRIA E COMERCIO DE CARDANS E PEÇAS CABEÇÃO LTDA\nOBJETO: “CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM MANUTENÇÃO CORRETIVA DO CAMINHÃO FORD CARGO DBS 5507, PATRIMÔNIO 4155”. \nVALOR TOTAL: R$14.850,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-003",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 4680,
+      "contratado_cnpj": "435.294.368-10",
+      "contratado": "CAROLINE DISQUE DA SILVA",
+      "evidencia": "CONTRATADA: CAROLINE DISQUE DA SILVA 43529436810 \nCONTRATO: N° 47-2021 \nVALOR: R$ 4.680,00",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-004",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 10265.25,
+      "contratado_cnpj": null,
+      "contratado": "MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA",
+      "evidencia": "CONTRATADA: MULT ESCOLHA DISTRIBUIDORA DE MERCADORIAS LTDA \nCONTRATO: N° 48-2021 \nVALOR: R$ 10.265,25",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-005",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 3843,
+      "contratado_cnpj": null,
+      "contratado": "COTITECH COMERCIAL EIRELI",
+      "evidencia": "CONTRATADA: COTITECH COMERCIAL EIRELI \nCONTRATO: N° 49-2021 \nVALOR: R$ 3.843,00",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-006",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 18788.25,
+      "contratado_cnpj": null,
+      "contratado": null,
+      "evidencia": "OBJETO: AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA RELACIONADOS A VÍDEO AULA E VÍDEO CONFERENCIA PARA A PREFEITURA MUNICIPAL DE CORONEL MACEDO ... VALOR TOTAL: R$ 18.788,25",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-007",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "INSTAR TEC EM INFORMATICA - COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA-ME",
+      "evidencia": "3° Termo Aditivo – renovação do Contrato. \nCONTRATADO: INSTAR TEC EM INFORMATICA- COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA- ME",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-008",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": "28.981.540/0001-12",
+      "contratado": "JC FOODS X AGRONEGÓCIO EIRELI",
+      "evidencia": "A Empresa JC FOODS X AGRONEGÓCIO EIRELI, fez a solicitação de realinhamento de preço da presente cesta básica por ela fornecida, o pedido foi indeferido",
+      "fonte_decisao": "consenso"
+    },
+    {
+      "id": "prop-009",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 22000,
+      "contratado_cnpj": null,
+      "contratado": "Anbioton Importadora LTDA; Eremix Indústria de Alimentos Especiais LTDA",
+      "evidencia": "fiz a adjudicação do objeto do presente PREGÃO, das seguintes empresas com os seguintes valores: \n1. Anbioton Importadora LTDA, com o valor de R$16.050,00",
+      "fonte_decisao": "R7 contrato-firmado"
+    },
+    {
+      "id": "prop-010",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 16050,
+      "contratado_cnpj": "11.260.846/0001-87",
+      "contratado": "Anbioton Importadora LTDA",
+      "evidencia": "1. Anbioton Importadora LTDA, registrada no CNPJ nº 11.260.846/0001-87, situada à Rua Doze de Maio, nº 547 - Vila Galvão, na cidade de Guarulhos/SP, com o valor de R$16.050,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-011",
+      "tipo": "outros_relevantes",
+      "relevante": true,
+      "valor": 5950,
+      "contratado_cnpj": "26.325.797/0001-90",
+      "contratado": "Eremix Indústria de Alimentos Especiais LTDA",
+      "evidencia": "2. Eremix Indústria de Alimentos Especiais LTDA, registrada no CNPJ nº 26.325.797/0001-90, situada à Rua Archiles Denti, nº 86 – Bairro José Bonifácio, na cidade de Erechim/RS, com o valor de R$5.950,00",
+      "fonte_decisao": "R20 materialidade"
+    },
+    {
+      "id": "prop-012",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "GIANE DE CÁSSIA BRANDÃO",
+      "evidencia": "Fica concedida a funcionária GIANE DE CÁSSIA BRANDÃO RG: 43.256.093- 2, (15) quinze dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-013",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "CLODOALDO FRANCO DOS SANTOS",
+      "evidencia": "Fica concedido ao funcionário CLODOALDO FRANCO DOS SANTOS, RG: 40.985.510-8, (30) trinta dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-014",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RODRIGO VITOR NUNES",
+      "evidencia": "Fica concedido ao funcionário RODRIGO VITOR NUNES, RG: 45.564.728-8, (30) trinta dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-015",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "JOSUEL DE JESUS LAUREANO DA SILVA",
+      "evidencia": "Fica concedido ao funcionário JOSUEL DE JESUS LAUREANO DA SILVA, RG: 27.641.810-4, (30) trinta dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-016",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "DJALMA BARBOSA DE ALMEIDA LEME JUNIOR",
+      "evidencia": "Fica concedido ao funcionário DJALMA BARBOSA DE ALMEIDA LEME JUNIOR, RG: 19.767.810-5, admitido no cargo de PROFESSOR DE EDUCAÇÃO FÍSICA a 2º Licença Prêmio em DESCANSO, 90 (noventa) dias",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-017",
+      "tipo": "expediente",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "RAFAEL AUGUSTO GARCIA DA VEIGA",
+      "evidencia": "Fica concedido ao funcionário RAFAEL AUGUSTO GARCIA DA VEIGA, RG: 30.547.871-0, (30) trinta dias de férias regulamentares",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-018",
+      "tipo": "outros_relevantes",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AMAURI ANTONIO PEREIRA",
+      "evidencia": "Fica concedido ao funcionário AMAURI ANTONIO PEREIRA, RG: 29.651.142- 0, admitido no cargo de BRAÇAL a 1º Licença Prêmio em DESCANSO, 30 (trinta) dias",
+      "fonte_decisao": "R1 pessoal-individual"
+    },
+    {
+      "id": "prop-019",
+      "tipo": "nomeacao",
+      "relevante": false,
+      "valor": null,
+      "contratado_cnpj": null,
+      "contratado": "AMAURI ANTONIO PEREIRA",
+      "evidencia": "Designar o funcionário AMAURI ANTONIO PEREIRA, RG: 29.651.142-0, lotado no Cargo de BRAÇAL para prestar serviço, no meio ambiente e recursos hídricos á partir do dia 13/05/2021",
+      "fonte_decisao": "R3b pessoal-serie"
+    }
+  ]
+}
