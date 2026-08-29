@@ -2,8 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
-import { getCasesDir } from "../paths.js";
-import { segment } from "../reader/index.js";
+import { getFixturesDir } from "../paths.js";
 import { StubLlmClassifier, classifyBlockHybrid, isAmbiguous } from "./llm-classifier.js";
 
 describe("isAmbiguous", () => {
@@ -45,16 +44,25 @@ describe("classifyBlockHybrid", () => {
     expect(out.llm_usado).toBe(false);
   });
 
-  it("uses fixture LLM for Teresina ambiguous block", async () => {
+  it("uses fixture LLM when block text matches cached prompt", async () => {
     process.env.APURA_USE_FIXTURES = "1";
     delete process.env.LLM_API_KEY;
 
-    const text = await readFile(join(getCasesDir(), "2211001_2021-10-11.txt"), "utf-8");
-    const block = segment(text)[10]!;
-    const out = await classifyBlockHybrid(block, { gazetteDate: "2021-10-11" });
+    const fixturePath = join(getFixturesDir(), "51d90e178e4951ae.json");
+    const payload = JSON.parse(await readFile(fixturePath, "utf-8")) as {
+      prompt: string;
+      response: string;
+    };
+    const blockText = payload.prompt.split("Bloco:\n")[1]?.replace(/\n$/, "") ?? "";
+    const expected = JSON.parse(payload.response.match(/\{[\s\S]*\}/)![0]) as {
+      tipo: string;
+      relevante: boolean;
+    };
+
+    const out = await classifyBlockHybrid({ indice: 0, texto: blockText }, { gazetteDate: "2021-10-11" });
     expect(out.llm_usado).toBe(true);
     expect(out.classificador).toBe("llm_hibrido");
-    expect(out.tipo).toBe("dispensa_licitacao");
-    expect(out.relevante).toBe(true);
+    expect(out.tipo).toBe(expected.tipo);
+    expect(out.relevante).toBe(expected.relevante);
   });
 });

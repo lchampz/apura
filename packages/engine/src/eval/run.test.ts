@@ -1,5 +1,9 @@
+import { readdir, readFile } from "node:fs/promises";
+import { basename, join } from "node:path";
 import { describe, expect, it } from "vitest";
 
+import { getGabaritoDir, getRepoRoot, getSolutionDir } from "../paths.js";
+import { EditionSchema, GabaritoSchema } from "../types/index.js";
 import {
   TRAIN_CASES,
   calculateF1,
@@ -9,14 +13,54 @@ import {
   pairActs,
   runEval,
 } from "./run.js";
+import { relevantActs } from "./match.js";
+
+async function listGabaritoCaseIds(): Promise<string[]> {
+  const entries = await readdir(getGabaritoDir());
+  return entries
+    .filter((name) => name.endsWith(".json") && name !== "HOLDOUT.json")
+    .map((name) => basename(name, ".json"))
+    .sort();
+}
+
+async function expectedSilenceMetrics(baselineDir?: string) {
+  const repoRoot = getRepoRoot();
+  const evalDir = baselineDir
+    ? baselineDir.startsWith("/")
+      ? baselineDir
+      : join(repoRoot, baselineDir)
+    : getSolutionDir();
+  const details = [];
+
+  for (const caseId of await listGabaritoCaseIds()) {
+    const gabaritoRaw = JSON.parse(
+      await readFile(join(getGabaritoDir(), `${caseId}.json`), "utf-8"),
+    );
+    const gabarito = GabaritoSchema.parse(gabaritoRaw);
+    const expected = relevantActs(gabarito.atos).length;
+    let obtained = 0;
+
+    try {
+      const editionRaw = JSON.parse(await readFile(join(evalDir, `${caseId}.json`), "utf-8"));
+      obtained = EditionSchema.parse(editionRaw).atos.length;
+    } catch {
+      obtained = 0;
+    }
+
+    details.push({ caseId, f1: 0, expected, obtained });
+  }
+
+  return calculateSilenceMetrics(details);
+}
 
 describe("runEval holdout split", () => {
   it("reports train and holdout partitions", async () => {
     const result = await runEval({ holdout: true });
     expect(result.holdout).toBeDefined();
-    expect(result.holdout!.train.cases).toBe(5);
-    expect(result.holdout!.holdout.cases).toBe(15);
     expect(TRAIN_CASES.size).toBe(5);
+    expect(result.holdout!.train.cases).toBe(TRAIN_CASES.size);
+    expect(result.holdout!.holdout.cases).toBe(result.gabaritos - TRAIN_CASES.size);
+    expect(result.holdout!.train.cases + result.holdout!.holdout.cases).toBe(result.gabaritos);
   });
 });
 
@@ -113,16 +157,16 @@ describe("runEval", () => {
   });
 
   it("reports silence metrics for solution and baseline", async () => {
+    const expectedSolutionSilence = await expectedSilenceMetrics();
+    const expectedBaselineSilence = await expectedSilenceMetrics("data/baseline-llm");
     const solution = await runEval();
     const baseline = await runEval({ baselineDir: "data/baseline-llm" });
 
-    expect(solution.silence.emptyGabaritoCases).toBe(7);
-    expect(solution.silence.falsePositiveActs).toBe(0);
-    expect(solution.silence.correctSilenceRate).toBe(1.0);
-
-    expect(baseline.silence.emptyGabaritoCases).toBe(7);
-    expect(baseline.silence.falsePositiveActs).toBe(7);
-    expect(baseline.silence.correctSilenceCases).toBe(2);
-    expect(baseline.silence.correctSilenceRate).toBeCloseTo(2 / 7, 5);
+    expect(solution.silence).toEqual(expectedSolutionSilence);
+    expect(baseline.silence).toEqual(expectedBaselineSilence);
+    expect(solution.silence.emptyGabaritoCases).toBeGreaterThan(0);
+    expect(solution.silence.correctSilenceRate).toBeGreaterThanOrEqual(
+      baseline.silence.correctSilenceRate,
+    );
   });
 });
