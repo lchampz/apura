@@ -1,0 +1,41 @@
+{
+  "case_id": "2700904_2024-03-11",
+  "territory_id": "2700904",
+  "date": "2024-03-11",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "esta Secretaria, através do Setor de Contratações e Cotação de Preços, torna público que está REPUBLICANDO tal aviso e, recebendo Propostas Financeiras para o Processo Administrativo n° 02260006/2024 da Secretaria Mun. de Saúde. Prazo para envio das propostas: de 11 de março até 13 de março/2024. Objeto da Contratação: Prestação de Serviço de Ultrassonografia. Fundamento da Contratação: Art. 75, II, da Lei 14.133/21.",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.266
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": "R$ 228.000,00",
+      "contratado_cnpj": "00.362.695/0001-51",
+      "fundamento": "TAVARES CONTABILIDADE LTDA",
+      "evidencia_trecho": "3º Termo aditivo do Contrato nº 12/2021, firmado em 12/01/2024, com a empresa TAVARES CONTABILIDADE LTDA, inscrita no CNPJ/MF nº 00.362.695/0001-51; Objeto: Prestação de serviços de Contabilidade Pública ao Município de Belo Monte/Al; Amparo: Inexigibilidade 03/2021; Fundamentação Legal Art. nº 25, II e art. 13, III da Lei Federal 8.666/93; Vigência: 12 (doze) meses; [...] Valor: R$ 228.000,00; Signatários: pelo Contratante, Dalmo Augusto de Almeida Júnior e, pela contratada, Mércio José Tavares Lopes.",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.278
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": "R$ 366.500,00",
+      "contratado_cnpj": "45.805.083/0001-24",
+      "fundamento": "SEJA MAIS EDUCAÇÃO E CULTURA LTDA",
+      "evidencia_trecho": "Contrato nº 02060040/2024, firmado em 07/03/2024, com a empresa: SEJA MAIS EDUCAÇÃO E CULTURA LTDA, inscrita no CNPJ sob nº 45.805.083/0001-24; Objeto: Contratação/Aquisição de LIVROS DIDÁTICOS; Amparo: Inexigibilidade de Licitação nº 15/2024; Processo Administrativo: 02060004/2024; Vigência: 07/03/2024 até 30/12/2024; Valor Global Registrado R$: 366.500,00;",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.392
+    }
+  ]
+}

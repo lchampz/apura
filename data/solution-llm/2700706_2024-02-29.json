@@ -1,0 +1,30 @@
+{
+  "case_id": "2700706_2024-02-29",
+  "territory_id": "2700706",
+  "date": "2024-02-29",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "14.813.501/0001-00",
+      "fundamento": "Matias e Leitão Consultores Associados Ltda",
+      "evidencia_trecho": "2º Termo Aditivo ao Contrato nº 001/2022 – Processo nº 0001.2022/02 – Procedimento de Contratação: Dispensa nº 001/2022 – Fundamentação Legal: Lei Federal nº 8.666/93 (Art. 57, § 1º, II) – Contratado: Matias e Leitão Consultores Associados Ltda (CNPJ nº 14.813.501/0001- 00) – Objeto contratual: Serviços de Consultoria e Investimento Realizados para o Instituto de Previdência de Batalha – Cláusulas Aditivas: 1 – Do Objeto; 2 – da Prorrogação; 3 – Da Inalterabilidade.",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.38
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "Proventos proporcionais à razão de 6.105/10.950 dias, calculados com base na média aritmética simples das 80% maiores remunerações contributivas, sem paridade (valor monetário não informado)",
+      "contratado_cnpj": null,
+      "fundamento": "MIRIAN BARBOSA LIMA (CPF nº 537.600.264-00, PIS/PASEP nº 1.900.750.809-4), Merendeira da Secretaria Municipal de Educação",
+      "evidencia_trecho": "RESOLVE conceder Aposentadoria Voluntária por Idade, com tempo de serviço/contribuição de 16 anos, 08 meses e 25 dias, a Sra. MIRIAN BARBOSA LIMA, CPF N.º 537.600.264-00, PIS/PASEP N° 1.900.750.809-4, MERENDEIRA, da Secretaria Municipal de Educação, pertencente ao Quadro de Servidores de Provimento Efetivo do Poder Executivo Municipal, com proventos proporcionais à razão de 6.105/10.950 dias, calculados com base na média aritmética simples das 80% maiores remunerações contributivas da servidora, na forma da lei, sem paridade, de acordo com o art. 40, § 1°, III, “b” da Constituição Federal, c/c o art. 17, da Lei n° 604/2014",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.592
+    }
+  ]
+}

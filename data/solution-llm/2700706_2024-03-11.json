@@ -1,0 +1,41 @@
+{
+  "case_id": "2700706_2024-03-11",
+  "territory_id": "2700706",
+  "date": "2024-03-11",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "MARILENE ALEXANDRE SILVA — CPF n.º 483.481.634-68, PIS/PASEP n° 1.703.043.435-6, PROFESSORA da Secretaria Municipal de Educação",
+      "evidencia_trecho": "Tendo em vista o que consta no Processo Administrativo N.º 009/2015, RESOLVE conceder Aposentadoria Voluntária por Idade e Tempo de Contribuição/Especial de Magistério, com tempo de serviço/contribuição de 28 anos, 08 meses e 05 dias, sendo destes apenas 16 anos, 11 meses e 27 dias trabalhados ininterruptamente neste município, e os demais averbados em favor da Sra. MARILENE ALEXANDRE SILVA, CPF N.º 483.481.634-68, PIS/PASEP N° 1.703.043.435-6, da Secretaria Municipal de Educação, PROFESSORA, do Quadro de Servidores de Provimento Efetivo do Poder Executivo Municipal, com proventos integrais, calculados com base última remuneração contributiva do servidor, na forma da lei, com paridade, de acordo com o art. 6°, da Emenda Constitucional N° 41, de 19 de dezembro de 2003, c/c o art. 15, § 1º, da Lei n° 604/2014",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.407
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "ALBA RODRIGUES DA SILVA — CPF n.º 7457.576.824-34, PIS/PASEP n° 1.902.081.306-7, Auxiliar Administrativo da Secretaria Municipal de Saúde",
+      "evidencia_trecho": "Tendo em vista o que consta no Processo Administrativo N.º 010/2017, RESOLVE conceder Aposentadoria Voluntária por Idade, com tempo de serviço/contribuição de 12 anos, 09 meses e 06 dias, a Sra. ALBA RODRIGUES DA SILVA, CPF N.º 7457.576.824-34, PIS/PASEP N° 1.902.081.306-7, Auxiliar Administrativo, da Secretaria Municipal de Saúde, pertencente ao Quadro de Servidores de Provimento Efetivo do Poder Executivo Municipal, com proventos proporcionais à razão de 4.656 dias, calculados com base na média aritmética simples das 80% maiores remunerações contributivas da servidora, na forma da lei, sem paridade, de acordo com o art. 40, § 1°, III, “b” da Constituição Federal, c/c o art. 17, da Lei n° 604/2014",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.432
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "IVONE MARINHO DA SILVA DOS SANTOS — CPF n.º 651.920.364-53, PIS/PASEP n° 1.702.583.530-5, Auxiliar de Serviços Diversos da Secretaria Municipal de Educação",
+      "evidencia_trecho": "Tendo em vista o que consta no Processo Administrativo N.º 012/2016, RESOLVE conceder Aposentadoria Voluntária por Idade, com tempo de serviço/contribuição de 16 anos, 08 meses e 15 dias, a Sra. IVONE MARINHO DA SILVA DOS SANTOS, CPF N.º 651.920.364-53, PIS/PASEP N° 1.702.583.530-5, AUXILIAR DE SERVIÇOS DIVERSOS, da Secretaria Municipal de Educação, pertencente ao Quadro de Servidores de Provimento Efetivo do Poder Executivo Municipal, com proventos proporcionais à razão de 6.095/10.950 dias, calculados com base na média aritmética simples das 80% maiores remunerações contributivas da servidora, na forma da lei, sem paridade, de acordo com o art. 40, § 1°, III, “b” da Constituição Federal, c/c o art. 17, da Lei n° 604/2014",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.506
+    }
+  ]
+}

@@ -17,6 +17,14 @@ export function getSolutionDir(repoRoot = getRepoRoot()): string {
   return resolve(repoRoot, "data/solution");
 }
 
+export function getBaselineLlmDir(repoRoot = getRepoRoot()): string {
+  return resolve(repoRoot, "data/baseline-llm");
+}
+
+export function getSolutionLlmDir(repoRoot = getRepoRoot()): string {
+  return resolve(repoRoot, "data/solution-llm");
+}
+
 export function getFixturesDir(repoRoot = getRepoRoot()): string {
   const custom = process.env.APURA_FIXTURES_DIR;
   if (custom) {

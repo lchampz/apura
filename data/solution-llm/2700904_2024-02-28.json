@@ -1,0 +1,118 @@
+{
+  "case_id": "2700904_2024-02-28",
+  "territory_id": "2700904",
+  "date": "2024-02-28",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 1.050.750,00",
+      "contratado_cnpj": "26.824.455/0001-15",
+      "fundamento": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "evidencia_trecho": "Contrato nº 03130008-03/2023, firmado em 05/09/2023, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto: Prestação de serviços de locação de máquinas e veículos pesados por hora, para atender as necessidades do município de Belo Monte/AL; Amparo: Ata de Registro de Preços nº 028/2023, Pregão Eletrônico nº 013/2023; [...] Valor: R$ 1.050.750,00 (um milhão, cinquenta mil e setecentos e cinquenta reais); Signatários: pelo Contratante, Dalmo Augusto de Almeida Júnior e, pela contratada, Andrezza Moreira de Santana Santos.",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.249
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": "R$ 1.997.388,00 (valor global estimado)",
+      "contratado_cnpj": "26.824.455/0001-15",
+      "fundamento": "OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI",
+      "evidencia_trecho": "Espécie: 2º Termo Aditivo ao Contrato nº 62/2021, firmado em 31/12/2021, com a empresa OPTYMUS SERVIÇOS E LOCAÇÕES EIRELI, inscrita no CNPJ/MF n.º 26.824.455/0001-15; Objeto: prorrogação do prazo de vigência do contrato até 30/12/2023; Fundamento Legal: art. 57, inc. II, da Lei nº 8.666/1993; [...] Valor Global Estimado: R$ 1.997.388,00 (um milhão, novecentos e noventa e sete mil e trezentos e oitenta e oito reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.388
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 2.452.750,00",
+      "contratado_cnpj": "29.276.874/0001-58",
+      "fundamento": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia_trecho": "Contrato nº 12180004-01/2024, firmado em 07/02/2024, com a empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que serão destinados a atender a demanda de consumo da frota de veículos próprios e agregados da Secretaria Municipal de Administração de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 2.452.750,00 (dois milhões, quatrocentos e cinquenta e dois mil e setecentos e cinquenta reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.25
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 1.221.125,00",
+      "contratado_cnpj": "29.276.874/0001-58",
+      "fundamento": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia_trecho": "Contrato nº 12180004-02/2024, firmado em 07/02/2024, com a empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que serão destinados a atender a demanda de consumo da frota de veículos próprios e agregados da Secretaria Municipal de Educação de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 1.221.125,00 (um milhão, duzentos e vinte e um mil e cento e vinte e cinco reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.233
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 3.172.500,00",
+      "contratado_cnpj": "29.276.874/0001-58",
+      "fundamento": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia_trecho": "Contrato nº 12180004-03/2024, firmado em 07/02/2024, com a empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis que serão destinados a atender a demanda de consumo da frota de veículos próprios e agregados da Secretaria Municipal de Saúde de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 3.172.500,00 (três milhões, cento e setenta e dois mil e quinhentos reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.273
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 38.070,00",
+      "contratado_cnpj": "29.276.874/0001-58",
+      "fundamento": "MARCELA MARTINS DE LIMA EPP",
+      "evidencia_trecho": "Contrato nº 12180004-04/2024, firmado em 07/02/2024, com a empresa MARCELA MARTINS DE LIMA EPP, inscrita no CNPJ sob o nº 29.276.874/0001-58; Objeto: aquisição de combustíveis [...] da Secretaria Municipal de Assistência Social de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 38.070,00 (trinta e oito mil e setenta reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.312
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 753.890,00",
+      "contratado_cnpj": "40.921.967/0001-20",
+      "fundamento": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia_trecho": "Contrato nº 12180004-05/2024, firmado em 07/02/2024, com a empresa RODO CENTER AUTO POSTO LTDA, inscrita no CNPJ sob o nº 40.921.967/0001-20; Objeto: aquisição de combustíveis que serão destinados a atender a demanda de consumo da frota de veículos próprios e agregados da Secretaria Municipal de Administração de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 753.890,00 (setecentos e cinquenta e três mil e oitocentos e noventa reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.174
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 440.625,00",
+      "contratado_cnpj": "40.921.967/0001-20",
+      "fundamento": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia_trecho": "Contrato nº 12180004-06/2024, firmado em 07/02/2024, com a empresa RODO CENTER AUTO POSTO LTDA, inscrita no CNPJ sob o nº 40.921.967/0001-20; Objeto: aquisição de combustíveis [...] da Secretaria Municipal de Educação de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 440.625,00 (quatrocentos e quarenta mil e seiscentos e vinte e cinco reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.22
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 546.375,00",
+      "contratado_cnpj": "40.921.967/0001-20",
+      "fundamento": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia_trecho": "Contrato nº 12180004-07/2024, firmado em 07/02/2024, com a empresa RODO CENTER AUTO POSTO LTDA, inscrita no CNPJ sob o nº 40.921.967/0001-20; Objeto: aquisição de combustíveis [...] da Secretaria Municipal de Saúde de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 546.375,00 (quinhentos e quarenta e seis mil e trezentos e setenta e cinco reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.207
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": "R$ 14.100,00",
+      "contratado_cnpj": "40.921.967/0001-20",
+      "fundamento": "RODO CENTER AUTO POSTO LTDA",
+      "evidencia_trecho": "Contrato nº 12180004-08/2024, firmado em 07/02/2024, com a empresa RODO CENTER AUTO POSTO LTDA, inscrita no CNPJ sob o nº 40.921.967/0001-20; Objeto: aquisição de combustíveis [...] da Secretaria Municipal de Assistência Social de Belo Monte/AL, durante o exercício de 2024; [...] Valor: R$ 14.100,00 (quatorze mil e cem reais)",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.25
+    }
+  ]
+}

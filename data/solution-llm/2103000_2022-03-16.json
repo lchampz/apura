@@ -1,0 +1,19 @@
+{
+  "case_id": "2103000_2022-03-16",
+  "territory_id": "2103000",
+  "date": "2022-03-16",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "AVISO DE LICITAÇÃO FRACASSADA PREGÃO ELETRÔNICO Nº 0102/2021 A Prefeitura Municipal de Caxias – MA, por intermédio de sua Comissão Central de Licitação, torna público, para conhecimento, que a licitação na modalidade PREGÃO ELETRÔNICO Nº 0102/2021, do tipo menor preço por item, que tem como objeto a Formação de Registro de Preços para futura contratação de empresa especializada para locação de banheiros químicos, para atender as necessidades da Prefeitura Municipal de Caxias – MA., realizada em 18 (dezoito) de novembro do ano de 2021 (dois mil e vinte e um), às 09h (nova) horas, foi considerada FRACASSADA.",
+      "gravidade": "media",
+      "confianca": 0.6,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

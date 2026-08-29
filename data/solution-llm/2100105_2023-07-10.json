@@ -1,0 +1,19 @@
+{
+  "case_id": "2100105_2023-07-10",
+  "territory_id": "2100105",
+  "date": "2023-07-10",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": "Francisco Elisvando Livramento Dias (suplente de presidente que assume a presidência do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA – CMDCA-AC/MA; CPF: 079.228.293-02)",
+      "evidencia_trecho": "ARTIGO 1º - Tornar público a ASSUNÇÃO do suplente de presidente, Sr. Francisco Elisvando Livramento Dias, à presidência do Conselho Municipal dos Direitos da Criança e do Adolescente de Afonso Cunha/MA – CMDCA-AC/MA:",
+      "gravidade": "media",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.681
+    }
+  ]
+}

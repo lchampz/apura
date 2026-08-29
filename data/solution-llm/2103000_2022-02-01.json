@@ -1,0 +1,19 @@
+{
+  "case_id": "2103000_2022-02-01",
+  "territory_id": "2103000",
+  "date": "2022-02-01",
+  "modo": "pipeline_llm_verify_v1",
+  "atos": [
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "\"Diante do panorama atual da pandemia de COVID-19 em nosso município, a Secretaria Municipal de Saúde de Caxias determina a interrupção das cirurgias eletivas não essenciais em hospitais rede pública municipal.\" (...) \"Fica determinada também a redução do fluxo de pessoas nos ambulatórios, a partir da reorganização das agendas de consultas, redirecionamento de pacientes para outros pontos de atenção, priorização das consultas e procedimentos para casos imprescindíveis e compatíveis com o perfil de serviços ofertados pelas unidades de saúde, devendo cada unidade decidir pela redução, respeitando o percentual mínimo de 30% (trinta por cento) e o máximo de 50% (cinquenta por cento) de sua capacidade.\"",
+      "gravidade": "media",
+      "confianca": 0.2,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
+}

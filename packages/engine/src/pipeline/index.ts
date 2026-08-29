@@ -3,7 +3,11 @@ import { join } from "node:path";
 
 import { classifyBlockHybrid } from "../classifier/llm-classifier.js";
 import { filterActs } from "../memory/index.js";
-import { getCasesDir, getSolutionDir } from "../paths.js";
+import {
+  getBaselineLlmDir,
+  getCasesDir,
+  getSolutionDir,
+} from "../paths.js";
 import { readCaseTxt, segment } from "../reader/index.js";
 import { limitDiaryActs } from "../ranking/index.js";
 import { CONFIDENCE_THRESHOLD, shouldEscalate } from "../queue/index.js";
@@ -11,6 +15,7 @@ import type { Act, Edition } from "../types/index.js";
 import { formatCnpj } from "../validators/index.js";
 import { verifyAct } from "../verifier/index.js";
 import { isAblationActive } from "./ablation.js";
+import { loadLlmExtraction } from "./llm-extractor.js";
 
 interface TrajectoryRecorder {
   registrar(
@@ -18,6 +23,15 @@ interface TrajectoryRecorder {
     input: unknown,
     options?: { tool?: string | null; output?: unknown; retry?: number },
   ): void;
+}
+
+export type ExtractorMode = "rules" | "llm";
+
+export interface PipelineOptions {
+  destDir?: string;
+  casesDir?: string;
+  extractor?: ExtractorMode;
+  baselineLlmDir?: string;
 }
 
 export {
@@ -29,6 +43,17 @@ export {
   setAblation,
   type AblationComponent,
 } from "./ablation.js";
+
+export function resolveExtractorMode(explicit?: ExtractorMode): ExtractorMode {
+  if (explicit) {
+    return explicit;
+  }
+  const fromEnv = process.env.APURA_EXTRACTOR;
+  if (fromEnv === "llm" || fromEnv === "rules") {
+    return fromEnv;
+  }
+  return "rules";
+}
 
 function applyValidators(act: Act): Act {
   const result = { ...act };
@@ -45,36 +70,20 @@ function applyValidators(act: Act): Act {
   return result;
 }
 
-export function computeEscalationMetrics(acts: Act[]): {
-  totalActs: number;
-  escalated: number;
-  escalationPct: number;
-  confidenceThreshold: number;
-} {
-  const totalActs = acts.length;
-  const escalated = acts.filter(
-    (act) => shouldEscalate(act) || !act.verificado || act.em_apuracao,
-  ).length;
+function caseMetadata(caseId: string): { date: string; territoryId: string } {
+  const lastUnderscore = caseId.lastIndexOf("_");
   return {
-    totalActs,
-    escalated,
-    escalationPct: totalActs === 0 ? 0 : Math.round((100 * escalated) / totalActs * 10) / 10,
-    confidenceThreshold: CONFIDENCE_THRESHOLD,
+    date: caseId.slice(lastUnderscore + 1),
+    territoryId: caseId.slice(0, lastUnderscore),
   };
 }
 
-export async function processText(text: string, caseId: string): Promise<Edition> {
-  return processTextWithTrajectory(text, caseId);
-}
-
-export async function processTextWithTrajectory(
+async function extractWithRules(
   text: string,
   caseId: string,
   trajetoria?: TrajectoryRecorder,
-): Promise<Edition> {
-  const lastUnderscore = caseId.lastIndexOf("_");
-  const date = caseId.slice(lastUnderscore + 1);
-  const territoryId = caseId.slice(0, lastUnderscore);
+): Promise<Act[]> {
+  const { date } = caseMetadata(caseId);
 
   if (trajetoria) {
     trajetoria.registrar("leitor", { case_id: caseId, chars: text.length }, { tool: "segmentar" });
@@ -105,10 +114,50 @@ export async function processTextWithTrajectory(
     classified.push(ato);
   }
 
-  const relevant = classified.filter((act) => act.relevante);
+  return classified.filter((act) => act.relevante);
+}
+
+async function extractWithLlm(
+  caseId: string,
+  baselineLlmDir: string,
+  trajetoria?: TrajectoryRecorder,
+): Promise<Act[]> {
+  const acts = await loadLlmExtraction(caseId, baselineLlmDir);
+  if (trajetoria) {
+    trajetoria.registrar(
+      "extrator_llm",
+      { case_id: caseId, n_atos: acts.length },
+      { tool: "baseline_llm", output: acts.length },
+    );
+  }
+  return acts;
+}
+
+function finalizeActs(acts: Act[]): Edition["atos"] {
+  return acts.map((act) => ({
+    tipo: act.tipo,
+    valor: act.valor ?? null,
+    contratado_cnpj: act.contratado_cnpj ?? null,
+    fundamento: act.fundamento ?? null,
+    evidencia_trecho: act.evidencia_trecho ?? null,
+    gravidade: act.gravidade ?? "media",
+    confianca: act.confianca,
+    em_apuracao: act.em_apuracao ?? false,
+    similaridade_score: act.similaridade_score,
+  }));
+}
+
+async function processExtractedActs(
+  candidates: Act[],
+  text: string,
+  caseId: string,
+  trajetoria?: TrajectoryRecorder,
+): Promise<Act[]> {
+  const { date, territoryId } = caseMetadata(caseId);
+
   const validated = isAblationActive("validators")
-    ? relevant
-    : relevant.map((act) => applyValidators(act));
+    ? candidates
+    : candidates.map((act) => applyValidators(act));
   if (trajetoria) {
     trajetoria.registrar("validadores", { n_atos: validated.length }, { tool: "validadores" });
   }
@@ -137,12 +186,12 @@ export async function processTextWithTrajectory(
     }
   }
 
-  const candidates = isAblationActive("verifier")
+  const postVerify = isAblationActive("verifier")
     ? verified
     : verified.filter((act) => act.verificado || act.em_apuracao);
   const memoryResult = isAblationActive("memory")
-    ? { kept: candidates, suppressed: [] as Act[] }
-    : await filterActs(candidates, territoryId, { dataDiario: date, log: !trajetoria });
+    ? { kept: postVerify, suppressed: [] as Act[] }
+    : await filterActs(postVerify, territoryId, { dataDiario: date, log: !trajetoria });
   const { kept, suppressed } = memoryResult;
   if (trajetoria) {
     for (const act of suppressed) {
@@ -153,46 +202,91 @@ export async function processTextWithTrajectory(
       );
     }
   }
-  const finalActs = isAblationActive("ranking")
-    ? kept
-    : limitDiaryActs(kept, { charsDiario: text.length });
+
+  return isAblationActive("ranking") ? kept : limitDiaryActs(kept, { charsDiario: text.length });
+}
+
+export function computeEscalationMetrics(acts: Act[]): {
+  totalActs: number;
+  escalated: number;
+  escalationPct: number;
+  confidenceThreshold: number;
+} {
+  const totalActs = acts.length;
+  const escalated = acts.filter(
+    (act) => shouldEscalate(act) || !act.verificado || act.em_apuracao,
+  ).length;
+  return {
+    totalActs,
+    escalated,
+    escalationPct: totalActs === 0 ? 0 : Math.round((100 * escalated) / totalActs * 10) / 10,
+    confidenceThreshold: CONFIDENCE_THRESHOLD,
+  };
+}
+
+export async function processText(
+  text: string,
+  caseId: string,
+  options: { extractor?: ExtractorMode; baselineLlmDir?: string } = {},
+): Promise<Edition> {
+  return processTextWithTrajectory(text, caseId, undefined, options);
+}
+
+export async function processTextWithTrajectory(
+  text: string,
+  caseId: string,
+  trajetoria?: TrajectoryRecorder,
+  options: { extractor?: ExtractorMode; baselineLlmDir?: string } = {},
+): Promise<Edition> {
+  const extractor = resolveExtractorMode(options.extractor);
+  const { date, territoryId } = caseMetadata(caseId);
+  const baselineLlmDir = options.baselineLlmDir ?? getBaselineLlmDir();
+
+  const candidates =
+    extractor === "llm"
+      ? await extractWithLlm(caseId, baselineLlmDir, trajetoria)
+      : await extractWithRules(text, caseId, trajetoria);
+
+  const finalActs = await processExtractedActs(candidates, text, caseId, trajetoria);
 
   return {
     case_id: caseId,
     territory_id: territoryId,
     date,
-    modo: "pipeline_hibrido_v1",
-    atos: finalActs.map((act) => ({
-      tipo: act.tipo,
-      valor: act.valor ?? null,
-      contratado_cnpj: act.contratado_cnpj ?? null,
-      fundamento: act.fundamento ?? null,
-      evidencia_trecho: act.evidencia_trecho ?? null,
-      gravidade: act.gravidade ?? "media",
-      confianca: act.confianca,
-      em_apuracao: act.em_apuracao ?? false,
-      similaridade_score: act.similaridade_score,
-    })),
+    modo: extractor === "llm" ? "pipeline_llm_verify_v1" : "pipeline_hibrido_v1",
+    atos: finalizeActs(finalActs),
   };
 }
 
-export async function processCase(caseId: string, casesDir = getCasesDir()): Promise<Edition> {
+export async function processCase(
+  caseId: string,
+  casesDir = getCasesDir(),
+  options: { extractor?: ExtractorMode; baselineLlmDir?: string } = {},
+): Promise<Edition> {
   const text = await readCaseTxt(caseId, casesDir);
-  return processText(text, caseId);
+  return processText(text, caseId, options);
 }
 
-export async function runPipeline(
-  destDir = getSolutionDir(),
-  casesDir = getCasesDir(),
-): Promise<string[]> {
-  await mkdir(destDir, { recursive: true });
-  const entries = await readdir(casesDir);
-  const txtFiles = entries.filter((name) => name.endsWith(".txt")).sort();
-  const outputs: string[] = [];
+export async function runPipeline(options: PipelineOptions = {}): Promise<string[]> {
+  const extractor = resolveExtractorMode(options.extractor);
+  const destDir = options.destDir ?? getSolutionDir();
+  const casesDir = options.casesDir ?? getCasesDir();
+  const baselineLlmDir = options.baselineLlmDir ?? getBaselineLlmDir();
 
-  for (const fileName of txtFiles) {
-    const caseId = fileName.replace(/\.txt$/, "");
-    const result = await processCase(caseId, casesDir);
+  await mkdir(destDir, { recursive: true });
+
+  let caseIds: string[];
+  if (extractor === "llm") {
+    const entries = await readdir(baselineLlmDir);
+    caseIds = entries.filter((name) => name.endsWith(".json")).map((name) => name.replace(/\.json$/, "")).sort();
+  } else {
+    const entries = await readdir(casesDir);
+    caseIds = entries.filter((name) => name.endsWith(".txt")).map((name) => name.replace(/\.txt$/, "")).sort();
+  }
+
+  const outputs: string[] = [];
+  for (const caseId of caseIds) {
+    const result = await processCase(caseId, casesDir, { extractor, baselineLlmDir });
     const outPath = join(destDir, `${caseId}.json`);
     await writeFile(outPath, JSON.stringify(result, null, 2), "utf-8");
     outputs.push(outPath);

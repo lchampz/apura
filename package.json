@@ -14,6 +14,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "pipeline": "tsx scripts/pipeline.ts",
+    "pipeline:llm": "tsx scripts/pipeline-llm.ts",
     "eval": "tsx scripts/eval.ts",
     "baseline:llm": "tsx scripts/baseline-llm.ts",
     "baseline": "tsx scripts/pipeline.ts --offline",
