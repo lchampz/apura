@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
+      "tipo": "nomeacao",
       "valor": null,
-      "contratado_cnpj": "02.651.205/0001-62",
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "atribuições conforme decreto nº 3.332/2026, e tendo em vista o que dispõe o Art. 20 da Lei 13.465 de 11 de julho de 2017, NOTIFICA a vossa senhoria de que o Poder Público Municipal,",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "DO DESLIGAMENTO E DA CONVERSÃO EM PECÚNIA\nArt. 9º Ocorrendo exoneração, demissão, aposentadoria ou falecimento do servidor sem que tenha\nhavido a compensação integral do saldo positivo de horas, o crédito remanescente será convertido e\nindenização pecuniária.\n§ 1º A conversão em pecúnia possui caráter estritamente indenizatório, visando a obstar o\nenriquecimento sem causa da Administração Pública.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.111
+      "similaridade_score": 0.4
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DO DESLIGAMENTO E DA CONVERSÃO EM PECÚNIA\nOcorrendo exoneração, demissão, aposentadoria ou falecimento do servidor sem que tenha\nhavido a compensação integral do saldo positivo de horas, o crédito remanescente será convertido e\n§ 1º A conversão em pecúnia possui caráter estritamente indenizatório, visando a obstar o\nenriquecimento sem causa da Administração Pública.\n§ 2º A base de cálculo para a i",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.345
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DO DESLIGAMENTO E DA CONVERSÃO EM PECÚNIA\nOcorrendo exoneração, demissão, aposentadoria ou falecimento do servidor sem que tenha\nhavido a compensação integral do saldo positivo de horas, o crédito remanescente será convertido em\n§ 1º A conversão em pecúnia possui caráter estritamente indenizatório, visando a obstar o\n§ 2º A base de cálculo para a indenização será a remuneração vigente do servidor ",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.352
     }
   ]
 }

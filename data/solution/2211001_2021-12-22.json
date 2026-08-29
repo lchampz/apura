@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
+      "tipo": "outros_relevantes",
       "valor": 578382.18,
-      "contratado_cnpj": "12.187.423/0001-41",
-      "fundamento": null,
+      "contratado_cnpj": "07.686.322/0001-85",
+      "fundamento": "FUNDAMENTAÇÃO LEGAL: CLÁUSULA QUINTA (DO CRITÉRIO DE REAJUSTE)do CONTRATO Nº 014/2017, art. 7º do Decreto Federal n. 1.054/94, e artigo 65, §8º, da Lei federal n. 8.666/1993. DATA DE ASSINATURA: 14/12/2021. Assina Supe- rintendente da SAAD LESTE, James Guerra Júnior. EXTRATO DO TERMO ADITIVO Nº 05 AO CONTRATO Nº 027/2020. EMPRESA: AGRIMAZA INDUSTRIAL E MINERA- ÇÃO LTDA - EPP. CNPJ: 07.686.322/0001-85. CLÁUSULA II: O valor constante na CLÁUSULA SÉTIMA (DO VALOR DO CON- TRATO) será reequilibrado em R$ 158.450,95 (cento cinqüenta oito mil, quatrocentos cinqüenta reais e noventa cinco centavos), que corresponde a 3,27% (três vírgula vinte sete centésimos por cento) do valor original do aludido contrato, de acordo com o art. 65, II, da Lei nº 8.666/93 e a CLÁUSULA DÉCIMA OITAVA (DAS AL- TERAÇÕES CONTRATUAIS), bom como justificativas e cálculos da GOS, expostos no Parecer Técnico GOS-SAAD-LESTE e anexo cálculo de Reequilíbrio (3302245), autorização do Superintenden- te Executivo no Despacho 1603/2021 - GAB-SUP-EXE-SAAD- -LESTE e Parecer Jurídico nº 817/2021 – PLCCA/PGM favorável, nos autos do Processo Eletrônico nº 00082.003816/2021-05 (SEI). DATA DE ASSINATURA: 14/12/2021. Assinam pela Contratada, o Sr. Clésio Cruz de Melo Filho, e pela Contratante, o Superintenden- te James Guerra Júnior. EXTRATO DO CONTRATO Nº 008/2021",
       "evidencia_trecho": "EXTRATO DO CONTRATO Nº 008/2021 – SAAD/LESTE- -PMT. CONCORRÊNCIA PÚBLICA Nº 029/2020 – CPL/OBRAS III. Processo Licitatório SEI Nº 042.1427/2020 – SDULESTE/ PMT. EMPRESA: MORAIS MARQUES & CIA LTDA EPP. CNPJ: 12.187.423/0001-41. OBJETO: Contratação de empresa CONSTRUTORA PARA EXECU",
-      "gravidade": "alta",
+      "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.194
+      "similaridade_score": 0.19
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": 300000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº 21.938 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Pro- grama vigente, no valor de R$ 300.000,00 (TRE-",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.031
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": 218200,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº 21.939 DE 20 DE DEZEMBRO DE 2021 Abre Crédito Suplementar no Orçamento-Pro- grama vigente, no valor de R$ 218.200,00 (DU-",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.031
     }
   ]
 }

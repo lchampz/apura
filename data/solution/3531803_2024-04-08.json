@@ -3,5 +3,17 @@
   "territory_id": "3531803",
   "date": "2024-04-08",
   "modo": "pipeline_hibrido_v1",
-  "atos": []
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 7632 DE 08 DE ABRIL DE 2024 Diário Oficial do Município de Monte Mor/SP https://www.montemor.sp.gov.br/diario-oficial/7167/7",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    }
+  ]
 }

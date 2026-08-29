@@ -7,13 +7,13 @@
     {
       "tipo": "dispensa_licitacao",
       "valor": null,
-      "contratado_cnpj": "07.366.769/0001-77",
+      "contratado_cnpj": "33.299.374/0001-09",
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO Resumo de Termo de Aditivo, em atendimento à Lei nº 13.303/2016. Aditivo nº 01 ao Contrato de Prestação de Serviços nº: 10/2025. Processo nº: 4577192/2025. ID Cidades: 2025.077E0300001.01.0003. Contratada: AGO TERCEIRAÇÃO DE MÃO DE OBRA LTDA - EPP. Objeto: Prestação",
+      "evidencia_trecho": "PORTARIA N° 203 O Secretário Municipal de Gestão e Planejamento, no uso de suas atribuições legais, com fulcro no art. 193 da Lei",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.12
+      "similaridade_score": 0.102
     }
   ]
 }

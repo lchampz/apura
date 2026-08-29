@@ -5,15 +5,26 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
+      "tipo": "dispensa_licitacao",
+      "valor": 86800,
+      "contratado_cnpj": "19.198.950/0001-09",
+      "fundamento": null,
+      "evidencia_trecho": "RATIFICAÇÃO DA INEXIGIBILIDADE DE LICITAÇÃO Processo nº 654601/2018. RATIFICO a contratação do artista “STARLEY BONFIM SILVA”, inscrito no CNPJ sob o n.º 19.198.950/0001-09, por",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.416
+    },
+    {
       "tipo": "outros_relevantes",
-      "valor": 59687.56,
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
       "evidencia_trecho": "crédito adicional suplementar. O Prefeito Municipal de Vitória, Capital do Estado do Espírito Santo, usando das atribuições que lhe são conferidas pela Lei nº 9.237, de 27 de dezembro de 2017, D E C R E T A: Art. 1º. Fica aberto o crédito adicional suplementar, no valor de R$ 7.1",
       "gravidade": "media",
-      "confianca": 1,
-      "em_apuracao": false,
-      "similaridade_score": 0.018
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
     }
   ]
 }

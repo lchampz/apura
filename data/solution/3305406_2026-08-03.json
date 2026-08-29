@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 459 DE 03 DE AGOSTO DE 2026. O PREFEITO MUNICIPAL DE SAPUCAIA, no uso das atribuições que lhe são conferidas.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.181
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 460 DE 03 DE AGOSTO DE 2026. O PREFEITO MUNICIPAL DE SAPUCAIA, no uso das atribuições que lhe são conferidas, em conformidade com a Lei Municipal nº  e processo administrativo nº 7859/2026.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.141
+    },
+    {
       "tipo": "dispensa_licitacao",
       "valor": 11250,
-      "contratado_cnpj": "02.911.953/0001-37",
+      "contratado_cnpj": "05.439.182/0001-15",
       "fundamento": null,
       "evidencia_trecho": "TERMO ADITIVO A ATA DE REGISTRO DE PREÇOS- PE 3/2025 O MUNICÍPIO DE SAPUCAIA/RJ, através do FUNDO MUNICIPAL DE SAÚDE DE SAPUCAIA, CNPJ nº 02.911.953/0001-37, com sede na Rua Drº Antônio Aguiar, nº 250, Centro, Sapucaia/RJ, torna público para o conhecimento de todos os interessado",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.14
+      "similaridade_score": 0.077
     }
   ]
 }

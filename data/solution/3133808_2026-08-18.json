@@ -3,5 +3,28 @@
   "territory_id": "3133808",
   "date": "2026-08-18",
   "modo": "pipeline_hibrido_v1",
-  "atos": []
+  "atos": [
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "64.918.254/0001-76",
+      "fundamento": null,
+      "evidencia_trecho": "HOMOLOGA a Contratação Direta por Dispensa de Licitação nº 011/2026, Processo nº 107/2026, nos termos do resultado da sessão, conforme exposto",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.28
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "64.918.254/0001-76",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 427/2023 CONTRATANTE: MUNICÍPIO DE ITAÚNA CONTRATADA: INSTITUTO DE ACREDITAÇÃO E GESTÃO, CONSULTORIA E SISTEMAS DE IN-",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.123
+    }
+  ]
 }

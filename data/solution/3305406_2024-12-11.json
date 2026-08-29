@@ -14,6 +14,28 @@
       "confianca": 0.75,
       "em_apuracao": true,
       "similaridade_score": 0
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Decreto 5.017 144.000,00\nSaldo Parcial 1.179.098,82\nCrédito Adicional aberto 1.179.098,82\nSaldo Disponível 0,00\nFR : 2.500.0000 - Impostos e Transferência de Impostos\nQuarta-feira, 11 de Dezembro de 2024| Edição Nº 1.078 | Caderno II 6\nObrigações (2,\n6221301, 6311) (d)Diferença (c) = (a-b) Comprometido\n(82112,82113) (e) Diferença (f) = (d-e)\nCaixa e equivalentes\nde caixa e Créditos\n(1) (a)\nDisponí",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Crédito Adicional Suplementar no valor de R$46.025,00 (Quarenta e seis mil e vinte e cinco reais) e altera o Quadro de Detalhamento da Despesa - QDD. O Prefeito Municipal de Sapucaia, usando de suas atribuições legais, em conformidade com a Lei Municipal nº 3.115, de 28 de Dezemb",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
     }
   ]
 }

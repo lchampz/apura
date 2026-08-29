@@ -7,13 +7,13 @@
     {
       "tipo": "dispensa_licitacao",
       "valor": null,
-      "contratado_cnpj": "32.303.908/0001-60",
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "CONTRATADO: Cirúrgica Olímpio Eireli EPP OBJETO DO CONTRATO: Futura e Eventual Aquisição de Material de Consumo e Instrumentais Hospitalares para atender a Secretaria",
+      "evidencia_trecho": "DISPENSA DE LICITAÇÃO Nº. 57/2021 JOSE ROBERTO SANTINONI VEIGA, Prefeito Municipal de Coronel Macedo, Estado de São Paulo, no uso das atribuições que lhe são",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.08
+      "similaridade_score": 0.265
     }
   ]
 }

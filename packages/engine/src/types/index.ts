@@ -16,6 +16,7 @@ export const BlockSchema = z.object({
   indice: z.number(),
   texto: z.string(),
   codigo_identificador: z.string().nullable().optional(),
+  strategy: z.string().optional(),
 });
 
 export type Block = z.infer<typeof BlockSchema>;

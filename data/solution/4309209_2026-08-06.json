@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
-      "valor": 39300,
-      "contratado_cnpj": "03.575.238/0001-33",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Dispensa EXTRATO DE DISPENSA DISPENSA DE LICITAÇÃO: 52/2026PROCESSO: 366/2026CONTRATANTE: MUNICÍPIO DE GRAVATAÍCONTRATADO: SESC - ADMINISTRACAO REGIONAL NO ESTADO DO RIO GRANDE DO SULCNPJ: 03.575.238/0001-33OBJETO: Contratação de empresa para serviços de apoio à eventos, coorganização dos Jogos Escolares 2026.VALOR: R$ 39.300,00DOTAÇÃO ORÇAMENTÁRIA: 4216 - 25.002.2514.33390390500000000000.00000000BASE LEGAL: Lei Federal 14.133/2021; Artigo 75; Dispositivo IX; para aquisição de bens produzidos ou serviços prestados por órgão/entidade que integrem a Administração Pública e que tenham sido criados para esse fim, desde que o preço seja compatível com o mercado",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "Portaria 6025/2026, de 06/08/2026\nDesigna Comissão de Avaliação de Amostras de Uniformes Escolares.\nO PREFEITO MUNICIPAL DE GRAVATAÍ, no uso de suas atribuições conferidas pelo artigo 58, inciso IV, da Lei\nOrgânica do Município, e por solicitação do Processo nº 135.538/2026,\nR E S O L V E:\nDesignar  a  Comissão de Avaliação de Amostras  de Uniformes Escolares,  de acordo com Pregão nº  150/2026,  ",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.323
+      "similaridade_score": 0.244
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "atribuições conferidas pelo inciso II, art. 5° do Decreto nº 23.855/2025, e conforme Edital nº 031/2026, R E S O L V E: Nomear  no  cargo  de  Professor  de  Ensino  Fundamental  -  Anos  Iniciais,  na  SMED  em  caráter  efetivo,  para",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.056
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "atribuições conferidas pelo inciso II, art. 5° do Decreto nº 23.855/2025, e conforme Edital nº 031/2026, R E S O L V E: Nomear no cargo de Professor de Ensino Fundamental - Anos Finais - Ciências, na SMED em caráter efetivo,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.056
     }
   ]
 }

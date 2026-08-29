@@ -14,6 +14,28 @@
       "confianca": 1,
       "em_apuracao": false,
       "similaridade_score": 0.196
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "00.202.770/0001-17",
+      "fundamento": null,
+      "evidencia_trecho": "Inexigibilidade nº 01/2021 Processo nº 110/2021 O SERVIÇO MUNICIPAL DE ÁGUA E ESGOTO DE COSTA RICA, Estado de Mato Grosso do Sul,",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.095
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DE CONTRATO\nExtrato de Contrato nº 5326/2023\nProcesso nº 879/2022\nOrdenador: Cleverson Alves dos Santos\nPartes: MUNICÍPIO DE COSTA RICA\nSECRETARIA MUNICIPAL DE ADMINISTRAÇÃO, FINANÇAS, PLANEJAMENTO, RECEITA E CONTROLE\nFUNDO MUNICIPAL DE SAÚDE/SECRETARIA MUNICIPAL DE SAÚDE\nFUNNDO MUNICIPAL PARA A INFÂNCIA E ADOLESCÊNCIA, FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL/ FUNDO MUNICIPAL DO IDOSO E SECR",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.057
     }
   ]
 }

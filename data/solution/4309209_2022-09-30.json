@@ -6,14 +6,36 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": 8321.09,
+      "valor": 11478.41,
       "contratado_cnpj": "83.748.772/0005-67",
       "fundamento": null,
-      "evidencia_trecho": "Modalidade de licitação: Dispensa, Art. 24, X – Lei 8.666/1993 Locatário: IPG - Instituto de Previdência dos Servidores Municipais de Gravataí",
+      "evidencia_trecho": "Decreto n° 18.613/2021 Outros Outros 5287/2022, de 30/09/2022 Publicação dos extratos de dispensas e inexigibilidades no período de 29/09/2022 e 30/09/2022.",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.098
+      "similaridade_score": 0.032
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Termo de Dispensa 08-2022 (IPG) - Certificado Digital e-CNPJ A1 TERMO DE DISPENSA DE LICITAÇÃO Nº 08/2022 • Base Legal: Art. 24, inciso II, da Lei nº 8.666/93",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.154
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Base Legal: art. 57, §3º e art. 62, § 3º, inciso I da Lei nº 8.666/93.;Processo de Dispensa  Nº: 01/2019 ; Objeto Prorrogação de Locação das",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.162
     }
   ]
 }

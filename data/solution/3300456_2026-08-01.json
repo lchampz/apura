@@ -9,11 +9,22 @@
       "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Município, resolve NOMEAR para exercer o cargo em comissão de Assessor de Serviço, símbolo DAS-8, na Secretaria Municipal",
+      "evidencia_trecho": "RESOLUÇÃO Nº 03/CME/2026, DE 31 DE JULHO DE 2026\nEdição nº 2270 – sábado, 1º de agosto de 2026\n3\nArt. 5º - Compete à Secretaria Municipal de Educação promover\na implementação desta Resolução, orientar, acompanhar e\npromover a implementação da Proposta Curricular, garantindo\nações de formação continuada aos profissionais da educação, em\narticulação com o Conselho Municipal de Educação.\nArt. 6º - A ",
       "gravidade": "baixa",
       "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.24
+      "similaridade_score": 0.307
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 711/SEMAD/2026, DE 31 DE JULHO DE 2026 Edição nº 2270 – sábado, 1º de agosto de 2026 4 RESOLVE: EXONERAR a pedido, a servidora NATACHA THAMIRES",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.083
     }
   ]
 }

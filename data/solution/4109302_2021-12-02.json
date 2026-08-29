@@ -5,15 +5,15 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "outros_relevantes",
+      "tipo": "dispensa_licitacao",
       "valor": null,
-      "contratado_cnpj": null,
+      "contratado_cnpj": "42.422.253/0001-01",
       "fundamento": null,
-      "evidencia_trecho": "Decreto Municipal n° 4823/2021 Diário Oficial Assinado Eletronicamente com Certificado Padrão ICP- Brasil e Protocolado com Carimbo de Tempo SCT de acordo com a Medida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil Arquivo Assinado Digitalmente por Prefeitura de Guarania",
+      "evidencia_trecho": "PORTARIA N.º 4016/2021 SÚMULA: Revogar benefício de Pensão por Morte e estabelece outras providências. Osmário de Lima Portela, Prefeito Municipal de Guaraniaçu, Estado do Paraná, no",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.096
+      "similaridade_score": 0.045
     }
   ]
 }

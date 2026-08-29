@@ -7,13 +7,24 @@
     {
       "tipo": "dispensa_licitacao",
       "valor": 16370,
-      "contratado_cnpj": "01.005.727/0001-24",
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO N° 141/2020. AO CONTRATO Nº 53/2017. PROCESSO ADMINISTRATIVO Nº 2020.024.083. LOCATÁRIO: Município de Aparecida de Goiânia, pessoa jurídica de direito pú- blico interno, inscrito no CNPJ/MF sob o nº 01.005.727/0001-24, com sede na Rua Gervásio Pinheiro, Área Pública",
+      "evidencia_trecho": "TERMO ADITIVO N° 141/2020. AO CONTRATO Nº 53/2017.",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.157
+      "similaridade_score": 0.046
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "01.005.727/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO É DE: R$ 31.565,07 (trinta e um mil quinhentos e sessenta e cinco reais e sete centavos). FUNDAMENTO E VINCULAÇÃO: O presente termo aditivo encontra- se fun- damentado pelo art. 2°, § 2° da Lei n° 10.192/2001 e Art. 65, § 1°, em conjunto com os princípios gerais da",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.058
     }
   ]
 }

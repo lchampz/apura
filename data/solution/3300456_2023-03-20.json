@@ -6,14 +6,36 @@
   "atos": [
     {
       "tipo": "nomeacao",
-      "valor": 178588,
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "deCReTo nº 5666, de 17 de MaRço de 2023. dispõe sobre a Convocação da Xi Conferencia Municipal de saúde de Belford Roxo.",
+      "evidencia_trecho": "PoRTaRia nº 053/GP/2023 de 18 de MaRço de 2023 exonerar, a contar desta data, com fundamento do dis- posto no inciso V, do art. 87, da Lei Orgânica Municipal,",
       "gravidade": "baixa",
       "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.096
+      "similaridade_score": 0.1
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PoRTaRia nº 054/GP/2023 de 18 de MaRço de 2023 exonerar, a contar desta data, com fundamento no dis- posto no inciso V, do art. 87, da Lei Orgânica Municipal,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.1
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PoRTaRia nº 055/GP/2023 de 18 de MaRço de 2023 nomear, a contar desta data, com fundamento do dis- posto no inciso V, do art. 87, da Lei Orgânica Municipal,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.1
     }
   ]
 }

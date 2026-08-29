@@ -7,13 +7,24 @@
     {
       "tipo": "dispensa_licitacao",
       "valor": null,
-      "contratado_cnpj": "39.795.713/0001-24",
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 19/2025 - PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO Nº 19/2025, CUJO OBJETO É A CONSTRUÇÃO DE UM CENTRO DE REFERÊNCIA EM ASSISTÊNCIA SOCIAL – CREAS, NO MUNICÍPIO DE MOITA BONITA/SE. SUMÁRIO: Ano I Edição Nº 896 de sexta-feira, 14 de agosto de 2026",
+      "evidencia_trecho": "AVISO DE SUSPENSÃO – DISPENSA ELETRÔNICA Nº 11/2026 A Prefeitura Municipal de Moita Bonita/SE torna pública a SUSPENSÃO da Dispensa",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.105
+      "similaridade_score": 0.213
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "39.795.713/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 19/2025 CONTRATANTE: MUNICÍPIO DE MOITA BONITA/SE. CONTRATADA: BASE ARQUITETURA E CONSTRUÇÕES LTDA, CNPJ nº 39.795.713/0001-24. OBJETO: PRORROGAÇÃO DO PRAZO DE VIGÊNCIA DO CONTRATO Nº 19/2025, CUJO OBJETO É A CONSTRUÇÃO DE UM CENTRO DE REFERÊNCIA EM",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.219
     }
   ]
 }

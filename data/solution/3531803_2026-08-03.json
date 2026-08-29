@@ -14,6 +14,28 @@
       "confianca": 0.75,
       "em_apuracao": true,
       "similaridade_score": 0
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "44.976.402/0001-00",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO 3º Termo Aditivo ao Contrato nº 05/2023 Objeto: Contratação de empresa especializada para prestação de serviços de manutenção preventiva e corretiva nos equipamentos de ar condicionados da Câmara Municipal de Monte Mor, conforme especificações constantes no Termo de",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.126
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Portaria nº 9275 de 03 de agosto de 2026. “Dispõe sobre exoneração de servidores dos respectivos Cargos em Comissão e dá outras",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.219
     }
   ]
 }

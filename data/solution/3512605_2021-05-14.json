@@ -5,15 +5,15 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
-      "valor": 4680,
-      "contratado_cnpj": "28.981.540/0001-12",
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Termo Aditivo – renovação do Contrato. CONTRATADO: INSTAR TEC EM INFORMATICA- COMERCIO DE EQUIPAMENTO DE INFORMATICA LTDA- ME OBJETO DO CONTRATO: Contratação de Empresa para prestação de serviços, elaboração, e manutenção de site do município, dentro do domínio coronelmacedo.sp.g",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "PORTARIA Nº 155/2021 DE 13 DE MAIO DE 2021 “DISPÕE SOBRE DESIGNAÇÃO DE FUNCIONÁRIO PÚBLICO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS”.",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.186
+      "similaridade_score": 0.101
     }
   ]
 }

@@ -14,6 +14,28 @@
       "confianca": 0.75,
       "em_apuracao": true,
       "similaridade_score": 0
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 456/2026 DE 04 DE AGOSTO DE 2026 “DISPÕE SOBRE A ALTERAÇÃO DO GESTOR E DO FISCAL DO CONTRATO Nº 09/2026” DIEGO GARCIA BATISTA, Prefeito",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.083
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 451/2026 DE 03 DE AGOSTO DE 2026 “DISPÕE SOBRE NOMEAÇÃO DE FUNCIONÁRIA QUE ESPECIFICA”. DIEGO GARCIA BATISTA, Prefeito do",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.147
     }
   ]
 }

@@ -5,14 +5,32 @@ import pdfParse from "pdf-parse";
 
 import type { Block } from "../types/index.js";
 
-const END_MARKER = /^Código [Ii]dentificador:/m;
 const RE_CODE = /Código [Ii]dentificador:\s*([A-F0-9]{8})/i;
-const RE_EXTRACT_MARKER =
-  /(?=EXTRATO DO CONTRATO|EXTRATO DE PUBLICAÇÃO|EXTRATO DO \w+ ADITIVO|EXTRATO DE PUBLICAÇÃO DO)/m;
-const RE_DOM_PAGE = /(?=^\d+\s*DOM\s+-\s+)/m;
-
-const DENSE_GAZETTE_CHARS = 8000;
 const MIN_BLOCK_CHARS = 40;
+const WINDOW_SIZE = 4000;
+const WINDOW_OVERLAP = 200;
+
+export type SegmentStrategy =
+  | "codigo_identificador"
+  | "cabecalho_ato"
+  | "numeracao_ato"
+  | "titulo_maiusculo"
+  | "janela_sobreposta"
+  | "documento_inteiro";
+
+const END_MARKER = /^Código [Ii]dentificador:/m;
+
+const ACT_TYPES =
+  "PORTARIA|DECRETO|LEI|RESOLU[ÇC][ÃA]O|EDITAL|EXTRATO|ATA|TERMO|AVISO|ERRATA|ORDEM\\s+DE\\s+SERVI[ÇC]O|INSTRU[ÇC][ÃA]O\\s+NORMATIVA";
+
+const RE_ACT_HEADER = new RegExp(
+  `(?=^\\s*(?:${ACT_TYPES})\\s+(?:N[°ºo.]?\\s*)?\\d+)`,
+  "gim",
+);
+
+const RE_ACT_NUMBER = /^\s*(?:PORTARIA|DECRETO|LEI|RESOLU[ÇC][ÃA]O)\s*N?[°ºo.]?\s*\d+/im;
+
+const RE_UPPER_TITLE = /^[A-ZÁÀÂÃÉÊÍÓÔÕÚÇÜ0-9\s\-–—.,º°'"()/]{13,}$/;
 
 export function normalizeBlock(text: string): string {
   const lines = text.split("\n").map((line) => line.trim()).filter(Boolean);
@@ -24,20 +42,50 @@ function extractCode(block: string): string | null {
   return match?.[1]?.toUpperCase() ?? null;
 }
 
-function buildBlocks(parts: string[], baseIndex = 0): Block[] {
+function isPlausibleBlockCount(count: number, textLength: number): boolean {
+  return count > 3 || count >= Math.ceil(textLength / 8000);
+}
+
+function buildBlocks(parts: string[], strategy: SegmentStrategy): Block[] {
   const blocks: Block[] = [];
-  for (let index = 0; index < parts.length; index += 1) {
-    const block = normalizeBlock(parts[index]!);
+  let blockIndex = 0;
+  for (const part of parts) {
+    const block = normalizeBlock(part);
     if (block.length < MIN_BLOCK_CHARS) {
       continue;
     }
     blocks.push({
-      indice: baseIndex + index,
+      indice: blockIndex,
       texto: block,
       codigo_identificador: extractCode(block),
+      strategy,
     });
+    blockIndex += 1;
   }
   return blocks;
+}
+
+function splitByLookahead(text: string, pattern: RegExp): string[] {
+  const flags = pattern.flags.includes("g") ? pattern.flags : `${pattern.flags}g`;
+  const globalPattern = new RegExp(pattern.source, flags);
+  const positions: number[] = [];
+  let match: RegExpExecArray | null;
+  while ((match = globalPattern.exec(text)) !== null) {
+    positions.push(match.index);
+    if (match.index === globalPattern.lastIndex) {
+      globalPattern.lastIndex += 1;
+    }
+  }
+  if (positions.length <= 1) {
+    return [text];
+  }
+  const parts: string[] = [];
+  for (let index = 0; index < positions.length; index += 1) {
+    const start = positions[index]!;
+    const end = index + 1 < positions.length ? positions[index + 1]! : text.length;
+    parts.push(text.slice(start, end));
+  }
+  return parts;
 }
 
 function splitByMarker(text: string, marker: RegExp): string[] {
@@ -63,31 +111,108 @@ function splitByMarker(text: string, marker: RegExp): string[] {
   return result;
 }
 
-function subdivideLargeParts(parts: string[], threshold = 12_000): string[] {
-  const result: string[] = [];
-  for (const part of parts) {
-    if (part.length <= threshold) {
-      result.push(part);
-      continue;
-    }
-    const sub = splitByMarker(part, RE_DOM_PAGE);
-    if (sub.length > 1) {
-      result.push(...sub);
-    } else {
-      result.push(part);
-    }
-  }
-  return result;
+function splitByCodigoIdentificador(text: string): string[] {
+  return splitByMarker(text, END_MARKER);
 }
 
-function segmentDense(text: string): string[] {
-  let parts = splitByMarker(text, RE_EXTRACT_MARKER);
-  if (parts.length <= 1) {
-    parts = [text];
+function splitByActHeaders(text: string): string[] {
+  return splitByLookahead(text, RE_ACT_HEADER);
+}
+
+function splitByActNumbering(text: string): string[] {
+  const lines = text.split("\n");
+  const positions: number[] = [];
+  let offset = 0;
+  for (const line of lines) {
+    if (RE_ACT_NUMBER.test(line)) {
+      positions.push(offset);
+    }
+    offset += line.length + 1;
   }
-  parts = subdivideLargeParts(parts);
+  if (positions.length <= 1) {
+    return [text];
+  }
+  const parts: string[] = [];
+  for (let index = 0; index < positions.length; index += 1) {
+    const start = positions[index]!;
+    const end = index + 1 < positions.length ? positions[index + 1]! : text.length;
+    parts.push(text.slice(start, end));
+  }
+  return parts;
+}
+
+function splitByUppercaseTitles(text: string): string[] {
+  const lines = text.split("\n");
+  const positions: number[] = [];
+  let offset = 0;
+
+  for (let index = 0; index < lines.length; index += 1) {
+    const line = lines[index]!.trim();
+    const lineStart = offset;
+
+    if (line.length > 12 && line === line.toUpperCase() && RE_UPPER_TITLE.test(line)) {
+      let nextIndex = index + 1;
+      while (nextIndex < lines.length && !lines[nextIndex]!.trim()) {
+        nextIndex += 1;
+      }
+      if (nextIndex < lines.length) {
+        const nextLine = lines[nextIndex]!.trim();
+        if (nextLine.length > 0 && nextLine !== nextLine.toUpperCase()) {
+          positions.push(lineStart);
+        }
+      }
+    }
+
+    offset += lines[index]!.length + 1;
+  }
+
+  if (positions.length <= 1) {
+    return [text];
+  }
+
+  const parts: string[] = [];
+  for (let index = 0; index < positions.length; index += 1) {
+    const start = positions[index]!;
+    const end = index + 1 < positions.length ? positions[index + 1]! : text.length;
+    parts.push(text.slice(start, end));
+  }
+  return parts;
+}
+
+function splitByWindow(text: string): string[] {
+  if (text.length <= WINDOW_SIZE) {
+    return [text];
+  }
+  const parts: string[] = [];
+  let start = 0;
+  while (start < text.length) {
+    const end = Math.min(start + WINDOW_SIZE, text.length);
+    parts.push(text.slice(start, end));
+    if (end >= text.length) {
+      break;
+    }
+    start += WINDOW_SIZE - WINDOW_OVERLAP;
+  }
   return parts.length > 1 ? parts : [text];
 }
+
+type CascadeStep = {
+  strategy: SegmentStrategy;
+  split: (text: string) => string[];
+  accept?: (parts: string[], textLength: number) => boolean;
+};
+
+const CASCADE: CascadeStep[] = [
+  {
+    strategy: "codigo_identificador",
+    split: splitByCodigoIdentificador,
+    accept: (parts) => parts.length > 1,
+  },
+  { strategy: "cabecalho_ato", split: splitByActHeaders },
+  { strategy: "numeracao_ato", split: splitByActNumbering },
+  { strategy: "titulo_maiusculo", split: splitByUppercaseTitles },
+  { strategy: "janela_sobreposta", split: splitByWindow },
+];
 
 /** Split gazette text into candidate act blocks. */
 export function segment(text: string): Block[] {
@@ -95,24 +220,30 @@ export function segment(text: string): Block[] {
     return [];
   }
 
-  let parts = text.split(END_MARKER);
-  let blocks = buildBlocks(parts);
-
-  if (blocks.length <= 1 && text.length >= DENSE_GAZETTE_CHARS) {
-    const denseParts = segmentDense(text);
-    if (denseParts.length > 1) {
-      blocks = buildBlocks(denseParts);
+  for (const step of CASCADE) {
+    const parts = step.split(text);
+    const blocks = buildBlocks(parts, step.strategy);
+    const accepted = step.accept
+      ? step.accept(parts, text.length)
+      : isPlausibleBlockCount(blocks.length, text.length);
+    if (accepted && blocks.length > 0) {
+      return blocks;
     }
   }
 
-  if (blocks.length === 0) {
-    const block = normalizeBlock(text);
-    if (block.length >= MIN_BLOCK_CHARS) {
-      blocks = [{ indice: 0, texto: block, codigo_identificador: null }];
-    }
+  const block = normalizeBlock(text);
+  if (block.length >= MIN_BLOCK_CHARS) {
+    return [
+      {
+        indice: 0,
+        texto: block,
+        codigo_identificador: extractCode(block),
+        strategy: "documento_inteiro",
+      },
+    ];
   }
 
-  return blocks;
+  return [];
 }
 
 /** @deprecated Use segment() */

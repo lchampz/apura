@@ -6,14 +6,25 @@
   "atos": [
     {
       "tipo": "outros_relevantes",
-      "valor": 414,
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Decreto Municipal n° 4823/2021 Diário Oficial Assinado Eletronicamente com Certificado Padrão ICP- Brasil e Protocolado com Carimbo de Tempo SCT de acordo com a Medida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil Arquivo Assinado Digitalmente por Prefeitura de Guarania",
+      "evidencia_trecho": "Crédito Adicional Suplementar e estabelece outras providências. Osmário de Lima Portela, Prefeito Municipal de Guaraniaçu, Estado do Paraná, no uso de suas atribuições legais e com fundamento no art. 62, Inciso I, da Lei Orgânica do Município, Art. 5 A da Lei n.º 1319 de 08 de de",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.076
+      "similaridade_score": 0.024
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": 414,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Crédito Adicional Suplementar, que não oneram o limite autorizado pelo Parágrafo Único do artigo 5 A da Lei Municipal nº 1319/2020-LOA, no valor de R$ 20.831,04 (Vinte mil e oitocentos e trinta e um reais e quatro centavos), para cobertura das seguintes dotações orçamentárias: 06",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.024
     }
   ]
 }

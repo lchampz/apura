@@ -5,17 +5,6 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "outros_relevantes",
-      "valor": 655063.68,
-      "contratado_cnpj": "06.554.869/0008-30",
-      "fundamento": null,
-      "evidencia_trecho": "EXTRATO DE PUBLICAÇÃO DO TERCEIRO ADITIVO AO TERMO DE COLABORAÇÃO Nº 03/2020. PROCESSO Nº: 00049.004674/2021-23.CONCEDENTE: SECRETÁRIA MUNICI- PAL DE CIDADANIA, ASSISTÊNCIA SOCIAL E POLÍTICAS IN- TEGRADAS – SEMCASPI CNPJ: 06.554.869/0008-30.ORGANI- ZAÇÃO DA SOCIEDADE CIVIL: FUNDA",
-      "gravidade": "media",
-      "confianca": 1,
-      "em_apuracao": false,
-      "similaridade_score": 0.117
-    },
-    {
       "tipo": "dispensa_licitacao",
       "valor": 421947.4,
       "contratado_cnpj": "07.137.727/0001-64",
@@ -36,6 +25,17 @@
       "confianca": 1,
       "em_apuracao": false,
       "similaridade_score": 0.172
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 151.2,
+      "contratado_cnpj": "28.064.926/0001-60",
+      "fundamento": null,
+      "evidencia_trecho": "EXTRATO DO CONTRATO Nº 03/2021 – SMPM/PMT, refe- rente ao Processo LICITATÓRIO nº 00042.000087/2020-65-SEMA/ PMT. MODALIDADE DE LICITAÇÃO: Pregão Eletrônico SRP nº 050/2020 – SEMA/PMT. CONTRATANTE: Secretaria Municipal de Políticas Públicas para Mulheres – SMPM – CNPJ: 06.554.869",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.112
     }
   ]
 }

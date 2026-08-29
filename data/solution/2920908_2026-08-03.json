@@ -9,17 +9,6 @@
       "valor": null,
       "contratado_cnpj": "13.818.018/0001-47",
       "fundamento": null,
-      "evidencia_trecho": "termo aditivo, submetido à prévia aprovação da consultoria jurídica do contratante, salvo nos casos de justificada necessidade de antecipação de seus efeitos, hipótese em que a formalização do aditivo deverá ocorrer no prazo máximo de 1 (um) mês (art. 132 da Lei nº 14.133, de 202",
-      "gravidade": "media",
-      "confianca": 1,
-      "em_apuracao": false,
-      "similaridade_score": 0.092
-    },
-    {
-      "tipo": "dispensa_licitacao",
-      "valor": null,
-      "contratado_cnpj": "13.818.018/0001-47",
-      "fundamento": null,
       "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 040/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 018/2026 CONTRATANTE: PREFEITURA MUNICIPAL DE MASCOTE CONTRATADO: EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS, inscrita no CNPJ nº 34.028.316/00001-03. CONTRATO Nº.: 035/2026 OBJETO: Contratação",
       "gravidade": "media",
       "confianca": 1,
@@ -31,11 +20,22 @@
       "valor": null,
       "contratado_cnpj": "13.818.018/0001-47",
       "fundamento": null,
-      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 050/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 026/2026 CONTRATANTE: PREFEITURA MUNICIPAL DE MASCOTE CONTRATADO: SIDALVA RODRIGUES BOMFIM – CPF: 354.928.645-72 CONTRATO Nº 008/2026 - FMAS OBJETO: Locação de imóvel urbano, para aluguel social",
+      "evidencia_trecho": "EXTRATO DO CONTRATO RELATIVO AO PROCESSO N. 050/2026 INEXIGIBILIDADE DE LICITAÇÃO N. 026/2026 CONTRATANTE: PREFEITURA MUNICIPAL DE MASCOTE CONTRATADO: SIDALVA RODRIGUES BOMFIM – CPF: 354.928.645-72",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.129
+      "similaridade_score": 0.099
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "13.818.018/0001-47",
+      "fundamento": null,
+      "evidencia_trecho": "INEXIGIBILIDADE DE LICITAÇÃO Nº 018/2026 PROCESSO ADMINISTRATIVO Nº. 040/2026 OBJETO: CONTRATAÇÃO DOS SERVIÇOS POSTAIS PRESTADOS PELA EMPRESA",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.211
     }
   ]
 }

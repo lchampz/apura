@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "outros_relevantes",
+      "tipo": "dispensa_licitacao",
       "valor": 121637.25,
-      "contratado_cnpj": null,
+      "contratado_cnpj": "18.309.724/0001-87",
       "fundamento": null,
       "evidencia_trecho": "Termo Aditivo é o realinhamento dos preços referente ao Contrato nº 001/2015 VALOR:VALOR: O valor contratado foi R$ 2,58 (dois reais e cinquenta e oito centavos); e o valor DEFERIDO foi R$ 2,73 (dois reais e se- tenta e três centavos). OITAVO ADITI- VO AO CONTRA- TO Nº 034/2011 C",
-      "gravidade": "media",
+      "gravidade": "alta",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.073
+      "similaridade_score": 0.146
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO     6123     DE   30 DE   MARÇO DE 2015\nAbre crédito suplementar no valor de R$  22.300,00  (Vinte  e\ndois mil e trezentos reais) às dotações das unidades orçamentárias que menciona.\nO Prefeito Municipal de Itaúna, no uso da atribuição que lhe\nconferem a Lei Orgânica do Município, artigo 82, inciso V; Lei Federal 4.320/1964  e  a Lei\nMunicipal no 4900 de 17 de dezembro de 2014.\nDECRETA:\nAr",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO     6125     DE   30 DE   MARÇO DE 2015\nAbre crédito suplementar no valor de R$ 172.000,00  (Cento e\nsetenta e dois mil reais) às dotações das unidades orçamentárias que menciona.\nO Prefeito Municipal de Itaúna, no uso da atribuição que lhe\nconferem a Lei Orgânica do Município, artigo 82, inciso V; Lei Federal 4.320/1964  e  a Lei\nMunicipal no 4900 art. 7º, § 3º, alínea “e”, de 17 de dezem",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
     }
   ]
 }

@@ -3,5 +3,28 @@
   "territory_id": "3136652",
   "date": "2024-06-03",
   "modo": "pipeline_hibrido_v1",
-  "atos": []
+  "atos": [
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA nº 008/2024 “Concede aposentadoria voluntária por idade e tempo de contribuição com proventos integrais à servidora pública municipal”",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.199
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA nº 009/2024 “Concede aposentadoria voluntária por idade e tempo de contribuição com proventos integrais à servidora pública municipal”",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.199
+    }
+  ]
 }

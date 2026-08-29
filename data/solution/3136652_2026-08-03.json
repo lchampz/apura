@@ -5,26 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
-      "valor": 2124.95,
+      "tipo": "nomeacao",
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 426/2026 Firmado entre o Município de Juatuba e RAELLY GONCALVES ROCHA Objeto: Prestação de Serviços na função de MONITOR CUIDADOR Valor: R$ 2.124,95 (dois mil cento e vinte e quatro reais e noventa e cinco centavos). Praz",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "PORTARIA nº 020/2026 “Concede aposentadoria voluntária por idade com proventos proporcionais ao tempo de contribuição ao (a) servidor (a)  público (a)",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.169
+      "similaridade_score": 0.161
     },
     {
-      "tipo": "dispensa_licitacao",
-      "valor": 8047.6,
+      "tipo": "nomeacao",
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "EXTRATO DO CONTRATO DE TRABALHO POR PRAZO DETERMINADO Nº. 427/2026 Firmado entre o Município de Juatuba e LIDIANE MARA DOS SANTOS Objeto: Prestação de Serviços na função de ENFERMEIRO PSF Segunda-feira, 03 de Agosto de 2026 Ano: XVII Edição n°3223 página n°3 PREFEITURA MUNICIPAL",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "PORTARIA nº 022/2026 “Concede aposentadoria voluntária por idade com proventos proporcionais ao tempo de contribuição ao (a) servidor (a)  público (a)",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.151
+      "similaridade_score": 0.161
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA nº 021/2026 “Concede aposentadoria voluntária por idade com proventos proporcionais ao tempo de contribuição ao (a) servidor (a)  público (a)",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.161
     }
   ]
 }

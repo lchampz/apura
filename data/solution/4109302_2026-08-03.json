@@ -9,11 +9,11 @@
       "valor": null,
       "contratado_cnpj": "81.038.267/0001-70",
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO ...................................................................................................................................... 13 TERMO ADITIVO ..................................................................................................................",
+      "evidencia_trecho": "TERMO ADITIVO 1º TERMO ADITIVO A ATA DE REGISTRO DE PREÇOS DE FORNECIMENTO DE MATERIAIS CELEBRADO ENTRE O MUNICÍPIO DE GUARANIAÇU E A EMPRESA J.J.A. ENXOVAIS LTDA. O MUNICÍPIO DE GUARANIAÇU, Estado do Paraná, pessoa jurídica de direito público interno, com sede ä Av. Abilom de So",
       "gravidade": "media",
-      "confianca": 0.75,
-      "em_apuracao": true,
-      "similaridade_score": 0
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.049
     }
   ]
 }

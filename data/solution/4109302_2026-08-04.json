@@ -9,11 +9,11 @@
       "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "DECRETO N.º 7421/2026 ............................................................................................................................. 7",
+      "evidencia_trecho": "ATOS DO PODER EXECUTIVO E LEGISLATIVO\nPágina 9\nLei Municipal nº 1341/2021 de 31 de março de 2021\nDecreto Municipal n° 4823/2021\nDiário Oficial Assinado Eletronicamente com Certificado Padrão ICP-\nBrasil e Protocolado com Carimbo de Tempo SCT de acordo com a\nMedida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil\nArquivo Assinado Digitalmente por Prefeitura de Guaraniaçu/PR\nA Prefeitura Muni",
       "gravidade": "baixa",
-      "confianca": 0.6,
-      "em_apuracao": true,
-      "similaridade_score": 0
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.068
     }
   ]
 }

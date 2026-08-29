@@ -6,14 +6,36 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": 2088,
-      "contratado_cnpj": "03.561.619/0001-63",
+      "valor": null,
+      "contratado_cnpj": "11.809.185/0001-04",
       "fundamento": null,
       "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 1.352/2024 Segundo Instrumento de Aditamento ao Contrato nº 1.352/2024, que entre si celebram o MUNICÍPIO DE APARECIDA DE GOIÂNIA, por intermédio do FUNDO MUNICIPAL DE SAÚDE e a empresa BURITI SERVIÇOS EM- PRESARIAIS S/A, nos termos e condições a segu",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.055
+      "similaridade_score": 0.059
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "01.005.727/0001-24",
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo nº 385/2025, que tem por finalidade a retificação da data de vigência. 1.CLÁUSULA PRIMEIRA – DAS ALTERAÇÕES DO CONTRATO: ONDE SE LÊ: 2.1. A presente locação terá vigência de 12 (doze) meses, contados a partir da en- trega das chaves que terá formalizada por meio do",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.079
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº 531, DE 4 DE AGOSTO DE 2026 Delimita Áreas Especiais de Interesse Social – AEIS destinadas à implantação de empreendimentos habitacionais de interesse social.",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.05
     }
   ]
 }

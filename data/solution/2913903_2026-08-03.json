@@ -5,15 +5,15 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "dispensa_licitacao",
+      "tipo": "nomeacao",
       "valor": null,
-      "contratado_cnpj": "13.701.651/0001-50",
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO À ATA DE REGISTRO DE PREÇO PARA A EVENTUAL CONTRATAÇÃO DE SERVIÇO DE MANUTENÇÃO EM APARELHOS DE AR CONDICIONADO, NA FORMA QUE INDICA. O MUNICÍPIO DE IPIAÚ, pessoa jurídica de direito interno, inscrita no CNPJ sob o nº 13.701.651/0001-50, com a interveniência SECRETA",
-      "gravidade": "media",
-      "confianca": 1,
+      "evidencia_trecho": "Art. 1.º - Nomear a Conselheira Tutelar, PATRÍCIA SOUZA DOS SANTOS, eleita a 1.ª suplente em 01 de outubro de 2023, para compor o Conselho Tutelar da",
+      "gravidade": "baixa",
+      "confianca": 0.85,
       "em_apuracao": false,
-      "similaridade_score": 0.3
+      "similaridade_score": 0.07
     }
   ]
 }

@@ -6,14 +6,36 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": 410901.06,
+      "valor": 914484.5,
       "contratado_cnpj": "02.255.187/0001-08",
       "fundamento": null,
-      "evidencia_trecho": "Extrato do Contrato nº 167/2024 – Concorrência nº 18/2024 – Aditivo 2 (Supressão) Contratante: Município de Santa Rosa, representado pelo Sr. Prefeito Anderson Mantei. Contratada: Carpenedo & Cia Ltda, representada pelo Sr. Valdir Turra Carpenedo. Objeto: Pavimentação na Rua Farr",
+      "evidencia_trecho": "TERMO ADITIVO N°115/2026 CONTRATANTE: Fundação Municipal de Saúde de Santa Rosa – FUMSSAR. OBJETO: Prestação de serviços de manutenção; PROCESSO ADMINISTRATIVO: 57966/2022 – CONTRATADO: ALPHAENERGY COMERCIO VAREJISTA DE MATERIAIS ELETRICOS LTDA; CNPJ: 44.139.800/0001- 63; Valor:",
       "gravidade": "alta",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.089
+      "similaridade_score": 0.139
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA N.º 641, DE 30 DE JULHO DE 2026. AVERBA TEMPO DE CONTRIBUIÇÃO. A  DIRETORA  DO  DEPARTAMENTO  DE  RECURSOS  HUMANOS  DO  MUNICÍPIO  DE  SANTA  ROSA,",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.085
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Portaria nº 71/2026 SALATIEL  OLIVEIRA  SANTOS,  Diretor  Presidente  de  PREVIROSA  -  INST.  PREV.  SERV.  PÚBL.  MUN.  -",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.045
     }
   ]
 }

@@ -5,15 +5,37 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
+      "tipo": "dispensa_licitacao",
+      "valor": 500000,
+      "contratado_cnpj": "04.601.397/0001-28",
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 84, DE 28 DE JUNHO DE 2022 NOMEIA GESTOR E FISCAL DE CONTRATO. A SECRETARIA DE CULTURA DO MUNICÍPIO DE MOSSORÓ, no uso de suas atribuições legais que lhe",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.029
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": 50000,
+      "contratado_cnpj": "08.480.071/0001-40",
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 87, DE 28 DE JUNHO DE 2022 NOMEIA GESTOR E FISCAL DE CONTRATO A SECRETARIA DE CULTURA DO MUNICÍPIO DE MOSSORÓ, no uso de suas atribuições legais que lhe",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.014
+    },
+    {
       "tipo": "outros_relevantes",
-      "valor": 1575,
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
       "evidencia_trecho": "DECRETO Nº 6.569, DE 28 DE JUNHO DE 2022 Abre Crédito Suplementar no valor de R$ R$ 265.000,00 para os fins que especifica e dá outras providências.",
       "gravidade": "media",
-      "confianca": 1,
-      "em_apuracao": false,
-      "similaridade_score": 0.029
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
     }
   ]
 }

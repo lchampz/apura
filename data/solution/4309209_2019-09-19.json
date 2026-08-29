@@ -14,6 +14,28 @@
       "confianca": 1,
       "em_apuracao": false,
       "similaridade_score": 0.146
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Portaria 252/2019, de 13/09/2019\nConcede Aposentadoria -Valeria Molina da Silveira - IPG\nPortaria IPAG nº 252/2019\nPaulo Cesar Faiok Salatino, Diretor Presidente Interino de INST. PREV. ASSIST. SERV. MUN. - GRAVATAÍ, no uso de suas atribuições legais, que\nlhe são conferidas pelo artigo 2º da Lei Municipal nº 3.587/2015, e de conformidade com o que estabelece o artigo 40, § 1º, inciso I, e §§ 3º, 1",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.197
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Portaria 255/2019, de 13/09/2019\nConcede Aposentadoria -Iara Consuelo Gomes Paes - IPG\nPortaria IPAG nº 255/2019\nDiário Oficial do Município\nEdição Nº 1097 - Ordinária\nGravataí - Rio Grande do Sul, 19 de Setembro de 2019\nsecretaria\nMUNICÍPIO DE GRAVATAI\nInstituto de Previdência e Assistência dos Servidores de Gravataí (IPAG)\nPaulo Cesar Faiok Salatino, Diretor Presidente Interino de INST. PREV. AS",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.095
     }
   ]
 }

@@ -5,11 +5,33 @@
   "modo": "pipeline_hibrido_v1",
   "atos": [
     {
-      "tipo": "outros_relevantes",
+      "tipo": "dispensa_licitacao",
+      "valor": 339593.75,
+      "contratado_cnpj": "00.779.059/0001-20",
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 63, DE 30 DE JULHO DE 2026 A SECRETÁRIA  MUNICIPAL DE INFRAESTRUTURA, no uso das atribuições legais e o que lhe confere a Lei Complementar nº 169, de 12 de agosto de 2021, e, em",
+      "gravidade": "alta",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.027
+    },
+    {
+      "tipo": "dispensa_licitacao",
       "valor": 4768,
+      "contratado_cnpj": "21.588.655/0001-00",
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 444, DE 03 DE AGOSTO DE 2026 A SECRETÁRIA MUNICIPAL DE GESTÃO E DESENVOLVIMENTO DE PESSOAS, nomeado através da Portaria nº 607, de 29 de junho de 2026, no uso das",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.026
+    },
+    {
+      "tipo": "outros_relevantes",
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Termo Aditivo 001 ao contrato que fazem entre si a Câmara Municipal Mossoró/RN, JWM EMPREENDIMENTOS LTDA com o objeto contratação de empresa especializada na locação de veículo automotor para atender as necessidades da Presidência da Câmara Municipal de Mossoró, por um período de",
+      "evidencia_trecho": "DECRETO Nº 7.614, DE 03 DE AGOSTO DE 2026 Abre Crédito Suplementar no valor de R$ 1.561.657,03 para os fins que especifica e dá",
       "gravidade": "media",
       "confianca": 0.75,
       "em_apuracao": true,

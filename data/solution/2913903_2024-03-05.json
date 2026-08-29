@@ -9,11 +9,33 @@
       "valor": null,
       "contratado_cnpj": "32.680.878/0001-01",
       "fundamento": null,
-      "evidencia_trecho": "TERMO ADITIVO CONTRATO Nº 086/2021 PERP0009/2021. TERCEIRO TERMO ADITIVO. CONTRATO nº 086/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia. CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia. CONTRATADA: LOCADORA DE VEICULOS GONTIJO L",
+      "evidencia_trecho": "TERMO ADITIVO. CONTRATO nº 086/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia. CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia. CONTRATADA: LOCADORA DE VEICULOS GONTIJO LTDA - (CNPJ: 32.680.878/0001-01). DO OBJETO: O presente ter",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.078
+      "similaridade_score": 0.236
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO. CONTRATO n. 074/2021 – Contrato de Locação de Veículos, para atender as necessidades do Município de Ipiaú/Bahia. CONTRATANTE: Prefeitura Municipal de Ipiaú; Secretaria Municipal de Saúde. CONTRATADA: LOCADORA DE VEICULOS GONTIJO LTDA - (CNPJ: 32.680.878/0001-01).",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.175
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "32.680.878/0001-01",
+      "fundamento": null,
+      "evidencia_trecho": "TERMO ADITIVO. CONTRATO nº 075/2021 – Contrato de Locação de Veículos, para atender as necessidades da Secretaria Municipal de Educação e Cultura, no Município de Ipiaú/Bahia. CONTRATANTE: Prefeitura Municipal de Ipiaú-Bahia; Secretaria Municipal de Educação. CONTRATADA: LOCADORA",
+      "gravidade": "media",
+      "confianca": 1,
+      "em_apuracao": false,
+      "similaridade_score": 0.121
     }
   ]
 }

@@ -9,11 +9,33 @@
       "valor": null,
       "contratado_cnpj": "11.044.929/0001-39",
       "fundamento": "Fundamentação Legal: art. 75, II, c/c art. 95, ambos da Lei Federal nº 14.133/2021 Contratante: Câmara Municipal de Monte Mor/SP Contratado: INFO DISTRIBUIÇÃO LTDA CNPJ nº 11.044.929/0001-39 Valor Global: R$ 5.720,00 (cinco mil, setecentos e vinte reais). Data da Autorização: 22 de julho de 2026 Data da Assinatura da Ordem de Serviço: 24 de julho de 2026 EXTRATO – AUTORIZAÇÃO DA AUTORIDADE COMPETENTE Dispensa de Licitação Nº 15/2026",
-      "evidencia_trecho": "termo aditivo, b) na seque ncia os aprovados no Processo Seletivo nº. 002/2025 (Profissional de Apoio Escolar - PAE). Art. 4º - A sessa o de Atribuiça o ocorrera a partir do horário abaixo relacionado: HORÁRIO: 09h PROFISSIONAL DE APOIO ESCOLAR FUNÇÃO VAGAS PERÍODO LOCAL PROFISSI",
+      "evidencia_trecho": "PORTARIA N°67 DE 31 DE JULHO DE 2026 Diário Oficial do Município de Monte Mor/SP https://www.montemor.sp.gov.br/diario-oficial/7830/",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.135
+      "similaridade_score": 0.097
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 63 DE 31 DE JULHO DE 2026. “Dispõe sobre exoneração a pedido de servidor que especifica e dá outras providências.”",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.147
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA Nº 64 DE 31 DE JULHO DE 2026. “Dispõe sobre exoneração de servidor ocupante de cargo de provimento em comissão e dá outras",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.178
     }
   ]
 }

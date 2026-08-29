@@ -6,14 +6,25 @@
   "atos": [
     {
       "tipo": "outros_relevantes",
-      "valor": 81171.48,
+      "valor": null,
       "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Decreto Municipal n° 184/10, e das demais normas legais aplicáveis, tornar público o Extrato da ATA DE REGISTRO DE PREÇO do objeto da licitação abaixo relacionada: PREGÃO ELETRÔNICO Nº 65/2023 Pregão Eletrônico nº 68/2023: REGISTRO DE PREÇOS para futuras e eventuais aquisições de",
+      "evidencia_trecho": "crédito adicional suplementar no montante de R$ 780.500,00, para a Fundação Municipal de Saúde de Santa Rosa – FUMSSAR. ANDERSON MANTEI, Prefeito Municipal. DEC. 137 - Abre crédito adic. suplementar - FUMSSAR.pdf Portaria PORTARIA N.º 1.019, DE 19 DE SETEMBRO DE 2023. EXONERA, A",
       "gravidade": "media",
       "confianca": 0.75,
       "em_apuracao": true,
       "similaridade_score": 0
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "PORTARIA N.º 1.022, DE 19 DE SETEMBRO DE 2023. AVERBA TEMPO DE CONTRIBUIÇÃO. A DIRETORA DO DEPARTAMENTO DE RECURSOS HUMANOS DO MUNICÍPIO DE SANTA ROSA, Estado do Rio Grande do",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.075
     }
   ]
 }

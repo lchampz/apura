@@ -6,14 +6,36 @@
   "atos": [
     {
       "tipo": "dispensa_licitacao",
-      "valor": 51000,
-      "contratado_cnpj": "15.389.596/0001-30",
+      "valor": null,
+      "contratado_cnpj": null,
       "fundamento": null,
-      "evidencia_trecho": "Termo Aditivo ao Con- trato 341/2004 Processo: 5669/2004 Convite: 019/20004 Partes: Prefeitura Municipal de Costa Rica Delta Engenharia e Construções Ltda Objeto: Prorrogação de prazo de execução Aparo legal: artigo 65 inciso II da Lei 8666/93 Ratificam-se as demais cláusulas não",
+      "evidencia_trecho": "Decreto Nº 3375 Costa Rica(MS),  21 de fevereiro de 2005. DISPÕE SOBRE A MODALIDADE DE LICITAÇÃO DENOMINADA PREGÃO PARA AQUISIÇÃO DE",
       "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.101
+      "similaridade_score": 0.222
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": 51000,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "Termo Aditivo ao Con- trato 341/2004 Processo: 5669/2004 Convite: 019/20004 Partes: Prefeitura Municipal de Costa Rica Delta Engenharia e Construções Ltda Objeto: Prorrogação de prazo de execução Aparo legal: artigo 65 inciso II da",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.103
+    },
+    {
+      "tipo": "nomeacao",
+      "valor": null,
+      "contratado_cnpj": null,
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO no 3365/2005 Costa Rica/MS., 10 de fevereiro de 2005. “EXONERAÇÃO DE SERVIDOR .” O Senhor WALDELI DOS SANTOS ROSA, Prefeito Municipal de Costa",
+      "gravidade": "baixa",
+      "confianca": 0.85,
+      "em_apuracao": false,
+      "similaridade_score": 0.167
     }
   ]
 }

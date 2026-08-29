@@ -7,13 +7,35 @@
     {
       "tipo": "dispensa_licitacao",
       "valor": 599040,
-      "contratado_cnpj": "29.180.983/0001-77",
+      "contratado_cnpj": "11.809.185/0001-04",
+      "fundamento": null,
+      "evidencia_trecho": "tos em Decreto nº 79094 de 05/01/77, lei sanitária 6360 de 23/09/96 e RDC nº 47/2013. Deve possuir eficácia garantida e comprovada contra Tricho-",
+      "gravidade": "alta",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "01.005.727/0001-24",
       "fundamento": null,
       "evidencia_trecho": "TERMO ADITIVO AO CONTRATO Nº 808/2018-SEL, CELEBRADO EN- TRE O MUNICÍPIO DE APARECIDA DE GOIÂNIA POR INTERMÉDIO DA SECRETÁRIA MUNICIPAL DE DESENVOLVIMENTO URBANO E A EM- PRESA VALE NORTE CONSTRUTORA LTDA, NA FORMA QUE SEGUE: DAS PARTES CONTRANTE: PREFEITURA MUNICIPAL DE APARECIDA",
-      "gravidade": "alta",
+      "gravidade": "media",
       "confianca": 1,
       "em_apuracao": false,
-      "similaridade_score": 0.05
+      "similaridade_score": 0.054
+    },
+    {
+      "tipo": "dispensa_licitacao",
+      "valor": null,
+      "contratado_cnpj": "29.180.983/0001-77",
+      "fundamento": null,
+      "evidencia_trecho": "DECRETO Nº............................................................................ ...............................................................................................",
+      "gravidade": "media",
+      "confianca": 0.75,
+      "em_apuracao": true,
+      "similaridade_score": 0
     }
   ]
 }
