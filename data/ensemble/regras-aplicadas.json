@@ -13,12 +13,12 @@
     {
       "uid": "1718808_2026-08-18::prop-001",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "1718808_2026-08-18::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "1718808_2026-08-18::prop-003",
@@ -73,7 +73,7 @@
     {
       "uid": "2408003_2022-06-28::prop-029",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2408003_2022-06-30::prop-010",
@@ -83,12 +83,12 @@
     {
       "uid": "2704302_2022-05-10::prop-005",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2704302_2022-05-10::prop-006",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2704302_2022-06-09::prop-002",
@@ -213,22 +213,32 @@
     {
       "uid": "2804102_2026-08-14::prop-001",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2807204_2026-08-18::prop-001",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2807204_2026-08-18::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "2913903_2026-08-11::prop-008",
       "rel": true,
       "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "3133808_2013-12-19::prop-016",
+      "rel": true,
+      "regra": "R11 risco-democratico"
+    },
+    {
+      "uid": "3133808_2013-12-19::prop-029",
+      "rel": true,
+      "regra": "R11 risco-democratico"
     },
     {
       "uid": "3133808_2013-12-19::prop-030",
@@ -248,17 +258,17 @@
     {
       "uid": "3133808_2026-08-03::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3133808_2026-08-03::prop-009",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3133808_2026-08-03::prop-013",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3133808_2026-08-18::prop-003",
@@ -278,7 +288,7 @@
     {
       "uid": "3136652_2024-06-13::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3136652_2026-08-03::prop-006",
@@ -308,17 +318,17 @@
     {
       "uid": "3205309_2018-04-03::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2018-04-03::prop-003",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2018-04-03::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2018-04-03::prop-009",
@@ -333,27 +343,27 @@
     {
       "uid": "3205309_2026-08-14::prop-039",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2026-08-14::prop-051",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2026-08-14::prop-052",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2026-08-14::prop-053",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3205309_2026-08-14::prop-055",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3300456_2023-05-26::prop-054",
@@ -363,7 +373,7 @@
     {
       "uid": "3305406_2026-08-03::prop-003",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3305406_2026-08-05::prop-001",
@@ -378,17 +388,17 @@
     {
       "uid": "3531803_2024-04-08::prop-003",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3531803_2024-04-08::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "3531803_2024-04-08::prop-005",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4109302_2026-08-04::prop-001",
@@ -408,17 +418,17 @@
     {
       "uid": "4117453_2026-08-03::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4117453_2026-08-03::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4117453_2026-08-03::prop-005",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4117453_2026-08-03::prop-007",
@@ -454,6 +464,11 @@
       "uid": "4117453_2026-08-13::prop-009",
       "rel": true,
       "regra": "R7 contrato-firmado"
+    },
+    {
+      "uid": "4309209_2019-09-19::prop-021",
+      "rel": false,
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2019-09-19::prop-039",
@@ -498,162 +513,162 @@
     {
       "uid": "4309209_2022-09-30::prop-015",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-03::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-007",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-013",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-014",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-015",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-016",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-017",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-018",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-019",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-020",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-021",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-022",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-023",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-024",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-025",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-026",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-027",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-028",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-029",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-030",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-031",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-032",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-033",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-034",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4309209_2026-08-06::prop-044",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4317202_2023-08-28::prop-002",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "4317202_2023-08-28::prop-003",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5003256_2005-02-21::prop-003",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5003256_2005-02-21::prop-004",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5003256_2026-08-03::prop-007",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5003256_2026-08-03::prop-008",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5201405_2020-08-07::prop-010",
@@ -668,7 +683,7 @@
     {
       "uid": "5201405_2026-08-04::prop-014",
       "rel": false,
-      "regra": "R3b nomeacao-isolada"
+      "regra": "R3b pessoal-serie"
     },
     {
       "uid": "5201405_2026-08-04::prop-015",
@@ -718,8 +733,6 @@
     "2804102_2026-08-14::prop-005",
     "2807204_2018-08-03::prop-007",
     "2807204_2026-08-03::prop-003",
-    "3133808_2013-12-19::prop-016",
-    "3133808_2013-12-19::prop-029",
     "3133808_2013-12-19::prop-061",
     "3133808_2013-12-19::prop-062",
     "3133808_2013-12-19::prop-063",
@@ -789,7 +802,6 @@
     "4309209_2019-09-19::prop-015",
     "4309209_2019-09-19::prop-016",
     "4309209_2019-09-19::prop-017",
-    "4309209_2019-09-19::prop-021",
     "4309209_2019-09-19::prop-037",
     "4309209_2019-09-19::prop-038",
     "4309209_2019-09-19::prop-040",

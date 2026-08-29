@@ -18,10 +18,13 @@ const REGRAS: Array<{ id: string; rel: boolean; re: RegExp }> = [
 
   { id: "R9 notificacao-a-particular", rel: false, re: /notificacao de tombamento|notificar que esta promovendo|dirige-se a vossa senhoria|notificacao (extrajudicial|de lancamento)|auto de infracao|intimacao/ },
 
+  { id: "R12 relatorio-ruido", rel: false, re: /relatorio (de gestao|resumido|bimestral|quadrimestral|anual|de atividades)|balancete|prestacao de contas|demonstrativo|anexo (i|ii|iii|iv|v)\b|ata da (sessao|reuniao)|pauta da sessao|expediente do dia|comunicado interno|circular|memorando|portaria de ferias/ },
+
   // --- SIM: dinheiro comprometido ou quadro alterado ---
   { id: "R7 contrato-firmado", rel: true, re: /extrato (do |de )?(contrato|ata|termo)|contrato (n|no|nº)|ata de registro de precos|termo de (contrato|colaboracao|fomento|convenio)|firmado entre|homologa(r|cao|do).{0,40}(pregao|licitacao|processo)|adjudica(r|cao|do)|ratifica(r|cao).{0,30}(dispensa|inexigibilidade)|dispensa de licitacao|inexigibilidade|contratacao emergencial|termo aditivo/ },
-  { id: "R3b nomeacao-isolada", rel: false, re: /\bnomear\b|nomeacao|dar posse|tomar posse|posse dos?|\bexonerar\b|exoneracao|designar.{0,30}(secretari|diretor|chefe|coordenador)|admissao|contratacao temporaria/ },
+  { id: "R3b pessoal-serie", rel: false, re: /\bnomear\b|nomeacao|dar posse|tomar posse|posse dos?|\bexonerar\b|exoneracao|dispensar? do cargo|destitui|designar.{0,30}(secretari|diretor|chefe|coordenador)|admissao|contratacao temporaria|conceder? (bonus|gratificacao|abono|diaria)|cobertura de despesa|ressarcimento|reembolso/ },
   { id: "R10 fomento-cultural-resultado", rel: true, re: /resultado final.{0,60}(edital|fomento)|lei paulo gustavo|lei aldir blanc|homologacao.{0,40}(fomento|premi)|projetos (aprovados|contemplados|habilitados)/ },
+  { id: "R11 risco-democratico", rel: true, re: /regimento interno|voto secreto|voto aberto|quorum|sessao secreta|altera.{0,40}(lei organica|regimento)|revoga.{0,40}(artigo|art\.).{0,60}(regimento|lei organica)|prerrogativa|sigilo|transparencia|prazo de publicidade|audiencia publica|conselho (municipal|de controle)|mandato|reeleicao|perda de mandato|cassacao/ },
   { id: "R8 emergencia-subsidio", rel: true, re: /estado de (calamidade|emergencia)|decreta emergencia|situacao de emergencia|concessao de (subvencao|auxilio|subsidio|bolsa)|repasse (de|ao|a)|transferencia de recursos/ },
 ];
 

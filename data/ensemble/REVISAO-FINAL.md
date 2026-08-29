@@ -1,106 +1,27 @@
-# Revisão final — o que ainda precisa de você
+# Fila final de revisão humana
 
-| Etapa | Itens | Quem decidiu |
-|---|---:|---|
-| Atos propostos (alta recall) | 1417 | modelo rotulador |
-| Consenso dos 3 juízes | 1135 | ensemble multi-vendor |
-| Divergentes | 282 | — |
-| ↳ resolvidos por regra | 137 (33 sim / 104 não) | **régua humana, aplicada por script** |
-| ↳ **restam aqui** | **145** | **você** |
+| | Itens |
+|---|---:|
+| Atos propostos no corpus | 1552 |
+| Decididos pela régua editorial | 798 |
+| Decididos por consenso do ensemble | 545 |
+| **Fila para você** | **209** |
 
-Auditoria do consenso: **30/30 aprovados**.
+Gabarito resultante: **544 atos relevantes** (contra 19 no gabarito antigo).
 
-## Régua editorial (decidida pelo humano)
-
-**Princípio:** relevante = dinheiro público **comprometido**. Intenção, trâmite e
-rotina não são notícia.
-
-| Regra | Veredito | Razão |
-|---|---|---|
-| R7 contrato firmado (extrato, dispensa, inexigibilidade, ata de registro) | **SIM** | despesa comprometida |
-| R10 resultado de edital de fomento com beneficiários | **SIM** | repasse a particular nomeado |
-| R8 emergência, calamidade, subvenção, repasse | **SIM** | despesa ou flexibilização de norma |
-| R1 pessoal individual (progressão, adicional, licença) | não | direito estatutário automático |
-| R2 simbólico (feriado, denominação, data comemorativa) | não | custo consequencial, não explícito |
-| R3a concurso procedimental | não | trâmite |
-| **R3b nomeação/posse isolada** | **não** | **o sinal está no padrão, não no ato** |
-| R4 remanejamento contábil | não | remanejar rubrica não é contratar |
-| R5 licitação futura ou frustrada | não | intenção não é despesa |
-| R6 gestão interna de contrato (gestor/fiscal) | não | trâmite sobre contrato existente |
-| R9 notificação a particular (tombamento, infração) | não | sem despesa pública |
-
-**Sobre R3b:** nomeação isolada é rotina. O que seria notícia é a *série* — vários
-servidores com mesmo sobrenome, convocação repetida para o mesmo servidor. Isso não
-cabe num gabarito ato a ato; é detecção de padrão, registrada como feature futura.
+A régua humana tem precedência sobre o consenso das máquinas — ela foi aplicada ao
+corpus inteiro, não só aos divergentes, porque o ensemble não a conhecia quando votou.
+Isso resgatou 14 falsos negativos do consenso, incluindo um extrato de contrato de
+aquisição que os três juízes haviam descartado.
 
 ---
 
-## Itens restantes — marque `[x]` se for relevante
+## Itens — marque `[x]` se for relevante
 
-
-<!-- 2408003_2022-06-28::prop-011 -->
-- [ ] **outros_relevantes** | valor: — | UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE
-  - "UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE, inscrito sob CPF/CNPJ n° 08.258.295/0001-02 para lhe NOTIFICAR que está promovendo por meio do Processo nº 03/2022, o tombamento do imóvel denominado ACEU"
-
-<!-- 2408003_2022-06-28::prop-012 -->
-- [ ] **outros_relevantes** | valor: — | ZILMA ALVES DINIZ SOARES
-  - "ZILMA ALVES DINIZ SOARES, inscrito sob CPF/CNPJ n° 315.695.954-53 para lhe NOTIFICAR que está promovendo por meio do Processo nº 04/2022, o tombamento do imóvel denominado CINE PAX"
-
-<!-- 2408003_2022-06-28::prop-013 -->
-- [ ] **outros_relevantes** | valor: — | JOSÉ ANTÔNIO FERNANDES LOPES
-  - "JOSÉ  ANTÔNIO FERNANDES LOPES, inscrito sob CPF/CNPJ n° 107.128.524-68 para lhe NOTIFICAR que está promovendo por meio do Processo nº 05/2022, o tombamento do imóvel denominado CASARÃO QUINCA DE CRAVO - SANDUBAR"
-
-<!-- 2408003_2022-06-28::prop-014 -->
-- [ ] **outros_relevantes** | valor: — | ANTÔNIO NUNES DE MIRANDA
-  - "ANTÔNIO NUNES DE MIRANDA, inscrito sob CPF/CNPJ n° 011.617.504-44 para lhe NOTIFICAR que está promovendo por meio do Processo nº 06/2022, o tombamento do imóvel denominado RESEBO - CASA DR JOÃO MARCELINO"
-
-<!-- 2408003_2022-06-28::prop-015 -->
-- [ ] **outros_relevantes** | valor: — | MARIA VANDA DE MEDEIROS JÁCOME
-  - "MARIA VANDA DE MEDEIROS JÁCOME, inscrito sob CPF/CNPJ n° 663.917.924-53 para lhe NOTIFICAR que está promovendo por meio do Processo nº 07/2022, o tombamento do imóvel denominado CASA AUGUSTO SEVERO 283"
-
-<!-- 2408003_2022-06-28::prop-016 -->
-- [ ] **outros_relevantes** | valor: — | LEODÉCIO FERNANDES NÉO
-  - "LEODÉCIO FERNANDES NÉO, inscrito sob CPF/CNPJ n° 003.646.734-00 para lhe NOTIFICAR que está promovendo por meio do Processo nº 08/2022, o tombamento do imóvel denominado CASARÃO ANTONIO FERREIRA NÉO"
-
-<!-- 2408003_2022-06-28::prop-017 -->
-- [ ] **outros_relevantes** | valor: — | ODONTO NEWS
-  - "dirige-se a  Vossa Senhoria ODONTO NEWS, inscrito sob CPF/CNPJ n° para lhe NOTIFICAR que está promovendo por meio do Processo nº 09/2022, o tombamento do imóvel denominado RESIDÊNCIA BENEDITO VERAS SALDANHA"
-
-<!-- 2408003_2022-06-28::prop-018 -->
-- [ ] **outros_relevantes** | valor: — | LENITA ROSADO MAIA BATISTA
-  - "LENITA ROSADO MAIA BATISTA, inscrito sob CPF/CNPJ n° 904.508.844-49 para lhe NOTIFICAR que está promovendo por meio do Processo nº 10/2022, o tombamento do imóvel denominado CONSERVATÓRIO DE MÚSICA DALVA STELLA"
-
-<!-- 2408003_2022-06-28::prop-020 -->
-- [ ] **outros_relevantes** | valor: — | WYLLY VARELA DA ROCHA
-  - "WYLLY VARELA DA ROCHA, inscrito sob CPF/CNPJ n° 056.906.704-99 para lhe NOTIFICAR que está promovendo por meio do Processo nº 12/2022, o tombamento do imóvel denominado CASA ALÍPIO BANDEIRA 2060"
-
-<!-- 2408003_2022-06-28::prop-021 -->
-- [ ] **outros_relevantes** | valor: — | FRANCISCO ISAÍAS DE MEDEIROS SILVA
-  - "FRANCISCO ISAÍAS DE MEDEIROS SILVA, inscrito sob CPF/CNPJ n° 051.370.884-71 para lhe NOTIFICAR que está promovendo por meio do Processo nº 13/2022, o tombamento do imóvel denominado CASARÃO DA GUARDA CIVIL"
-
-<!-- 2408003_2022-06-28::prop-022 -->
-- [ ] **outros_relevantes** | valor: — | FRANCISCO HONÓRIO DE MEDEIROS
-  - "FRANCISCO HONÓRIO DE MEDEIROS, inscrito sob CPF/CNPJ n° para lhe NOTIFICAR que está promovendo por meio do Processo nº 14/2022, o tombamento do imóvel denominado CASA DR. FRANCISCO RAMALHO, 153"
-
-<!-- 2408003_2022-06-28::prop-023 -->
-- [ ] **outros_relevantes** | valor: — | LIGA OPERÁRIA DE MOSSORÓ
-  - "LIGA OPERÁRIA DE MOSSORÓ, inscrito sob CPF/CNPJ n° 08.395.691/0001-81 para lhe NOTIFICAR que está promovendo por meio do Processo nº 15/2022, o tombamento do imóvel denominado LIGA OPERÁRIA DE MOSSORÓ"
-
-<!-- 2408003_2022-06-28::prop-024 -->
-- [ ] **outros_relevantes** | valor: — | WILSON DANTAS FERNANDES
-  - "WILSON DANTAS FERNANDES, inscrito sob CPF/CNPJ n° 357.978.194-49 para lhe NOTIFICAR que está promovendo por meio do Processo nº 16/2022, o tombamento do imóvel denominado EDIFÍCIO THIER ROCHA"
-
-<!-- 2408003_2022-06-28::prop-028 -->
-- [ ] **outros_relevantes** | valor: — | MAURA GALVÃO DE SABÓIA E SILVA
-  - "MAURA GALVÃO DE SABÓIA E SILVA, inscrito sob CPF/CNPJ n° 011.837.104-53 para lhe NOTIFICAR que está promovendo por meio do Processo nº 20/2022, o tombamento do imóvel denominado Casa Rio Branco, 1624"
 
 <!-- 2408003_2022-06-30::prop-009 -->
 - [ ] **outros_relevantes** | valor: — | MARIA MARLEIDE DA CUNHA MATIAS
   - "CONCEDER Licença para Atividade Política, com remuneração, à servidora MARIA MARLEIDE DA CUNHA MATIAS matrícula n.º 0081027-1"
-
-<!-- 2408003_2022-06-30::prop-011 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "Pregão Eletrônico Nº 05/2022 - SEMAD+ ... Objeto:  registro de preços para aquisição de café, açúcar e chá para atender às necessidades das Secretarias do Município de Mossoró/RN"
 
 <!-- 2704302_2022-05-10::prop-009 -->
 - [ ] **outros_relevantes** | valor: 3954.24 | METALFRIO SOLUTIONS S.A.
@@ -112,7 +33,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 2704302_2022-05-10::prop-012 -->
 - [ ] **expediente** | valor: — | CONCEITO – CONENGE PROJETO 02 EMPREENDIMENTO IMOBILIÁRIO SPE LTDA
-  - "concedeu a Autorização Ambiental Municipal de IMPLANTAÇÃO N°. 031/2022, com prazo de validade de 02(dois) anos, em favor da empresa CONCEITO – CONENGE PROJETO 02 EMPREENDIMENTO IMOBILIÁRIO SPE LTDA, inscrita no CNPJ/MF s"
+  - "concedeu a Autorização Ambiental Municipal de IMPLANTAÇÃO N°. 031/2022, com prazo de validade de 02(dois) anos, em favor da empresa CONCEITO – CONENGE PROJETO 02 EMPREENDIMENTO IMOBILIÁRIO SPE LTDA, inscrita no"
 
 <!-- 2704302_2022-05-10::prop-013 -->
 - [ ] **expediente** | valor: — | F. A. DA SILVA ARTIGOS - ME
@@ -120,7 +41,207 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 2704302_2022-05-10::prop-021 -->
 - [ ] **outros_relevantes** | valor: — | CÍCERO DE LIMA
-  - "Art. 1º Homologar a progressão por mérito, referente aos Biênios 2016-2018 e 2018-2020, do servidor ativo da Secretaria Municipal de Segurança Comunitária e Convívio Social - SEMSCS, CÍCERO DE LIMA, matrícula nº 460-0, r"
+  - "Art. 1º Homologar a progressão por mérito, referente aos Biênios 2016-2018 e 2018-2020, do servidor ativo da Secretaria Municipal de Segurança Comunitária e Convívio Social - SEMSCS, CÍCERO DE LIMA, matrícula n"
+
+<!-- 2704302_2022-05-10::prop-030 -->
+- [ ] **expediente** | valor: — | JONATHAN DE LIMA SAMPAIO
+  - "I – JONATHAN DE LIMA SAMPAIO, matrícula nº. 957480-8, ora nomeado como membro;"
+
+<!-- 2704302_2022-05-10::prop-031 -->
+- [ ] **expediente** | valor: — | IZANELLY KARYNE LUCAS SILVA
+  - "I – IZANELLY KARYNE LUCAS SILVA, matrícula nº. 955158-1, ora nomeado como membro;"
+
+<!-- 2704302_2022-05-10::prop-032 -->
+- [ ] **outros_relevantes** | valor: — | —
+  - "OBJETO: Contratação de empresa especializada no fornecimento de grama sintética, para atender a demanda desta Secretaria Municipal de Turismo, Esporte e Lazer – SEMTEL."
+
+<!-- 2704302_2022-05-10::prop-033 -->
+- [ ] **expediente** | valor: — | —
+  - "alterar a composição da Comissão Provisória de Sindicância e Processo Administrativo Disciplinar, constituída pela Portaria nº 17/2022, publicada no DOEM de 30 de março de 2022"
+
+<!-- 2704302_2022-05-10::prop-034 -->
+- [ ] **outros_relevantes** | valor: 1100 | MARIA SALETE DA SILVA ARAÚJO MERCEARIA – MERCADINHO ARAÚJO
+  - "Por derradeiro, decido pela penalidade de MULTA no valor de R$1.100,00 (mil e cem reais), com fulcro no art. 44, inciso II e artigo 45, inciso I da Lei Municipal nº 7.028/2020."
+
+<!-- 2704302_2022-05-10::prop-035 -->
+- [ ] **outros_relevantes** | valor: 900 | CASA DO PIRÃO PÁTIO LTDA
+  - "Por derradeiro, decido pela penalidade de MULTA no valor de R$900,00 (novecentos reais), com fulcro no art. 44, inciso II e artigo 45, inciso I da Lei Municipal nº 7.028/2020."
+
+<!-- 2704302_2022-05-10::prop-037 -->
+- [ ] **outros_relevantes** | valor: 9342.5 | APOTEK DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES LTDA. - EPP
+  - "Item 09, 16, 17 - APOTEK DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES LTDA. - EPP, inscrita no CNPJ/MF sob o nº. 36.099.392/0001-35, com sede na Avenida Professor Joaquim Cavalcanti, nº. 208 – CXPST D"
+
+<!-- 2704302_2022-05-10::prop-038 -->
+- [ ] **outros_relevantes** | valor: 62480 | CIRÚRGICA BRASIL DISTRIBUIDORA DE MEDICAMENTOS LTDA. - EPP
+  - "Item 02, 05, 07, 10, 18 - CIRÚRGICA BRASIL DISTRIBUIDORA DE MEDICAMENTOS LTDA. - EPP, inscrita no CNPJ/MF sob o nº. 40.788.766/0001-05, com sede na Avenida Manoel Borba, nº. 720 – Bairro: Centro - Afogados da I"
+
+<!-- 2704302_2022-05-10::prop-039 -->
+- [ ] **outros_relevantes** | valor: 74100 | DROGAFONTE LTDA
+  - "Item 14 – DROGAFONTE LTDA, inscrita no CNPJ/MF sob o nº. 08.778.201/0001-26, com sede na Rodovia BR - 101 Norte, s/nº. - km 56,6 - Galpão 01 e 02 – Bairro: Jardim Paulista - Paulista/PE – CEP Nº. 53.409-260, no"
+
+<!-- 2704302_2022-05-10::prop-040 -->
+- [ ] **outros_relevantes** | valor: 17100 | FABMED DISTRIBUIDORA HOSPITALAR LTDA
+  - "Item 15 - FABMED DISTRIBUIDORA HOSPITALAR LTDA, inscrita no CNPJ/MF sob o nº. 05.400.006/0001-70, com sede na Rua Conde do Arco, nº. 200 – Bairro: Subaé - Feira de Santana/BA – CEP Nº. 44.094-588, no valor glob"
+
+<!-- 2704302_2022-05-10::prop-041 -->
+- [ ] **outros_relevantes** | valor: 76890 | FÓRMULAS MAGISTRAIS MANIPULAÇÕES ESPECIAIS LTDA. - EPP
+  - "Item 01 - FÓRMULAS MAGISTRAIS MANIPULAÇÕES ESPECIAIS LTDA. - EPP, inscrita no CNPJ/MF sob o nº. 07.316.691/0001-86, com sede na Rua Macembu, nº. 1.693 -Bairro: Taquara - Rio de Janeiro/RJ – CEP Nº. 22.710-241, "
+
+<!-- 2704302_2022-05-10::prop-042 -->
+- [ ] **outros_relevantes** | valor: 18900 | PHARMAPLUS LTDA
+  - "Item 13 - PHARMAPLUS LTDA, inscrita no CNPJ/MF sob o nº. 03.817.043/0001-52, com sede na Rua João Domingos Sobrinho, nº. 91 – Bairro: Manoela Valadares - Afogados da Ingazeira/PE – CEP Nº. 56.800-000, no valor "
+
+<!-- 2704302_2022-05-10::prop-043 -->
+- [ ] **outros_relevantes** | valor: 1690060 | A. C. SERVIÇOS E ARTIGOS FUNERÁRIOS LTDA. - ME
+  - "sagrando-se como vencedora do lote único a empresa A. C. SERVIÇOS E ARTIGOS FUNERÁRIOS LTDA. - ME, inscrita no CNPJ/MF sob o nº. 09.065.969/0002-04, situada na Rua Dias Cabral, nº. 242 – Bairro: Centro - Maceió"
+
+<!-- 2704302_2022-05-10::prop-044 -->
+- [ ] **outros_relevantes** | valor: — | —
+  - "OBJETO: Aquisição LENÇÓIS DESCARTÁVEIS E FITAS ADESIVA HOSPITALAR - SMS."
+
+<!-- 2704302_2022-05-10::prop-045 -->
+- [ ] **outros_relevantes** | valor: 443976 | INTELIGÊNCIA EDUCACIONAL LTDA
+  - "DOS PREÇOS UNITÁRIOS E DO VALOR GLOBAL: A CONTRATANTE se obriga a pagar à CONTRATADA a importância de R$ 443.976,00 (Quatrocentos e quarenta e três mil, novecentos e setenta e seis reais)."
+
+<!-- 2704302_2022-05-10::prop-046 -->
+- [ ] **outros_relevantes** | valor: — | FSF TECNOLOGIA S/A
+  - "e a empresa FSF TECNOLOGIA S/A, inscrita no CNPJ/MF sob o nº. 05.680.391/0001-56. - Firmado no dia 06 de Maio de 2022."
+
+<!-- 2704302_2022-05-10::prop-048 -->
+- [ ] **outros_relevantes** | valor: 319102.5 | RENASCER DISTRIBUIDORA EIRELI - EPP
+  - "Itens: 01; 04; 06; 12 e 17 – RENASCER DISTRIBUIDORA EIRELI - EPP, inscrita no CNPJ/MF sob o nº. 38.275.819/0001-34"
+
+<!-- 2704302_2022-05-10::prop-049 -->
+- [ ] **outros_relevantes** | valor: 683008.65 | R. F. DISTRIBUIDORA E COMÉRCIO DE ALIMENTOS LTDA. – EPP
+  - "Itens: 08; 09; 10; 11; 14; 15 e 16 – R. F. DISTRIBUIDORA E COMÉRCIO DE ALIMENTOS LTDA. – EPP, inscrita no CNPJ/MF sob o nº. 12.341.388/0001-73, situada na Rua Professor José da Silveira Camerino, nº. 730 – Bair"
+
+<!-- 2704302_2022-05-10::prop-050 -->
+- [ ] **outros_relevantes** | valor: 34512.5 | P. GALVÃO DISTRIBUIDORA DE ALIMENTOS EIRELI – EPP
+  - "Item: 13 – P. GALVÃO DISTRIBUIDORA DE ALIMENTOS EIRELI – EPP, inscrita no CNPJ/MF sob o nº. 14.376.716/0001-00, situada na Rua Rodrigues Alves, nº. 251 – Bairro: Prado – Maceió/AL – CEP Nº. 57.010-280, perfazen"
+
+<!-- 2704302_2022-05-10::prop-051 -->
+- [ ] **outros_relevantes** | valor: 25200 | SUPERFIO COMÉRCIO DE PRODUTOS MÉDICOS E HOSPITALARES LTDA. - EPP
+  - "Item 01: SUPERFIO COMÉRCIO DE PRODUTOS MÉDICOS E HOSPITALARES LTDA. - EPP, inscrita no CNPJ/MF sob o nº. 05.675.713/0001-79, situado na Rua Júlio César, nº. 1.013 – Bairro: Jardim América – Fortaleza/CE – CEP N"
+
+<!-- 2704302_2022-05-10::prop-052 -->
+- [ ] **outros_relevantes** | valor: 14360 | MS HOSPITALAR EIRELI – ME
+  - "Item 03: MS HOSPITALAR EIRELI – ME, inscrita no CNPJ/MF sob o nº. 36.191.620/0001-00, situado na Rua Buenópolis, nº. 200 - Antiga Rua de Acesso a BR 324 - Galpão B - 35º BI – Feira de Santana/BA – CEP Nº. 44.09"
+
+<!-- 2704302_2022-05-10::prop-053 -->
+- [ ] **expediente** | valor: — | CÍCERO MESSIAS DA SILVA
+  - "CONVOCAR o Sr. CÍCERO MESSIAS DA SILVA, inscrito no CPF/MF sob o nº. 345.080.744-72"
+
+<!-- 2704302_2022-05-10::prop-054 -->
+- [ ] **expediente** | valor: — | MARIA ZÉLIA DE MEDEIROS LIMA REGO
+  - "CONVOCAR a Sra. MARIA ZÉLIA DE MEDEIROS LIMA REGO, inscrita no CPF/MF sob o nº. 284.714.154-53 e matrícula nº. 22592-4"
+
+<!-- 2704302_2022-05-10::prop-055 -->
+- [ ] **outros_relevantes** | valor: 200 | ADLER DE ALMEIDA PINHEIRO
+  - "Nome do Beneficiário: ADLER DE ALMEIDA PINHEIRO CPF nº. 057.565.674-37 Matrícula nº. 939655-1 Cargo: Técnico Previdenciário"
+
+<!-- 2704302_2022-05-10::prop-056 -->
+- [ ] **outros_relevantes** | valor: 200 | ALESSANDRO FERNANDES DA SILVA FILHO
+  - "Nome do Beneficiário: ALESSANDRO FERNANDES DA SILVA FILHO CPF nº. 008.970.424-09 Matrícula nº. 935496-4 Cargo: Membro Titular do Comitê de Investimentos"
+
+<!-- 2704302_2022-05-10::prop-057 -->
+- [ ] **outros_relevantes** | valor: 200 | ALINE SOUZA BISPO
+  - "Nome da Beneficiária: ALINE SOUZA BISPO CPF nº. 046.933.744-31 Matrícula nº. 939623-3 Cargo: Analista Previdenciária"
+
+<!-- 2704302_2022-05-10::prop-058 -->
+- [ ] **outros_relevantes** | valor: 200 | ELESJANDELY CORREIA C. M. BASTOS
+  - "Nome da Beneficiária: ELESJANDELY CORREIA C. M. BASTOS CPF nº. 058.772.674-31 Matrícula nº. 954318-0 Cargo: Diretora de Administração Orçamento e Finanças"
+
+<!-- 2704302_2022-05-10::prop-059 -->
+- [ ] **outros_relevantes** | valor: 200 | FRANCY STHEPHANY SOBREIRA B. DE SOUZA
+  - "Nome da Beneficiária: FRANCY STHEPHANY SOBREIRA B. DE SOUZA CPF nº. 077.173.944-30 Matrícula nº. 955938-8 Cargo: Chefe de Gabinete"
+
+<!-- 2704302_2022-05-10::prop-060 -->
+- [ ] **outros_relevantes** | valor: 200 | MARCELO BRASILEIRO SANTOS
+  - "Nome do Beneficiário: MARCELO BRASILEIRO SANTOS CPF nº. 287.090.804-06 Matrícula nº. 10104-4 Cargo: Membro Titular do Comitê de Investimentos"
+
+<!-- 2704302_2022-05-10::prop-062 -->
+- [ ] **outros_relevantes** | valor: — | MARGARETE MOTA DA FONSÊCA
+  - "CONCEDER o benefício de aposentadoria especial de professor, com tempo de contribuição de 25 (vinte e cinco) anos, 7 (sete) meses e 2 (dois) dias a MARGARETE MOTA DA FONSÊCA, inscrita no CPF/MF sob o n. 828.049"
+
+<!-- 2704302_2022-05-10::prop-063 -->
+- [ ] **outros_relevantes** | valor: — | INSTITUTO MARIA AUGUSTA MONTEIRO – IMAM
+  - "Foi realizada a sessão virtual para sorteio referente ao Edital nº. 007/2021, VISANDO O PREENCHIMENTO DE 05(CINCO) VAGAS PARA APRESENTAÇÃO DE PEQUENO PORTE para o evento ABRIL PRA CULTURA."
+
+<!-- 2704302_2022-05-10::prop-068 -->
+- [ ] **outros_relevantes** | valor: — | —
+  - "OBJETO: Contratação de 01(uma) Agência de Publicidade para a prestação de serviços técnicos de publicidade visando a elaboração de projetos e campanhas da Câmara Municipal de Maceió."
+
+<!-- 2704302_2022-05-10::prop-069 -->
+- [ ] **expediente** | valor: — | Felini de Oliveira Wanderley
+  - "dispõe sobre a concessão da Comenda Gerônimo Siqueira ao Juiz Federal Dr. Felini de Oliveira Wanderley."
+
+<!-- 2704302_2022-05-10::prop-070 -->
+- [ ] **expediente** | valor: — | José Eduardo Accioly Canuto
+  - "dispõe sobre a concessão da Comenda Dr. Cleto Marques Luz ao Sr. José Eduardo Accioly Canuto."
+
+<!-- 2704302_2022-05-10::prop-071 -->
+- [ ] **expediente** | valor: — | Luiz Márcio Accioly Canuto
+  - "dispõe sobre a concessão da Comenda Dr. Cleto Marques Luz ao Sr. Luiz Márcio Accioly Canuto."
+
+<!-- 2704302_2022-05-10::prop-074 -->
+- [ ] **outros_relevantes** | valor: 25000000 | CAIXA ECONOMICA FEDERAL – CEF
+  - "Como se vê do referido Projeto de Lei, o valor a ser contratado é de R$ 25.000.000,00 (vinte e cinco milhões de reais), sendo que o Município participará com uma contrapartida de R$ 2.777.777,76"
+
+<!-- 2704302_2022-05-10::prop-075 -->
+- [ ] **expediente** | valor: — | —
+  - "EMENTA: INSTITUI O MARCO DA LIBERDADE ECONÔMICA NO MUNICÍPIO DE MACEIÓ."
+
+<!-- 2704302_2022-05-10::prop-076 -->
+- [ ] **expediente** | valor: — | JORGE SUTARELI
+  - "Art. 1º Fica concedida a Comenda Pastor José Antônio dos Santos ao Senhor JORGE SUTARELI."
+
+<!-- 2704302_2022-05-10::prop-077 -->
+- [ ] **expediente** | valor: — | GLAUCO MOREIRA LEITÃO
+  - "Art. 1º Fica concedida a Comenda Pastor José Antônio dos Santos ao Senhor GLAUCO MOREIRA LEITÃO."
+
+<!-- 2704302_2022-05-10::prop-078 -->
+- [ ] **expediente** | valor: — | FRANK DA SILVA GUIMARÃES
+  - "Art. 1º Fica concedida a Comenda Escritor Graciliano Ramos ao Senhor FRANK DA SILVA GUIMARÃES."
+
+<!-- 2704302_2022-05-10::prop-079 -->
+- [ ] **expediente** | valor: — | —
+  - "dispõe sobre o reconhecimento do Xadrez como modalidade esportiva e dá outras providências"
+
+<!-- 2704302_2022-05-10::prop-080 -->
+- [ ] **expediente** | valor: — | Marluce Falcão de Oliveira
+  - "que dispõe sobre a concessão da Comenda Pontes de Miranda À Excelentíssima Srª. Promotora de Justiça Marluce Falcão de Oliveira."
+
+<!-- 2704302_2022-05-10::prop-081 -->
+- [ ] **expediente** | valor: — | MARCOS RODRIGUES
+  - "que visa a concessão da Comenda Senador Arnon de Mello ao Sr. MARCOS RODRIGUES."
+
+<!-- 2704302_2022-05-10::prop-082 -->
+- [ ] **expediente** | valor: — | —
+  - "Institui o Programa MANU OMENA, que torna obrigatório o tratamento contra a depressão na infância e na adolescência no Município de Maceió e dá outras providências"
+
+<!-- 2704302_2022-05-10::prop-083 -->
+- [ ] **expediente** | valor: — | —
+  - "O referido Projeto de Lei objetiva instituir, no Município de Maceió, a obrigatoriedade dos parques infantis instalados em estabelecimentos de ensino, praças, clubes e áreas de lazer públicas municipais do muni"
+
+<!-- 2704302_2022-05-10::prop-084 -->
+- [ ] **expediente** | valor: — | —
+  - "Pretende a excelentíssima Vereadora Silvania Barbosa, através deste Projeto de Lei que na abertura de shows, eventos culturais e similares, sejam exibidos vídeos educativos de acesso à informação, conscientizaç"
+
+<!-- 2704302_2022-05-10::prop-085 -->
+- [ ] **expediente** | valor: — | —
+  - "O referido Projeto de Lei dispõe a respeito da inclusão de noções e conceitos de Direitos Fundamentais e Cidadania na rede municipal de ensino de Maceió."
+
+<!-- 2704302_2022-05-10::prop-087 -->
+- [ ] **publicacao_rubrica** | valor: — | CONY ENGENHARIA LTDA
+  - "NOME DA EMPRESA: CONY ENGENHARIA LTDA, inscrita no CNPJ/MF sob o nº. 41.167.347/0001-00, situada na Avenida Menino Marcelo, s/nº. – Lote 27 – Bairro: Tabuleiro do Martins – Maceió/AL – CEP Nº. 57.081-385"
+
+<!-- 2704302_2022-05-10::prop-088 -->
+- [ ] **publicacao_rubrica** | valor: — | CAMPOS & CAMPOS LTDA
+  - "NOME DA EMPRESA: CAMPOS & CAMPOS LTDA, inscrita no CNPJ/MF sob o nº. 32.763.013/0001-09"
+
+<!-- 2704302_2022-05-10::prop-090 -->
+- [ ] **expediente** | valor: — | —
+  - "NOTIFICAR, todos os condutores infratores de trânsito, abaixo relacionados, consoante o que dispõe o Art. 281, Parágrafo Único, Inciso II, da Lei nº. 9.503/1997(CTB)."
 
 <!-- 2704302_2026-08-06::prop-018 -->
 - [ ] **outros_relevantes** | valor: 3603 | J W ALVES TEOTONIO LTDA - EPP
@@ -128,11 +249,11 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 2704302_2026-08-06::prop-028 -->
 - [ ] **outros_relevantes** | valor: — | EWERTON RUAN ALVES
-  - "Quantidade de diárias: 04 e ½ (quatro e meia) diárias Período de deslocamento: 10/08/2026 a 14/08/2026 Destino: Foz do Iguaçu/PR Objetivo do deslocamento: Curso de capacitação e imersão em compliance previdenciário"
+  - "Quantidade de diárias: 04 e ½ (quatro e meia) diárias Período de deslocamento: 10/08/2026 a 14/08/2026 Destino: Foz do Iguaçu/PR Objetivo do deslocamento: Curso de capacitação e imersão em compliance previdenci"
 
 <!-- 2704302_2026-08-06::prop-029 -->
 - [ ] **outros_relevantes** | valor: — | CLAUDINEY VITORINO DA SILVA
-  - "Nome do Beneficiário: CLAUDINEY VITORINO DA SILVA CPF nº.107.476.764-02 Matrícula nº. 980185-5 Cargo: Coordenador Geral de Planejamento, Orçamento e Finanças Quantidade de diárias: 04 e ½ (quatro e meia) diárias"
+  - "Nome do Beneficiário: CLAUDINEY VITORINO DA SILVA CPF nº.107.476.764-02 Matrícula nº. 980185-5 Cargo: Coordenador Geral de Planejamento, Orçamento e Finanças Quantidade de diárias: 04 e ½ (quatro e meia) diária"
 
 <!-- 2804102_2024-02-23::prop-001 -->
 - [ ] **outros_relevantes** | valor: — | —
@@ -148,7 +269,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 2804102_2026-08-14::prop-002 -->
 - [ ] **outros_relevantes** | valor: — | —
-  - "DECRETO N93212026 DE 12 DEAGOSTODE2026 Dispõe sobre a criação do Comitê Municipal de GestÍio Colegiada da Rede de Cuidado e de Proteção Social das Crianças e dos Adolescentes Vítimas ou Testemunhas de Violência (CMRPC)"
+  - "DECRETO N93212026 DE 12 DEAGOSTODE2026 Dispõe sobre a criação do Comitê Municipal de GestÍio Colegiada da Rede de Cuidado e de Proteção Social das Crianças e dos Adolescentes Vítimas ou Testemunhas de Violência"
 
 <!-- 2804102_2026-08-14::prop-005 -->
 - [ ] **outros_relevantes** | valor: — | —
@@ -160,15 +281,11 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 2807204_2026-08-03::prop-003 -->
 - [ ] **outros_relevantes** | valor: — | —
-  - "Art. 1º - Fica convocada a VIII Conferência Municipal de Saúde de Siriri/SE ... Art. 4º - As despesas com a organização e realização da VIII Conferência Municipal de Saúde serão custeadas com recursos orçamentários e fin"
+  - "Art. 1º - Fica convocada a VIII Conferência Municipal de Saúde de Siriri/SE ... Art. 4º - As despesas com a organização e realização da VIII Conferência Municipal de Saúde serão custeadas com recursos orçamentá"
 
-<!-- 3133808_2013-12-19::prop-016 -->
+<!-- 3133808_2013-12-19::prop-030 -->
 - [ ] **outros_relevantes** | valor: — | —
-  - "EMENDA À LEI ORGÂNICA Nº 03/2013  Estabelece o voto aberto na Câmara de Vereadores de Itaúna, alterando os artigos 58 e 71 da Lei Orgânica Municipal"
-
-<!-- 3133808_2013-12-19::prop-029 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "RESOLUÇÃO Nº 27/2013 (Autor: Vereador Márcio Gonçalves Pinto) Altera o artigo 193 e revoga o artigo 197 do Regimento Interno da Câmara para abolir o voto secreto"
+  - "A Sec. Munic. de Educação e Cultura torna público que fará realizar licitação na modalidade Concorrência nº 15/13. Objeto: Contratação de empresa especializada em aluguel de veículos a serem utilizados no trans"
 
 <!-- 3133808_2013-12-19::prop-061 -->
 - [ ] **outros_relevantes** | valor: — | —
@@ -177,10 +294,6 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 <!-- 3133808_2013-12-19::prop-062 -->
 - [ ] **outros_relevantes** | valor: — | —
   - "Pregão n.º 72/13, tipo menor preço, tendo como objeto a locação de 01 (um) caminhão ¾” com motorista, ano de fabricação a partir de 2005"
-
-<!-- 3133808_2013-12-19::prop-063 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "Pregão n.º 73/13, tipo menor preço, tendo como objeto a aquisição de 02 (duas) caçambas 16” x 40 cm"
 
 <!-- 3133808_2015-04-17::prop-009 -->
 - [ ] **outros_relevantes** | valor: — | —
@@ -194,41 +307,9 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 - [ ] **expediente** | valor: — | —
   - "torna pública o processo licitatório na modalidade Concorrência 02/2015. Abertura para o dia 21/05/2015 às 14:00hs Objeto: permissao de uso para exploração comercial de lanchonetes"
 
-<!-- 3133808_2015-04-17::prop-037 -->
-- [ ] **expediente** | valor: — | —
-  - "EDITAL RESUMIDO PREGÃO N.º 20/15 ... tendo como objeto aquisição de roçadeiras, com horário inicial de credenciamento marcado para as 09 horas do dia 06/05/2015"
-
-<!-- 3133808_2015-04-17::prop-038 -->
-- [ ] **expediente** | valor: — | —
-  - "EDITAL RESUMIDO PREGÃO N.º 21/15 ... tendo como objeto a aquisição de materiais elétricos, com horário inicial de credenciamento marcado para as 09 horas do dia 05/05/2015"
-
 <!-- 3133808_2015-04-17::prop-043 -->
 - [ ] **outros_relevantes** | valor: — | —
   - "PORTARIA n° 034, de 06 de abril de 2015. Instaura Processo Administrativo Disciplinar, Designa Comissão Processante"
-
-<!-- 3133808_2026-08-03::prop-015 -->
-- [ ] **expediente** | valor: — | —
-  - "PREGÃO ELETRÔNICO - EDITAL N.º 28/2026 ... para a aquisição de grupo gerador de energia, de 32 a 50Kva"
-
-<!-- 3133808_2026-08-03::prop-017 -->
-- [ ] **outros_relevantes** | valor: 65201.3 | 3 PODERES COMÉRCIO LTDA
-  - "Ata de Registro de Preço nº54/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: 3 PODERES COMÉRCIO LTDA"
-
-<!-- 3133808_2026-08-03::prop-018 -->
-- [ ] **outros_relevantes** | valor: 37999.98 | BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA
-  - "Ata de Registro de Preço nº55/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: BRUMALIMP MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA"
-
-<!-- 3133808_2026-08-03::prop-019 -->
-- [ ] **outros_relevantes** | valor: 7300 | MAIS COMÉRCIO E ASSESSORIA LTDA
-  - "Ata de Registro de Preço nº58/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MAIS COMÉRCIO E ASSESSORIA LTDA"
-
-<!-- 3133808_2026-08-03::prop-020 -->
-- [ ] **outros_relevantes** | valor: 208100 | MERCEARIA CAMPOS E RABELO LTDA
-  - "Ata de Registro de Preço nº59/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: MERCEARIA CAMPOS E RABELO LTDA"
-
-<!-- 3133808_2026-08-03::prop-021 -->
-- [ ] **outros_relevantes** | valor: 74089.5 | NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA
-  - "Ata de Registro de Preço nº60/2026 referente ao Pregão Eletrônico nº17/2026. Objeto: aquisição de materiais de limpeza. Fornecedor: NDL DISTRIBUIDORA DE PRODUTOS INDUSTRIALIZADOS LTDA"
 
 <!-- 3133808_2026-08-03::prop-022 -->
 - [ ] **outros_relevantes** | valor: — | L. N. P. LTDA.
@@ -244,7 +325,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 3136652_2024-06-13::prop-003 -->
 - [ ] **outros_relevantes** | valor: 150000 | PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
-  - "Ratifico a Adesão á ata de registro de preços para a contratação da empresa PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA- CNPJ: 05.340.639/0001- para prestação de serviços por empresa especializada em gerenciamento e "
+  - "Ratifico a Adesão á ata de registro de preços para a contratação da empresa PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA- CNPJ: 05.340.639/0001- para prestação de serviços por empresa especializada em gerenc"
 
 <!-- 3136652_2026-08-03::prop-016 -->
 - [ ] **outros_relevantes** | valor: — | ANDREA FERNANDES TAMPIERI
@@ -268,11 +349,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 3136652_2026-08-04::prop-014 -->
 - [ ] **outros_relevantes** | valor: — | —
-  - "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 90045/2026, PA 154/2026 – nº comprasnet 16 - Registro de Preços - Prestação de serviços de locação, montagem, operação e desmontagem de equipamento de iluminação pro"
-
-<!-- 3136652_2026-08-04::prop-015 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 59/2026, PA 151/2026 – Aquisição de aparelhos eletrônicos (NOTEBOOK, TABLET e SMARTHWACH) para premiação de estudantes destaques da rede de ensino pública municipal."
+  - "PREFEITURA MUNICIPAL DE JUATUBA – Pregão Eletrônico nº 90045/2026, PA 154/2026 – nº comprasnet 16 - Registro de Preços - Prestação de serviços de locação, montagem, operação e desmontagem de equipamento de ilum"
 
 <!-- 3205309_2018-04-03::prop-001 -->
 - [ ] **outros_relevantes** | valor: 4000 | SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO SANTO – SINDIUPES
@@ -310,9 +387,189 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 - [ ] **outros_relevantes** | valor: — | SILVIA VALERIA SOUZA DOS SANTOS MATHEUS
   - "Conceder a servidora siLVia VaLeRia soUZa dos  sanTos MaTHeUs, ocupante do cargo de Professor  de Geografia"
 
+<!-- 3300456_2023-03-20::prop-024 -->
+- [ ] **outros_relevantes** | valor: — | SEVERINA LUCIA LIMA DE OLIVEIRA
+  - "Conceder a servidora seVeRina LUCia LiMa de oLi- VeiRa, ocupante do cargo de Professor II"
+
+<!-- 3300456_2023-03-20::prop-025 -->
+- [ ] **outros_relevantes** | valor: — | RICARDO ALVES CORDEIRO
+  - "Conceder ao servidor RiCaRdo aLVes CoRdeiRo,  ocupante do cargo de Professor de Educação Físi-"
+
+<!-- 3300456_2023-03-20::prop-026 -->
+- [ ] **outros_relevantes** | valor: — | MARIA DE FATIMA SANTOS COUTINHO DA SILVA
+  - "Conceder a servidora MaRia de FaTiMa sanTos  CoUTinHo da siLVa, ocupante do cargo de Super- visor Escolar"
+
+<!-- 3300456_2023-03-20::prop-027 -->
+- [ ] **outros_relevantes** | valor: — | ELIANE LUIZA FERNANDES AIRES
+  - "Conceder a servidora eLiane LUiZa FeRnandes  aiRes, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-028 -->
+- [ ] **outros_relevantes** | valor: — | EMILIA CRISTINA GOMES ROSA
+  - "Conceder a servidora eMiLia CRisTina GoMes  Rosa, ocupante do cargo de Professor II"
+
+<!-- 3300456_2023-03-20::prop-029 -->
+- [ ] **outros_relevantes** | valor: — | ELAINE DE OLIVEIRA AQUINO CESAR
+  - "Conceder a servidora eLaine de oLiVeiRa aQUino  CesaR, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-030 -->
+- [ ] **outros_relevantes** | valor: — | ANDREA CASTILHO RACHADA
+  - "Conceder a servidora andRea CasTiLHo RaCHa- da, ocupante do cargo de Supervisor Escolar"
+
+<!-- 3300456_2023-03-20::prop-031 -->
+- [ ] **outros_relevantes** | valor: — | ELIANA MOREIRA MENDONÇA
+  - "Conceder a servidora eLiana MoReiRa Mendonça,  ocupante do cargo de Auxiliar Administrativo"
+
+<!-- 3300456_2023-03-20::prop-032 -->
+- [ ] **outros_relevantes** | valor: — | CRISTIANE DO ESPIRITO SANTO VIANA
+  - "Conceder a servidora CRisTiane do esPiRiTo san- To Viana, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-033 -->
+- [ ] **outros_relevantes** | valor: — | EDMILSON NASCIMENTO FREIRE
+  - "Conceder ao servidor edMiLson nasCiMenTo  FReiRe, ocupante do cargo de Professor de Matemá-"
+
+<!-- 3300456_2023-03-20::prop-034 -->
+- [ ] **outros_relevantes** | valor: — | DENISE DA SILVA PEREIRA
+  - "Conceder a servidora denise da siLVa PeReiRa,  ocupante do cargo de Professor de 1ª a 4ª Série"
+
+<!-- 3300456_2023-03-20::prop-035 -->
+- [ ] **outros_relevantes** | valor: — | ELIZIA ROSA DOS SANTOS
+  - "Conceder a servidora eLiZia Rosa dos sanTos,  ocupante do cargo de Professor II"
+
+<!-- 3300456_2023-03-20::prop-036 -->
+- [ ] **outros_relevantes** | valor: — | ERICA MARTINS OLIVEIRA
+  - "Conceder a servidora eRiCa MaRTins oLiVeiRa,  ocupante do cargo de Professor de 1ª A 4ª Série"
+
+<!-- 3300456_2023-03-20::prop-037 -->
+- [ ] **outros_relevantes** | valor: — | LUCIANA APARECIDA DOS SANTOS
+  - "Conceder a servidora LUCiana aPaReCida dos  sanTos, ocupante do cargo de Professor de Professor"
+
+<!-- 3300456_2023-03-20::prop-038 -->
+- [ ] **outros_relevantes** | valor: — | RUTH FERREIRA DE OLIVEIRA CHAVINHAS
+  - "Conceder a servidora RUTH FeRReiRa de oLiVeiRa  CHaVinHas, ocupante do cargo de Professor de 1ª a"
+
+<!-- 3300456_2023-03-20::prop-039 -->
+- [ ] **outros_relevantes** | valor: — | ROSANE ROSA DE JESUS SILVA
+  - "Conceder a servidora Rosane Rosa de JesUs  siLVa, ocupante do cargo de Professor de Geogra-"
+
+<!-- 3300456_2023-03-20::prop-040 -->
+- [ ] **outros_relevantes** | valor: — | CLEUZENI LOPES BITENCOURT
+  - "Conceder a servidora CLeUZeni LoPes BiTen- CoURT, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-041 -->
+- [ ] **outros_relevantes** | valor: — | TELMA LUCIA DA SILVA TORRAO LOPES
+  - "Conceder a servidora TeLMa LUCia da siLVa ToR- Rao LoPes, ocupante do cargo de Professor de 1ª a"
+
+<!-- 3300456_2023-03-20::prop-042 -->
+- [ ] **outros_relevantes** | valor: — | JAILMA ABREU MARQUES
+  - "Conceder a servidora JaiLMa aBReU MaRQUes,  ocupante do cargo de Professor, Secretaria Municipal"
+
+<!-- 3300456_2023-03-20::prop-043 -->
+- [ ] **outros_relevantes** | valor: — | SUELI SANTOS AREAS ALVES
+  - "Conceder a servidora sUeLi sanTos aReas aL- Ves, ocupante do cargo de Professor de 1ª a 4ª Sé-"
+
+<!-- 3300456_2023-03-20::prop-044 -->
+- [ ] **outros_relevantes** | valor: — | ANDREIA MENEGUCCI DE BRITO
+  - "Conceder a servidora andReia MeneGUCCi de BRi- To, ocupante do cargo de Professor II"
+
+<!-- 3300456_2023-03-20::prop-045 -->
+- [ ] **outros_relevantes** | valor: — | ELAINE PLINIO RISCADO CLACINO
+  - "Conceder a servidora eLaine PLinio RisCado  CLaCino, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-046 -->
+- [ ] **outros_relevantes** | valor: — | ROSANGELA PEREIRA DE SANT'ANNA DOS SANTOS
+  - "Conceder a servidora RosanGeLa PeReiRa de  sanT’anna dos sanTos, ocupante do cargo de"
+
+<!-- 3300456_2023-03-20::prop-047 -->
+- [ ] **outros_relevantes** | valor: — | MARILENE FAUSTINO DOS SANTOS
+  - "Conceder a servidora MaRiLene FaUsTino dos  sanTos, ocupante do cargo de Professor de 1ª a 4ª"
+
+<!-- 3300456_2023-03-20::prop-048 -->
+- [ ] **outros_relevantes** | valor: — | ROSEMARY CONCEIÇÃO MONTEIRO DO NASCIMENTO
+  - "Conceder a servidora RoseMaRY ConCeição MonTeiRo do nasCiMenTo,  ocupante do cargo de Professor de 1ª a 4ª Série"
+
+<!-- 3300456_2023-03-20::prop-050 -->
+- [ ] **expediente** | valor: — | MONIQUE PESSOA PAREDES
+  - "deFeRe o pedido de Mudança de nome,  formulado pela Servidora MoniQUe Pessoa, matrícula nº 10/44.761"
+
+<!-- 3300456_2023-03-20::prop-055 -->
+- [ ] **expediente** | valor: — | RODRIGO FALTINO DE SOUZA
+  - "excluir, ROdRIGO FALTINO dE SOUZA da PORTARIA Nº 0303/SEMAd/2023 dE  10 dE MARÇO dE 2023"
+
+<!-- 3300456_2023-03-20::prop-056 -->
+- [ ] **expediente** | valor: — | —
+  - "Tornar sem efeito a portaria nº 274/SEMAD/2023 de 10/3/2023 publicada no jornal  Hora H em 11/03/2023."
+
+<!-- 3300456_2023-03-20::prop-080 -->
+- [ ] **expediente** | valor: — | —
+  - "Nas Portarias de Nº 0697/SEMAd/2023 a PORTARIA  Nº 0710/SEMAd/2023 dE 17 dE MARÇO dE 2023, pu- blicadas em 18/03/2023."
+
+<!-- 3300456_2023-03-20::prop-081 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 061/seMoCaP/2022  de 26 de abril de 2022"
+
+<!-- 3300456_2023-03-20::prop-082 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 095/seMoCaP/2022  de 28 de julho de 2022"
+
+<!-- 3300456_2023-03-20::prop-083 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 0106/seMo- CaP/2021 de 26 de outubro de 2021"
+
+<!-- 3300456_2023-03-20::prop-084 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro e dá nova redação à Portaria nº  065/seMoCaP/2022 de 03 de maio de 2022"
+
+<!-- 3300456_2023-03-20::prop-085 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 013/seMoCaP/2022  de 31 de janeiro de 2022"
+
+<!-- 3300456_2023-03-20::prop-086 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 072/seMoCaP/2022  de 07 de maio de 2022"
+
+<!-- 3300456_2023-03-20::prop-087 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro e dá nova redação à Portaria nº  019/seMoCaP/2022 de 18 de fevereiro de 2022"
+
+<!-- 3300456_2023-03-20::prop-088 -->
+- [ ] **expediente** | valor: — | —
+  - "substitui membro na Portaria nº 097/seMoCaP/2022  de 28 de julho de 2022"
+
+<!-- 3300456_2023-03-20::prop-089 -->
+- [ ] **outros_relevantes** | valor: 178588 | LF COMERCIO E TRANSPORTE DE GAS LTDA
+  - "A LIQUIdAÇÃO E O PAGAMENTO dA IMPORTÂN- CIA DE R$ 178.588,00 (CENTO E SETENTA E OITO  MIL QUINHENTOS E OITENTA E OITO REAIS), RE- CONHECIdA A dÍVIdA PELO MUNICÍPIO EM FAVOR  dA PARTE"
+
+<!-- 3300456_2023-03-20::prop-090 -->
+- [ ] **expediente** | valor: — | —
+  - "ConVoCa os Senhores (as) Conselheiros Titulares e/ ou Suplentes para a Reunião Extraordinária no dia 22  de março de 2023"
+
+<!-- 3300456_2023-03-20::prop-091 -->
+- [ ] **expediente** | valor: — | —
+  - "art.1º - PUBLICAR A RELAÇÃO dAS ENTIdAdES  QUE PARTICIPARAM dAS 03 PRÉ-CONFERENCIAS  MUNICIPAL DE SAUDE;"
+
+<!-- 3300456_2023-03-20::prop-092 -->
+- [ ] **outros_relevantes** | valor: — | VIRGINIA PONTES DE ANDRADE
+  - "CanCeLaR a aposentadoria de ViRGinia PonTes  de andRade, CPF 670.131.807-00, concedida pela  Portaria 484/GP/2007 de 09 de outubro de 2007"
+
+<!-- 3300456_2023-03-20::prop-093 -->
+- [ ] **outros_relevantes** | valor: 425.1 | MAELI LEITE PEREIRA
+  - "aPosenTaR, por invalidez, MaeLi LeiTe PeReiRa,  CPF 006.915.657-32, matrícula nº 10/015.937, efeti- va no cargo de merendeira"
+
+<!-- 3300456_2023-03-20::prop-094 -->
+- [ ] **outros_relevantes** | valor: 1035.38 | ELIANE DE CASTRO JORGE MUNIZ
+  - "aPosenTaR, voluntariamente, por Idade, a servido- ra eLiane de CasTRo JoRGe MUniZ, matrícula  nº 10/017.704, efetiva no cargo de Médica"
+
+<!-- 3300456_2023-03-20::prop-095 -->
+- [ ] **outros_relevantes** | valor: 1806.72 | ROSANGELA DE CASTRO E SILVA
+  - "aPosenTaR, voluntariamente, por Idade, a ser- vidora RosanGeLa de CasTRo e siLVa, CPF  636.916.717/72"
+
+<!-- 3300456_2023-03-20::prop-096 -->
+- [ ] **outros_relevantes** | valor: 973.54 | AUGUSTO VILLELA MARQUES
+  - "aPosenTaR, por invalidez, a contar de 31/10/2019,  aUGUsTo ViLLeLa MaRQUes, CPF 703.300.507- 53, matrícula nº 10/19.569"
+
 <!-- 3305406_2024-12-11::prop-001 -->
 - [ ] **outros_relevantes** | valor: — | Pedro Paulo Rodrigues de Mello
-  - "RESOLVE, declarar a vacância do cargo de MOTORISTA DE VEÍCULOS LEVES, ocupado pelo servidor Pedro Paulo Rodrigues de Mello, matrícula nº 20/0435-08, em virtude de aposentadoria, com eficácia a contar de 10/12/2024"
+  - "RESOLVE, declarar a vacância do cargo de MOTORISTA DE VEÍCULOS LEVES, ocupado pelo servidor Pedro Paulo Rodrigues de Mello, matrícula nº 20/0435-08, em virtude de aposentadoria, com eficácia a contar de 10/12/2"
 
 <!-- 3305406_2026-08-03::prop-006 -->
 - [ ] **outros_relevantes** | valor: — | DROGARIAS SERRANA2 DE MACUCO LTDA
@@ -378,10 +635,6 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 - [ ] **outros_relevantes** | valor: — | —
   - "TERMO DE VERIFICAÇÃO E RECEBIMENTO DEFINITIVO DE OBRA - TVO"
 
-<!-- 3531803_2026-08-03::prop-018 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "EDITAL RESUMIDO PREGÃO ELETRÔNICO Nº 31/2026 ... REGISTRO DE PREÇO PARA AQUISIÇÃO DE CAFÉ TORRADO E MOÍDO E FILTROS DE PAPEL PARA CAFÉ"
-
 <!-- 4109302_2021-12-02::prop-010 -->
 - [ ] **outros_relevantes** | valor: — | —
   - "EDITAL DE CHAMAMENTO PÚBLICO Nº 009/2021 RESULTADO DE HABILITAÇÃO, JULGAMENTO."
@@ -408,7 +661,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 4117453_2026-08-03::prop-003 -->
 - [ ] **outros_relevantes** | valor: 466.7 | RAFAEL DOS SANTOS FERREIRA
-  - "A diária ora concedida tem como finalidade o transporte   de paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia  30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diária e 30% de 1(uma) diá"
+  - "A diária ora concedida tem como finalidade o transporte   de paciente ao Hospital de Clínicas, na cidade de Curitiba - PR, com saída no dia  30/07/2026 e retorno no dia 31/07/2026, sendo 1(uma) diária e 30% de "
 
 <!-- 4117453_2026-08-03::prop-006 -->
 - [ ] **outros_relevantes** | valor: 1000 | —
@@ -445,10 +698,6 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 <!-- 4309209_2019-09-19::prop-017 -->
 - [ ] **outros_relevantes** | valor: 4735.35 | Iara Consuelo Gomes Paes
   - "à  servidora  Iara Consuelo  Gomes  Paes,  CPF  514.613.310-72,  matrícula  nº  6016-02,  admitida  em  03/12/2014,  no  cargo  de  Especialista  em  Educação"
-
-<!-- 4309209_2019-09-19::prop-021 -->
-- [ ] **outros_relevantes** | valor: — | ANA MARIA FREITAS DE OLIVEIRA
-  - "Conceder Gratificação de Função, GF-1, à servidora municipal por contrato emergencial ANA MARIA FREITAS DE OLIVEIRA, matrícula nº 37698-2"
 
 <!-- 4309209_2019-09-19::prop-037 -->
 - [ ] **outros_relevantes** | valor: — | S & R Distribuidora Ltda
@@ -544,11 +793,7 @@ cabe num gabarito ato a ato; é detecção de padrão, registrada como feature f
 
 <!-- 4317202_2026-08-03::prop-004 -->
 - [ ] **outros_relevantes** | valor: — | LIANE NOEMIA MARX
-  - "CONCEDE à servidora LIANE  NOEMIA MARX, estatutária,  ajudante de serviços públicos Q.S. ,  nível  II,  matrícula n.º  204854-0,  lotada na  Secretaria  Municipal  de  Educação  e  Cultura,  ADICIONAL  de  25%  sobre  se"
-
-<!-- 5003256_2005-02-21::prop-005 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "DISPÕE SOBRE A MODALIDADE DE LICITAÇÃO DENOMINADA PREGÃO PARA AQUISIÇÃO DE BENS E SERVIÇOS"
+  - "CONCEDE à servidora LIANE  NOEMIA MARX, estatutária,  ajudante de serviços públicos Q.S. ,  nível  II,  matrícula n.º  204854-0,  lotada na  Secretaria  Municipal  de  Educação  e  Cultura,  ADICIONAL  de  25% "
 
 <!-- 5003256_2023-12-08::prop-010 -->
 - [ ] **outros_relevantes** | valor: 1960010 | —
@@ -583,10 +828,6 @@ PESQUISAS LTDA
 - [ ] **outros_relevantes** | valor: 7176.35 | Joana D´Arc de Almeida
   - "procede-se à REVISÃO da Portaria Nº 277  de 08 de Setembro de 2021 que concedeu Aposentadoria Especial do Professor,  com proventos integrais"
 
-<!-- 5201405_2026-08-03::prop-006 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "torna públi- ca a REVOGAÇÃO do Pregão Eletrônico nº 065/2026, Processo nº 2025.385.408,  destinado à aquisição de mobiliário para as unidades do CRAS Garavelo e do  CRAS Vera cruz"
-
 <!-- 5201405_2026-08-04::prop-001 -->
 - [ ] **expediente** | valor: — | —
   - "a decisão de vetar parcialmente, por inconstitucionalidade formal, os arts. 4º e 5º  do Autógrafo de Lei nº 185, de 19 de junho de 2026"
@@ -614,7 +855,3 @@ PESQUISAS LTDA
 <!-- 5201405_2026-08-04::prop-029 -->
 - [ ] **outros_relevantes** | valor: — | —
   - "Objeto da Licitação: Contratação de  empresa para fornecimento de materiais de consumo-insumos (concreto usinado  e materiais)."
-
-<!-- 5201405_2026-08-04::prop-030 -->
-- [ ] **outros_relevantes** | valor: — | —
-  - "Objeto da Licitação: Aquisição de  concreto usinado bombeável com FCK = 20 MPA."
